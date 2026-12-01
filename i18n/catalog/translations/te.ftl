@@ -374,7 +374,7 @@ trust.page.signingkeyset = సంతకం కీల సమితి
 
 trust.page.signingthreshold = కనీస సంతకాల సంఖ్య
 
-trust.page.skiptocontent = కంటెంట్‌కు నేరుగా వెళ్లండి
+trust.page.skiptocontent = కంటెంట్‌కు దాటండి
 
 trust.page.software = సాఫ్ట్‌వేర్
 
