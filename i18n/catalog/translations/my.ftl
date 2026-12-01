@@ -365,7 +365,7 @@ trust.page.signingkeyset = လက်မှတ်ထိုးကီး အစု
 
 trust.page.signingthreshold = လက်မှတ် အနည်းဆုံးလိုအပ်ချက်
 
-trust.page.skiptocontent = အကြောင်းအရာသို့ သွား
+trust.page.skiptocontent = အကြောင်းအရာသို့ တန်းသွားရန်
 
 trust.page.software = ဆော့ဖ်ဝဲ
 
