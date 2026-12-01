@@ -1,4 +1,4 @@
-trust.about.body = ความโปร่งใสของการเผยแพร่ซอฟต์แวร์ sol pbc — { $url }{ $nl }{ $nl }สิ่งที่หน้านี้รับรอง{ $nl }- สิ่งที่ sol pbc เผยแพร่: แต่ละรุ่นมีรายการในบัญชีรายการที่ลงลายเซ็น{ $nl }  ระบุไฟล์ ขนาด และค่าแฮช SHA-256 ของไฟล์เหล่านั้น พร้อม{ $nl }  รายการกำกับรุ่นและหลักฐานการติดตั้งและการทดสอบเบื้องต้น{ $nl }- บันทึกแก้ไขไม่ได้: รายการรุ่นและคีย์อยู่ที่พาธออบเจ็กต์ที่ให้สร้างได้อย่างเดียว{ $nl }  และเก็บไว้ไม่มีกำหนด สิ่งที่อยู่ใต้ releases/{ $tok }/v/{ $nl }  หรือ releases/keys/ จะไม่ถูกเขียนทับหรือลบ{ $nl }- ทุกคนสร้างประวัติขึ้นใหม่ได้: รายการเชื่อมด้วยค่าแฮช{ $nl }  ลงลายเซ็นด้วยคีย์ด้านล่าง และมีพยานอิสระ ทุกคนสร้าง{ $nl }  และตรวจสอบสายโซ่ทั้งหมดได้จากหน้านี้เพียงแห่งเดียว{ $nl }{ $nl }สิ่งที่หน้านี้ไม่ได้อ้าง{ $nl }- ไม่ได้อ้างว่าพิสูจน์ได้ว่าไฟล์ไบนารีที่เผยแพร่ตรงกับซอร์สโค้ด{ $nl }  (ไม่ได้อ้างว่าสร้างซ้ำแล้วได้ไฟล์เดิม) สิ่งที่รับประกันคือ{ $nl }  หากมีการแก้ประวัติในภายหลังจะตรวจพบได้ ส่วนคำรับรองเดิมอาจผิดพลาดได้{ $nl }{ $nl }คีย์ลงลายเซ็น: releases/keys/solpbc-transparency-1.pub (minisign) เมื่อเปลี่ยนคีย์{ $nl }จะเผยแพร่คีย์ถัดไปที่คีย์ก่อนหน้าลงลายเซ็นรับรองไว้ใน{ $nl }ไดเรกทอรีเดียวกัน{ $nl }{ $nl }ช่องทางดาวน์โหลด (ที่ให้ดาวน์โหลดไฟล์ตามที่รับรองไว้){ $nl }- solstone-journal: { $url2 } (ในดัชนีแพ็กเกจเดียวกับ{ $nl }  solstone, solstone-core, solstone-journal-cuda และ{ $nl }  solstone-journal-models){ $nl }- solstone-windows: { $url3 }{ $nl }- solstone-linux: { $url4 }{ $nl }{ $nl }หมายเหตุ: URL ของ "schema" ในบัญชีรายการเป็นตัวระบุเวอร์ชัน{ $nl }และเปิดเป็นเอกสารไม่ได้
+trust.about.body = ความโปร่งใสของการเผยแพร่ซอฟต์แวร์ sol pbc — { $url }{ $nl }{ $nl }สิ่งที่หน้านี้รับรอง{ $nl }- สิ่งที่ sol pbc เผยแพร่: แต่ละรุ่นมีรายการในบัญชีบันทึกที่ลงลายเซ็น{ $nl }  ระบุไฟล์ที่ได้จากการบิลด์ ขนาด และค่าแฮช SHA-256 ของไฟล์เหล่านั้น พร้อม{ $nl }  แมนิเฟสต์รุ่นและหลักฐานการติดตั้งและการทดสอบเบื้องต้น{ $nl }- บันทึกแก้ไขไม่ได้: รายการรุ่นและคีย์อยู่ที่พาธออบเจ็กต์ที่ให้สร้างได้อย่างเดียว{ $nl }  และเก็บไว้ไม่มีกำหนด สิ่งที่อยู่ใต้ releases/{ $tok }/v/{ $nl }  หรือ releases/keys/ จะไม่ถูกเขียนทับหรือลบ{ $nl }- ทุกคนสร้างประวัติขึ้นใหม่ได้: รายการเชื่อมด้วยค่าแฮช{ $nl }  ลงลายเซ็นด้วยคีย์ด้านล่าง และมีพยานอิสระ ทุกคนสร้าง{ $nl }  และตรวจสอบสายโซ่ทั้งหมดได้จากหน้านี้เพียงแห่งเดียว{ $nl }{ $nl }สิ่งที่หน้านี้ไม่ได้อ้าง{ $nl }- ไม่ได้อ้างว่าพิสูจน์ได้ว่าไฟล์ไบนารีที่เผยแพร่ตรงกับซอร์สโค้ด{ $nl }  (ไม่ได้อ้างว่าสร้างซ้ำแล้วได้ไฟล์เดิม) สิ่งที่รับประกันคือ{ $nl }  หากมีการแก้ประวัติในภายหลังจะตรวจพบได้ ส่วนคำรับรองเดิมอาจผิดพลาดได้{ $nl }{ $nl }คีย์ลงลายเซ็น: releases/keys/solpbc-transparency-1.pub (minisign) เมื่อเปลี่ยนคีย์{ $nl }จะเผยแพร่คีย์ถัดไปที่คีย์ก่อนหน้าลงลายเซ็นรับรองไว้ใน{ $nl }ไดเรกทอรีเดียวกัน{ $nl }{ $nl }ช่องทางดาวน์โหลด (ที่ให้ดาวน์โหลดไฟล์ตามที่รับรองไว้){ $nl }- solstone-journal: { $url2 } (ในดัชนีแพ็กเกจเดียวกับ{ $nl }  solstone, solstone-core, solstone-journal-cuda และ{ $nl }  solstone-journal-models){ $nl }- solstone-windows: { $url3 }{ $nl }- solstone-linux: { $url4 }{ $nl }{ $nl }หมายเหตุ: URL ของ "schema" ในบัญชีบันทึกเป็นตัวระบุเวอร์ชัน{ $nl }และเปิดเป็นเอกสารไม่ได้
 
 trust.axis.asserteduntilwhen = ยืนยันไว้ถึง { $when }
 
@@ -34,7 +34,7 @@ trust.claims.doesnotprove = { $claim }
 
 trust.claims.doesprove = { $claim }
 
-trust.copy.amanifestbindingthev1releaserecordsintothev = ตรวจสอบรายการกำกับที่ผูกรายการข้อมูลการเผยแพร่ v1 เข้ากับราก v2 ไม่ผ่านตอนสร้างหน้านี้ ({ $reason }) การตรวจสอบหยุดตรงนั้น ผลนี้ไม่ได้ตัดสินรายการ v1 ใด ๆ ผลตรวจสอบของแต่ละรายการอยู่ที่หน้าของรายการนั้น
+trust.copy.amanifestbindingthev1releaserecordsintothev = ตรวจสอบแมนิเฟสต์ที่ผูกรายการข้อมูลการเผยแพร่ v1 เข้ากับราก v2 ไม่ผ่านตอนสร้างหน้านี้ ({ $reason }) การตรวจสอบหยุดตรงนั้น ผลนี้ไม่ได้ตัดสินรายการ v1 ใด ๆ ผลตรวจสอบของแต่ละรายการอยู่ที่หน้าของรายการนั้น
 
 trust.copy.arecordofproductversionwasexpectedbasisandi = ควรมีรายการข้อมูลของ { $product } { $version } ({ $basis }) แต่ไม่พบในทะเบียนนี้ นี่คือช่องว่างในทะเบียน และใช้เป็นหลักฐานเกี่ยวกับการเผยแพร่รุ่นนั้นไม่ได้
 
@@ -117,11 +117,11 @@ trust.copy.thev1chainofproductclosedatversionitishist = สายโซ่ v1 �
 trust.copy.thev1chainrecordednoreleaseofsolstoneforwin = สายโซ่ v1 ไม่มีรายการของ solstone สำหรับ windows และปิดแล้ว จึงจะไม่มีรายการนี้ หากมีรายการของ solstone สำหรับ windows จะอยู่ใต้ราก v2 และแสดงที่หน้านี้
 
 trust.copy.thev1releaserecordscountobjectsareboundinto = { $count ->
-    *[other] รายการข้อมูลการเผยแพร่ v1 ({ $count } ออบเจ็กต์) ผูกกับราก v2 ด้วยรายการกำกับที่ลงลายเซ็น และทุกฉบับผ่านการตรวจสอบตอนสร้างหน้านี้
+    *[other] รายการข้อมูลการเผยแพร่ v1 ({ $count } ออบเจ็กต์) ผูกกับราก v2 ด้วยแมนิเฟสต์ที่ลงลายเซ็น และทุกฉบับผ่านการตรวจสอบตอนสร้างหน้านี้
 }
 
 trust.copy.thev1releaserecordsofproductscountobjectsare = { $count ->
-    *[other] รายการข้อมูลการเผยแพร่ v1 ของ { $products } ({ $count } ออบเจ็กต์) ผูกกับราก v2 ด้วยรายการกำกับที่ลงลายเซ็นและผ่านการตรวจสอบตอนสร้างหน้านี้ รายการ v1 ที่เหลือยังไม่ได้ผูก
+    *[other] รายการข้อมูลการเผยแพร่ v1 ของ { $products } ({ $count } ออบเจ็กต์) ผูกกับราก v2 ด้วยแมนิเฟสต์ที่ลงลายเซ็นและผ่านการตรวจสอบตอนสร้างหน้านี้ รายการ v1 ที่เหลือยังไม่ได้ผูก
 }
 
 trust.copy.thev2registerdidnotverifywhenthispagewasbu = ตรวจสอบทะเบียน v2 ไม่ผ่านตอนสร้างหน้านี้ ({ $reason }) จึงไม่แสดงข้อมูลจากทะเบียนนั้น ข้อความนี้บอกผลการตรวจครั้งนี้เท่านั้น โดยไม่ได้ตัดสินรายการใด
@@ -217,7 +217,7 @@ trust.page.breadcrumb = เส้นทางการนำทาง
 
 trust.page.buildandverificationreportid = รายงานการสร้างและตรวจสอบ { $id }
 
-trust.page.chainledgerderived = บัญชีรายการของสายโซ่ (คำนวณจากข้อมูล)
+trust.page.chainledgerderived = บัญชีบันทึกของสายโซ่ (คำนวณจากข้อมูล)
 
 trust.page.chainposition = ตำแหน่งในสายโซ่
 
@@ -331,7 +331,7 @@ trust.page.recordedbytes = ไบต์ที่บันทึกไว้
 
 trust.page.recordproduct = ผลิตภัณฑ์ในรายการ
 
-trust.page.releasemanifests = รายการกำกับรุ่น
+trust.page.releasemanifests = แมนิเฟสต์รุ่น
 
 trust.page.releaserecord = รายการข้อมูลการเผยแพร่
 
@@ -353,7 +353,7 @@ trust.page.signaturefailstoverify = ตรวจลายเซ็นไม่�
 
 trust.page.signatureverifies = ลายเซ็นผ่านการตรวจสอบ
 
-trust.page.signedledgerentry = รายการในบัญชีที่ลงลายเซ็น
+trust.page.signedledgerentry = รายการในบัญชีบันทึกที่ลงลายเซ็น
 
 trust.page.signedpointer = ตัวชี้ที่ลงลายเซ็น
 
@@ -389,7 +389,7 @@ trust.page.technicalfields = ฟิลด์ทางเทคนิค
 
 trust.page.thecommand = คำสั่ง
 
-trust.page.thederivedchainledger = บัญชีรายการของสายโซ่ที่คำนวณจากข้อมูล
+trust.page.thederivedchainledger = บัญชีบันทึกของสายโซ่ที่คำนวณจากข้อมูล
 
 trust.page.thejournalsrecords = รายการข้อมูลของ journal
 
@@ -409,7 +409,7 @@ trust.page.thisrecordcouldnotbeconstructednofieldsfrom = สร้างรา�
 
 trust.page.thresholdofkeycount = { $threshold } จาก { $key_count }
 
-trust.page.timestamprole = บทบาทของตราเวลา
+trust.page.timestamprole = บทบาทของตราประทับเวลา
 
 trust.page.trustportalhome = หน้าหลักด้านความน่าเชื่อถือ
 
@@ -461,7 +461,7 @@ trust.software.journalplatforms = รายการล่าสุดของ 
 
 trust.vocab.afiledidnotmatchitssigneddescription = ไฟล์ไม่ตรงกับรายละเอียดที่ลงลายเซ็นไว้
 
-trust.vocab.afiledidnotparse = แปลโครงสร้างไฟล์ไม่ได้
+trust.vocab.afiledidnotparse = แยกวิเคราะห์ไฟล์ไม่ได้
 
 trust.vocab.anolderversionwasservedthanonealreadyseen = ได้รับเวอร์ชันเก่ากว่าเวอร์ชันที่เคยได้รับแล้ว
 
@@ -469,7 +469,7 @@ trust.vocab.asignaturedidnotcheckout = ลายเซ็นไม่ผ่า�
 
 trust.vocab.asserteduntil = ยืนยันไว้ถึง
 
-trust.vocab.av1objectdidnotmatchthemanifest = ออบเจ็กต์ v1 ไม่ตรงกับรายการกำกับ
+trust.vocab.av1objectdidnotmatchthemanifest = ออบเจ็กต์ v1 ไม่ตรงกับแมนิเฟสต์
 
 trust.vocab.couldnotbechecked = ตรวจสอบไม่ได้
 
