@@ -1,6 +1,6 @@
 trust.about.body = transparencia de publicaciones de sol pbc — { $url }{ $nl }{ $nl }qué atestigua esta superficie:{ $nl }- qué publicó sol pbc: por cada publicación de un producto, una entrada firmada del libro{ $nl }  que nombra los artefactos exactos, sus tamaños y sus resúmenes SHA-256, más{ $nl }  los manifiestos de publicación que los acompañan y los recibos de prueba de instalación y de humo.{ $nl }- que es inmutable: las entradas de publicación y las claves viven bajo rutas de objetos de solo creación,{ $nl }  conservadas de forma indefinida; nada bajo releases/{ $tok }/v/{ $nl }  ni bajo releases/keys/ se sobrescribe ni se elimina jamás.{ $nl }- que la historia se puede reconstruir en público: las entradas están encadenadas por hash,{ $nl }  firmadas con la clave de abajo y atestiguadas de forma independiente; cualquiera puede{ $nl }  volver a derivar y verificar la cadena completa solo desde esta superficie.{ $nl }{ $nl }qué NO afirma esta superficie:{ $nl }- no afirma que los binarios publicados coincidan de forma demostrable con su código fuente (no{ $nl }  hay una afirmación de compilación reproducible). la garantía es que cualquier reescritura posterior de{ $nl }  la historia es detectable, no que la atestación original sea infalible.{ $nl }{ $nl }clave de firma: releases/keys/solpbc-transparency-1.pub (minisign). la rotación{ $nl }publica una clave sucesora contrafirmada por su predecesora en el mismo{ $nl }directorio.{ $nl }{ $nl }superficies de entrega (donde de verdad se sirven los bytes atestiguados):{ $nl }- solstone-journal: { $url2 } (con los{ $nl }  paquetes solstone, solstone-core, solstone-journal-cuda y{ $nl }  solstone-journal-models en el mismo índice){ $nl }- solstone-windows: { $url3 }{ $nl }- solstone-linux: { $url4 }{ $nl }{ $nl }nota: las URL "schema" dentro de las entradas del libro son identificadores de versión, no{ $nl }documentos dereferenciables.
 
-trust.axis.asserteduntilwhen = afirmado hasta { $when }
+trust.axis.asserteduntilwhen = afirmación hasta { $when }
 
 trust.axis.detail = detalle
 
@@ -13,9 +13,9 @@ trust.axis.item = ítem
 trust.axis.key = clave
 
 trust.axis.notesha256digestbyteslength = { $length ->
-     [one] { $note } { $tok } { $digest } bytes { $length }
-     [many] { $note } { $tok } { $digest } bytes { $length }
-    *[other] { $note } { $tok } { $digest } bytes { $length }
+    [one] { $note } { $tok } { $digest } · { $length } byte
+    [many] { $note } { $tok } { $digest } · { $length } de bytes
+   *[other] { $note } { $tok } { $digest } · { $length } bytes
 }
 
 trust.axis.raw = bruto
@@ -24,7 +24,7 @@ trust.axis.signed = firmado
 
 trust.axis.signedwhen = firmado { $when }
 
-trust.axis.stamp = vencido { $when }
+trust.axis.stamp = vencido el { $when }
 
 trust.axis.verified = verificado
 
@@ -36,11 +36,11 @@ trust.claims.doesnotprove = { $claim }
 
 trust.claims.doesprove = { $claim }
 
-trust.copy.amanifestbindingthev1releaserecordsintothev = un manifiesto que liga los registros de publicación v1 a la raíz v2 no se verificó cuando se construyó esta página ({ $reason }); esta revisión se detuvo ahí, y no es un veredicto sobre ningún registro v1; la revisión de cada registro está en su página.
+trust.copy.amanifestbindingthev1releaserecordsintothev = no se pudo verificar un manifiesto que vincula los registros de publicación v1 con la raíz v2 al generar esta página ({ $reason }). la revisión se detuvo ahí. esto no es un veredicto sobre ningún registro v1. la revisión de cada registro está en su propia página.
 
 trust.copy.arecordofproductversionwasexpectedbasisandi = se esperaba un registro de { $product } { $version } ({ $basis }) y no está en este índice. eso es un hueco del índice, no evidencia sobre la publicación.
 
-trust.copy.asignedvaliditywindowonthisregisterhadpassed = una ventana de validez firmada de este índice había vencido al { $date }; los registros no se han vuelto a revisar después de esa fecha. eso habla de qué tan antigua es la afirmación de sol pbc, no de la firma de ningún registro.
+trust.copy.asignedvaliditywindowonthisregisterhadpassed = el plazo de validez firmado de este índice ya había vencido para el { $date }. no se volvieron a revisar los registros después de esa fecha. eso solo indica la antigüedad de la afirmación de sol pbc, no dice nada de la firma de los registros.
 
 trust.copy.eachproductbelowshowswhetherithasasignedrec = cada producto de abajo muestra si tiene un registro firmado en este índice, v1 o v2, y cada registro lista los archivos exactos que cubre. las apps que se distribuyen por tiendas de apps (ios, android) no tienen url de artefacto de sol pbc ni registro aquí; eso es un hecho sobre cómo se entregan esas compilaciones, no una afirmación sobre ellas. un producto que no está en la lista, o una versión sin registro, no es evidencia de que no se haya publicado nada. significa que este índice no tiene un registro para eso.
 
@@ -64,7 +64,7 @@ trust.copy.solpbchascreateditsv2signingrootnoreleaser = sol pbc ha creado su ra�
 
 trust.copy.solpbchaspublishedsignedrecordsforsomeofits = sol pbc ha publicado registros firmados de una parte de su software, no necesariamente de todo.
 
-trust.copy.solpbcpublishesreleaserecordsunderitsv2signi = sol pbc publica registros de publicación bajo su raíz de firma v2. el primero es { $product } { $version }. la página de software lista qué productos tienen registros aquí.
+trust.copy.solpbcpublishesreleaserecordsunderitsv2signi = sol pbc publica registros de versiones con su raíz de firma v2. el primero es { $product } { $version }. la página de software indica qué productos tienen registros aquí.
 
 trust.copy.solstoneforlinuxandsolstoneforwindowsaresepa = solstone para linux y solstone para windows están aparte del diario; lo que este índice muestra de ellos trata solo de esas apps.
 
@@ -96,11 +96,11 @@ trust.copy.theproductsbelowaretheoneswevepublishedatle = los productos de abajo 
 
 trust.copy.therearethreewaystocheckwhatisherev1record = hay tres maneras de revisar lo que hay aquí. los registros v1 se revisan con minisign y la clave v1; el índice v2 se revisa entero con verify-v2 contra la raíz v2 anclada; un registro v2 se revisa con verify-release, que también abre la firma propia del registro y obtiene los archivos que nombra. la página de cada registro dice a qué cadena pertenece.
 
-trust.copy.therecordforversiondidnotverifyreasonsonoth = el registro de { $version } no se verificó ({ $reason }), así que aquí no se muestra nada de lo que afirma.
+trust.copy.therecordforversiondidnotverifyreasonsonoth = el registro de { $version } no pasó la verificación ({ $reason }). por eso aquí no mostramos ninguna de sus afirmaciones.
 
 trust.copy.therecordstateswhatitdoesanddoesnotprovebo = el registro dice qué demuestra y qué no demuestra; las dos listas de abajo se muestran a partir del registro firmado, palabra por palabra.
 
-trust.copy.theregistermovesfromthev1tipprevtothefirst = el índice pasa de la punta v1, { $prev }, al primer registro v2, { $next }. las versiones entre las dos no tienen registro aquí; eso es un hecho sobre este índice, no sobre lo que se publicó.
+trust.copy.theregistermovesfromthev1tipprevtothefirst = el índice pasa del último registro v1, { $prev }, al primero v2, { $next }. las versiones intermedias no tienen registro aquí. eso solo describe el índice y no dice qué se publicó.
 
 trust.copy.theresnorecordhereforthatversionthatisntevi = no hay un registro aquí para esa versión. eso no es evidencia de que no se haya publicado, solo de que nuestro índice no tiene una entrada firmada para ella.
 
@@ -138,7 +138,7 @@ trust.copy.thisisthesignedrecordofproductversionpublish1 = este es el registro f
 
 trust.copy.thisisthesignedrecordofproductversionpublish2 = este es el registro firmado de { $product } { $version }, publicado el { $published_utc }. sol pbc lo firmó como válido hasta { $valid_until }; esa ventana ya venció, lo que refleja nuestra pausa de publicación, no un problema del registro en sí. el registro y su firma siguen exactamente como se publicaron y se pueden verificar hoy.
 
-trust.copy.thisisthev2releaserecordofproductversionsig = este es el registro de publicación v2 de { $product } { $version }, firmado el { $issued_at }. nombra los bytes finales exactos que sol pbc registró como esta publicación: la url, la longitud y { $tok } de cada archivo. la vigencia del índice está afirmada hasta { $asserted_until }.
+trust.copy.thisisthev2releaserecordofproductversionsig = este es el registro v2 de la versión { $product } { $version }, firmado el { $issued_at }. indica los bytes finales exactos que sol pbc registró para esa versión: la url, la longitud y { $tok } de cada archivo. la vigencia declarada del índice llega hasta { $asserted_until }.
 
 trust.copy.thiskeyverifieseverysignedrecordpublishedint = esta clave verifica cada registro firmado publicado en este índice.
 
@@ -155,14 +155,14 @@ trust.copy.thisregisterholdsav2releaserecordofproductv1 = este índice guarda un
 trust.copy.thisregisterholdsav2releaserecordofproductv2 = este índice guarda un registro de publicación v2 de { $product } { $version }, firmado el { $issued_at }. la historia v1 de { $product } sigue abajo, sin cambios, y todavía se puede verificar con la clave v1.
 
 trust.copy.thisregisterholdscountsignedrecordforsolstone = { $count ->
-     [one] este índice guarda { $count } registro firmado de la publicación de solstone para linux, versión { $version }, firmado el { $date }.
-     [many] este índice guarda { $count } registro firmado de la publicación de solstone para linux, versión { $version }, firmado el { $date }.
-    *[other] este índice guarda { $count } registro firmado de la publicación de solstone para linux, versión { $version }, firmado el { $date }.
+    [one] este índice contiene { $count } registro firmado de solstone para linux, versión { $version }, firmado el { $date }.
+    [many] este índice contiene { $count } de registros firmados de solstone para linux, versión { $version }, firmados el { $date }.
+   *[other] este índice contiene { $count } registros firmados de solstone para linux, versión { $version }, firmados el { $date }.
 }
 
 trust.copy.thisregisterholdsnosignedrecordsforsolstones = este índice no guarda registros firmados de la publicación de solstone para windows.
 
-trust.copy.trustsolstoneappiswheresolpbcexplainsinplai = trust.solstone.app es donde sol pbc explica, en lenguaje claro, lo que hemos publicado sobre nuestro propio software. los registros firmados reales están en transparency.solstone.app; este sitio los recorre y enlaza directo de vuelta a los originales. si algo de aquí alguna vez no coincide con un registro en transparency.solstone.app, ese registro es el que hay que creer.
+trust.copy.trustsolstoneappiswheresolpbcexplainsinplai = trust.solstone.app es donde sol pbc explica con palabras sencillas lo que hemos publicado sobre nuestro software. los registros firmados están en transparency.solstone.app. aquí te explicamos qué dicen y te damos acceso directo a los originales. si algo de este sitio no coincide con un registro de transparency.solstone.app, guíate por ese registro.
 
 trust.copy.v1chainclosedatversionnov2recordinthisregi = cadena v1 cerrada en { $version } · no hay registro v2 en este índice
 
@@ -181,9 +181,9 @@ trust.diag.operatordecision2026081218 = decisión del operador, 2026-08-12/18
 trust.diag.operatordecision2026081218publicationisdelib = decisión del operador, 2026-08-12/18: la publicación está en pausa de forma deliberada
 
 trust.evidence.linkcount = { $count ->
-     [one] { $count } enlaces exactos abajo
-     [many] { $count } enlaces exactos abajo
-    *[other] { $count } enlaces exactos abajo
+    [one] { $count } enlace exacto abajo
+    [many] { $count } de enlaces exactos abajo
+   *[other] { $count } enlaces exactos abajo
 }
 
 trust.home.registerrow = { $state ->
@@ -229,7 +229,7 @@ trust.page.breadcrumb = ruta de navegación
 
 trust.page.buildandverificationreportid = informe de compilación y verificación, { $id }
 
-trust.page.chainledgerderived = libro de cadena (derivado)
+trust.page.chainledgerderived = registro derivado de la cadena
 
 trust.page.chainposition = posición en la cadena
 
@@ -241,7 +241,7 @@ trust.page.confidentialprocessingappliancerecord8e4291dpub = registro del equipo
 
 trust.page.confidentialprocessingappliancerecord9968c21pub = registro del equipo de procesamiento confidencial, 9968c21: publicado
 
-trust.page.confidentialprocessingwhitepaper = procesamiento confidencial en solstone: cómo tu diario revisa el servicio antes de enviar (informe de seguridad, PDF)
+trust.page.confidentialprocessingwhitepaper = confidential processing in solstone: how your journal checks the service before it sends (informe de seguridad, PDF)
 
 trust.page.couldnotrunexit2 = no se pudo ejecutar, salida 2
 
@@ -353,21 +353,21 @@ trust.page.rootkeyids = ids de clave de la raíz
 
 trust.page.rootversion = versión de la raíz
 
-trust.page.seqseqgenesis = { $tok } { $seq } génesis
+trust.page.seqseqgenesis = { $tok } { $seq } · inicio de la cadena
 
-trust.page.seqseqpreviousversion = { $tok } { $seq } anterior { $version }
+trust.page.seqseqpreviousversion = { $tok } { $seq } · versión anterior { $version }
 
 trust.page.sha256digestlengthbytes = { $length ->
-     [one] { $tok } { $digest } · { $length } bytes
-     [many] { $tok } { $digest } · { $length } bytes
-    *[other] { $tok } { $digest } · { $length } bytes
+    [one] { $tok } { $digest } · { $length } byte
+    [many] { $tok } { $digest } · { $length } de bytes
+   *[other] { $tok } { $digest } · { $length } bytes
 }
 
 trust.page.signaturefailstoverify = la firma no se verifica
 
 trust.page.signatureverifies = la firma se verifica
 
-trust.page.signedledgerentry = entrada firmada del libro
+trust.page.signedledgerentry = entrada firmada del libro mayor
 
 trust.page.signedpointer = puntero firmado
 
@@ -403,7 +403,7 @@ trust.page.technicalfields = campos técnicos
 
 trust.page.thecommand = el comando
 
-trust.page.thederivedchainledger = el libro de la cadena derivada
+trust.page.thederivedchainledger = el registro derivado de la cadena
 
 trust.page.thejournalsrecords = los registros del diario
 
@@ -429,7 +429,7 @@ trust.page.trustportalhome = inicio del portal de confianza
 
 trust.page.trustsolstoneapp = trust.solstone.app
 
-trust.page.tworecordsresolvedtothesamerouteleftleftver = dos registros se resolvieron en la misma ruta { $left } { $left_version } y { $right } { $right_version}. no se muestra ninguno.
+trust.page.tworecordsresolvedtothesamerouteleftleftver = dos registros coinciden en la misma ruta: { $left } { $left_version } y { $right } { $right_version }. no se muestra ninguno.
 
 trust.page.unavailable = no disponible
 
@@ -437,7 +437,7 @@ trust.page.unavailablereason = no disponible { $reason }
 
 trust.page.unavailabletrustsolstoneapp = no disponible — trust.solstone.app
 
-trust.page.v1tiptofirstv2record = punta v1 al primer registro v2
+trust.page.v1tiptofirstv2record = del último registro v1 al primero v2
 
 trust.page.valid = válido
 
@@ -463,14 +463,14 @@ trust.page.whatthisdoesnotprove = qué no demuestra esto
 
 trust.page.whatthisproves = qué demuestra esto
 
-trust.page.whycoverageisstatednotimplied = por qué la cobertura se declara, no queda implícita
+trust.page.whycoverageisstatednotimplied = por qué decimos qué cubre el índice
 
 trust.page.windows = windows
 
 trust.product.summaryjournalcount = { $count ->
-     [one] este índice guarda { $count } registros firmados para la publicación del diario de solstone, más recientemente la versión { $version }, firmada el { $date }.
-     [many] este índice guarda { $count } registros firmados para la publicación del diario de solstone, más recientemente la versión { $version }, firmada el { $date }.
-    *[other] este índice guarda { $count } registros firmados para la publicación del diario de solstone, más recientemente la versión { $version }, firmada el { $date }.
+    [one] este índice contiene { $count } registro firmado del diario de solstone. el más reciente corresponde a la versión { $version }, firmada el { $date }.
+    [many] este índice contiene { $count } de registros firmados del diario de solstone. el más reciente corresponde a la versión { $version }, firmada el { $date }.
+   *[other] este índice contiene { $count } registros firmados del diario de solstone. el más reciente corresponde a la versión { $version }, firmada el { $date }.
 }
 
 trust.software.journalplatforms = el registro más reciente del diario, { $version }, nombra archivos para { $platforms }.
@@ -489,7 +489,7 @@ trust.vocab.av1objectdidnotmatchthemanifest = un objeto v1 no coincidió con el 
 
 trust.vocab.couldnotbechecked = no se pudo revisar
 
-trust.vocab.didnotverify = no se verificó
+trust.vocab.didnotverify = no pasó la verificación
 
 trust.vocab.evidencefreshness = vigencia de la evidencia
 
@@ -553,7 +553,7 @@ trust.vocab.thecheckersownsavedstatedidnotreadback = el estado guardado del prop
 
 trust.vocab.thejournal = el diario
 
-trust.vocab.therecorddoesnotnamewhatitwaspublishedas = el registro no nombra como qué se publicó
+trust.vocab.therecorddoesnotnamewhatitwaspublishedas = el registro no indica el producto y la versión con los que se publicó
 
 trust.vocab.therootsrolesetupdidnotcheckout = la configuración de roles de la raíz no pasó la revisión
 
@@ -567,9 +567,9 @@ trust.vocab.thewitnessloglinesforthisroot = las líneas del registro de testigos
 
 trust.vocab.thisisthesignedrecordofproductversionpublish1 = este es el registro firmado de { $product } { $version }, publicado el { $published_utc }. no es la última entrada de la cadena v1, así que no lleva una ventana de vigencia propia; solo la lleva la última entrada de la cadena. su firma permanece exactamente como se publicó y es verificable hoy.
 
-trust.vocab.thisisthesignedrecordofproductversionpublish2 = este es el registro firmado de { $product } { $version }, publicado el { $published_utc }. a las entradas superadas como esta no se les asigna una ventana de vigencia propia — solo la punta actual de la cadena lleva una afirmación de vigencia firmada por separado. la firma propia de esta entrada permanece exactamente como se publicó y es verificable de forma independiente hoy.
+trust.vocab.thisisthesignedrecordofproductversionpublish2 = este es el registro firmado de { $product } { $version }, publicado el { $published_utc }. las entradas reemplazadas, como esta, no tienen un plazo de vigencia propio. solo la última entrada de la cadena tiene una declaración de vigencia con su propia firma. la firma de esta entrada sigue tal como se publicó y se puede verificar de forma independiente.
 
-trust.vocab.thisisthesignedrecordofproductversionpublish3 = este es el registro firmado de { $product } { $version }, publicado el { $published_utc }. esta es la punta actual de la cadena, pero su puntero de vigencia firmado por separado no se pudo revisar ({ $reason }); eso es una declaración sobre esta revisión, no sobre la firma propia de la entrada, que permanece exactamente como se publicó y es verificable de forma independiente hoy.
+trust.vocab.thisisthesignedrecordofproductversionpublish3 = este es el registro firmado de { $product } { $version }, publicado el { $published_utc }. es la última entrada de la cadena, pero no se pudo revisar su puntero de vigencia, que tiene su propia firma ({ $reason }). eso solo describe esta revisión. la firma de la entrada sigue tal como se publicó y se puede verificar de forma independiente.
 
 trust.vocab.thispageshowsonefactratherthanfourseparatea = esta página muestra un solo hecho en lugar de cuatro ejes separados: sin registros, no hay ventana de vigencia, nada que verificar y nada que reconstruir.
 
