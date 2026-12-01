@@ -1,51 +1,51 @@
 trust.about.body = sol pbc రిలీజ్ పారదర్శకత — { $url }{ $nl }{ $nl }ఈ ఉపరితలం ఏమి ధృవీకరిస్తుంది:{ $nl }- sol pbc ఏమి రిలీజ్ చేసింది: ప్రతి ప్రాడక్ట్ రిలీజ్‌కు, సంతకం చేసిన లెడ్జర్ ఎంట్రీ{ $nl }  ఖచ్చితమైన ఆర్టిఫ్యాక్ట్‌లను, వాటి పరిమాణాలను, వాటి SHA-256 డైజెస్ట్‌లను పేర్కొంటుంది{ $nl }  మరియు దానితో పాటు రిలీజ్ మానిఫెస్ట్‌లు, ఇన్‌స్టాల్/స్మోక్ రుజువు పత్రాలు.{ $nl }- అది మార్చలేనిది: రిలీజ్ ఎంట్రీలు మరియు కీలు create-only కింద,{ $nl }  నిరవధికంగా ఉంచే ఆబ్జెక్ట్ పాత్‌లలో ఉంటాయి; releases/{ $tok }/v/{ $nl }  లేదా releases/keys/ కింద ఏదీ ఎప్పుడూ తిరిగి రాయబడదు, తొలగించబడదు.{ $nl }- చరిత్రను బహిరంగంగా తిరిగి నిర్మించవచ్చు: ఎంట్రీలు హాష్ గొలుసులో ఉన్నాయి,{ $nl }  కింద ఉన్న కీతో సంతకం అయ్యాయి, స్వతంత్రంగా విట్నెస్ చేయబడ్డాయి; ఎవరైనా{ $nl }  ఈ ఉపరితలం నుండి మాత్రమే పూర్తి గొలుసును మళ్ళీ రాబట్టి ధృవీకరించవచ్చు.{ $nl }{ $nl }ఈ ఉపరితలం ఏమి వాదించదు:{ $nl }- రిలీజ్ అయిన బైనరీలు తమ మూలంతో రుజువుగా సరిపోతాయని అది వాదించదు ({ $nl }  reproducible-build వాదన లేదు). హామీ ఏమిటంటే చరిత్రను తర్వాత తిరిగి రాస్తే{ $nl }  అది కనిపిస్తుంది, అసలు ధృవీకరణ తప్పులేనిదని కాదు.{ $nl }{ $nl }సంతకం కీ: releases/keys/solpbc-transparency-1.pub (minisign). రొటేషన్{ $nl }అదే డైరెక్టరీలో{ $nl }  ముందు కీ క్రాస్-సైన్ చేసిన తర్వాతి కీని ప్రచురిస్తుంది.{ $nl }{ $nl }అందించే ఉపరితలాలు (ధృవీకరించిన బైట్లు నిజంగా ఎక్కడ ఇవ్వబడతాయి):{ $nl }- solstone-journal: { $url2 } (అదే ఇండెక్స్‌లో{ $nl }  solstone, solstone-core, solstone-journal-cuda, మరియు{ $nl }  solstone-journal-models ప్యాకేజీలతో){ $nl }- solstone-windows: { $url3 }{ $nl }- solstone-linux: { $url4 }{ $nl }{ $nl }గమనిక: లెడ్జర్ ఎంట్రీల లోపల "schema" URL‌లు వెర్షన్ గుర్తింపులు,{ $nl }తెరిచి చూడగల పత్రాలు కావు.
 
-trust.axis.asserteduntilwhen = { $when } వరకు అసర్ట్
+trust.axis.asserteduntilwhen = { $when } వరకు ప్రకటించారు
 
 trust.axis.detail = వివరం
 
-trust.axis.freshuntilwhen = { $when } వరకు తాజా
+trust.axis.freshuntilwhen = { $when } వరకు తాజాగా ఉంది
 
-trust.axis.howthiswaschecked = ఇది ఎలా సరిచూడబడింది
+trust.axis.howthiswaschecked = ఎలా సరిచూశారు
 
 trust.axis.item = అంశం
 
 trust.axis.key = కీ
 
 trust.axis.notesha256digestbyteslength = { $length ->
-    [one] { $note } { $tok } { $digest } బైట్లు { $length }
-    *[other] { $note } { $tok } { $digest } బైట్లు { $length }
-    }
+    [one] { $note } { $tok } { $digest } · { $length } బైట్
+   *[other] { $note } { $tok } { $digest } · { $length } బైట్లు
+}
 
-trust.axis.raw = ముడి
+trust.axis.raw = అసలు ఆధారం
 
 trust.axis.signed = సంతకం అయింది
 
-trust.axis.signedwhen = సంతకం { $when }
+trust.axis.signedwhen = సంతకం: { $when }
 
-trust.axis.stamp = గడువు అయిపోయింది { $when }
+trust.axis.stamp = గడువు ముగిసింది: { $when }
 
 trust.axis.verified = ధృవీకరించబడింది
 
-trust.axis.verifiedwhen = ధృవీకరించబడింది { $when }
+trust.axis.verifiedwhen = ధృవీకరణ తేదీ: { $when }
 
-trust.chrome.backto = తిరిగి { $product } వద్దకు
+trust.chrome.backto = తిరిగి వెళ్లండి: { $product }
 
 trust.claims.doesnotprove = { $claim }
 
 trust.claims.doesprove = { $claim }
 
-trust.copy.amanifestbindingthev1releaserecordsintothev = v1 రిలీజ్ నమోదులను v2 రూట్‌లోకి బంధించే మానిఫెస్ట్ ఈ పేజీని బిల్డ్ చేసినప్పుడు సరిపడలేదు ({ $reason }); సరిచూపు అక్కడ ఆగింది, అది ఏ v1 నమోదుపై తీర్పు కాదు; ప్రతి నమోదు సొంత సరిచూపు దాని పేజీలో ఉంది.
+trust.copy.amanifestbindingthev1releaserecordsintothev = v1 రిలీజ్ నమోదులను v2 రూట్‌కు జోడించే మానిఫెస్ట్‌ను ఈ పేజీని బిల్డ్ చేసినప్పుడు ధృవీకరించలేకపోయారు ({ $reason }). సరిచూపు అక్కడే ఆగింది. ఇది ఏ v1 నమోదు గురించిన తీర్పూ కాదు. ప్రతి నమోదు సరిచూపు దాని పేజీలో ఉంది.
 
-trust.copy.arecordofproductversionwasexpectedbasisandi = { $product } { $version } నమోదు ఉంటుందని భావించాము ({ $basis }), ఈ రిజిస్టర్‌లో అది లేదు. అది రిజిస్టర్‌లో లోటు, రిలీజ్ గురించిన ఆధారం కాదు.
+trust.copy.arecordofproductversionwasexpectedbasisandi = { $product } { $version } నమోదు ఉంటుందని భావించాం ({ $basis }). అది ఈ రిజిస్టర్‌లో లేదు. ఇది రిజిస్టర్‌లో లోటు మాత్రమే. రిలీజ్ గురించిన ఆధారం కాదు.
 
-trust.copy.asignedvaliditywindowonthisregisterhadpassed = ఈ రిజిస్టర్‌లో సంతకం చేసిన చెల్లుబాటు కాలం { $date } నాటికి దాటిపోయింది; ఆ తేదీ దాటి నమోదులను మళ్ళీ సరిచూడలేదు. అది sol pbc అసర్ట్ ఎంత పాతదో అనే మాట, ఏ నమోదు సంతకం గురించీ కాదు.
+trust.copy.asignedvaliditywindowonthisregisterhadpassed = ఈ రిజిస్టర్‌పై సంతకం చేసి ప్రకటించిన చెల్లుబాటు గడువు { $date } నాటికి ముగిసింది. ఆ తేదీ తర్వాత నమోదులను మళ్ళీ సరిచూడలేదు. ఇది sol pbc ప్రకటన ఎంత పాతదో చెబుతుంది. ఏ నమోదు సంతకం గురించీ చెప్పదు.
 
-trust.copy.eachproductbelowshowswhetherithasasignedrec = కింద ఉన్న ప్రతి ప్రాడక్ట్ ఈ రిజిస్టర్‌లో సంతకం చేసిన నమోదు ఉందో లేదో చూపిస్తుంది, v1 లేదా v2, ప్రతి నమోదు అది వర్తించే ఖచ్చితమైన ఫైల్‌లను పేర్కొంటుంది. యాప్ స్టోర్‌ల ద్వారా అందిన యాప్‌లకు (ios, android) sol pbc ఆర్టిఫ్యాక్ట్ url లేదు, ఇక్కడ నమోదు లేదు; అది ఆ బిల్డ్‌లు ఎలా అందుతాయో అనే వాస్తవం, వాటి గురించిన మాట కాదు. పట్టికలో లేని ప్రాడక్ట్, లేదా నమోదు లేని వెర్షన్, ఏదీ రిలీజ్ కాలేదనే ఆధారం కాదు. ఈ రిజిస్టర్‌లో దానికి నమోదు లేదని అర్థం.
+trust.copy.eachproductbelowshowswhetherithasasignedrec = కింద ప్రతి ప్రాడక్ట్‌కు ఈ రిజిస్టర్‌లో v1 లేదా v2 సంతకం చేసిన నమోదు ఉందో చూపిస్తాం. ప్రతి నమోదు దానికి వర్తించే ఖచ్చితమైన ఫైల్‌లను చూపిస్తుంది. యాప్ స్టోర్‌ల ద్వారా అందించే యాప్‌లకు (ios, android) sol pbc ఆర్టిఫ్యాక్ట్ url లేదు, ఇక్కడ నమోదూ లేదు. అది ఆ బిల్డ్‌లు ఎలా అందుతాయో చెబుతుంది. వాటి గురించి మరో వాదన చేయదు. ప్రాడక్ట్ జాబితాలో లేకపోయినా, వెర్షన్‌కు నమోదు లేకపోయినా, ఏదీ రిలీజ్ కాలేదని నిర్ధారణ కాదు. ఈ రిజిస్టర్‌లో దానికి నమోదు లేదని మాత్రమే అర్థం.
 
-trust.copy.everyrecordonthissiteissignedandyoucanchec = ఈ సైట్‌లోని ప్రతి నమోదూ సంతకం అయింది, మేము దానితో పాటు ప్రచురించే బహిరంగ కీతో ఆ సంతకాన్ని మీరు సరిచూడవచ్చు. చెల్లుబాటు అయ్యే సంతకం, మేము సంతకం చేసిన తర్వాత నమోదు మారలేదని మీకు చెబుతుంది; సాఫ్ట్‌వేర్ సురక్షితమా, చెప్పినట్లు ప్రవర్తిస్తుందా అనే దాని గురించి అది మీకు ఏమీ చెప్పదు.
+trust.copy.everyrecordonthissiteissignedandyoucanchec = ఈ సైట్‌లోని ప్రతి నమోదుపై సంతకం ఉంది. దానితో పాటు మేము ప్రచురించే పబ్లిక్ కీతో సంతకాన్ని మీరే సరిచూడవచ్చు. సంతకం చెల్లితే, మేము సంతకం చేసినప్పటి నుంచి నమోదు మారలేదని అర్థం. సాఫ్ట్‌వేర్ సురక్షితమో, చెప్పినట్లే పనిచేస్తుందో అది చెప్పదు.
 
-trust.copy.newestrecordedreleaseversionsigneddate = అతి కొత్త నమోదు అయిన రిలీజ్ { $version } (సంతకం { $date })
+trust.copy.newestrecordedreleaseversionsigneddate = నమోదైన తాజా రిలీజ్ { $version } (సంతకం: { $date })
 
 trust.copy.nonepublishedyet = ఇంకా ఏదీ ప్రచురించబడలేదు
 
@@ -85,33 +85,33 @@ trust.copy.thatthesourcecodewepointtoproducedtheseexac = మేము చూప�
 
 trust.copy.thatthisistheonlylinuxreleasewevemadeortha = మేము చేసిన linux రిలీజ్ ఇదొక్కటే అని, లేదా మీరు ఇప్పుడు నడుపుతున్నది ఇదే అని.
 
-trust.copy.thecommandexited2becauseitcouldntreaditsinp = ఇన్‌పుట్‌లను, చాలా సార్లు పిన్ చేసిన రూట్ ఫైల్‌ను, చదవడం సాధ్యం కాలేదు కాబట్టి కమాండ్ 2తో నిష్క్రమించింది; సరిచూపు జరగలేదు, అది విఫలమైన సరిచూపుకు వేరు, నమోదు గురించిన ఆధారం కాదు.
+trust.copy.thecommandexited2becauseitcouldntreaditsinp = ఇన్‌పుట్‌లను చదవలేక కమాండ్ 2 కోడ్‌తో ముగిసింది. చాలా సందర్భాల్లో సమస్య పిన్ చేసిన రూట్ ఫైల్‌తో ఉంటుంది. సరిచూపు జరగలేదు. ఇది సరిచూపు విఫలమైనట్లూ కాదు, నమోదు గురించిన ఆధారమూ కాదు.
 
-trust.copy.thecommandexited2becausethepinnedrootcouldnt = పిన్ చేసిన రూట్‌ను చదవడం సాధ్యం కాలేదు కాబట్టి కమాండ్ 2తో నిష్క్రమించింది; సరిచూపు జరగలేదు, అది విఫలమైన సరిచూపుకు వేరు, రిజిస్టర్ గురించిన ఆధారం కాదు.
+trust.copy.thecommandexited2becausethepinnedrootcouldnt = పిన్ చేసిన రూట్‌ను చదవలేక కమాండ్ 2 కోడ్‌తో ముగిసింది. సరిచూపు జరగలేదు. ఇది సరిచూపు విఫలమైనట్లూ కాదు, రిజిస్టర్ గురించిన ఆధారమూ కాదు.
 
-trust.copy.thedistributedfilesthemselvesarenthostedonthi = పంపిణీ ఫైల్‌లు ఈ ఆధార ఉపరితలంపై హోస్ట్ చేయబడలేదు. వాటి పేర్లు మరియు డైజెస్ట్‌లు పైన ఉన్న సంతకం చేసిన నమోదులో పేర్కొనబడ్డాయి. మీ దగ్గర ఉన్న ఫైల్‌ను హాష్ చేసి ఇక్కడి డైజెస్ట్‌తో పోల్చి సరిచూడండి, లింక్‌ను అనుసరించి కాదు.
+trust.copy.thedistributedfilesthemselvesarenthostedonthi = పంపిణీ చేసిన ఫైల్‌లు ఈ ఆధార పేజీలో హోస్ట్ చేయబడవు. వాటి పేర్లు, డైజెస్ట్‌లు పైన సంతకం చేసిన నమోదులో ఉన్నాయి. మీ దగ్గరున్న ఫైల్‌కు హాష్ లెక్కించి ఇక్కడి డైజెస్ట్‌తో పోల్చి ధృవీకరించండి. దానికి లింక్ తెరవాల్సిన అవసరం లేదు.
 
-trust.copy.theproductsbelowaretheoneswevepublishedatle = కింద ఉన్న ప్రాడక్ట్‌లకు మేము కనీసం ఒక సంతకం చేసిన నమోదును ప్రచురించాము. పట్టికలో లేని ప్రాడక్ట్, లేదా నమోదు అయిన రెండు వెర్షన్‌ల మధ్య లోటు, ఏదీ రిలీజ్ కాలేదనే ఆధారం కాదు. మా రిజిస్టర్‌లో దానికి నమోదు లేదని అర్థం, అది మా రిజిస్టర్ గురించిన వాస్తవం, మేము ఏమి అందించాము అనే దాని గురించి కాదు.
+trust.copy.theproductsbelowaretheoneswevepublishedatle = కింద ఉన్న ప్రాడక్ట్‌లలో ప్రతిదానికీ కనీసం ఒక సంతకం చేసిన నమోదును ప్రచురించాం. ఏ ప్రాడక్ట్ జాబితాలో లేకపోయినా, నమోదైన రెండు వెర్షన్‌ల మధ్య లోటు ఉన్నా, ఏదీ రిలీజ్ కాలేదని నిర్ధారణ కాదు. మా రిజిస్టర్‌లో దానికి నమోదు లేదని మాత్రమే అర్థం.
 
 trust.copy.therearethreewaystocheckwhatisherev1record = ఇక్కడ ఉన్నదాన్ని సరిచూడడానికి మూడు మార్గాలు ఉన్నాయి. v1 నమోదులు minisign మరియు v1 కీతో సరిచూడబడతాయి; v2 రిజిస్టర్ మొత్తం, పిన్ చేసిన v2 రూట్‌కు ఎదురుగా, verify-v2 ద్వారా సరిచూడబడుతుంది; ఒక v2 నమోదు verify-release ద్వారా సరిచూడబడుతుంది, అది నమోదు సొంత సంతకాన్ని కూడా తెరుస్తుంది, అది పేర్కొన్న ఫైల్‌లను తెస్తుంది. ప్రతి నమోదు పేజీ అది ఏ గొలుసుకు చెందుతుందో చెబుతుంది.
 
-trust.copy.therecordforversiondidnotverifyreasonsonoth = { $version } నమోదు సరిపడలేదు ({ $reason }), కాబట్టి అది వాదించేది ఏదీ ఇక్కడ చూపించడం లేదు.
+trust.copy.therecordforversiondidnotverifyreasonsonoth = { $version } నమోదును ధృవీకరించలేకపోయారు ({ $reason }). అందుకే అది చేసే వాదనలు ఏవీ ఇక్కడ చూపించలేదు.
 
 trust.copy.therecordstateswhatitdoesanddoesnotprovebo = నమోదు ఏమి రుజువు చేస్తుందో, ఏమి రుజువు చేయదో చెబుతుంది; కింద ఉన్న రెండు జాబితాలూ సంతకం చేసిన నమోదు నుండి, ఉన్న మాటలు ఉన్నట్లే.
 
-trust.copy.theregistermovesfromthev1tipprevtothefirst = రిజిస్టర్ v1 కొన { $prev } నుండి మొదటి v2 నమోదు { $next } వరకు కదులుతుంది. ఈ రెండింటి మధ్య వెర్షన్‌లకు ఇక్కడ నమోదు లేదు; అది ఈ రిజిస్టర్ గురించిన వాస్తవం, ఏమి రిలీజ్ అయిందో అనే దాని గురించి కాదు.
+trust.copy.theregistermovesfromthev1tipprevtothefirst = రిజిస్టర్ చివరి v1 నమోదు { $prev } నుంచి మొదటి v2 నమోదు { $next }కు వెళుతుంది. మధ్యలోని వెర్షన్‌లకు ఇక్కడ నమోదు లేదు. అది రిజిస్టర్ గురించిన సమాచారం మాత్రమే. ఏది రిలీజ్ అయిందో అది చెప్పదు.
 
-trust.copy.theresnorecordhereforthatversionthatisntevi = ఆ వెర్షన్‌కు ఇక్కడ నమోదు లేదు. అది రిలీజ్ కాలేదనే ఆధారం కాదు, మా రిజిస్టర్‌లో దానికి సంతకం చేసిన ఎంట్రీ లేదని మాత్రమే.
+trust.copy.theresnorecordhereforthatversionthatisntevi = ఆ వెర్షన్‌కు ఇక్కడ నమోదు లేదు. అది రిలీజ్ కాలేదని చెప్పడానికి ఇది ఆధారం కాదు. మా రిజిస్టర్‌లో సంతకం చేసిన ఎంట్రీ లేదని మాత్రమే చెబుతుంది.
 
-trust.copy.theresnorecordhereforversionthechainrunsfro = { $version } కోసం ఇక్కడ నమోదు లేదు; గొలుసు { $prev } నుండి { $next } వరకు దాని లేకుండా సాగుతుంది, ఈ రిజిస్టర్‌లోని లోటు { $version } ఎప్పుడూ రిలీజ్ కాలేదనే ఆధారం కాదు.
+trust.copy.theresnorecordhereforversionthechainrunsfro = వెర్షన్ { $version } కోసం ఇక్కడ నమోదు లేదు. అది లేకుండానే గొలుసు { $prev } నుంచి { $next }కు వెళుతుంది. రిజిస్టర్‌లో ఈ లోటు { $version } ఎప్పుడూ రిలీజ్ కాలేదని నిర్ధారించదు.
 
 trust.copy.theresnothingatthisaddressheadbacktothetrus = ఈ చిరునామా వద్ద ఏమీ లేదు. ట్రస్ట్ పోర్టల్ హోమ్‌కు తిరిగి వెళ్ళండి, లేదా ఒక ప్రాడక్ట్ కోసం సాఫ్ట్‌వేర్ రిజిస్టర్‌ను సరిచూడండి.
 
 trust.copy.theselinesarepublishedatmorethanonelocation = ఈ పంక్తులు, కింద పేర్కొన్నట్లు, sol pbc నియంత్రించే ఒకటి కంటే ఎక్కువ చోట్ల ప్రచురించబడ్డాయి; మీరు ఇప్పటికే పిన్ చేసిన రూట్‌కు ఇవి అదనపు సరిచూపు, అవి తామే ట్రస్ట్ రూట్ కావు. విట్నెస్ లాగ్‌లో ప్రతి రూట్ వెర్షన్ ఒక sha256 పంక్తిని చేరుస్తుంది, కీ id పంక్తి దాని కింద ఉన్న ప్రతి sha256 పంక్తినీ కప్పుతుంది, కీ సెట్ మారినప్పుడు మాత్రమే మళ్ళీ కనిపిస్తుంది.
 
-trust.copy.thesignaturechecksoutthisexactrecordmatchesw = సంతకం సరిపడింది. ఈ ఖచ్చితమైన నమోదు మేము సంతకం చేసినదానితో సరిపోతుంది, మారలేదు.
+trust.copy.thesignaturechecksoutthisexactrecordmatchesw = సంతకం చెల్లుతుంది. ఈ నమోదు మేము సంతకం చేసినదానితో సరిగ్గా సరిపోతుంది. దాన్ని మార్చలేదు.
 
-trust.copy.thesignaturedoesntcheckoutdonttrustthiscopy = సంతకం సరిపడలేదు. ఈ కాపీని నమ్మవద్దు, దీన్ని మీరు ఎలా పొందారో మాకు తెలియజేయండి.
+trust.copy.thesignaturedoesntcheckoutdonttrustthiscopy = సంతకం చెల్లదు. ఈ కాపీని నమ్మవద్దు. అది మీకు ఎలా అందిందో మాకు చెప్పండి.
 
 trust.copy.thev1chainofproductclosedatversionitishist = { $product } యొక్క v1 గొలుసు { $version } వద్ద ముగిసింది. అది చరిత్ర, ఇంకా సంతకం ఉంది, v1 కీతో ఇంకా ధృవీకరించగలం; దానిలో ఏదీ మళ్ళీ సంతకం కాలేదు, తరలలేదు.
 
@@ -127,21 +127,21 @@ trust.copy.thev1releaserecordsofproductscountobjectsare = { $count ->
     *[other] { $products } యొక్క v1 రిలీజ్ నమోదులు ({ $count } ఆబ్జెక్ట్‌లు) సంతకం చేసిన మానిఫెస్ట్‌ల ద్వారా v2 రూట్‌లోకి బంధించబడ్డాయి, ఆ మానిఫెస్ట్‌లు ఈ పేజీని బిల్డ్ చేసినప్పుడు సరిపడ్డాయి; మిగిలిన v1 రిలీజ్ నమోదులు ఇంకా బంధించబడలేదు.
     }
 
-trust.copy.thev2registerdidnotverifywhenthispagewasbu = ఈ పేజీని బిల్డ్ చేసినప్పుడు v2 రిజిస్టర్ సరిపడలేదు ({ $reason }), కాబట్టి దాని నుండి ఏదీ ఇక్కడ చూపించడం లేదు. ఇది ఈ సరిచూపు గురించిన మాట, ఏ నమోదు గురించీ కాదు.
+trust.copy.thev2registerdidnotverifywhenthispagewasbu = ఈ పేజీని బిల్డ్ చేసినప్పుడు v2 రిజిస్టర్‌ను ధృవీకరించలేకపోయారు ({ $reason }). అందుకే దానిలోనిది ఏదీ ఇక్కడ చూపించలేదు. ఇది ఆ సరిచూపు గురించిన మాట మాత్రమే. ఏ నమోదు గురించీ కాదు.
 
 trust.copy.thisfiledescribesthev1chaininthev1chainsow = ఈ ఫైల్ v1 గొలుసును, v1 గొలుసు సొంత మాటల్లో, ప్రచురించినట్లే చూపిస్తుంది.
 
-trust.copy.thisisthesignedrecordofproductversionpublish1 = ఇది { $product } { $version } సంతకం చేసిన నమోదు, ప్రచురణ { $published_utc }. { $valid_until } వరకు చెల్లుతుందని sol pbc సంతకం చేసింది; ఆ కాలం ఇప్పుడు దాటిపోయింది, ఈ నమోదు చెందిన v1 గొలుసు ముగిసింది, కాబట్టి తర్వాతి v1 నమోదు ఏదీ దాన్ని రెన్యూ చేయదు. నమోదు మరియు దాని సంతకం ప్రచురించినట్లే ఉన్నాయి, ఈ రోజూ ధృవీకరించగలం.
+trust.copy.thisisthesignedrecordofproductversionpublish1 = ఇది { $product } { $version } సంతకం చేసిన నమోదు. ప్రచురణ: { $published_utc }. { $valid_until } వరకు చెల్లుతుందని sol pbc సంతకం చేసింది. ఆ గడువు ముగిసింది. ఈ నమోదు ఉన్న v1 గొలుసు ముగిసింది కాబట్టి దాని గడువును పొడిగించే తదుపరి v1 నమోదు లేదు. నమోదు, సంతకం ప్రచురించినట్లే ఉన్నాయి. ఇప్పటికీ ధృవీకరించవచ్చు.
 
 trust.copy.thisisthesignedrecordofproductversionpublish2 = ఇది { $product } { $version } సంతకం చేసిన నమోదు, ప్రచురణ { $published_utc }. { $valid_until } వరకు చెల్లుతుందని sol pbc సంతకం చేసింది; ఆ కాలం ఇప్పుడు దాటిపోయింది, అది మా ప్రచురణ ఆపును చూపిస్తుంది, నమోదులో సమస్య కాదు. నమోదు మరియు దాని సంతకం ప్రచురించినట్లే ఉన్నాయి, ఈ రోజూ ధృవీకరించగలం.
 
-trust.copy.thisisthev2releaserecordofproductversionsig = ఇది { $product } { $version } యొక్క v2 రిలీజ్ నమోదు, సంతకం { $issued_at }. ఈ రిలీజ్‌గా sol pbc నమోదు అయిన ఖచ్చితమైన చివరి బైట్లను అది పేర్కొంటుంది: ప్రతి ఫైల్‌కు url, పొడవు, { $tok }. రిజిస్టర్ తాజాదనం { $asserted_until } వరకు అసర్ట్ చేయబడింది.
+trust.copy.thisisthev2releaserecordofproductversionsig = ఇది { $product } { $version } v2 రిలీజ్ నమోదు. సంతకం: { $issued_at }. ఈ రిలీజ్‌కు sol pbc నమోదు చేసిన ఖచ్చితమైన చివరి బైట్లను ఇది చూపిస్తుంది. ప్రతి ఫైల్‌కు url, పొడవు, { $tok } ఉంటాయి. రిజిస్టర్ { $asserted_until } వరకు తాజాగా ఉంటుందని ప్రకటించారు.
 
 trust.copy.thiskeyverifieseverysignedrecordpublishedint = ఈ కీ ఈ రిజిస్టర్‌లో ప్రచురించిన ప్రతి సంతకం చేసిన నమోదును ధృవీకరిస్తుంది.
 
 trust.copy.thiskeyverifiesthev1chainonlyitsignsnothing = ఈ కీ v1 గొలుసును మాత్రమే ధృవీకరిస్తుంది; అది కొత్తదానిపై సంతకం చేయదు.
 
-trust.copy.thispageisaboutproductthesolstoneappthejour = ఈ పేజీ { $product } గురించి, solstone యాప్. జర్నల్ వేరు ప్రాడక్ట్, దాని సొంత నమోదులు ఉన్నాయి.
+trust.copy.thispageisaboutproductthesolstoneappthejour = ఈ పేజీ solstone యాప్ అయిన { $product } గురించి. జర్నల్ వేరే ప్రాడక్ట్. దానికి సొంత నమోదులు ఉన్నాయి.
 
 trust.copy.thisregisteralsoholdsrecordsforproductsthisp = ఈ రిజిస్టర్ { $products } కోసం నమోదులను కూడా ఉంచుతుంది; ఈ పోర్టల్‌కు వాటి పేజీ ఇంకా లేదు, కాబట్టి ముడి నమోదుల లింక్‌ను ఇస్తుంది.
 
@@ -149,12 +149,12 @@ trust.copy.thisregisterhasnosignedrecordsforawindowsre = ఈ రిజిస్�
 
 trust.copy.thisregisterholdsav2releaserecordofproductv1 = ఈ రిజిస్టర్ { $product } { $version } యొక్క v2 రిలీజ్ నమోదును ఉంచుతుంది, సంతకం చేసినది { $issued_at }.
 
-trust.copy.thisregisterholdsav2releaserecordofproductv2 = ఈ రిజిస్టర్ { $product } { $version } యొక్క v2 రిలీజ్ నమోదును ఉంచుతుంది, సంతకం చేసినది { $issued_at }. { $product } యొక్క v1 చరిత్ర కిందే ఉంటుంది, మారకుండా, v1 కీతో ఇంకా సరిచూడవచ్చు.
+trust.copy.thisregisterholdsav2releaserecordofproductv2 = ఈ రిజిస్టర్‌లో { $product } { $version } v2 రిలీజ్ నమోదు ఉంది. సంతకం: { $issued_at }. { $product } v1 చరిత్ర కింద యథాతథంగా ఉంది. దాన్ని ఇప్పటికీ v1 కీతో ధృవీకరించవచ్చు.
 
 trust.copy.thisregisterholdscountsignedrecordforsolstone = { $count ->
-    [one] ఈ రిజిస్టర్ solstone యొక్క linux రిలీజ్‌కు { $count } సంతకం చేసిన నమోదును ఉంచుతుంది, వెర్షన్ { $version }, సంతకం చేసినది { $date }.
-    *[other] ఈ రిజిస్టర్ solstone యొక్క linux రిలీజ్‌కు { $count } సంతకం చేసిన నమోదును ఉంచుతుంది, వెర్షన్ { $version }, సంతకం చేసినది { $date }.
-    }
+    [one] linux కోసం solstone వెర్షన్ { $version } రిలీజ్‌కు ఈ రిజిస్టర్‌లో { $count } సంతకం చేసిన నమోదు ఉంది. సంతకం: { $date }.
+   *[other] linux కోసం solstone వెర్షన్ { $version } రిలీజ్‌కు ఈ రిజిస్టర్‌లో { $count } సంతకం చేసిన నమోదులు ఉన్నాయి. సంతకం: { $date }.
+}
 
 trust.copy.thisregisterholdsnosignedrecordsforsolstones = ఈ రిజిస్టర్ solstone యొక్క windows రిలీజ్‌కు సంతకం చేసిన నమోదులను ఏవీ ఉంచదు.
 
@@ -166,20 +166,20 @@ trust.copy.v1chainclosedatversionv2registernotchecked = v1 గొలుసు { 
 
 trust.copy.v1onlynonewsignatures = v1 మాత్రమే, కొత్త సంతకాలు లేవు
 
-trust.copy.v2recordsarecoveredbyverifyv2whichchecksthe = v2 నమోదులు verify-v2 పరిధిలో ఉంటాయి. అది మొత్తం రిజిస్టర్‌ను sol pbc యొక్క v2 సంతకం రూట్ యొక్క పిన్ చేసిన కాపీతో సరిచూస్తుంది. సరిపడిన సరిచూపు మీకు చెబుతుంది: మీరు తెచ్చుకున్న రిజిస్టర్, మీ పిన్ చేసిన రూట్ అధికారం ఇచ్చే కీలు సంతకం చేసినదానితో సరిపోతుంది; ప్రతి నమోదు యొక్క బైట్లు వాటి సంతకం చేసిన వివరణతో సరిపోతాయి; మీరు దాన్ని నడిపినప్పుడు sol pbc సంతకం చేసిన చెల్లుబాటు కాలాలు ఏవీ గడువు అయిపోయి ఉండలేదు. అది నమోదు యొక్క సొంత సంతకాన్ని తెరవదు; అది కింద ఉన్న పద్ధతి 3. మీరు పిన్ చేసిన రూట్ సరైనదని అది చెప్పదు; కీల పేజీలో జాబితా చేసిన విట్నెస్ లాగ్ పంక్తులతో దాన్ని మీరే పోల్చుకోండి. మరియు అది రిజిస్టర్‌కే వర్తిస్తుంది, నమోదులు పేర్కొనే సాఫ్ట్‌వేర్‌కు కాదు.
+trust.copy.v2recordsarecoveredbyverifyv2whichchecksthe = verify-v2 మొత్తం v2 రిజిస్టర్‌ను sol pbc v2 సంతకం రూట్‌కు చెందిన పిన్ చేసిన కాపీతో సరిచూస్తుంది. సరిచూపు సఫలమైతే, మీరు తెచ్చుకున్న రిజిస్టర్ పిన్ చేసిన రూట్ అనుమతించిన కీలు సంతకం చేసినదానితో సరిపోతుంది. ప్రతి నమోదు బైట్లు దాని సంతకం చేసిన వివరణతో సరిపోతాయి. మీరు కమాండ్ నడిపినప్పుడు sol pbc సంతకం చేసిన చెల్లుబాటు గడువుల్లో ఏదీ ముగియలేదు. ప్రతి నమోదు సొంత సంతకాన్ని ఈ కమాండ్ తెరవదు. అది కింద పద్ధతి 3లో ఉంది. మీరు సరైన రూట్‌ను పిన్ చేశారో లేదో ఈ కమాండ్ చెప్పదు. కీల పేజీలో ఇచ్చిన విట్నెస్ లాగ్ పంక్తులతో మీరే పోల్చుకోండి. ఇది రిజిస్టర్ గురించే చెబుతుంది. నమోదుల్లో పేర్కొన్న సాఫ్ట్‌వేర్ గురించి కాదు.
 
 trust.copy.verifyreleasechecksonev2recorditwalksfromyo = verify-release ఒక v2 నమోదును సరిచూస్తుంది. అది మీ పిన్ చేసిన రూట్ నుండి రిజిస్టర్ గుండా ఆ నమోదు వరకు నడుస్తుంది, రిజిస్టర్ అధికారం ఇచ్చే సంతకం కీలతో నమోదు యొక్క సొంత సంతకాన్ని సరిచూస్తుంది, ఆపై నమోదు పేర్కొనే ప్రతి ఫైల్‌ను దాని నమోదు అయిన url నుండి తెచ్చుకుంటుంది, అందుకున్న బైట్లను నమోదు అయిన పొడవుతోనూ sha256‌తోనూ పోలుస్తుంది. సరిపడిన సరిచూపు మీకు చెబుతుంది: ఆ క్షణంలో మీకు అందించిన ఆ ఫైల్‌లు, ఆ రిలీజ్‌గా sol pbc నమోదు చేసిన బైట్లే. సాఫ్ట్‌వేర్ సురక్షితమని, లేదా మీ దగ్గర ఇప్పటికే ఉన్న బిల్డ్ ఈ బైట్లేనని, అది చెప్పదు; మీ సొంత కాపీ యొక్క sha256‌ను నమోదు యొక్క దానితో మీరే పోల్చుకోండి.
 
-trust.copy.wecouldntcompletethecheckusuallyanetworkora = మేము సరిచూపును పూర్తి చేయడం సాధ్యం కాలేదు, సాధారణంగా మా వైపు నెట్‌వర్క్ లేదా అందుబాటు సమస్య; అది సరిపడని సరిచూపు కాదు, నమోదు తప్పు అనడానికి ఆధారం కూడా కాదు.
+trust.copy.wecouldntcompletethecheckusuallyanetworkora = సరిచూపును పూర్తి చేయలేకపోయాం. సాధారణంగా మా వైపు నెట్‌వర్క్ లేదా అందుబాటు సమస్యే కారణం. ఇది సరిచూపు విఫలమైందని కాదు. నమోదు తప్పు అనడానికి ఆధారమూ కాదు.
 
 trust.diag.operatordecision2026081218 = నిర్వాహక నిర్ణయం, 2026-08-12/18
 
-trust.diag.operatordecision2026081218publicationisdelib = నిర్వాహక నిర్ణయం, 2026-08-12/18: ప్రచురణ ఉద్దేశపూర్వకంగా నిలిపివేయబడింది
+trust.diag.operatordecision2026081218publicationisdelib = నిర్వాహక నిర్ణయం, 2026-08-12/18: ఉద్దేశపూర్వకంగా ప్రచురణను పాజ్ చేశారు
 
 trust.evidence.linkcount = { $count ->
-    [one] { $count } ఖచ్చితమైన లింక్‌లు కింద
-    *[other] { $count } ఖచ్చితమైన లింక్‌లు కింద
-    }
+    [one] కింద { $count } ఖచ్చితమైన లింక్
+   *[other] కింద { $count } ఖచ్చితమైన లింక్‌లు
+}
 
 trust.home.registerrow = { $state ->
     *[empty] ప్రచురణ నిలిపివేయబడింది · ఈ రిజిస్టర్‌లో నమోదులు లేవు
@@ -187,9 +187,9 @@ trust.home.registerrow = { $state ->
     }
 
 trust.home.verifylead = { $lead ->
-    *[v1] నమోదును మీరే ఎలా సరిచూడాలి
-    [v2] ఇక్కడ ఉన్నదాన్ని మీరే ఎలా సరిచూడాలి
-    }
+   *[v1] నమోదును మీరే ఎలా ధృవీకరించాలి
+    [v2] ఇక్కడ ఉన్నదాన్ని మీరే ఎలా ధృవీకరించాలి
+}
 
 trust.keys.linklabel = { $label ->
     *[v1] బహిరంగ కీ
@@ -199,9 +199,9 @@ trust.keys.linklabel = { $label ->
 trust.keys.namedasexpectedatbuildtime = బిల్డ్ సమయంలో ఊహించినట్లు పేరు పెట్టబడింది
 
 trust.keys.rootintro = { $key_count ->
-    [one] ఇది sol pbc యొక్క v2 సంతకం రూట్, వెర్షన్ { $root_version }: ఒక కీ id, అది ఒంటరిగా సంతకం చేస్తుంది. ఇది ప్రతి ఏడాది రెన్యూ చేయబడుతుంది, రెన్యూ అయినప్పుడు గత విట్నెస్ లాగ్ పంక్తులన్నీ ప్రచురణలోనే ఉంటాయి.
-    *[other] ఇది sol pbc యొక్క v2 సంతకం రూట్, వెర్షన్ { $root_version }: { $key_count } కీ id‌లు, వాటిలో { $threshold } సంతకం చేయాలి. ఇది ప్రతి ఏడాది రెన్యూ చేయబడుతుంది, రెన్యూ అయినప్పుడు గత విట్నెస్ లాగ్ పంక్తులన్నీ ప్రచురణలోనే ఉంటాయి.
-    }
+    [one] ఇది sol pbc v2 సంతకం రూట్, వెర్షన్ { $root_version }. ఒకే కీ id ఉంది. ఆ ఒక్క కీయే సంతకం చేస్తుంది. రూట్‌ను ఏటా రెన్యూ చేస్తారు. విట్నెస్ లాగ్‌లోని పాత పంక్తులన్నీ ప్రచురణలోనే ఉంటాయి.
+   *[other] ఇది sol pbc v2 సంతకం రూట్, వెర్షన్ { $root_version }. { $key_count } కీ id‌లు ఉన్నాయి. వాటిలో { $threshold } కీలు సంతకం చేయాలి. రూట్‌ను ఏటా రెన్యూ చేస్తారు. విట్నెస్ లాగ్‌లోని పాత పంక్తులన్నీ ప్రచురణలోనే ఉంటాయి.
+}
 
 trust.keys.thepinnedrootinthepublicverifierrepository = బహిరంగ వెరిఫైయర్ రిపాజిటరీలో పిన్ చేసిన రూట్
 
@@ -215,11 +215,11 @@ trust.page.active = యాక్టివ్
 
 trust.page.algorithm = అల్గారిథమ్
 
-trust.page.authorizationpolicy = అధికార విధానం
+trust.page.authorizationpolicy = అనుమతుల విధానం
 
 trust.page.backtothesoftwareregister = తిరిగి సాఫ్ట్‌వేర్ రిజిస్టర్‌కు
 
-trust.page.breadcrumb = మార్గక్రమం
+trust.page.breadcrumb = నావిగేషన్ మార్గం
 
 trust.page.buildandverificationreportid = బిల్డ్ మరియు సరిచూపు నివేదిక, { $id }
 
@@ -235,7 +235,7 @@ trust.page.confidentialprocessingappliancerecord8e4291dpub = కాన్ఫి�
 
 trust.page.confidentialprocessingappliancerecord9968c21pub = కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ అప్లయన్స్ నమోదు, 9968c21: ప్రచురించబడింది
 
-trust.page.confidentialprocessingwhitepaper = solstone‌లో కాన్ఫిడెన్షియల్ ప్రాసెసింగ్: పంపడానికి ముందు మీ జర్నల్ సేవను ఎలా సరిచూస్తుంది (భద్రత వైట్‌పేపర్, PDF)
+trust.page.confidentialprocessingwhitepaper = confidential processing in solstone: how your journal checks the service before it sends (భద్రత వైట్‌పేపర్, PDF)
 
 trust.page.couldnotrunexit2 = నడపడం సాధ్యం కాలేదు, exit 2
 
@@ -253,11 +253,11 @@ trust.page.fingerprint = ఫింగర్‌ప్రింట్
 
 trust.page.footer = ఫుటర్
 
-trust.page.freshnessassertion = తాజాదన నిర్ధారణ
+trust.page.freshnessassertion = తాజాదనంపై ప్రకటన
 
 trust.page.fullpublickeytext = పూర్తి బహిరంగ కీ వచనం
 
-trust.page.godeeper = లోతుగా వెళ్లండి
+trust.page.godeeper = మరిన్ని వివరాలు
 
 trust.page.home = హోమ్
 
@@ -291,19 +291,19 @@ trust.page.mutablelatestpointer = మార్చగలిగే చివరి
 
 trust.page.namesand = { $items }
 
-trust.page.nativeproofreceipts = స్థానిక రుజువు రసీదులు
+trust.page.nativeproofreceipts = స్థానిక రుజువు పత్రాలు
 
 trust.page.nopublishdate = ప్రచురణ తేదీ లేదు
 
 trust.page.norecord = నమోదు లేదు
 
-trust.page.norecordatthisversion = ఈ వెర్షన్‌లో నమోదు లేదు
+trust.page.norecordatthisversion = ఈ వెర్షన్‌కు నమోదు లేదు
 
-trust.page.norecordatthisversiontrustsolstoneapp = ఈ వెర్షన్‌లో నమోదు లేదు — trust.solstone.app
+trust.page.norecordatthisversiontrustsolstoneapp = ఈ వెర్షన్‌కు నమోదు లేదు — trust.solstone.app
 
 trust.page.norecordsinthisregister = ఈ రిజిస్టర్‌లో నమోదులు లేవు
 
-trust.page.notarawlink = ముడి లింక్ కాదు
+trust.page.notarawlink = అసలు ఆధారపు లింక్ కాదు
 
 trust.page.notfoundtrustsolstoneapp = కనబడలేదు — trust.solstone.app
 
@@ -323,13 +323,13 @@ trust.page.producttrustsolstoneapp = { $product } — { $tok }
 
 trust.page.productversiontrustsolstoneapp = { $product } { $version } — { $tok }
 
-trust.page.rawevidence = ముడి ఆధారం
+trust.page.rawevidence = అసలు ఆధారాలు
 
 trust.page.rawkeyfile = ముడి కీ ఫైల్
 
 trust.page.rawrootfile = ముడి రూట్ ఫైల్
 
-trust.page.readingtheresult = ఫలితాన్ని చదవడం
+trust.page.readingtheresult = ఫలితాన్ని ఎలా చదవాలి
 
 trust.page.record = నమోదు
 
@@ -347,18 +347,18 @@ trust.page.rootkeyids = రూట్ కీ ఐడీలు
 
 trust.page.rootversion = రూట్ వెర్షన్
 
-trust.page.seqseqgenesis = { $tok } { $seq } జెనెసిస్
+trust.page.seqseqgenesis = { $tok } { $seq } · గొలుసు ఆరంభం
 
 trust.page.seqseqpreviousversion = { $tok } { $seq } మునుపటి { $version }
 
 trust.page.sha256digestlengthbytes = { $length ->
-    [one] { $tok } { $digest } · { $length } బైట్లు
-    *[other] { $tok } { $digest } · { $length } బైట్లు
-    }
+    [one] { $tok } { $digest } · { $length } బైట్
+   *[other] { $tok } { $digest } · { $length } బైట్లు
+}
 
-trust.page.signaturefailstoverify = సంతకం సరిపడలేదు
+trust.page.signaturefailstoverify = సంతకం ధృవీకరణ విఫలమైంది
 
-trust.page.signatureverifies = సంతకం సరిపడింది
+trust.page.signatureverifies = సంతకం ధృవీకరించబడింది
 
 trust.page.signedledgerentry = సంతకం చేసిన లెడ్జర్ ఎంట్రీ
 
@@ -372,9 +372,9 @@ trust.page.signingkey = సంతకం కీ
 
 trust.page.signingkeyset = సంతకం కీల సమితి
 
-trust.page.signingthreshold = సంతకం థ్రెషోల్డ్
+trust.page.signingthreshold = కనీస సంతకాల సంఖ్య
 
-trust.page.skiptocontent = కంటెంట్‌కు దాటండి
+trust.page.skiptocontent = కంటెంట్‌కు నేరుగా వెళ్లండి
 
 trust.page.software = సాఫ్ట్‌వేర్
 
@@ -396,7 +396,7 @@ trust.page.technicalfields = సాంకేతిక ఫీల్డ్‌ల�
 
 trust.page.thecommand = కమాండ్
 
-trust.page.thederivedchainledger = ఉత్పన్న చైన్ లెడ్జర్
+trust.page.thederivedchainledger = గొలుసు నుంచి రూపొందించిన లెడ్జర్
 
 trust.page.thejournalsrecords = జర్నల్ యొక్క నమోదులు
 
@@ -404,17 +404,17 @@ trust.page.theregisterataglance = రిజిస్టర్, ఒక్క చ�
 
 trust.page.thesoftwareregister = సాఫ్ట్‌వేర్ రిజిస్టర్
 
-trust.page.thisisnotastatementaboutanyrecordtherawevi = ఇది ఏ నమోదు గురించి అయినా వాఖ్య కాదు. ముడి ఆధారం transparency.solstone.app వద్ద ఉంటుంది.
+trust.page.thisisnotastatementaboutanyrecordtherawevi = ఇది ఏ నమోదు గురించీ చేసే ప్రకటన కాదు. అసలు ఆధారాలు transparency.solstone.app వద్దే ఉంటాయి.
 
-trust.page.thisportalcannotpresentcollidingrecords = ఈ పోర్టల్ ఢీకొనే నమోదులను చూపడం సాధ్యం కాదు
+trust.page.thisportalcannotpresentcollidingrecords = ఒకే మార్గంలో ఉన్న నమోదులను ఈ పోర్టల్ చూపలేకపోతోంది
 
-trust.page.thisportalcannotpresentcollidingrecordstrusts = ఈ పోర్టల్ ఢీకొనే నమోదులను చూపడం సాధ్యం కాదు — trust.solstone.app
+trust.page.thisportalcannotpresentcollidingrecordstrusts = ఒకే మార్గంలో ఉన్న నమోదులను ఈ పోర్టల్ చూపలేకపోతోంది — trust.solstone.app
 
 trust.page.thisportalcannotpresenttheregisterrightnow = ఈ పోర్టల్ ఇప్పుడు రిజిస్టర్‌ను చూపడం సాధ్యం కాదు
 
-trust.page.thisrecordcouldnotbeconstructednofieldsfrom = ఈ నమోదును నిర్మించడం సాధ్యం కాలేదు. విఫలమైన వచనంలోని ఫీల్డ్‌లు ఏవీ చూపబడవు.
+trust.page.thisrecordcouldnotbeconstructednofieldsfrom = ఈ నమోదును రూపొందించలేకపోయారు. విఫలమైన నమోదు బాడీలోని ఫీల్డ్‌లు ఏవీ చూపడం లేదు.
 
-trust.page.thresholdofkeycount = { $key_count } లో { $threshold }
+trust.page.thresholdofkeycount = { $key_count } కీలలో { $threshold }
 
 trust.page.timestamprole = టైమ్‌స్టాంప్ పాత్ర
 
@@ -422,7 +422,7 @@ trust.page.trustportalhome = ట్రస్ట్ పోర్టల్ హో�
 
 trust.page.trustsolstoneapp = trust.solstone.app
 
-trust.page.tworecordsresolvedtothesamerouteleftleftver = రెండు నమోదులు ఒకే మార్గానికి తేలాయి { $left } { $left_version } మరియు { $right } { $right_version}. ఏదీ చూపబడదు.
+trust.page.tworecordsresolvedtothesamerouteleftleftver = { $left } { $left_version }, { $right } { $right_version } నమోదులు ఒకే మార్గంలో ఉన్నాయి. రెండింటిలో ఏదీ చూపడం లేదు.
 
 trust.page.unavailable = అందుబాటులో లేదు
 
@@ -430,19 +430,19 @@ trust.page.unavailablereason = అందుబాటులో లేదు { $re
 
 trust.page.unavailabletrustsolstoneapp = అందుబాటులో లేదు — trust.solstone.app
 
-trust.page.v1tiptofirstv2record = v1 టిప్ నుండి మొదటి v2 నమోదు
+trust.page.v1tiptofirstv2record = చివరి v1 నమోదు నుంచి మొదటి v2 నమోదు వరకు
 
-trust.page.valid = సరైన
+trust.page.valid = చెల్లుతుంది
 
 trust.page.verify = ధృవీకరించండి
 
-trust.page.verifyarecordyourself = నమోదును మీరే సరిచూడండి
+trust.page.verifyarecordyourself = నమోదును మీరే ధృవీకరించండి
 
-trust.page.verifythisrecordyourself = ఈ నమోదును మీరే సరిచూడండి
+trust.page.verifythisrecordyourself = ఈ నమోదును మీరే ధృవీకరించండి
 
-trust.page.verifytrustsolstoneapp = సరిచూడండి — trust.solstone.app
+trust.page.verifytrustsolstoneapp = ధృవీకరించండి — trust.solstone.app
 
-trust.page.verifywhatishereyourself = ఇక్కడ ఉన్నదాన్ని మీరే సరిచూడండి
+trust.page.verifywhatishereyourself = ఇక్కడ ఉన్నదాన్ని మీరే ధృవీకరించండి
 
 trust.page.versionversion = వెర్షన్ { $version }
 
@@ -456,40 +456,40 @@ trust.page.whatthisdoesnotprove = ఇది ఏమి రుజువు చే�
 
 trust.page.whatthisproves = ఇది ఏమి రుజువు చేస్తుంది
 
-trust.page.whycoverageisstatednotimplied = ఎందుకు పరిధి పేర్కొనబడింది, సూచించబడలేదు
+trust.page.whycoverageisstatednotimplied = రిజిస్టర్ పరిధిని ఎందుకు స్పష్టంగా చెబుతున్నాం
 
 trust.page.windows = windows
 
 trust.product.summaryjournalcount = { $count ->
-    [one] ఈ రిజిస్టర్‌లో solstone జర్నల్ రిలీజ్ కోసం { $count } సంతకమైన నమోదులు ఉన్నాయి, ఇటీవలిది వెర్షన్ { $version }, { $date } న సంతకం అయింది.
-    *[other] ఈ రిజిస్టర్‌లో solstone జర్నల్ రిలీజ్ కోసం { $count } సంతకమైన నమోదులు ఉన్నాయి, ఇటీవలిది వెర్షన్ { $version }, { $date } న సంతకం అయింది.
-    }
+    [one] solstone జర్నల్ రిలీజ్‌కు ఈ రిజిస్టర్‌లో { $count } సంతకం చేసిన నమోదు ఉంది. తాజా వెర్షన్ { $version }. సంతకం: { $date }.
+   *[other] solstone జర్నల్ రిలీజ్‌కు ఈ రిజిస్టర్‌లో { $count } సంతకం చేసిన నమోదులు ఉన్నాయి. తాజా వెర్షన్ { $version }. సంతకం: { $date }.
+}
 
-trust.software.journalplatforms = జర్నల్‌లోని అత్యంత కొత్త నమోదు, { $version }, { $platforms } కోసం ఫైళ్ళను పేర్కొంటుంది.
+trust.software.journalplatforms = జర్నల్‌కు సంబంధించిన తాజా నమోదు { $version }. అందులో { $platforms } కోసం ఫైల్‌లు పేర్కొన్నారు.
 
 trust.vocab.afiledidnotmatchitssigneddescription = ఒక ఫైల్ దాని సంతకమైన వివరణకు సరిపోలలేదు
 
-trust.vocab.afiledidnotparse = ఒక ఫైల్ పార్స్ అవ్వలేదు
+trust.vocab.afiledidnotparse = ఒక ఫైల్‌ను పార్స్ చేయలేకపోయారు
 
-trust.vocab.anolderversionwasservedthanonealreadyseen = ఇప్పటికే చూసిన దానికంటే పాత వెర్షన్ అందించబడింది
+trust.vocab.anolderversionwasservedthanonealreadyseen = ఇప్పటికే చూసిన వెర్షన్ కంటే పాతది అందించారు
 
-trust.vocab.asignaturedidnotcheckout = ఒక సంతకం సరిపడలేదు
+trust.vocab.asignaturedidnotcheckout = ఒక సంతకం ధృవీకరణ విఫలమైంది
 
-trust.vocab.asserteduntil = అసర్ట్ చేసిన వరకు
+trust.vocab.asserteduntil = ప్రకటన గడువు
 
 trust.vocab.av1objectdidnotmatchthemanifest = ఒక v1 ఆబ్జెక్ట్ మానిఫెస్ట్‌కు సరిపోలలేదు
 
 trust.vocab.couldnotbechecked = సరిచూడటం సాధ్యం కాలేదు
 
-trust.vocab.didnotverify = ధృవీకరించలేదు
+trust.vocab.didnotverify = ధృవీకరణ విఫలమైంది
 
-trust.vocab.evidencefreshness = ఆధారం తాజాదనం
+trust.vocab.evidencefreshness = ఆధారాల తాజాదనం
 
 trust.vocab.expired = గడువు అయింది
 
-trust.vocab.fromanyreleasesrawevidencetabledownloadledger = ఏదైనా రిలీజ్ యొక్క ముడి ఆధార పట్టిక నుండి, ledger-entry.json, ledger-entry.json.minisig, మరియు /keys/ పై పేర్కొన్న పిన్ చేసిన కీ ఫైల్‌ను డౌన్‌లోడ్ చేయండి. ఆపై నడపండి:
+trust.vocab.fromanyreleasesrawevidencetabledownloadledger = ఏదైనా రిలీజ్ అసలు ఆధారాల పట్టిక నుంచి ledger-entry.json, ledger-entry.json.minisig, /keys/లో ఇచ్చిన పిన్ చేసిన కీ ఫైల్‌ను డౌన్‌లోడ్ చేయండి. తర్వాత ఈ కమాండ్‌ను నడపండి:
 
-trust.vocab.itssigningkeyismarkedcompromisedinthepolicy = దాని సంతకం కీ విధానంలో రాజీ అయినదిగా గుర్తించబడింది
+trust.vocab.itssigningkeyismarkedcompromisedinthepolicy = విధానంలో దాని సంతకం కీ భద్రత దెబ్బతిన్నట్లు గుర్తించారు
 
 trust.vocab.method1av1recordwithminisign = పద్ధతి 1: ఒక v1 నమోదు, minisign‌తో
 
@@ -505,9 +505,9 @@ trust.vocab.notattempted = ప్రయత్నించలేదు
 
 trust.vocab.nottimebound = కాలపరిమితి లేదు
 
-trust.vocab.oneofitssignedvaliditywindowshadpassed = దాని సంతకమైన చెల్లుబాటు వ్యవధులలో ఒకటి గడిచిపోయింది
+trust.vocab.oneofitssignedvaliditywindowshadpassed = సంతకం చేసిన చెల్లుబాటు గడువుల్లో ఒకటి ముగిసింది
 
-trust.vocab.partoftheregistercouldnotbefetchedorchecked = రిజిస్టర్‌లోని భాగాన్ని తేవడం లేదా సరిచూడటం సాధ్యం కాలేదు
+trust.vocab.partoftheregistercouldnotbefetchedorchecked = రిజిస్టర్‌లో కొంత భాగాన్ని తెచ్చుకోలేకపోయారు లేదా సరిచూడలేకపోయారు
 
 trust.vocab.paused = పాజ్ అయి ఉంది
 
@@ -517,9 +517,9 @@ trust.vocab.rebuild = పునర్నిర్మాణం
 
 trust.vocab.register = ▤ రిజిస్టర్
 
-trust.vocab.savetherawrootfilelinkedonkeysastufrootjs = /keys/ పై లింక్ అయిన ముడి రూట్ ఫైల్‌ను tuf-root.json‌గా, బైటు బైటుకు సేవ్ చేయండి; ఆ సేవ్ చేసిన కాపీ మీ పిన్. దాన్ని వాడకముందు, విట్నెస్ లాగ్‌తో సరిచూడండి: మీ కాపీ యొక్క signed.version‌ను పేర్కొనే sha256 పంక్తిని కనుక్కోండి, దాని డైజెస్ట్‌ను మీ కాపీ బైట్ల sha256‌తో సరిపోల్చండి; మీ కాపీ తన రూట్ పాత్రకు పేర్కొనే key id‌లను దాని పైన ఉన్న దగ్గరి key id పంక్తితో సరిపోల్చండి; ఆపై ఇంతకంటే ఎక్కువ వెర్షన్ పంక్తి కనిపించదని నిర్ధారించండి, ఎందుకంటే లాగ్ ప్రతి మునుపటి వెర్షన్ పంక్తిని ఉంచుతుంది, కాగా పిన్ ఒక్కదాన్ని మాత్రమే ఉంచుతుంది. ఆపై నడపండి:
+trust.vocab.savetherawrootfilelinkedonkeysastufrootjs = /keys/లో లింక్ చేసిన అసలు రూట్ ఫైల్‌ను ఒక్క బైట్ కూడా మార్చకుండా tuf-root.json పేరుతో సేవ్ చేయండి. ఈ కాపీయే మీ పిన్. వాడే ముందు విట్నెస్ లాగ్‌తో సరిచూడండి. మీ కాపీలోని signed.version ఉన్న sha256 పంక్తిని వెతకండి. ఆ పంక్తిలోని డైజెస్ట్‌ను మీ కాపీ బైట్ల sha256తో పోల్చండి. మీ కాపీలో root పాత్ర కోసం ఇచ్చిన కీ idలను దాని పైన అతి దగ్గరగా ఉన్న కీ id పంక్తితో పోల్చండి. అంతకంటే ఎక్కువ వెర్షన్ ఉన్న పంక్తి లేదని నిర్ధారించండి. లాగ్‌లో పాత వెర్షన్‌ల పంక్తులన్నీ ఉంటాయి. పిన్‌లో ఒకే వెర్షన్ ఉంటుంది. తర్వాత ఈ కమాండ్‌ను నడపండి:
 
-trust.vocab.signaturedidnotverify = సంతకం ధృవీకరించలేదు
+trust.vocab.signaturedidnotverify = సంతకం ధృవీకరణ విఫలమైంది
 
 trust.vocab.signed = ✓ సంతకం అయింది
 
@@ -541,13 +541,13 @@ trust.vocab.solstonetransparencyverifyreleaseroottufrootj2 = { $cmd }{ $product 
 
 trust.vocab.solstonetransparencyverifyv2roottufrootjsonm = { $cmd }{ $metadata }{ $cmd2 }{ $targets }
 
-trust.vocab.thecheckersownsavedstatedidnotreadback = సరిచూసే దాని సొంత సేవ్ చేసిన స్థితి తిరిగి చదవబడలేదు
+trust.vocab.thecheckersownsavedstatedidnotreadback = వెరిఫైయర్ తన సేవ్ చేసిన స్థితిని మళ్ళీ చదవలేకపోయింది
 
 trust.vocab.thejournal = జర్నల్
 
-trust.vocab.therecorddoesnotnamewhatitwaspublishedas = నమోదు తాను ఏ పేరుతో ప్రచురించబడిందో పేర్కొనదు
+trust.vocab.therecorddoesnotnamewhatitwaspublishedas = ప్రచురించిన ప్రాడక్ట్, వెర్షన్‌ను నమోదు పేర్కొనడం లేదు
 
-trust.vocab.therootsrolesetupdidnotcheckout = రూట్ పాత్ర అమరిక సరిపడలేదు
+trust.vocab.therootsrolesetupdidnotcheckout = రూట్‌లోని పాత్రల అమరిక సరిచూపులో విఫలమైంది
 
 trust.vocab.thesigningkeywasnotauthorizedforthisrecord = ఈ నమోదుకు సంతకం కీకు అధికారం ఇవ్వబడలేదు
 
@@ -555,15 +555,15 @@ trust.vocab.thev1signingkey = v1 సంతకం కీ
 
 trust.vocab.thev2signingroot = v2 సంతకం రూట్
 
-trust.vocab.thewitnessloglinesforthisroot = ఈ రూట్ కోసం విట్నెస్ లాగ్ పంక్తులు
+trust.vocab.thewitnessloglinesforthisroot = ఈ రూట్‌కు సంబంధించిన విట్నెస్ లాగ్ పంక్తులు
 
-trust.vocab.thisisthesignedrecordofproductversionpublish1 = ఇది { $product } { $version } యొక్క సంతకమైన నమోదు, { $published_utc } న ప్రచురించబడింది. ఇది v1 గొలుసులో చివరి ఎంట్రీ కాదు, కాబట్టి దీనికి సొంత తాజాదన వ్యవధి లేదు; గొలుసులోని చివరి ఎంట్రీకి మాత్రమే ఉంటుంది. దాని సంతకం ప్రచురించిన విధంగానే ఉంది, ఈ రోజు ధృవీకరించవచ్చు.
+trust.vocab.thisisthesignedrecordofproductversionpublish1 = ఇది { $product } { $version } సంతకం చేసిన నమోదు. ప్రచురణ: { $published_utc }. ఇది v1 గొలుసులో చివరి ఎంట్రీ కాదు. కాబట్టి దీనికి సొంత తాజాదన గడువు లేదు. ఆ గడువు చివరి ఎంట్రీకి మాత్రమే ఉంటుంది. దీని సంతకం ప్రచురించినట్లే ఉంది. ఇప్పటికీ ధృవీకరించవచ్చు.
 
-trust.vocab.thisisthesignedrecordofproductversionpublish2 = ఇది { $product } { $version } యొక్క సంతకమైన నమోదు, { $published_utc } న ప్రచురించబడింది. ఇలాంటి భర్తీ అయిన ఎంట్రీలకు సొంత తాజాదన వ్యవధి ఇవ్వబడదు — గొలుసు యొక్క ప్రస్తుత కొన మాత్రమే విడిగా సంతకమైన తాజాదన అసర్షన్‌ను కలిగి ఉంటుంది. ఈ ఎంట్రీ సొంత సంతకం ప్రచురించిన విధంగానే ఉంది, ఈ రోజు స్వతంత్రంగా ధృవీకరించవచ్చు.
+trust.vocab.thisisthesignedrecordofproductversionpublish2 = ఇది { $product } { $version } సంతకం చేసిన నమోదు. ప్రచురణ: { $published_utc }. తర్వాతి ఎంట్రీలు వచ్చినప్పుడు ఇలాంటి ఎంట్రీలకు సొంత తాజాదన గడువు ఉండదు. గొలుసులోని తాజా ఎంట్రీకే విడిగా సంతకం చేసిన తాజాదన ప్రకటన ఉంటుంది. ఈ ఎంట్రీ సంతకం ప్రచురించినట్లే ఉంది. ఇప్పటికీ స్వతంత్రంగా ధృవీకరించవచ్చు.
 
-trust.vocab.thisisthesignedrecordofproductversionpublish3 = ఇది { $product } { $version } యొక్క సంతకమైన నమోదు, { $published_utc } న ప్రచురించబడింది. ఇది గొలుసు యొక్క ప్రస్తుత కొన, కానీ దాని విడిగా సంతకమైన తాజాదన సూచికను సరిచూడటం సాధ్యం కాలేదు ({ $reason }); ఇది ఈ సరిచూపు గురించిన మాట, ఎంట్రీ సొంత సంతకం గురించి కాదు, ఆ సంతకం ప్రచురించిన విధంగానే ఉంది, ఈ రోజు స్వతంత్రంగా ధృవీకరించవచ్చు.
+trust.vocab.thisisthesignedrecordofproductversionpublish3 = ఇది { $product } { $version } సంతకం చేసిన నమోదు. ప్రచురణ: { $published_utc }. ఇది గొలుసులో తాజా ఎంట్రీ. దీనికి విడిగా సంతకం చేసిన తాజాదన పాయింటర్‌ను సరిచూడలేకపోయారు ({ $reason }). ఇది ఆ సరిచూపు గురించే. ఎంట్రీ సంతకం ప్రచురించినట్లే ఉంది. ఇప్పటికీ స్వతంత్రంగా ధృవీకరించవచ్చు.
 
-trust.vocab.thispageshowsonefactratherthanfourseparatea = ఈ పేజీ నాలుగు వేర్వేరు అక్షాలకు బదులు ఒక వాస్తవాన్ని చూపుతుంది: నమోదులు లేకపోతే, తాజాదన వ్యవధి లేదు, ధృవీకరించడానికి ఏమీ లేదు, పునర్నిర్మించడానికి ఏమీ లేదు.
+trust.vocab.thispageshowsonefactratherthanfourseparatea = ఈ పేజీ నాలుగు వేర్వేరు అంశాలకు బదులు ఒకే విషయం చెబుతుంది. నమోదులు లేవు కాబట్టి తాజాదన గడువు లేదు. ధృవీకరించడానికి లేదా తిరిగి నిర్మించడానికి ఏమీ లేదు.
 
 trust.vocab.thisportalisforallofsolstonenotonlythejour = ఈ పోర్టల్ solstone అంతటి కోసం, జర్నల్ కోసం మాత్రమే కాదు. ఉత్పత్తుల రిలీజ్ నమోదులను sol pbc ప్రచురించే కొద్దీ ఆ ఉత్పత్తులు ఇక్కడ పేర్కొనబడతాయి, నమోదులు లేని పేర్కొన్న ఉత్పత్తి నమోదులు లేవని చెబుతుంది.
 
@@ -587,4 +587,4 @@ trust.vocab.whatthev1recordsdonotprove = v1 నమోదులు ఏమి ర�
 
 trust.vocab.whatthev1recordsprove = v1 నమోదులు ఏమి రుజువు చేస్తాయి
 
-trust.vocab.withthesamepinnedtufrootjsonnametherecordb = అదే పిన్ చేసిన tuf-root.json‌తో, నమోదు మార్గంలో కనిపించే ఉత్పత్తి id మరియు వెర్షన్‌తో నమోదుకు పేరు పెట్టండి, software/PRODUCT/VERSION, కనిపించే పేరుతో కాదు, ఆపై నడపండి:
+trust.vocab.withthesamepinnedtufrootjsonnametherecordb = అదే పిన్ చేసిన tuf-root.json వాడండి. నమోదును ఎంచుకోవడానికి దాని మార్గం software/PRODUCT/VERSIONలో ఉన్న ప్రాడక్ట్ id, వెర్షన్ ఇవ్వండి. తెరపై కనిపించే పేరు వాడవద్దు. తర్వాత ఈ కమాండ్‌ను నడపండి:
