@@ -1,10 +1,10 @@
 trust.about.body = sol pbc Veröffentlichungs-Transparenz — { $url }{ $nl }{ $nl }was diese Oberfläche bezeugt:{ $nl }- was sol pbc veröffentlicht hat: für jede Produktveröffentlichung ein signierter Ledger-Eintrag,{ $nl }  der die genauen Artefakte, ihre Größen und ihre SHA-256-Digests nennt, sowie{ $nl }  die begleitenden Release-Manifeste und die Belege für Installation und Smoke-Prüfung.{ $nl }- dass sie unveränderlich ist: Veröffentlichungseinträge und Schlüssel liegen unter create-only,{ $nl }  auf unbefristet aufbewahrten Objektpfaden; nichts unter releases/{ $tok }/v/{ $nl }  oder releases/keys/ wird je überschrieben oder gelöscht.{ $nl }- dass sich der Verlauf öffentlich rekonstruieren lässt: die Einträge sind per Hash verkettet,{ $nl }  mit dem Schlüssel unten signiert und unabhängig bezeugt; jede Person kann{ $nl }  die ganze Kette allein von dieser Oberfläche neu ableiten und überprüfen.{ $nl }{ $nl }was diese Oberfläche NICHT behauptet:{ $nl }- sie behauptet nicht, dass die veröffentlichten Binärdateien nachweisbar zu ihrem Quelltext passen (keine{ $nl }  Behauptung eines reproduzierbaren Builds). die Garantie ist, dass jede spätere Umschreibung des{ $nl }  Verlaufs erkennbar ist, nicht dass die ursprüngliche Bezeugung unfehlbar ist.{ $nl }{ $nl }Signierschlüssel: releases/keys/solpbc-transparency-1.pub (minisign). eine Rotation{ $nl }veröffentlicht einen Nachfolgerschlüssel, den sein Vorgänger im selben{ $nl }Verzeichnis gegenzeichnet.{ $nl }{ $nl }Auslieferungsoberflächen (wo die bezeugten Bytes tatsächlich ausgeliefert werden):{ $nl }- solstone-journal: { $url2 } (mit den{ $nl }  Paketen solstone, solstone-core, solstone-journal-cuda und{ $nl }  solstone-journal-models auf demselben Index){ $nl }- solstone-windows: { $url3 }{ $nl }- solstone-linux: { $url4 }{ $nl }{ $nl }Hinweis: "schema"-URLs in Ledger-Einträgen sind Versionskennungen, keine{ $nl }aufrufbaren Dokumente.
 
-trust.axis.asserteduntilwhen = zugesichert bis { $when }
+trust.axis.asserteduntilwhen = als aktuell ausgewiesen bis { $when }
 
 trust.axis.detail = Detail
 
-trust.axis.freshuntilwhen = frisch bis { $when }
+trust.axis.freshuntilwhen = aktuell bis { $when }
 
 trust.axis.howthiswaschecked = wie das geprüft wurde
 
@@ -127,7 +127,7 @@ trust.copy.thev1releaserecordsofproductscountobjectsare = { $count ->
     *[other] die v1-Veröffentlichungsdatensätze von { $products } ({ $count } Objekte) sind durch signierte Manifeste in die v2-Signierwurzel gebunden, die stimmten, als diese Seite erzeugt wurde; die übrigen v1-Veröffentlichungsdatensätze sind noch nicht gebunden.
 }
 
-trust.copy.thev2registerdidnotverifywhenthispagewasbu = das v2-Register ließ sich nicht überprüfen, als diese Seite erzeugt wurde ({ $reason }), also wird hier nichts daraus gezeigt. das ist eine Aussage über diese Prüfung, nicht über irgendeinen Datensatz.
+trust.copy.thev2registerdidnotverifywhenthispagewasbu = das v2-Register hat die Überprüfung beim Erzeugen dieser Seite nicht bestanden ({ $reason }). deshalb wird hier nichts daraus angezeigt. das betrifft diese Überprüfung und sagt nichts über einen einzelnen Datensatz aus.
 
 trust.copy.thisfiledescribesthev1chaininthev1chainsow = diese Datei beschreibt die v1-Kette, in den eigenen Worten der v1-Kette, und wird genau so gezeigt, wie sie veröffentlicht wurde.
 
@@ -219,7 +219,7 @@ trust.page.authorizationpolicy = Autorisierungsrichtlinie
 
 trust.page.backtothesoftwareregister = zurück zum Software-Register
 
-trust.page.breadcrumb = Brotkrumen
+trust.page.breadcrumb = Navigationspfad
 
 trust.page.buildandverificationreportid = Build- und Prüfbericht, { $id }
 
@@ -235,7 +235,7 @@ trust.page.confidentialprocessingappliancerecord8e4291dpub = Datensatz der Appli
 
 trust.page.confidentialprocessingappliancerecord9968c21pub = Datensatz der Appliance für vertrauliche Verarbeitung, 9968c21: veröffentlicht
 
-trust.page.confidentialprocessingwhitepaper = vertrauliche Verarbeitung in solstone: wie dein Journal den Dienst prüft, bevor es sendet (Sicherheits-Whitepaper, PDF)
+trust.page.confidentialprocessingwhitepaper = confidential processing in solstone: how your journal checks the service before it sends (Sicherheits-Whitepaper, PDF)
 
 trust.page.couldnotrunexit2 = konnte nicht ausgeführt werden, Exit 2
 
@@ -283,9 +283,9 @@ trust.page.mac = Mac
 
 trust.page.mainnavigation = Hauptnavigation
 
-trust.page.minisignsignatureovertheentry = minisign-Signatur über den Eintrag
+trust.page.minisignsignatureovertheentry = minisign-Signatur des Eintrags
 
-trust.page.minisignsignatureoverthepointer = minisign-Signatur über den Zeiger
+trust.page.minisignsignatureoverthepointer = minisign-Signatur des Zeigers
 
 trust.page.mutablelatestpointer = veränderlicher Zeiger auf das Neueste
 
@@ -386,7 +386,7 @@ trust.page.softwaretrustsolstoneapp = Software — trust.solstone.app
 
 trust.page.status = Status
 
-trust.page.subject = Betreff
+trust.page.subject = Gegenstand
 
 trust.page.targetpath = Zielpfad
 
@@ -422,7 +422,7 @@ trust.page.trustportalhome = Start des Trust-Portals
 
 trust.page.trustsolstoneapp = trust.solstone.app
 
-trust.page.tworecordsresolvedtothesamerouteleftleftver = zwei Datensätze führen auf denselben Weg { $left } { $left_version } und { $right } { $right_version}. keiner von beiden wird gezeigt.
+trust.page.tworecordsresolvedtothesamerouteleftleftver = zwei Datensätze haben denselben Pfad: { $left } { $left_version } und { $right } { $right_version }. keiner von beiden wird angezeigt.
 
 trust.page.unavailable = nicht verfügbar
 
@@ -430,7 +430,7 @@ trust.page.unavailablereason = nicht verfügbar { $reason }
 
 trust.page.unavailabletrustsolstoneapp = nicht verfügbar — trust.solstone.app
 
-trust.page.v1tiptofirstv2record = v1-Spitze zum ersten v2-Datensatz
+trust.page.v1tiptofirstv2record = vom letzten v1- zum ersten v2-Datensatz
 
 trust.page.valid = gültig
 
@@ -456,7 +456,7 @@ trust.page.whatthisdoesnotprove = was das nicht beweist
 
 trust.page.whatthisproves = was das beweist
 
-trust.page.whycoverageisstatednotimplied = warum die Abdeckung gesagt und nicht mitgemeint ist
+trust.page.whycoverageisstatednotimplied = warum das Register ausdrücklich sagt, was es abdeckt
 
 trust.page.windows = Windows
 
@@ -469,21 +469,21 @@ trust.software.journalplatforms = der neueste Datensatz des Journals, { $version
 
 trust.vocab.afiledidnotmatchitssigneddescription = eine Datei passte nicht zu ihrer signierten Beschreibung
 
-trust.vocab.afiledidnotparse = eine Datei ließ sich nicht lesen
+trust.vocab.afiledidnotparse = eine Datei ließ sich nicht parsen
 
 trust.vocab.anolderversionwasservedthanonealreadyseen = es wurde eine ältere Version ausgeliefert als eine schon gesehene
 
 trust.vocab.asignaturedidnotcheckout = eine Signatur stimmte nicht
 
-trust.vocab.asserteduntil = zugesichert bis
+trust.vocab.asserteduntil = als aktuell ausgewiesen bis
 
 trust.vocab.av1objectdidnotmatchthemanifest = ein v1-Objekt passte nicht zum Manifest
 
 trust.vocab.couldnotbechecked = konnte nicht geprüft werden
 
-trust.vocab.didnotverify = ließ sich nicht überprüfen
+trust.vocab.didnotverify = Überprüfung fehlgeschlagen
 
-trust.vocab.evidencefreshness = Frische der Belege
+trust.vocab.evidencefreshness = Aktualität der Belege
 
 trust.vocab.expired = abgelaufen
 
@@ -541,7 +541,7 @@ trust.vocab.solstonetransparencyverifyreleaseroottufrootj2 = { $cmd }{ $product 
 
 trust.vocab.solstonetransparencyverifyv2roottufrootjsonm = { $cmd }{ $metadata }{ $cmd2 }{ $targets }
 
-trust.vocab.thecheckersownsavedstatedidnotreadback = der gespeicherte Zustand der Prüfung ließ sich nicht zurücklesen
+trust.vocab.thecheckersownsavedstatedidnotreadback = der gespeicherte Zustand des Prüfprogramms ließ sich nicht erneut lesen
 
 trust.vocab.thejournal = das Journal
 
@@ -581,7 +581,7 @@ trust.vocab.verification = Überprüfung
 
 trust.vocab.verifier = ⟳ Prüfer
 
-trust.vocab.whattherecordsaysitproves = was der Datensatz sagt, dass er beweist
+trust.vocab.whattherecordsaysitproves = was der Datensatz nach eigener Aussage beweist
 
 trust.vocab.whatthev1recordsdonotprove = was die v1-Datensätze nicht beweisen
 
