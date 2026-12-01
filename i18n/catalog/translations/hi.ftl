@@ -2,7 +2,7 @@ trust.about.body = sol pbc की रिलीज़ की पारदर्�
 
 trust.axis.asserteduntilwhen = दावा { $when } तक
 
-trust.axis.detail = जानकारी
+trust.axis.detail = विवरण
 
 trust.axis.freshuntilwhen = { $when } तक अद्यतन
 
@@ -501,7 +501,7 @@ trust.vocab.minisignvmledgerentryjsonpfilenamexledgeren = { $cmd }{ $filename }{
 
 trust.vocab.norecordyet = अभी कोई रिकॉर्ड नहीं
 
-trust.vocab.notattempted = कोशिश नहीं की गई
+trust.vocab.notattempted = कोशिश नहीं हुई
 
 trust.vocab.nottimebound = समय की सीमा नहीं
 
