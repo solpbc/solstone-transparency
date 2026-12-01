@@ -243,7 +243,7 @@ trust.page.entrysignature = ลายเซ็นของรายการ
 
 trust.page.expectedrecordmissing = ไม่พบรายการที่ควรมี
 
-trust.page.fingerprint = ลายนิ้วมือของคีย์
+trust.page.fingerprint = ลายนิ้วมือดิจิทัล
 
 trust.page.footer = ส่วนท้าย
 
@@ -251,7 +251,7 @@ trust.page.freshnessassertion = การยืนยันว่าข้อม
 
 trust.page.fullpublickeytext = ข้อความคีย์สาธารณะฉบับเต็ม
 
-trust.page.godeeper = ดูรายละเอียดเพิ่มเติม
+trust.page.godeeper = ดูรายละเอียด
 
 trust.page.home = หน้าหลัก
 
@@ -301,7 +301,7 @@ trust.page.notarawlink = ไม่ใช่ลิงก์ข้อมูลด�
 
 trust.page.notfoundtrustsolstoneapp = ไม่พบ — trust.solstone.app
 
-trust.page.outcome = ผล
+trust.page.outcome = ผลลัพธ์
 
 trust.page.pinnedroot = รากที่ตรึงไว้
 
@@ -417,7 +417,7 @@ trust.page.trustsolstoneapp = trust.solstone.app
 
 trust.page.tworecordsresolvedtothesamerouteleftleftver = สองรายการอ้างถึงเส้นทางเดียวกัน คือ { $left } { $left_version } และ { $right } { $right_version } จึงไม่แสดงทั้งสองรายการ
 
-trust.page.unavailable = ไม่พร้อมใช้งาน
+trust.page.unavailable = ใช้งานไม่ได้
 
 trust.page.unavailablereason = ไม่พร้อมใช้งาน { $reason }
 
@@ -477,7 +477,7 @@ trust.vocab.didnotverify = ตรวจสอบไม่ผ่าน
 
 trust.vocab.evidencefreshness = ความเป็นปัจจุบันของหลักฐาน
 
-trust.vocab.expired = หมดอายุแล้ว
+trust.vocab.expired = หมดอายุ
 
 trust.vocab.fromanyreleasesrawevidencetabledownloadledger = จากตารางหลักฐานดิบของรุ่นใดก็ได้ ดาวน์โหลด ledger-entry.json, ledger-entry.json.minisig และไฟล์คีย์ที่ตรึงไว้ตามที่ระบุใน /keys/ แล้วรันคำสั่งนี้:
 
@@ -501,7 +501,7 @@ trust.vocab.oneofitssignedvaliditywindowshadpassed = ช่วงเวลาห
 
 trust.vocab.partoftheregistercouldnotbefetchedorchecked = ดึงหรือตรวจสอบบางส่วนของทะเบียนไม่ได้
 
-trust.vocab.paused = พักไว้
+trust.vocab.paused = พักอยู่
 
 trust.vocab.publication = การเผยแพร่
 
