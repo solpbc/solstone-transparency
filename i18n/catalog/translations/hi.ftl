@@ -4,7 +4,7 @@ trust.axis.asserteduntilwhen = दावा { $when } तक
 
 trust.axis.detail = विवरण
 
-trust.axis.freshuntilwhen = { $when } तक अद्यतन
+trust.axis.freshuntilwhen = { $when } तक ताज़ा
 
 trust.axis.howthiswaschecked = इसकी जाँच कैसे हुई
 
@@ -135,7 +135,7 @@ trust.copy.thisisthesignedrecordofproductversionpublish1 = यह { $product } {
 
 trust.copy.thisisthesignedrecordofproductversionpublish2 = यह { $product } { $version } का हस्ताक्षरित रिकॉर्ड है। इसे { $published_utc } को प्रकाशित किया गया। sol pbc ने हस्ताक्षर करके इसे { $valid_until } तक वैध बताया था। वह अवधि बीत चुकी है। इसकी वजह प्रकाशन का रुकना है। रिकॉर्ड में कोई समस्या नहीं है। रिकॉर्ड और हस्ताक्षर ठीक उसी रूप में हैं जिस रूप में वे प्रकाशित हुए थे, और आज भी सत्यापित किए जा सकते हैं।
 
-trust.copy.thisisthev2releaserecordofproductversionsig = यह { $product } { $version } का v2 रिलीज़ रिकॉर्ड है। इस पर { $issued_at } को हस्ताक्षर हुए। इसमें ठीक वही अंतिम बाइट दर्ज हैं जिन्हें sol pbc ने इस रिलीज़ के रूप में दर्ज किया: हर फ़ाइल का URL, लंबाई और { $tok }। रजिस्टर के { $asserted_until } तक अद्यतन होने का दावा किया गया है।
+trust.copy.thisisthev2releaserecordofproductversionsig = यह { $product } { $version } का v2 रिलीज़ रिकॉर्ड है। इस पर { $issued_at } को हस्ताक्षर हुए। इसमें ठीक वही अंतिम बाइट दर्ज हैं जिन्हें sol pbc ने इस रिलीज़ के रूप में दर्ज किया: हर फ़ाइल का URL, लंबाई और { $tok }। रजिस्टर के { $asserted_until } तक ताज़ा होने का दावा किया गया है।
 
 trust.copy.thiskeyverifieseverysignedrecordpublishedint = इस कुंजी से इस रजिस्टर में प्रकाशित हर हस्ताक्षरित रिकॉर्ड सत्यापित किया जा सकता है।
 
@@ -253,7 +253,7 @@ trust.page.fingerprint = फ़िंगरप्रिंट
 
 trust.page.footer = फ़ुटर
 
-trust.page.freshnessassertion = अद्यतन होने का दावा
+trust.page.freshnessassertion = ताज़ा होने का दावा
 
 trust.page.fullpublickeytext = सार्वजनिक कुंजी का पूरा टेक्स्ट
 
@@ -374,7 +374,7 @@ trust.page.signingkeyset = हस्ताक्षर कुंजियों 
 
 trust.page.signingthreshold = ज़रूरी हस्ताक्षरों की संख्या
 
-trust.page.skiptocontent = सीधे सामग्री पर जाएँ
+trust.page.skiptocontent = सीधे मुख्य सामग्री पर जाएँ
 
 trust.page.software = सॉफ़्टवेयर
 
@@ -557,13 +557,13 @@ trust.vocab.thev2signingroot = v2 हस्ताक्षर रूट
 
 trust.vocab.thewitnessloglinesforthisroot = इस रूट के लिए गवाह लॉग की पंक्तियाँ
 
-trust.vocab.thisisthesignedrecordofproductversionpublish1 = यह { $product } { $version } का हस्ताक्षरित रिकॉर्ड है। इसे { $published_utc } को प्रकाशित किया गया। यह v1 शृंखला की आखिरी प्रविष्टि नहीं है, इसलिए इसकी अपनी कोई अद्यतनता अवधि नहीं है। वह अवधि सिर्फ़ शृंखला की आखिरी प्रविष्टि की है। इसका हस्ताक्षर ठीक उसी रूप में है जिस रूप में प्रकाशित हुआ था और आज भी सत्यापित किया जा सकता है।
+trust.vocab.thisisthesignedrecordofproductversionpublish1 = यह { $product } { $version } का हस्ताक्षरित रिकॉर्ड है। इसे { $published_utc } को प्रकाशित किया गया। यह v1 शृंखला की आखिरी प्रविष्टि नहीं है, इसलिए इसकी अपनी कोई ताज़गी अवधि नहीं है। वह अवधि सिर्फ़ शृंखला की आखिरी प्रविष्टि की है। इसका हस्ताक्षर ठीक उसी रूप में है जिस रूप में प्रकाशित हुआ था और आज भी सत्यापित किया जा सकता है।
 
-trust.vocab.thisisthesignedrecordofproductversionpublish2 = यह { $product } { $version } का हस्ताक्षरित रिकॉर्ड है। इसे { $published_utc } को प्रकाशित किया गया। इस तरह की पुरानी प्रविष्टियों की अपनी अद्यतनता अवधि तय नहीं होती। सिर्फ़ शृंखला की मौजूदा आखिरी प्रविष्टि के अद्यतन होने का दावा अलग से हस्ताक्षरित है। इस प्रविष्टि का अपना हस्ताक्षर जस का तस है और आज भी स्वतंत्र रूप से सत्यापित किया जा सकता है।
+trust.vocab.thisisthesignedrecordofproductversionpublish2 = यह { $product } { $version } का हस्ताक्षरित रिकॉर्ड है। इसे { $published_utc } को प्रकाशित किया गया। इस तरह की पुरानी प्रविष्टियों की अपनी ताज़गी अवधि तय नहीं होती। सिर्फ़ शृंखला की मौजूदा आखिरी प्रविष्टि के ताज़ा होने का दावा अलग से हस्ताक्षरित है। इस प्रविष्टि का अपना हस्ताक्षर जस का तस है और आज भी स्वतंत्र रूप से सत्यापित किया जा सकता है।
 
-trust.vocab.thisisthesignedrecordofproductversionpublish3 = यह { $product } { $version } का हस्ताक्षरित रिकॉर्ड है। इसे { $published_utc } को प्रकाशित किया गया। यह शृंखला की मौजूदा आखिरी प्रविष्टि है, लेकिन इसके अद्यतन होने का दावा करने वाला अलग से हस्ताक्षरित पॉइंटर जाँचा नहीं जा सका ({ $reason })। यह इस जाँच के बारे में है। इस प्रविष्टि का अपना हस्ताक्षर जस का तस है और आज भी स्वतंत्र रूप से सत्यापित किया जा सकता है।
+trust.vocab.thisisthesignedrecordofproductversionpublish3 = यह { $product } { $version } का हस्ताक्षरित रिकॉर्ड है। इसे { $published_utc } को प्रकाशित किया गया। यह शृंखला की मौजूदा आखिरी प्रविष्टि है, लेकिन इसके ताज़ा होने का दावा करने वाला अलग से हस्ताक्षरित पॉइंटर जाँचा नहीं जा सका ({ $reason })। यह इस जाँच के बारे में है। इस प्रविष्टि का अपना हस्ताक्षर जस का तस है और आज भी स्वतंत्र रूप से सत्यापित किया जा सकता है।
 
-trust.vocab.thispageshowsonefactratherthanfourseparatea = यह पेज चार अलग पहलुओं की जगह एक बात दिखाता है: कोई रिकॉर्ड नहीं है, इसलिए अद्यतनता की कोई अवधि नहीं है, सत्यापित करने को कुछ नहीं है और दोबारा बनाने को कुछ नहीं है।
+trust.vocab.thispageshowsonefactratherthanfourseparatea = यह पेज चार अलग पहलुओं की जगह एक बात दिखाता है: कोई रिकॉर्ड नहीं है, इसलिए ताज़गी की कोई अवधि नहीं है, सत्यापित करने को कुछ नहीं है और दोबारा बनाने को कुछ नहीं है।
 
 trust.vocab.thisportalisforallofsolstonenotonlythejour = यह पोर्टल पूरे solstone के लिए है, जिसमें जर्नल भी शामिल है। sol pbc जैसे-जैसे उत्पादों के रिलीज़ रिकॉर्ड प्रकाशित करता है, वे उत्पाद यहाँ जुड़ते हैं। किसी सूचीबद्ध उत्पाद का रिकॉर्ड न हो तो यहाँ यह बताया जाता है।
 
