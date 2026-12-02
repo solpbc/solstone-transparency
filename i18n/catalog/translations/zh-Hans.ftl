@@ -1,8 +1,8 @@
-trust.axis.asserteduntilwhen = 断言至 { $when }
+trust.axis.asserteduntilwhen = 声明有效至 { $when }
 
 trust.axis.detail = 详细信息
 
-trust.axis.freshuntilwhen = 新鲜至 { $when }
+trust.axis.freshuntilwhen = 时效截至 { $when }
 
 trust.axis.howthiswaschecked = 这次是如何检查的
 
@@ -28,21 +28,21 @@ trust.axis.verifiedwhen = 验证于 { $when }
 
 trust.chrome.backto = 返回 { $product }
 
-trust.copy.amanifestbindingthev1releaserecordsintothev = 一份把 v1 发布记录绑定进 v2 根的清单，在构建此页面时没有验证通过（{ $reason }）。检查停在这里，这不是对任何一条 v1 记录的判定。每条记录自己的检查在它的页面上。
+trust.copy.amanifestbindingthev1releaserecordsintothev = 把 v1 发布记录绑定到 v2 根的清单在构建此页面时未通过验证（{ $reason }）。检查到此为止，无法据此判定任何 v1 记录。各条记录的检查结果可在对应页面查看。
 
 trust.copy.arecordofproductversionwasexpectedbasisandi = 预期应有一条 { $product } { $version } 的记录（{ $basis }），但此登记册里没有。这是登记册里的一处缺失，不是关于该发布的证据。
 
-trust.copy.asignedvaliditywindowonthisregisterhadpassed = 此登记册上的一个已签名有效期窗口在 { $date } 之前已经过去。过了这个日期之后没有再检查记录。这说的是 sol pbc 的断言有多久，不是任何一条记录的签名。
+trust.copy.asignedvaliditywindowonthisregisterhadpassed = 到 { $date } 时，此登记册经签名确认的有效期已经届满。该日期之后没有重新检查记录。这说明 sol pbc 的声明已有一段时间，与任何一条记录的签名无关。
 
-trust.copy.eachproductbelowshowswhetherithasasignedrec = 下面每个产品显示它在此登记册里是否有已签名的记录，v1 或 v2，并且每条记录列出它覆盖的确切文件。经应用商店交付的应用（ios、android）没有 sol pbc 的产物 url，这里也没有记录。这是那些构建如何交付的事实，不是关于它们的陈述。没有列出的产品，或没有记录的版本，并不能证明什么都没有发布。它只表示此登记册里没有它的记录。
+trust.copy.eachproductbelowshowswhetherithasasignedrec = 下方列出了各产品在此登记册中是否有 v1 或 v2 的已签名记录。每条记录都列明覆盖的具体文件。通过应用商店交付的应用（ios、android）没有 sol pbc 的产物 url，所以这里没有相应记录。这说明的是这些版本如何交付，与版本本身无关。产品未列出或版本没有记录，只说明登记册中没有相应记录，不能据此断定没有发布。
 
-trust.copy.everyrecordonthissiteissignedandyoucanchec = 本站的每条记录都已签名，你可以用我们一并公布的公钥自行检查这个签名。有效的签名告诉你，记录自我们签名之后没有被改动。它不告诉你软件本身是否安全，也不告诉你软件是否如所描述的那样运行。
+trust.copy.everyrecordonthissiteissignedandyoucanchec = 本站的每条记录都已签名。你可以用我们一并公布的公钥自行验证签名。签名有效说明记录自签名后未被改动。仅凭签名无法判断软件本身是否安全，或是否按描述运行。
 
 trust.copy.newestrecordedreleaseversionsigneddate = 最近记录的发布 { $version }（签名于 { $date }）
 
 trust.copy.nonepublishedyet = 尚未发布
 
-trust.copy.publicationtothisregisterispausedrightnowby = 向此登记册的发布目前暂停。这是有意的决定，不是因为事件或故障。sol pbc 暂留新的已签名记录，直到我们在每一个 solstone 表面上做一次协调好的发布，到那时再重新评估是否继续公布。已经公布在这里的每条记录都保持公布、保持不变，并且可以按原样验证。
+trust.copy.publicationtothisregisterispausedrightnowby = 我们主动暂停了向此登记册公布记录，并非发生了安全事件或故障。sol pbc 将暂缓公布新的已签名记录，等 solstone 的各个产品协同发布一次后再重新评估。已公布的每条记录都保持原样，仍然公开且可验证。
 
 trust.copy.publishingrecords = 正在公布记录
 
@@ -86,13 +86,13 @@ trust.copy.thedistributedfilesthemselvesarenthostedonthi = 分发的文件本身
 
 trust.copy.theproductsbelowaretheoneswevepublishedatle = 下面的产品是我们至少公布过一条已签名记录的产品。没有列出的产品，或者一个已列出产品的两个已记录版本之间的空档，并不能证明什么都没有发布。它表示我们的登记册没有它的记录。这是关于我们登记册的事实，不是关于我们交付了什么。
 
-trust.copy.therearethreewaystocheckwhatisherev1record = 这里的内容有三种检查方式。v1 记录用 minisign 和 v1 密钥检查。v2 登记册用 verify-v2 对照已固定的 v2 根做整体检查。单条 v2 记录用 verify-release 检查，它还会打开记录自己的签名，并获取记录点名的文件。每条记录的页面会说明它属于哪一条链。
+trust.copy.therearethreewaystocheckwhatisherev1record = 这里的内容有三种验证方式。用 minisign 和 v1 密钥验证 v1 记录。用 verify-v2 对照已固定的 v2 根验证整个 v2 登记册。用 verify-release 验证单条 v2 记录，包括验证记录本身的签名并获取记录列出的文件。每条记录的页面都会说明它属于哪条链。
 
 trust.copy.therecordforversiondidnotverifyreasonsonoth = { $version } 的记录没有验证通过（{ $reason }），所以它声称的内容这里一律不显示。
 
 trust.copy.therecordstateswhatitdoesanddoesnotprovebo = 记录自己写明它证明什么、不证明什么。下面两份列表都是从已签名记录里逐字呈现的。
 
-trust.copy.theregistermovesfromthev1tipprevtothefirst = 登记册从 v1 顶端 { $prev } 接到第一条 v2 记录 { $next }。两者之间的版本在这里没有记录。这是关于此登记册的事实，不是关于发布了什么。
+trust.copy.theregistermovesfromthev1tipprevtothefirst = 登记册从 v1 的末条记录 { $prev } 接到第一条 v2 记录 { $next }。两者之间的版本在这里没有记录。这仅说明登记册里有什么，无法据此判断发布过什么。
 
 trust.copy.theresnorecordhereforthatversionthatisntevi = 这里没有那个版本的记录。这并不能证明它没有发布，只说明我们的登记册里没有它的已签名条目。
 
@@ -122,11 +122,11 @@ trust.copy.thev2registerdidnotverifywhenthispagewasbu = 构建此页面时 v2 �
 
 trust.copy.thisfiledescribesthev1chaininthev1chainsow = 此文件用 v1 链自己的措辞描述这条 v1 链，并按公布时的原样显示。
 
-trust.copy.thisisthesignedrecordofproductversionpublish1 = 这是 { $product } { $version } 的已签名记录，公布于 { $published_utc }。sol pbc 签名时把它标为有效至 { $valid_until }。那个窗口已经过去，而这条记录所属的 v1 链已经关闭，所以没有更晚的 v1 记录来续上它。记录和它的签名保持公布时的原样，今天仍然可以验证。
+trust.copy.thisisthesignedrecordofproductversionpublish1 = 这是 { $product } { $version } 的已签名记录，公布于 { $published_utc }。sol pbc 签名确认其有效期截至 { $valid_until }。该期限已过，而此记录所在的 v1 链已经关闭，因此不会有后续 v1 记录续期。记录和签名均保持公布时的原样，今天仍可验证。
 
-trust.copy.thisisthesignedrecordofproductversionpublish2 = 这是 { $product } { $version } 的已签名记录，公布于 { $published_utc }。sol pbc 签名时把它标为有效至 { $valid_until }。那个窗口已经过去。这反映的是我们暂停了公布，不是记录本身有问题。记录和它的签名保持公布时的原样，今天仍然可以验证。
+trust.copy.thisisthesignedrecordofproductversionpublish2 = 这是 { $product } { $version } 的已签名记录，公布于 { $published_utc }。sol pbc 签名确认其有效期截至 { $valid_until }。该期限已过，原因是我们暂停了公布，并非记录本身有问题。记录和签名均保持公布时的原样，今天仍可验证。
 
-trust.copy.thisisthev2releaserecordofproductversionsig = 这是 { $product } { $version } 的 v2 发布记录，签名于 { $issued_at }。它写明 sol pbc 记为这次发布的最终字节：每个文件的 url、长度和 { $tok }。登记册的新鲜度断言至 { $asserted_until }。
+trust.copy.thisisthev2releaserecordofproductversionsig = 这是 { $product } { $version } 的 v2 发布记录，签名于 { $issued_at }。记录明确列出了 sol pbc 登记为此次发布的最终字节，包括每个文件的 url、长度和 { $tok }。登记册声明有效至 { $asserted_until }。
 
 trust.copy.thiskeyverifieseverysignedrecordpublishedint = 此密钥用来验证此登记册里公布的每一条已签名记录。
 
@@ -148,7 +148,7 @@ trust.copy.thisregisterholdscountsignedrecordforsolstone = { $count ->
 
 trust.copy.thisregisterholdsnosignedrecordsforsolstones = 此登记册没有 solstone 的 windows 发布的已签名记录。
 
-trust.copy.trustsolstoneappiswheresolpbcexplainsinplai = trust.solstone.app 是 sol pbc 用明白的话说明我们对自己的软件公布了什么的地方。实际的已签名记录在 transparency.solstone.app。本站带你看这些记录，并直接链回原件。如果这里的任何内容与 transparency.solstone.app 上的一条记录不一致，以那条记录为准。
+trust.copy.trustsolstoneappiswheresolpbcexplainsinplai = trust.solstone.app 是 sol pbc 用明白的话说明我们对自己的软件公布了什么的地方。实际的已签名记录在 transparency.solstone.app。本站带你看这些记录，并直接链回原始文件。如果这里的任何内容与 transparency.solstone.app 上的一条记录不一致，以那条记录为准。
 
 trust.copy.v1chainclosedatversionnov2recordinthisregi = v1 链在 { $version } 关闭 · 此登记册中无 v2 记录
 
@@ -156,15 +156,15 @@ trust.copy.v1chainclosedatversionv2registernotchecked = v1 链在 { $version } �
 
 trust.copy.v1onlynonewsignatures = 仅 v1，没有新签名
 
-trust.copy.v2recordsarecoveredbyverifyv2whichchecksthe = v2 记录由 verify-v2 覆盖。它对照一份已固定的 sol pbc v2 签名根副本来检查整个登记册。检查通过告诉你：你取到的登记册与你已固定的根所授权的密钥签过的内容一致，每条记录的字节与其已签名描述一致，并且你运行它时 sol pbc 签过的有效期窗口都还没有过去。它不打开记录自己的签名，那是下面的方法 3。它不告诉你，你固定的根就是那个正确的根。这一点要自己对照见证日志的各行，那些行列在密钥页面上。而且它只说明登记册，不说明记录点名的软件。
+trust.copy.v2recordsarecoveredbyverifyv2whichchecksthe = verify-v2 会对照 sol pbc 已固定的 v2 签名根副本验证整个登记册，包括 v2 记录。通过验证说明：获取的登记册与已固定的根所授权密钥签署的内容一致，每条记录的字节与其已签名描述一致，而且 sol pbc 签名确认的各项有效期在运行命令时均未届满。这个方法不验证记录本身的签名，签名要用下面的方法 3 验证。它也无法确认你固定的是正确的根。你需要自行对照密钥页面列出的见证日志。验证结果只涉及登记册，不能说明记录里列出的软件本身。
 
-trust.copy.verifyreleasechecksonev2recorditwalksfromyo = verify-release 检查一条 v2 记录。它从你已固定的根出发，经登记册走到这条记录，对照登记册所授权的签名密钥检查记录自己的签名，然后按记录里的 url 获取它点名的每一个文件，并把收到的字节与记录中的长度和 sha256 比较。检查通过告诉你：那一刻送达给你的那些文件，就是 sol pbc 记为那次发布的字节。它不告诉你软件是否安全，也不告诉你你已经有的那份构建就是这些字节。把你自己那份的 sha256 和记录里的自行比较。
+trust.copy.verifyreleasechecksonev2recorditwalksfromyo = verify-release 验证单条 v2 记录。它从你已固定的根出发，通过登记册找到这条记录，再用登记册授权的签名密钥验证记录本身的签名。随后按记录中的 url 获取列出的每个文件，并核对实际收到的字节是否符合记录中的长度和 sha256。验证通过说明，当时收到的文件就是 sol pbc 为该次发布所登记的字节。验证结果无法判断软件是否安全，也无法确认你手头的版本是否与这些字节相同。你需要自行对照手头副本与记录中的 sha256。
 
 trust.copy.wecouldntcompletethecheckusuallyanetworkora = 我们未能完成检查，通常是我们这边的网络或可用性问题。这和检查失败不同，也不是记录有误的证据。
 
 trust.diag.operatordecision2026081218 = 运营决定，2026-08-12/18
 
-trust.diag.operatordecision2026081218publicationisdelib = 运营决定，2026-08-12/18: 公布被有意暂停
+trust.diag.operatordecision2026081218publicationisdelib = 运营决定，2026-08-12/18：公布被有意暂停
 
 trust.evidence.linkcount = { $count ->
     *[other] 下方 { $count } 条确切链接
@@ -215,11 +215,11 @@ trust.page.chainposition = 链上位置
 
 trust.page.confidentialprocessingappliance = confidential processing 设备
 
-trust.page.confidentialprocessingappliancerecord1630bf4pub = confidential processing 设备记录，1630bf4: 已公布
+trust.page.confidentialprocessingappliancerecord1630bf4pub = confidential processing 设备记录，1630bf4：已公布
 
-trust.page.confidentialprocessingappliancerecord8e4291dpub = confidential processing 设备记录，8e4291d: 已公布
+trust.page.confidentialprocessingappliancerecord8e4291dpub = confidential processing 设备记录，8e4291d：已公布
 
-trust.page.confidentialprocessingappliancerecord9968c21pub = confidential processing 设备记录，9968c21: 已公布
+trust.page.confidentialprocessingappliancerecord9968c21pub = confidential processing 设备记录，9968c21：已公布
 
 trust.page.confidentialprocessingwhitepaper = solstone 里的 confidential processing：你的 journal 在发送之前如何检查这项服务（安全白皮书，PDF）
 
@@ -237,7 +237,7 @@ trust.page.fingerprint = 密钥指纹
 
 trust.page.footer = 页脚
 
-trust.page.freshnessassertion = 新鲜度断言
+trust.page.freshnessassertion = 时效声明
 
 trust.page.fullpublickeytext = 完整的公钥文本
 
@@ -259,7 +259,7 @@ trust.page.labelcount = { $label } (×{ $count })
 
 trust.page.latestrecorded = 最近记录
 
-trust.page.latestrecordedrelease = 最近记录的发布
+trust.page.latestrecordedrelease = 最新有记录的版本
 
 trust.page.linux = linux
 
@@ -347,7 +347,7 @@ trust.page.signedledgerentry = 已签名的账本条目
 
 trust.page.signedpointer = 已签名的指针
 
-trust.page.signedrecorddsseenvelopeinside = 已签名的记录（内有 DSSE 信封）
+trust.page.signedrecorddsseenvelopeinside = 已签名的记录（包含 DSSE 封装）
 
 trust.page.signerkeyids = 签名者密钥 id
 
@@ -395,7 +395,7 @@ trust.page.thisportalcannotpresentcollidingrecordstrusts = 此门户无法呈现
 
 trust.page.thisportalcannotpresenttheregisterrightnow = 此门户现在无法呈现登记册
 
-trust.page.thisrecordcouldnotbeconstructednofieldsfrom = 这条记录无法组装。失败正文里的字段一律不显示。
+trust.page.thisrecordcouldnotbeconstructednofieldsfrom = 无法构建此记录。不显示这份解析失败的记录正文中的任何字段。
 
 trust.page.thresholdofkeycount = { $threshold } / { $key_count }
 
@@ -413,7 +413,7 @@ trust.page.unavailablereason = 不可用 { $reason }
 
 trust.page.unavailabletrustsolstoneapp = 不可用 — trust.solstone.app
 
-trust.page.v1tiptofirstv2record = v1 顶端到第一条 v2 记录
+trust.page.v1tiptofirstv2record = 从 v1 末条记录到首条 v2 记录
 
 trust.page.valid = 有效
 
@@ -447,17 +447,17 @@ trust.product.summaryjournalcount = { $count ->
     *[other] 此登记册保有 { $count } 条 solstone 的 journal 发布的已签名记录，最近的版本是 { $version }，签名于 { $date }。
 }
 
-trust.software.journalplatforms = journal 最新的记录 { $version } 为 { $platforms } 点名了文件。
+trust.software.journalplatforms = journal 的最新记录 { $version } 列出了 { $platforms } 的文件。
 
 trust.vocab.afiledidnotmatchitssigneddescription = 有一个文件与它的已签名描述不符
 
 trust.vocab.afiledidnotparse = 有一个文件无法解析
 
-trust.vocab.anolderversionwasservedthanonealreadyseen = 送达的版本比已经见过的一个更旧
+trust.vocab.anolderversionwasservedthanonealreadyseen = 收到的版本比先前见到的版本更旧
 
 trust.vocab.asignaturedidnotcheckout = 有一个签名没有验证通过
 
-trust.vocab.asserteduntil = 断言至
+trust.vocab.asserteduntil = 声明有效至
 
 trust.vocab.av1objectdidnotmatchthemanifest = 有一个 v1 对象与清单不符
 
@@ -465,7 +465,7 @@ trust.vocab.couldnotbechecked = 未能检查
 
 trust.vocab.didnotverify = 没有验证通过
 
-trust.vocab.evidencefreshness = 证据新鲜度
+trust.vocab.evidencefreshness = 证据时效
 
 trust.vocab.expired = 已过期
 
@@ -485,7 +485,7 @@ trust.vocab.notattempted = 未尝试
 
 trust.vocab.nottimebound = 不限时间
 
-trust.vocab.oneofitssignedvaliditywindowshadpassed = 它的一个已签名有效期窗口已经过去
+trust.vocab.oneofitssignedvaliditywindowshadpassed = 其中一项经签名确认的有效期已届满
 
 trust.vocab.partoftheregistercouldnotbefetchedorchecked = 登记册有一部分未能获取或未能检查
 
@@ -515,7 +515,7 @@ trust.vocab.solstonefortmux = 用于 tmux 的 solstone
 
 trust.vocab.solstoneforwindows = 用于 windows 的 solstone
 
-trust.vocab.thecheckersownsavedstatedidnotreadback = 检查器自己保存的状态没有读回来
+trust.vocab.thecheckersownsavedstatedidnotreadback = 无法读回验证器保存的状态
 
 trust.vocab.thejournal = journal
 
@@ -523,7 +523,7 @@ trust.vocab.therecorddoesnotnamewhatitwaspublishedas = 这条记录没有写明�
 
 trust.vocab.therootsrolesetupdidnotcheckout = 根的角色配置没有验证通过
 
-trust.vocab.thesigningkeywasnotauthorizedforthisrecord = 这个签名密钥没有被授权给这条记录
+trust.vocab.thesigningkeywasnotauthorizedforthisrecord = 此签名密钥未获授权签署这条记录
 
 trust.vocab.thev1signingkey = v1 签名密钥
 
@@ -531,13 +531,13 @@ trust.vocab.thev2signingroot = v2 签名根
 
 trust.vocab.thewitnessloglinesforthisroot = 此根的见证日志各行
 
-trust.vocab.thisisthesignedrecordofproductversionpublish1 = 这是 { $product } { $version } 的已签名记录，公布于 { $published_utc }。它不是 v1 链的最后一条，所以它自己没有新鲜度窗口。只有链的最后一条才有。它的签名保持公布时的原样，今天可以验证。
+trust.vocab.thisisthesignedrecordofproductversionpublish1 = 这是 { $product } { $version } 的已签名记录，公布于 { $published_utc }。这不是 v1 链的末条记录，因此没有单独的时效期限。只有链上的末条记录才有。记录的签名保持公布时的原样，今天仍可验证。
 
-trust.vocab.thisisthesignedrecordofproductversionpublish2 = 这是 { $product } { $version } 的已签名记录，公布于 { $published_utc }。像这样已被取代的条目没有自己的新鲜度窗口，只有链的当前顶端带有单独签名的新鲜度断言。此条目自己的签名保持公布时的原样，今天可以独立验证。
+trust.vocab.thisisthesignedrecordofproductversionpublish2 = 这是 { $product } { $version } 的已签名记录，公布于 { $published_utc }。这类已被后续记录取代的条目没有各自的时效期限。只有链上最新一条记录附有单独签名的时效声明。此条目的签名保持公布时的原样，今天仍可独立验证。
 
-trust.vocab.thisisthesignedrecordofproductversionpublish3 = 这是 { $product } { $version } 的已签名记录，公布于 { $published_utc }。这是链的当前顶端，但它单独签名的新鲜度指针未能检查（{ $reason }）。这说的是这次检查，不是条目自己的签名。条目自己的签名保持公布时的原样，今天可以独立验证。
+trust.vocab.thisisthesignedrecordofproductversionpublish3 = 这是 { $product } { $version } 的已签名记录，公布于 { $published_utc }。这是链上最新一条记录，但未能检查单独签名的时效指针（{ $reason }）。这只说明此次检查的结果。条目本身的签名仍保持公布时的原样，今天可以独立验证。
 
-trust.vocab.thispageshowsonefactratherthanfourseparatea = 此页面显示一个事实，而不是四条分开的轴：没有记录，就没有新鲜度窗口，没有要验证的内容，也没有要重建的内容。
+trust.vocab.thispageshowsonefactratherthanfourseparatea = 此页面只展示一项事实，无须分别从四个维度说明：没有记录，就没有时效期限，也无从验证或重新构建。
 
 trust.vocab.thisportalisforallofsolstonenotonlythejour = 此门户面向整个 solstone，不只是 journal。sol pbc 为哪些产品公布了发布记录，哪些产品就列在这里。列出来的产品如果没有记录，页面会照实写明。
 
