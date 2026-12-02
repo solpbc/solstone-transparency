@@ -1,4 +1,4 @@
-trust.axis.asserteduntilwhen = déclaré valide jusqu’au { $when }
+trust.axis.asserteduntilwhen = déclaré à jour jusqu’au { $when }
 
 trust.axis.detail = détail
 
@@ -40,7 +40,7 @@ trust.copy.arecordofproductversionwasexpectedbasisandi = la fiche attendue pour 
 
 trust.copy.asignedvaliditywindowonthisregisterhadpassed = au { $date }, une période de validité signée de ce registre avait expiré. les fiches n’ont pas été vérifiées de nouveau depuis cette date. cela indique l’âge de l’affirmation de sol pbc, sans rien dire sur la signature des fiches.
 
-trust.copy.eachproductbelowshowswhetherithasasignedrec = pour chaque produit ci-dessous, tu peux voir s’il existe une fiche signée v1 ou v2 dans ce registre. chaque fiche indique précisément les fichiers qu’elle couvre. les apps distribuées par des boutiques d’apps (ios, android) n’ont ni URL d’artefact chez sol pbc ni fiche ici. cela décrit le mode de distribution de ces builds, sans rien dire sur les builds eux-mêmes. si un produit ou une version n’a pas de fiche ici, cela indique seulement son absence du registre. des versions ont pu être publiées sans y figurer.
+trust.copy.eachproductbelowshowswhetherithasasignedrec = pour chaque produit ci-dessous, tu peux voir s’il existe une fiche signée v1 ou v2 dans ce registre. chaque fiche indique précisément les fichiers qu’elle couvre. les apps distribuées par des boutiques d’apps (ios, android) n’ont ni URL d’artefact chez sol pbc ni fiche ici. cela décrit le mode de distribution de ces builds, sans rien dire sur les apps elles-mêmes. si un produit ou une version n’a pas de fiche ici, cela indique seulement son absence du registre. cela ne prouve pas qu’aucune version n’a été publiée.
 
 trust.copy.everyrecordonthissiteissignedandyoucanchec = chaque fiche sur ce site est signée. tu peux vérifier la signature avec la clé publique que nous publions à côté. une signature valide indique que la fiche n’a pas été modifiée depuis que nous l’avons signée. elle ne dit rien sur la sûreté du logiciel ni sur sa conformité à sa description.
 
@@ -86,11 +86,11 @@ trust.copy.thatthisistheonlylinuxreleasewevemadeortha = que c’est la seule ver
 
 trust.copy.thecommandexited2becauseitcouldntreaditsinp = la commande s’est terminée avec le code 2, car elle n’a pas pu lire ses entrées, le plus souvent le fichier de racine épinglé. la vérification n’a pas eu lieu. cela se distingue d’un échec de vérification et ne permet pas de conclure sur la fiche.
 
-trust.copy.thecommandexited2becausethepinnedrootcouldnt = la commande s’est terminée avec le code 2, car la racine épinglée était illisible. la vérification n’a pas eu lieu. cela se distingue d’un échec de vérification et ne permet pas de conclure sur le registre.
+trust.copy.thecommandexited2becausethepinnedrootcouldnt = la commande s’est terminée avec le code 2, car la racine épinglée n’a pas pu être lue. la vérification n’a pas eu lieu. cela se distingue d’un échec de vérification et ne permet pas de conclure sur le registre.
 
 trust.copy.thedistributedfilesthemselvesarenthostedonthi = ce site de preuves n’héberge pas les fichiers distribués. la fiche signée ci-dessus indique leurs noms et leurs empreintes. pour vérifier un fichier, calcule son empreinte et compare-la à celle indiquée ici, sans suivre de lien.
 
-trust.copy.theproductsbelowaretheoneswevepublishedatle = nous avons publié au moins une fiche signée pour chacun des produits ci-dessous. l’absence d’un produit ou une lacune entre deux versions consignées n’indique pas qu’il n’y a eu aucune publication. cela indique uniquement que nous n’avons pas de fiche correspondante dans le registre.
+trust.copy.theproductsbelowaretheoneswevepublishedatle = nous avons publié au moins une fiche signée pour chacun des produits ci-dessous. l’absence d’un produit ou une lacune entre deux versions consignées n’indique pas qu’il n’y a eu aucune publication. cela indique uniquement l’absence d’une fiche dans notre registre, pas ce que nous avons publié.
 
 trust.copy.therearethreewaystocheckwhatisherev1record = tu peux vérifier ce qui figure ici de trois façons. pour une fiche v1, utilise minisign et la clé v1. pour le registre v2 entier, utilise verify-v2 avec la racine v2 épinglée. pour une fiche v2, utilise verify-release, qui vérifie aussi la signature propre à la fiche et récupère les fichiers qu’elle désigne. la page de chaque fiche indique à quelle chaîne elle appartient.
 
@@ -100,7 +100,7 @@ trust.copy.therecordstateswhatitdoesanddoesnotprovebo = la fiche énonce ce qu�
 
 trust.copy.theregistermovesfromthev1tipprevtothefirst = le registre passe de { $prev }, dernière fiche v1, à { $next }, première fiche v2. les versions intermédiaires n’ont pas de fiche ici. cela décrit le registre sans indiquer quelles versions ont été publiées.
 
-trust.copy.theresnorecordhereforthatversionthatisntevi = il n’y a pas de fiche ici pour cette version. elle a pu être publiée. seule l’absence d’entrée signée dans notre registre est établie.
+trust.copy.theresnorecordhereforthatversionthatisntevi = il n’y a pas de fiche ici pour cette version. cela ne prouve pas qu’elle n’a pas été publiée. seule l’absence d’entrée signée dans notre registre est établie.
 
 trust.copy.theresnorecordhereforversionthechainrunsfro = il n’y a pas de fiche ici pour { $version }. la chaîne passe de { $prev } à { $next } sans elle. cette lacune ne prouve pas que { $version } n’a jamais été publiée.
 
@@ -112,7 +112,7 @@ trust.copy.thesignaturechecksoutthisexactrecordmatchesw = la signature est valid
 
 trust.copy.thesignaturedoesntcheckoutdonttrustthiscopy = la signature n’est pas valide. ne te fie pas à cette copie et indique-nous comment tu l’as obtenue.
 
-trust.copy.thev1chainofproductclosedatversionitishist = la chaîne v1 pour { $product } s’est close à la version { $version }. elle fait partie de l’historique et reste signée et vérifiable avec la clé v1. rien n’y a été resigné ni déplacé.
+trust.copy.thev1chainofproductclosedatversionitishist = la chaîne v1 pour { $product } s’est close à la version { $version }. elle fait partie de l’historique et reste signée et vérifiable avec la clé v1. rien n’y a été re-signé ni déplacé.
 
 trust.copy.thev1chainrecordednoreleaseofsolstoneforwin = la chaîne v1 n’a consigné aucune version de solstone pour windows. elle est close et n’en consignera donc jamais. toute fiche de solstone pour windows apparaîtra sous la racine v2 et sera indiquée sur cette page.
 
@@ -140,13 +140,13 @@ trust.copy.thisisthev2releaserecordofproductversionsig = voici la fiche de publi
 
 trust.copy.thiskeyverifieseverysignedrecordpublishedint = cette clé permet de vérifier chaque fiche signée publiée dans ce registre.
 
-trust.copy.thiskeyverifiesthev1chainonlyitsignsnothing = cette clé permet de vérifier uniquement la chaîne v1. elle ne sert plus à signer de nouvelles fiches.
+trust.copy.thiskeyverifiesthev1chainonlyitsignsnothing = cette clé permet de vérifier uniquement la chaîne v1. elle ne signe rien de nouveau.
 
 trust.copy.thispageisaboutproductthesolstoneappthejour = cette page concerne { $product }, l’app solstone. le journal est un produit distinct, avec ses propres fiches.
 
 trust.copy.thisregisteralsoholdsrecordsforproductsthisp = ce registre contient aussi des fiches pour { $products }. elles n’ont pas encore de page sur ce portail, qui renvoie donc vers les fiches brutes.
 
-trust.copy.thisregisterhasnosignedrecordsforawindowsre = ce registre ne contient aucune fiche signée pour une version windows. cela indique ce que nous y avons publié, sans dire si solstone fonctionne sous windows. l’absence de fiche ici signifie seulement que nous n’en avons pas encore consigné.
+trust.copy.thisregisterhasnosignedrecordsforawindowsre = ce registre n’a aucune fiche signée pour une version windows. cela indique ce que nous y avons publié, sans dire si solstone fonctionne sous windows. l’absence de fiche ici signifie que nous n’en avons pas encore consigné, pas qu’il n’en existe aucune.
 
 trust.copy.thisregisterholdsav2releaserecordofproductv1 = ce registre contient une fiche de publication v2 pour { $product } { $version }, signée le { $issued_at }.
 
@@ -168,9 +168,9 @@ trust.copy.v1chainclosedatversionv2registernotchecked = chaîne v1 close à la v
 
 trust.copy.v1onlynonewsignatures = v1 seulement, aucune nouvelle signature
 
-trust.copy.v2recordsarecoveredbyverifyv2whichchecksthe = verify-v2 vérifie les fiches v2 dans l’ensemble du registre à partir d’une copie épinglée de la racine de signature v2 de sol pbc. si la vérification réussit, le registre que tu as récupéré correspond à ce qu’ont signé les clés autorisées par ta racine épinglée. les octets de chaque fiche correspondent à leur description signée et aucune période de validité signée par sol pbc n’avait expiré à la vérification. la signature propre à chaque fiche se vérifie par la méthode 3 ci-dessous. pour savoir si tu as épinglé la bonne racine, compare-la aux lignes du registre des témoins indiquées sur la page des clés. la vérification concerne uniquement le registre. elle ne dit rien sur les logiciels qu’il désigne.
+trust.copy.v2recordsarecoveredbyverifyv2whichchecksthe = les fiches v2 sont couvertes par verify-v2, qui vérifie l’ensemble du registre par rapport à une copie épinglée de la racine de signature v2 de sol pbc. si la vérification réussit, le registre que tu as récupéré correspond à ce qu’ont signé les clés autorisées par ta racine épinglée, les octets de chaque fiche correspondent à leur description signée, et aucune période de validité signée par sol pbc n’avait expiré au moment où tu l’as lancée. elle n’ouvre pas la signature propre à chaque fiche. c’est la méthode 3, ci-dessous. elle ne te dit pas si la racine que tu as épinglée est la bonne. compare-la toi-même aux lignes du registre des témoins, indiquées sur la page des clés. elle ne porte que sur le registre, pas sur les logiciels que les fiches désignent.
 
-trust.copy.verifyreleasechecksonev2recorditwalksfromyo = verify-release vérifie une fiche v2. la commande parcourt le registre depuis ta racine épinglée jusqu’à la fiche. elle contrôle la signature propre à la fiche avec les clés que le registre autorise. puis elle récupère chaque fichier désigné à l’URL consignée et compare les octets reçus à la taille et au sha256 consignés. si la vérification réussit, les fichiers que tu as reçus à cet instant sont les octets que sol pbc a consignés pour cette version. cela ne garantit ni la sûreté du logiciel ni la correspondance avec un build que tu as déjà. compare toi-même le sha256 de ta copie à celui de la fiche.
+trust.copy.verifyreleasechecksonev2recorditwalksfromyo = verify-release vérifie une fiche v2. il parcourt le registre depuis ta racine épinglée jusqu’à la fiche. il contrôle la signature propre à la fiche avec les clés que le registre autorise. puis il récupère chaque fichier désigné à l’URL consignée et compare les octets reçus à la taille et au sha256 consignés. si la vérification réussit, les fichiers que tu as reçus à cet instant sont les octets que sol pbc a consignés pour cette version. cela ne te dit pas que le logiciel est sûr, ni qu’un build que tu as déjà correspond à ces octets. compare toi-même le sha256 de ta copie à celui de la fiche.
 
 trust.copy.wecouldntcompletethecheckusuallyanetworkora = nous n’avons pas pu terminer la vérification, généralement à cause d’un problème de réseau ou de disponibilité de notre côté. cela se distingue d’un échec de vérification et ne prouve pas que la fiche est incorrecte.
 
@@ -199,7 +199,7 @@ trust.keys.linklabel = { $label ->
     [v2] les clés de signature
 }
 
-trust.keys.namedasexpectedatbuildtime = signalé comme attendu à la génération
+trust.keys.namedasexpectedatbuildtime = nommé comme attendu à la génération
 
 trust.keys.rootintro = { $key_count ->
     [one] voici la racine de signature v2 de sol pbc, version { $root_version } : un identifiant de clé, et cette clé signe seule. la racine est renouvelée chaque année et toutes les lignes précédentes du registre des témoins restent publiées.
@@ -243,7 +243,7 @@ trust.page.confidentialprocessingwhitepaper = confidential processing in solston
 
 trust.page.couldnotrunexit2 = exécution impossible, code de sortie 2
 
-trust.page.curlorfetchfails = curl ou la récupération échoue
+trust.page.curlorfetchfails = curl ou fetch échoue
 
 trust.page.ed25519 = ed25519
 
@@ -307,7 +307,7 @@ trust.page.norecordatthisversiontrustsolstoneapp = aucune fiche pour cette versi
 
 trust.page.norecordsinthisregister = aucune fiche dans ce registre
 
-trust.page.notarawlink = ce lien ne mène pas aux données brutes
+trust.page.notarawlink = pas un lien brut
 
 trust.page.notfoundtrustsolstoneapp = introuvable — trust.solstone.app
 
@@ -461,7 +461,7 @@ trust.page.whatthisdoesnotprove = ce que cela ne prouve pas
 
 trust.page.whatthisproves = ce que cela prouve
 
-trust.page.whycoverageisstatednotimplied = pourquoi nous indiquons explicitement ce qui est couvert
+trust.page.whycoverageisstatednotimplied = pourquoi la couverture est énoncée, pas implicite
 
 trust.page.windows = windows
 
@@ -475,13 +475,13 @@ trust.software.journalplatforms = la dernière fiche du journal, { $version }, d
 
 trust.vocab.afiledidnotmatchitssigneddescription = un fichier ne correspondait pas à sa description signée
 
-trust.vocab.afiledidnotparse = impossible de lire le format d’un fichier
+trust.vocab.afiledidnotparse = un fichier n’a pas pu être analysé
 
 trust.vocab.anolderversionwasservedthanonealreadyseen = une version antérieure à celle déjà vue a été servie
 
 trust.vocab.asignaturedidnotcheckout = une signature n’a pas passé la vérification
 
-trust.vocab.asserteduntil = déclaré valide jusqu’à
+trust.vocab.asserteduntil = déclaré jusqu’à
 
 trust.vocab.av1objectdidnotmatchthemanifest = un objet v1 ne correspondait pas au manifeste
 
@@ -507,7 +507,7 @@ trust.vocab.norecordyet = aucune fiche pour l’instant
 
 trust.vocab.notattempted = aucune tentative
 
-trust.vocab.nottimebound = sans limite de durée
+trust.vocab.nottimebound = non lié au temps
 
 trust.vocab.oneofitssignedvaliditywindowshadpassed = une de ses périodes de validité signées avait expiré
 
@@ -557,13 +557,13 @@ trust.vocab.thewitnessloglinesforthisroot = les lignes du registre des témoins 
 
 trust.vocab.thisisthesignedrecordofproductversionpublish1 = voici la fiche signée pour { $product } { $version }, publiée le { $published_utc }. comme elle n’est pas la dernière entrée de la chaîne v1, elle n’a pas de période d’actualité qui lui soit propre. seule la dernière entrée en a une. sa signature reste identique à celle publiée et peut être vérifiée aujourd’hui.
 
-trust.vocab.thisisthesignedrecordofproductversionpublish2 = voici la fiche signée pour { $product } { $version }, publiée le { $published_utc }. les entrées remplacées comme celle-ci n’ont pas de période d’actualité qui leur soit propre. seule la dernière entrée de la chaîne porte une déclaration d’actualité signée séparément. la signature propre à cette entrée reste identique à celle publiée et peut être vérifiée indépendamment aujourd’hui.
+trust.vocab.thisisthesignedrecordofproductversionpublish2 = voici la fiche signée pour { $product } { $version }, publiée le { $published_utc }. les entrées dépassées comme celle-ci n’ont pas de période d’actualité qui leur soit propre. seule la dernière entrée de la chaîne porte une déclaration d’actualité signée séparément. la signature propre à cette entrée reste identique à celle publiée et peut être vérifiée indépendamment aujourd’hui.
 
-trust.vocab.thisisthesignedrecordofproductversionpublish3 = voici la fiche signée pour { $product } { $version }, publiée le { $published_utc }. c’est la dernière entrée de la chaîne, mais son pointeur d’actualité, signé séparément, n’a pas pu être vérifié ({ $reason }). cela décrit cette vérification. la signature propre à l’entrée reste identique à celle publiée et peut être vérifiée indépendamment aujourd’hui.
+trust.vocab.thisisthesignedrecordofproductversionpublish3 = voici la fiche signée pour { $product } { $version }, publiée le { $published_utc }. c’est la dernière entrée de la chaîne, mais son pointeur d’actualité, signé séparément, n’a pas pu être vérifié ({ $reason }). cela porte sur cette vérification, pas sur la signature propre à l’entrée. cette signature reste identique à celle publiée et peut être vérifiée indépendamment aujourd’hui.
 
 trust.vocab.thispageshowsonefactratherthanfourseparatea = cette page présente un seul fait au lieu de quatre axes : en l’absence de fiches, il n’y a aucune période d’actualité, rien à vérifier et rien à reconstituer.
 
-trust.vocab.thisportalisforallofsolstonenotonlythejour = ce portail concerne tout solstone, y compris le journal. les produits y figurent au fur et à mesure que sol pbc publie leurs fiches de publication. quand un produit répertorié n’a pas de fiche, c’est indiqué.
+trust.vocab.thisportalisforallofsolstonenotonlythejour = ce portail concerne tout solstone, pas seulement le journal. les produits y figurent au fur et à mesure que sol pbc publie leurs fiches de publication. quand un produit répertorié n’a pas de fiche, c’est indiqué.
 
 trust.vocab.v1record = fiche v1
 
