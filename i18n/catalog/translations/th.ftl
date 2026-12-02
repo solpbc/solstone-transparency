@@ -114,7 +114,7 @@ trust.copy.thesignaturedoesntcheckoutdonttrustthiscopy = ลายเซ็น�
 
 trust.copy.thev1chainofproductclosedatversionitishist = สายโซ่ v1 ของ { $product } สิ้นสุดที่ { $version } เป็นข้อมูลย้อนหลังที่ยังมีลายเซ็นและตรวจสอบได้ด้วยคีย์ v1 ทุกรายการยังอยู่ที่เดิมและไม่มีการลงลายเซ็นซ้ำ
 
-trust.copy.thev1chainrecordednoreleaseofsolstoneforwin = สายโซ่ v1 ไม่มีรายการของ solstone สำหรับ windows และปิดแล้ว จึงจะไม่มีรายการนี้ หากมีรายการของ solstone สำหรับ windows จะอยู่ใต้ราก v2 และแสดงที่หน้านี้
+trust.copy.thev1chainrecordednoreleaseofsolstoneforwin = สายโซ่ v1 ไม่มีรายการของ solstone สำหรับ windows และปิดแล้ว จึงจะไม่มีวันลงรายการนี้ หากมีรายการของ solstone สำหรับ windows จะอยู่ใต้ราก v2 และแสดงที่หน้านี้
 
 trust.copy.thev1releaserecordscountobjectsareboundinto = { $count ->
     *[other] รายการข้อมูลการเผยแพร่ v1 ({ $count } ออบเจ็กต์) ผูกกับราก v2 ด้วยแมนิเฟสต์ที่ลงลายเซ็น และทุกฉบับผ่านการตรวจสอบตอนสร้างหน้านี้
@@ -142,7 +142,7 @@ trust.copy.thispageisaboutproductthesolstoneappthejour = หน้านี้�
 
 trust.copy.thisregisteralsoholdsrecordsforproductsthisp = ทะเบียนนี้มีรายการของ { $products } ด้วย เว็บไซต์นี้ยังไม่มีหน้าสำหรับผลิตภัณฑ์เหล่านั้น จึงลิงก์ไปยังรายการข้อมูลดิบ
 
-trust.copy.thisregisterhasnosignedrecordsforawindowsre = ทะเบียนนี้ไม่มีรายการข้อมูลการเผยแพร่สำหรับ windows ที่ลงลายเซ็น ข้อมูลนี้บอกสิ่งที่เราเผยแพร่ลงทะเบียนเท่านั้น และไม่ได้บอกว่า solstone ทำงานบน windows ได้หรือไม่ การที่ทะเบียนว่างหมายความว่าเรายังไม่ได้ลงรายการ
+trust.copy.thisregisterhasnosignedrecordsforawindowsre = ทะเบียนนี้ไม่มีรายการข้อมูลการเผยแพร่สำหรับ windows ที่ลงลายเซ็น นี่คือข้อเท็จจริงเกี่ยวกับสิ่งที่เราเผยแพร่ลงทะเบียน และไม่ได้อ้างว่า solstone ทำงานบน windows ได้หรือไม่ การไม่มีรายการที่นี่หมายความว่าเรายังไม่ได้ลงรายการ ไม่ใช่ว่าไม่มีรุ่นให้ลงรายการ
 
 trust.copy.thisregisterholdsav2releaserecordofproductv1 = ทะเบียนนี้มีรายการข้อมูลการเผยแพร่ v2 ของ { $product } { $version } ลงลายเซ็นเมื่อ { $issued_at }
 
@@ -557,7 +557,7 @@ trust.vocab.thisisthesignedrecordofproductversionpublish3 = นี่คือ�
 
 trust.vocab.thispageshowsonefactratherthanfourseparatea = หน้านี้แสดงข้อเท็จจริงข้อเดียวแทนการแยกเป็น 4 ด้าน เมื่อไม่มีรายการ ก็ไม่มีช่วงยืนยันความเป็นปัจจุบัน ไม่มีอะไรให้ตรวจสอบ และไม่มีอะไรให้สร้างใหม่
 
-trust.vocab.thisportalisforallofsolstonenotonlythejour = เว็บไซต์นี้ครอบคลุม solstone ทั้งหมด รวมถึง journal เมื่อ sol pbc เผยแพร่รายการข้อมูลการเผยแพร่สำหรับผลิตภัณฑ์ใด จะแสดงผลิตภัณฑ์นั้นที่นี่ หากผลิตภัณฑ์ที่แสดงยังไม่มีรายการ หน้าก็จะระบุไว้
+trust.vocab.thisportalisforallofsolstonenotonlythejour = เว็บไซต์นี้ครอบคลุม solstone ทั้งหมด ไม่ใช่แค่ journal เมื่อ sol pbc เผยแพร่รายการข้อมูลการเผยแพร่สำหรับผลิตภัณฑ์ใด จะแสดงที่นี่ หากผลิตภัณฑ์ที่แสดงยังไม่มีรายการ ก็จะระบุไว้
 
 trust.vocab.v1record = รายการ v1
 
