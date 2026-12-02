@@ -1,6 +1,6 @@
 trust.axis.asserteduntilwhen = 断言至 { $when }
 
-trust.axis.detail = 详情
+trust.axis.detail = 详细信息
 
 trust.axis.freshuntilwhen = 新鲜至 { $when }
 
@@ -233,7 +233,7 @@ trust.page.entrysignature = 条目签名
 
 trust.page.expectedrecordmissing = 预期记录缺失
 
-trust.page.fingerprint = 指纹
+trust.page.fingerprint = 密钥指纹
 
 trust.page.footer = 页脚
 
