@@ -475,7 +475,7 @@ trust.vocab.didnotverify = စစ်ဆေးအတည်ပြုမှု မ�
 
 trust.vocab.evidencefreshness = အထောက်အထား လတ်ဆတ်မှု
 
-trust.vocab.expired = သက်တမ်းကုန်ပါပြီ
+trust.vocab.expired = သက်တမ်းကုန်ပြီ
 
 trust.vocab.fromanyreleasesrawevidencetabledownloadledger = ထုတ်ဝေမှုတစ်ခု၏ မူရင်းအထောက်အထား ဇယားမှ ledger-entry.json၊ ledger-entry.json.minisig နှင့် /keys/ တွင် အမည်ဖော်ပြထားသည့် တွယ်ထားသော ကီးဖိုင်ကို ဒေါင်းလုဒ်လုပ်ပါ။ ထို့နောက် အောက်ပါကွန်မန်းကို လုပ်ဆောင်ပါ:
 
