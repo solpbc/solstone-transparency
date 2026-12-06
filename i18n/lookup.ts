@@ -19,24 +19,56 @@ import { CATALOGS } from "./generated/esm/transparency/catalogs.mjs";
 export const SOURCE_LOCALE = "en-US";
 export const PACKAGED_LOCALES: readonly string[] = Object.keys(CATALOGS);
 
-function resolveActiveLocale(): string {
-	const requested =
-		typeof process !== "undefined" ? process.env?.SOLSTONE_LOCALE : undefined;
-	if (requested) {
-		const trimmed = requested.trim().toLowerCase();
-		const exact = PACKAGED_LOCALES.find((l) => l.toLowerCase() === trimmed);
-		if (exact !== undefined) return exact;
-		const primary = trimmed.split("-")[0];
-		const byPrimary = PACKAGED_LOCALES.find(
-			(l) => l.toLowerCase().split("-")[0] === primary,
-		);
-		if (byPrimary !== undefined) return byPrimary;
+function matchPackagedLocale(
+	rawTag: string,
+	packaged: readonly string[],
+): string | undefined {
+	const normalized = rawTag.trim().replaceAll("_", "-").toLowerCase();
+	if (!normalized) return undefined;
+	const exact = packaged.find((l) => l.toLowerCase() === normalized);
+	if (exact !== undefined) return exact;
+	const parts = normalized.split("-");
+	const primary = parts[0];
+	if (primary === "zh") {
+		const sub = parts[1];
+		if (
+			sub === undefined ||
+			sub === "hans" ||
+			sub === "cn" ||
+			sub === "sg" ||
+			sub === "my"
+		) {
+			return (
+				packaged.find((l) => l.toLowerCase() === "zh-hans") ??
+				packaged.find((l) => l.toLowerCase() === "zh")
+			);
+		}
+		if (sub === "hant" || sub === "tw" || sub === "hk" || sub === "mo") {
+			return packaged.find((l) => l.toLowerCase() === "zh-hant");
+		}
+		return undefined;
 	}
-	const nonSource = PACKAGED_LOCALES.filter((l) => l !== SOURCE_LOCALE);
+	return packaged.find((l) => l.toLowerCase().split("-")[0] === primary);
+}
+
+export function resolveLocale(
+	requested: string | undefined,
+	packaged: readonly string[] = PACKAGED_LOCALES,
+): string {
+	if (requested?.trim()) {
+		return matchPackagedLocale(requested, packaged) ?? SOURCE_LOCALE;
+	}
+	const nonSource = packaged.filter((l) => l !== SOURCE_LOCALE);
 	if (nonSource.length === 1 && nonSource[0] !== undefined) {
 		return nonSource[0];
 	}
 	return SOURCE_LOCALE;
+}
+
+function resolveActiveLocale(): string {
+	const requested =
+		typeof process !== "undefined" ? process.env?.SOLSTONE_LOCALE : undefined;
+	return resolveLocale(requested, PACKAGED_LOCALES);
 }
 
 export const ACTIVE_LOCALE = resolveActiveLocale();
