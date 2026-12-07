@@ -79,9 +79,9 @@ trust.copy.thatsolpbcssigningkeyattestedtheseexactartif = dass der Signierschlü
 
 trust.copy.thatsolstonehasneverbeenreleasedforwindows = dass solstone nie für Windows veröffentlicht wurde.
 
-trust.copy.thattheseareallthejournalversionsweverelease = dass das alle Journal-Versionen sind, die wir veröffentlicht haben, oder dass die aufgezeichnete Version die ist, die du gerade ausführst.
-
 trust.copy.thatthesourcecodewepointtoproducedtheseexac = dass der Quelltext, auf den wir zeigen, diese genauen Bytes erzeugt hat (das ist eine Behauptung eines reproduzierbaren Builds, die wir nicht aufstellen), oder dass dies die Version ist, die gerade installiert oder zum Herunterladen verfügbar ist.
+
+trust.copy.thattheseareallthejournalversionsweverelease = dass das alle Journal-Versionen sind, die wir veröffentlicht haben, oder dass die aufgezeichnete Version die ist, die du gerade ausführst.
 
 trust.copy.thatthisistheonlylinuxreleasewevemadeortha = dass das die einzige Linux-Veröffentlichung ist, die wir gemacht haben, oder dass es das ist, was du gerade ausführst.
 
@@ -89,25 +89,23 @@ trust.copy.thecommandexited2becauseitcouldntreaditsinp = der Befehl endete mit 2
 
 trust.copy.thecommandexited2becausethepinnedrootcouldnt = der Befehl endete mit 2, weil die angeheftete Root nicht gelesen werden konnte; die Prüfung fand nicht statt, was etwas anderes ist als eine fehlgeschlagene Prüfung und kein Beleg über das Register ist.
 
+trust.copy.thecommandprintedacceptedandexited0theregist = der Befehl gab { $tok } aus und endete mit 0: das von dir abgerufene Register stimmt mit dem überein, was die von deiner angehefteten Root autorisierten Schlüssel signiert haben, die Bytes jedes Datensatzes passen zu ihrer signierten Beschreibung, und zum Zeitpunkt der Ausführung war kein signiertes Gültigkeitsfenster abgelaufen.
+
+trust.copy.thecommandprintedacceptedreleaserecordandexit = der Befehl gab { $tok } aus und endete mit 0: der Datensatz wurde über deine angeheftete Root überprüft, seine Signatur gegen einen autorisierten Schlüssel geprüft, und jede darin genannte Datei wurde abgerufen und stimmte mit der aufgezeichneten Länge sowie { $tok2 } überein.
+
+trust.copy.thecommandprintedrejectedwithareasonandexite1 = der Befehl gab { $tok } mit einer Begründung aus und endete mit 1; lies die Begründung. "{ $tok2 }" bedeutet, dass eines der signierten Gültigkeitsfenster von sol pbc abgelaufen ist (eine Aussage über die Zusicherung von sol pbc, nicht über die Signatur eines Datensatzes). "{ $tok3 }" oder "{ $tok4 }" bedeutet, dass ein Objekt nicht abgerufen werden konnte und die Prüfung nicht abgeschlossen wurde. "{ $tok5 }" verweist auf eine Datei auf deinem Rechner, nicht auf das Register; "{ $tok6 }" bedeutet, dass eine Datei nicht gelesen oder nicht geparst werden konnte; die Detailzeile nennt das Feld, nicht immer die Datei, prüfe beim ersten Lauf also zuerst die von dir gespeicherte Root-Datei. jede andere Begründung bedeutet, dass das, was { $tok7 } ausgeliefert hat, nicht stimmte.
+
+trust.copy.thecommandprintedrejectedwithareasonandexite2 = der Befehl gab { $tok } mit einer Begründung aus und endete mit 1; lies die Begründung. { $tok2 } bedeutet, dass die eingegebene Produkt-ID oder Version kein gültiger Name ist; { $tok3 } bedeutet, dass unter dieser Produkt-ID und Version kein Datensatz existiert, was eine Lücke im Register ist und kein Beleg über eine Veröffentlichung. eine Begründung zum Trust-Store verweist auf eine Datei auf deinem Rechner. eine Begründung zu einem Abruf bedeutet, dass eine Datei nicht geholt werden konnte und die Prüfung nicht abgeschlossen wurde. { $tok4 } hat dieselbe Bedeutung wie bei Methode 2. jede andere Begründung bei diesem unveränderten Befehl bedeutet, dass das Register, der Datensatz oder eine darin genannte Datei bei der Auslieferung an dich nicht stimmte.
+
 trust.copy.thedistributedfilesthemselvesarenthostedonthi = die verteilten Dateien selbst werden auf dieser Belegoberfläche nicht gehostet. ihre Namen und Digests stehen im signierten Datensatz oben. überprüfe sie, indem du die Datei, die du hast, hasht und sie mit dem Digest hier vergleichst, nicht indem du einem Link folgst.
 
 trust.copy.theproductsbelowaretheoneswevepublishedatle = die Produkte unten sind die, für die wir mindestens einen signierten Datensatz veröffentlicht haben. ein Produkt, das nicht aufgeführt ist, oder eine Lücke zwischen zwei aufgezeichneten Versionen eines Produkts, das aufgeführt ist, ist kein Beleg dafür, dass nichts veröffentlicht wurde. es heißt, dass unser Register keinen Datensatz dafür hat, und das ist eine Tatsache über unser Register, nicht darüber, was wir ausgeliefert haben.
-
-trust.copy.therearethreewaystocheckwhatisherev1record = es gibt drei Wege, das hier zu prüfen. v1-Datensätze werden mit minisign und dem v1-Schlüssel geprüft; das v2-Register wird im Ganzen mit verify-v2 gegen die angeheftete v2-Root geprüft; ein v2-Datensatz wird mit verify-release geprüft. verify-release öffnet dabei auch die eigene Signatur des Datensatzes und holt die Dateien, die er nennt. die Seite jedes Datensatzes sagt, zu welcher Kette er gehört.
 
 trust.copy.therecordforversiondidnotverifyreasonsonoth = der Datensatz für { $version } ließ sich nicht überprüfen ({ $reason }), also wird hier nichts gezeigt, was er behauptet.
 
 trust.copy.therecordstateswhatitdoesanddoesnotprovebo = der Datensatz sagt, was er beweist und was er nicht beweist; beide Listen unten werden wortwörtlich aus dem signierten Datensatz dargestellt.
 
 trust.copy.theregistermovesfromthev1tipprevtothefirst = das Register geht von der v1-Spitze, { $prev }, zum ersten v2-Datensatz, { $next }. Versionen zwischen den beiden haben hier keinen Datensatz; das ist eine Tatsache über dieses Register, nicht darüber, was veröffentlicht wurde.
-
-trust.copy.theresnorecordhereforthatversionthatisntevi = für diese Version gibt es hier keinen Datensatz. das ist kein Beleg dafür, dass sie nicht veröffentlicht wurde, nur dass unser Register keinen signierten Eintrag dafür hat.
-
-trust.copy.theresnorecordhereforversionthechainrunsfro = für { $version } gibt es hier keinen Datensatz; die Kette läuft von { $prev } nach { $next } ohne { $version }, und eine Lücke in diesem Register ist kein Beleg dafür, dass { $version } nie veröffentlicht wurde.
-
-trust.copy.theresnothingatthisaddressheadbacktothetrus = an dieser Adresse ist nichts. geh zurück zum Start des Trust-Portals, oder prüfe das Software-Register auf ein bestimmtes Produkt.
-
-trust.copy.theselinesarepublishedatmorethanonelocation = diese Zeilen sind an mehr als einem Ort veröffentlicht, den sol pbc kontrolliert, unten aufgeführt; sie sind eine Gegenprüfung für eine Root, die du schon angeheftet hast, nicht selbst eine Vertrauenswurzel. im Zeugenprotokoll fügt jede Root-Version eine sha256-Zeile hinzu, und die Schlüssel-ID-Zeile deckt jede sha256-Zeile darunter ab und erscheint nur wieder, wenn sich der Schlüsselsatz ändert.
 
 trust.copy.thesignaturechecksoutthisexactrecordmatchesw = die Signatur stimmt. dieser genaue Datensatz entspricht dem, was wir signiert haben, und wurde nicht verändert.
 
@@ -128,6 +126,16 @@ trust.copy.thev1releaserecordsofproductscountobjectsare = { $count ->
 }
 
 trust.copy.thev2registerdidnotverifywhenthispagewasbu = das v2-Register hat die Überprüfung beim Erzeugen dieser Seite nicht bestanden ({ $reason }). deshalb wird hier nichts daraus angezeigt. das betrifft diese Überprüfung und sagt nichts über einen einzelnen Datensatz aus.
+
+trust.copy.therearethreewaystocheckwhatisherev1record = es gibt drei Wege, das hier zu prüfen. v1-Datensätze werden mit minisign und dem v1-Schlüssel geprüft; das v2-Register wird im Ganzen mit verify-v2 gegen die angeheftete v2-Root geprüft; ein v2-Datensatz wird mit verify-release geprüft. verify-release öffnet dabei auch die eigene Signatur des Datensatzes und holt die Dateien, die er nennt. die Seite jedes Datensatzes sagt, zu welcher Kette er gehört.
+
+trust.copy.theresnorecordhereforthatversionthatisntevi = für diese Version gibt es hier keinen Datensatz. das ist kein Beleg dafür, dass sie nicht veröffentlicht wurde, nur dass unser Register keinen signierten Eintrag dafür hat.
+
+trust.copy.theresnorecordhereforversionthechainrunsfro = für { $version } gibt es hier keinen Datensatz; die Kette läuft von { $prev } nach { $next } ohne { $version }, und eine Lücke in diesem Register ist kein Beleg dafür, dass { $version } nie veröffentlicht wurde.
+
+trust.copy.theresnothingatthisaddressheadbacktothetrus = an dieser Adresse ist nichts. geh zurück zum Start des Trust-Portals, oder prüfe das Software-Register auf ein bestimmtes Produkt.
+
+trust.copy.theselinesarepublishedatmorethanonelocation = diese Zeilen sind an mehr als einem Ort veröffentlicht, den sol pbc kontrolliert, unten aufgeführt; sie sind eine Gegenprüfung für eine Root, die du schon angeheftet hast, nicht selbst eine Vertrauenswurzel. im Zeugenprotokoll fügt jede Root-Version eine sha256-Zeile hinzu, und die Schlüssel-ID-Zeile deckt jede sha256-Zeile darunter ab und erscheint nur wieder, wenn sich der Schlüsselsatz ändert.
 
 trust.copy.thisfiledescribesthev1chaininthev1chainsow = diese Datei beschreibt die v1-Kette, in den eigenen Worten der v1-Kette, und wird genau so gezeigt, wie sie veröffentlicht wurde.
 
@@ -172,9 +180,89 @@ trust.copy.verifyreleasechecksonev2recorditwalksfromyo = verify-release prüft e
 
 trust.copy.wecouldntcompletethecheckusuallyanetworkora = die Prüfung konnte nicht abgeschlossen werden, meist ein Netz- oder Verfügbarkeitsproblem bei uns; das ist etwas anderes als eine fehlgeschlagene Prüfung und kein Beleg dafür, dass der Datensatz falsch ist.
 
+trust.diag.artifactsmanifestsproofsmusteachbearrays = artifacts/manifests/proofs must each be arrays
+
+trust.diag.brokenchainlinkentrydeclaresprevsha256declare = broken chain link: entry declares prev_sha256={ $declared } but the actual previous entry hashes to { $actual }
+
+trust.diag.candidatewasnotalreadyinnormalizedformrefusin = candidate was not already in normalized form — refusing to link a URL that differs from what it will actually resolve to
+
+trust.diag.couldnotfetchthepinnedpublickey = could not fetch the pinned public key
+
+trust.diag.couldnotparseminisignkeyidfromthepublickey = could not parse minisign key id from the public-key file
+
+trust.diag.couldnotruntheverifiererror = could not run the verifier: { $error }
+
+trust.diag.credentialsnotallowedinarawlink = credentials not allowed in a raw link
+
+trust.diag.entrybodyisnotvalidjson = entry body is not valid JSON
+
+trust.diag.entryhasnoproductfield = entry has no product field
+
+trust.diag.entryhasnoversionfield = entry has no version field
+
+trust.diag.fragmentnotallowedinarawlink = fragment not allowed in a raw link
+
+trust.diag.hostmustbeexpectedgothost = host must be { $expected }, got { $host }
+
+trust.diag.minisignverificationfailederror = minisign verification failed: { $error }
+
+trust.diag.nocanonicalartifactrouteforproductproduct = no canonical artifact route for product { $product }
+
+trust.diag.nonasciivalueatpath = non-ASCII value at { $path }
+
+trust.diag.nondefaultportnotallowed = non-default port not allowed
+
+trust.diag.notaparseableurl = not a parseable URL
+
 trust.diag.operatordecision2026081218 = Betreiberentscheidung, 2026-08-12/18
 
 trust.diag.operatordecision2026081218publicationisdelib = Betreiberentscheidung, 2026-08-12/18: die Veröffentlichung ist bewusst pausiert
+
+trust.diag.pathcontainsadoubledseparator = path contains a doubled separator
+
+trust.diag.pathcontainsanencodedseparatorordotsegmentam = path contains an encoded separator or dot-segment ambiguity
+
+trust.diag.pathmustnameonefiledirectlyunderprefix = path must name one file directly under { $prefix }
+
+trust.diag.pointerbodyisnotvalidjson = pointer body is not valid JSON
+
+trust.diag.pointerismissingarequiredfield = pointer is missing a required field
+
+trust.diag.prevmismatchcommentcommentbodybody = prev mismatch: comment={ $comment } body={ $body }
+
+trust.diag.prevsha256mustbeexactly64lowercasehexcharact = prev_sha256 must be exactly 64 lowercase hex characters
+
+trust.diag.prevversionfieldmissinguseemptystringatgenes = prev_version field missing (use empty string at genesis)
+
+trust.diag.productmismatchcommentcommentbodybody = product mismatch: comment={ $comment } body={ $body }
+
+trust.diag.publishedutcmustbeexactlyyyyymmddthhmmsszg = published_utc must be exactly YYYY-MM-DDTHH:MM:SSZ, got { $value }
+
+trust.diag.querystringnotallowedinarawlink = query string not allowed in a raw link
+
+trust.diag.schememustbehttpsgotscheme = scheme must be https, got { $scheme }
+
+trust.diag.seq1mustbegenesisprevsha256allzeroandprev = seq=1 must be genesis: prev_sha256 all-zero and prev_version empty
+
+trust.diag.seqmismatchcommentcommentbodybody = seq mismatch: comment={ $comment } body={ $body }
+
+trust.diag.seqmustbeapositiveintegergotvalue = seq must be a positive integer, got { $value }
+
+trust.diag.sha256mismatchcommentcommentbodybody = sha256 mismatch: comment={ $comment } body={ $body }
+
+trust.diag.signatureverifiedbutnotrustedcommentwasreturn = signature verified but no trusted comment was returned
+
+trust.diag.signedatvaliduntilmustbeexactlyyyyymmddthh = signed_at/valid_until must be exactly YYYY-MM-DDTHH:MM:SSZ
+
+trust.diag.thesignedfreshnesspointercouldnotbefetched = the signed freshness pointer could not be fetched
+
+trust.diag.thesignedfreshnesspointerdidnotverifydetail = the signed freshness pointer did not verify: { $detail }
+
+trust.diag.trustedcommentbindingfaileddetail = trusted-comment binding failed: { $detail }
+
+trust.diag.trustedcommentisnotav1entrycommentcomment = trusted comment is not a v1 entry comment: { $comment }
+
+trust.diag.versionmismatchcommentcommentbodybody = version mismatch: comment={ $comment } body={ $body }
 
 trust.evidence.linkcount = { $count ->
     [one] { $count } genauer Link unten
@@ -210,6 +298,10 @@ trust.keys.thewitnesslogonsolpbcorg = das Zeugenprotokoll auf solpbc.org
 trust.page.aboutthisregister = über dieses Register
 
 trust.page.aboutthisregistertrustsolstoneapp = über dieses Register — trust.solstone.app
+
+trust.page.acceptedexit0 = { $tok }, Exit 0
+
+trust.page.acceptedreleaserecordexit0 = { $tok }, Exit 0
 
 trust.page.active = aktiv
 
@@ -263,9 +355,9 @@ trust.page.home = Start
 
 trust.page.immutableentry = unveränderlicher Eintrag
 
-trust.page.issuedat = ausgestellt am
-
 trust.page.issuetime = Ausgabezeit
+
+trust.page.issuedat = ausgestellt am
 
 trust.page.keys = Schlüssel
 
@@ -287,11 +379,15 @@ trust.page.minisignsignatureovertheentry = minisign-Signatur des Eintrags
 
 trust.page.minisignsignatureoverthepointer = minisign-Signatur des Zeigers
 
+trust.page.missingsubject = fehlender Gegenstand
+
 trust.page.mutablelatestpointer = veränderlicher Zeiger auf das Neueste
 
 trust.page.namesand = { $items }
 
 trust.page.nativeproofreceipts = native Prüfbelege
+
+trust.page.noevidenceobjectatname = kein Belegobjekt unter { $name }
 
 trust.page.nopublishdate = kein Veröffentlichungsdatum
 
@@ -301,9 +397,13 @@ trust.page.norecordatthisversion = kein Datensatz für diese Version
 
 trust.page.norecordatthisversiontrustsolstoneapp = kein Datensatz für diese Version — trust.solstone.app
 
+trust.page.norecordwasconstructedforthisproduct = für dieses Produkt wurde kein Datensatz aufgebaut
+
 trust.page.norecordsinthisregister = keine Datensätze in diesem Register
 
 trust.page.notarawlink = kein Rohlink
+
+trust.page.notcheckedbecausethetipentryitselfcouldnotb = nicht geprüft, weil der Eintrag an der Spitze selbst nicht aufgebaut werden konnte
 
 trust.page.notfoundtrustsolstoneapp = nicht gefunden — trust.solstone.app
 
@@ -317,11 +417,11 @@ trust.page.policysha256 = sha256 der Richtlinie
 
 trust.page.product = Produkt
 
-trust.page.products = Produkte
-
 trust.page.producttrustsolstoneapp = { $product } — { $tok }
 
 trust.page.productversiontrustsolstoneapp = { $product } { $version } — { $tok }
+
+trust.page.products = Produkte
 
 trust.page.rawevidence = Rohbelege
 
@@ -333,9 +433,13 @@ trust.page.readingtheresult = das Ergebnis lesen
 
 trust.page.record = Datensatz
 
+trust.page.recordproduct = Produkt des Datensatzes
+
 trust.page.recordedbytes = aufgezeichnete Bytes
 
-trust.page.recordproduct = Produkt des Datensatzes
+trust.page.rejectedexit11 = { $tok }, Exit 1
+
+trust.page.rejectedexit12 = { $tok }, Exit 1
 
 trust.page.releasemanifests = Release-Manifeste
 
@@ -383,6 +487,8 @@ trust.page.softwarepublicationregistersummary = Zusammenfassung des Veröffentli
 trust.page.softwareregister = Software-Register
 
 trust.page.softwaretrustsolstoneapp = Software — trust.solstone.app
+
+trust.page.state = { $state }
 
 trust.page.status = Status
 
@@ -467,17 +573,44 @@ trust.product.summaryjournalcount = { $count ->
 
 trust.software.journalplatforms = der neueste Datensatz des Journals, { $version }, nennt Dateien für { $platforms }.
 
+trust.verify.accepted = { $tok }
+
+trust.verify.acceptedreleaserecordproductversion = { $tok } { $product } { $version }
+
+trust.verify.advisoriesbody = { $kind ->
+     [none] { $sp2 }advisories     none
+    *[list] { $sp2 }advisories     { $body }
+}
+
+trust.verify.fetchedcountobjects = { $count ->
+     [one] { $sp2 }fetched { $count } object(s)
+    *[other] { $sp2 }fetched { $count } object(s)
+}
+
+trust.verify.fetchedcountobjectsbeforerejecting = { $count ->
+     [one] { $sp2 }fetched { $count } object(s) before rejecting
+    *[other] { $sp2 }fetched { $count } object(s) before rejecting
+}
+
+trust.verify.rejectedlinkreason = { $tok } { $link }/{ $reason }
+
+trust.verify.rejectedreason = { $tok } { $reason }
+
+trust.verify.rolefailedreason = { $sp4 }{ $role } failed ({ $reason })
+
+trust.verify.rolestatevversion = { $sp4 }{ $role } { $state } (v{ $version })
+
 trust.vocab.afiledidnotmatchitssigneddescription = eine Datei passte nicht zu ihrer signierten Beschreibung
 
 trust.vocab.afiledidnotparse = eine Datei ließ sich nicht parsen
 
-trust.vocab.anolderversionwasservedthanonealreadyseen = es wurde eine ältere Version ausgeliefert als eine schon gesehene
-
 trust.vocab.asignaturedidnotcheckout = eine Signatur stimmte nicht
 
-trust.vocab.asserteduntil = als aktuell ausgewiesen bis
-
 trust.vocab.av1objectdidnotmatchthemanifest = ein v1-Objekt passte nicht zum Manifest
+
+trust.vocab.anolderversionwasservedthanonealreadyseen = es wurde eine ältere Version ausgeliefert als eine schon gesehene
+
+trust.vocab.asserteduntil = als aktuell ausgewiesen bis
 
 trust.vocab.couldnotbechecked = konnte nicht geprüft werden
 
@@ -541,6 +674,8 @@ trust.vocab.solstonetransparencyverifyreleaseroottufrootj2 = { $cmd }{ $product 
 
 trust.vocab.solstonetransparencyverifyv2roottufrootjsonm = { $cmd }{ $metadata }{ $cmd2 }{ $targets }
 
+trust.vocab.thecheckreportedreason = die Prüfung meldete "{ $reason }"
+
 trust.vocab.thecheckersownsavedstatedidnotreadback = der gespeicherte Zustand des Prüfprogramms ließ sich nicht erneut lesen
 
 trust.vocab.thejournal = das Journal
@@ -588,3 +723,11 @@ trust.vocab.whatthev1recordsdonotprove = was die v1-Datensätze nicht beweisen
 trust.vocab.whatthev1recordsprove = was die v1-Datensätze beweisen
 
 trust.vocab.withthesamepinnedtufrootjsonnametherecordb = mit derselben angehefteten tuf-root.json benenne den Datensatz nach seiner Produkt-ID und seiner Version, so wie sie im Pfad des Datensatzes stehen, software/PRODUCT/VERSION, nicht nach seinem Anzeigenamen, und führe dann aus:
+
+trust.verify.detailline = { $sp2 }detail: { $detail }
+
+trust.verify.evaluatedat = { $sp2 }evaluated at   { $when }
+
+trust.verify.fingerprintline = { $sp2 }fingerprint    { $fingerprint }
+
+trust.verify.rolestate = { $sp4 }{ $role } { $state }
