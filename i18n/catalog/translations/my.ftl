@@ -1,3 +1,5 @@
+trust.about.body = sol pbc release transparency — { $url }{ $nl }{ $nl }what this surface attests:{ $nl }- what sol pbc released: for each product release, a signed ledger entry{ $nl }  naming the exact artifacts, their sizes, and their SHA-256 digests, plus{ $nl }  the companion release manifests and install/smoke proof receipts.{ $nl }- that it is immutable: release entries and keys live under create-only,{ $nl }  indefinitely retained object paths; nothing under releases/{ $tok }/v/{ $nl }  or releases/keys/ is ever overwritten or deleted.{ $nl }- that history is publicly reconstructible: entries are hash-chained,{ $nl }  signed with the key below, and independently witnessed; anyone can{ $nl }  re-derive and verify the full chain from this surface alone.{ $nl }{ $nl }what this surface does NOT claim:{ $nl }- it does not claim the released binaries provably match their source (no{ $nl }  reproducible-build claim). the guarantee is that any later rewrite of{ $nl }  history is detectable, not that the original attestation is infallible.{ $nl }{ $nl }signing key: releases/keys/solpbc-transparency-1.pub (minisign). rotation{ $nl }publishes a successor key cross-signed by its predecessor in the same{ $nl }directory.{ $nl }{ $nl }delivery surfaces (where the attested bytes are actually served):{ $nl }- solstone-journal: { $url2 } (with the{ $nl }  solstone, solstone-core, solstone-journal-cuda, and{ $nl }  solstone-journal-models packages on the same index){ $nl }- solstone-windows: { $url3 }{ $nl }- solstone-linux: { $url4 }{ $nl }{ $nl }note: "schema" URLs inside ledger entries are version identifiers, not{ $nl }dereferenceable documents.
+
 trust.axis.asserteduntilwhen = { $when } အထိ အတည်ပြုဖော်ပြထားသည်
 
 trust.axis.detail = အသေးစိတ်
@@ -86,6 +88,14 @@ trust.copy.thecommandexited2becauseitcouldntreaditsinp = အဝင်ဒေတ�
 
 trust.copy.thecommandexited2becausethepinnedrootcouldnt = တွယ်ထားသည့် အခြေခံအထောက်အထားကို ဖတ်မရသဖြင့် ကွန်မန်းက ကုဒ် 2 ဖြင့် ထွက်သွားသည်။ စစ်ဆေးမှု မလုပ်ဖြစ်ခဲ့ပါ။ စစ်ဆေးမှု မအောင်မြင်ခြင်းနှင့် သီးခြားဖြစ်ပြီး မှတ်ပုံတင်စာရင်းအကြောင်း သက်သေ မပြပါ။
 
+trust.copy.thecommandprintedacceptedandexited0theregist = ကွန်မန်းက { $tok } ကို ထုတ်ပြပြီး ထွက်ကုဒ် 0 ဖြင့် ပြီးဆုံးခဲ့သည်။ သင် ရယူခဲ့သည့် မှတ်ပုံတင်စာရင်းသည် တွယ်ထားသည့် အခြေခံအထောက်အထားက ခွင့်ပြုထားသော ကီးများဖြင့် လက်မှတ်ထိုးထားသည့်အတိုင်း ကိုက်ညီပြီး၊ မှတ်တမ်းတိုင်း၏ ဘိုက်များသည် လက်မှတ်ထိုးထားသည့် ဖော်ပြချက်နှင့် တူညီကာ၊ သင် စစ်ဆေးချိန်တွင် လက်မှတ်ထိုးထားသည့် အကျုံးဝင်ကာလ မကျော်လွန်သေးပါ။
+
+trust.copy.thecommandprintedacceptedreleaserecordandexit = ကွန်မန်းက { $tok } ကို ထုတ်ပြပြီး ထွက်ကုဒ် 0 ဖြင့် ပြီးဆုံးခဲ့သည်။ မှတ်တမ်းကို သင်၏ တွယ်ထားသည့် အခြေခံအထောက်အထားမှတစ်ဆင့် စစ်ဆေးအတည်ပြုပြီး၊ လက်မှတ်ကို ခွင့်ပြုထားသော ကီးနှင့် တိုက်ဆိုင်စစ်ဆေးကာ၊ ဖော်ပြထားသည့် ဖိုင်တိုင်းကို ရယူ၍ စာရင်းသွင်းထားသော အရွယ်အစားနှင့် { $tok2 } တို့ ကိုက်ညီမှု ရှိခဲ့သည်။
+
+trust.copy.thecommandprintedrejectedwithareasonandexite1 = ကွန်မန်းက { $tok } ကို အကြောင်းရင်းနှင့်တကွ ထုတ်ပြပြီး ထွက်ကုဒ် 1 ဖြင့် ပြီးဆုံးခဲ့သည်၊ အကြောင်းရင်းကို ဖတ်ပါ။ "{ $tok2 }" သည် sol pbc ၏ လက်မှတ်ထိုးထားသည့် အကျုံးဝင်ကာလတစ်ခု ကျော်လွန်သွားကြောင်း ဆိုလိုသည် (မည်သည့် မှတ်တမ်း၏ လက်မှတ်အကြောင်းမျှ မဟုတ်ဘဲ sol pbc ၏ အတည်ပြုချက်ဆိုင်ရာ အချက်သာ ဖြစ်သည်)။ "{ $tok3 }" သို့မဟုတ် "{ $tok4 }" သည် အရာတစ်ခုကို ရယူ၍ မရခဲ့သဖြင့် စစ်ဆေးမှု မပြီးမြောက်ကြောင်း ဆိုလိုသည်။ "{ $tok5 }" သည် မှတ်ပုံတင်စာရင်းကို မဟုတ်ဘဲ သင့်စက်ပေါ်ရှိ ဖိုင်တစ်ခုကို ညွှန်ပြသည်၊ "{ $tok6 }" သည် ဖိုင်တစ်ခုကို ဖတ်၍ သို့မဟုတ် ခွဲခြမ်း၍ မရကြောင်း ဆိုလိုသည်၊ အသေးစိတ် စာကြောင်းတွင် ဖိုင်အမည်အစား အကွက်အမည်ကို ဖော်ပြတတ်သဖြင့် ပထမဆုံး စမ်းသပ်ချိန်တွင် သင် သိမ်းဆည်းထားသည့် အခြေခံအထောက်အထားဖိုင်ကို အရင်စစ်ဆေးပါ။ အခြား မည်သည့် အကြောင်းရင်းမဆို { $tok7 } မှ ပေးပို့လာသည်များ စစ်ဆေးအတည်ပြု၍ မရကြောင်း ဆိုလိုသည်။
+
+trust.copy.thecommandprintedrejectedwithareasonandexite2 = ကွန်မန်းက { $tok } ကို အကြောင်းရင်းနှင့်တကွ ထုတ်ပြပြီး ထွက်ကုဒ် 1 ဖြင့် ပြီးဆုံးခဲ့သည်၊ အကြောင်းရင်းကို ဖတ်ပါ။ { $tok2 } သည် သင် ရိုက်ထည့်လိုက်သည့် ထုတ်ကုန် id သို့မဟုတ် ဗားရှင်းသည် မှန်ကန်သော အမည်မဟုတ်ကြောင်း ဆိုလိုသည်၊ { $tok3 } သည် ထိုထုတ်ကုန် id နှင့် ဗားရှင်းအောက်တွင် မှတ်တမ်းမရှိကြောင်း ဆိုလိုပြီး စာရင်းတွင် ကွက်လပ်ရှိသည်ကိုသာ ဖော်ပြ၍ ထုတ်ဝေမှုအကြောင်း သက်သေမဟုတ်ပါ။ trust-store ဆိုင်ရာ အကြောင်းရင်းသည် သင့်စက်ပေါ်ရှိ ဖိုင်တစ်ခုကို ညွှန်ပြသည်။ ဖိုင်ရယူမှုနှင့် ဆိုင်သည့် အကြောင်းရင်းသည် ဖိုင်တစ်ခုကို ရယူ၍ မရခဲ့သဖြင့် စစ်ဆေးမှု မပြီးမြောက်ကြောင်း ဆိုလိုသည်။ { $tok4 } သည် နည်းလမ်း 2 တွင် ဖော်ပြထားသည့် အတိုင်းပင် ဖြစ်သည်။ ဤနေရာတွင် ဖော်ပြထားသည့် ကွန်မန်းဖြင့် စစ်ဆေးရာ၌ အခြား မည်သည့် အကြောင်းရင်းမဆို သင့်ထံ ပေးပို့လာသည့် မှတ်ပုံတင်စာရင်း၊ မှတ်တမ်း သို့မဟုတ် ယင်းတွင် ဖော်ပြထားသည့် ဖိုင်တစ်ခုခု စစ်ဆေးအတည်ပြု၍ မရကြောင်း ဆိုလိုသည်။
+
 trust.copy.thedistributedfilesthemselvesarenthostedonthi = ဖြန့်ချိသည့် ဖိုင်များကို ဤအထောက်အထားဆိုက်တွင် မထားပါ။ ဖိုင်အမည်နှင့် ဟက်ရှ်တန်ဖိုးများကို အပေါ်ရှိ လက်မှတ်ထိုးမှတ်တမ်းတွင် ဖော်ပြထားသည်။ စစ်ဆေးရန် လင့်ခ်ဖွင့်မည့်အစား ရှိပြီးသား ဖိုင်၏ ဟက်ရှ်ကို တွက်ပြီး ဤနေရာတွင် ဖော်ပြထားသည့် တန်ဖိုးနှင့် တိုက်စစ်ပါ။
 
 trust.copy.theproductsbelowaretheoneswevepublishedatle = အောက်တွင် ဖော်ပြထားသည့် ထုတ်ကုန်များအတွက် လက်မှတ်ထိုးထားသည့် မှတ်တမ်း အနည်းဆုံး တစ်ခုစီ ထုတ်ပြန်ထားသည်။ ထုတ်ကုန်တစ်ခု စာရင်းတွင် မပါခြင်း၊ သို့မဟုတ် စာရင်းပါသည့် ထုတ်ကုန်၏ မှတ်တမ်းဝင် ဗားရှင်းနှစ်ခုကြား ကွက်လပ်ရှိခြင်းသည် မည်သည့်အရာမျှ မထုတ်ဝေခဲ့ကြောင်း သက်သေမဟုတ်ပါ။ မှတ်ပုံတင်စာရင်းတွင် ထိုထုတ်ဝေမှုအတွက် မှတ်တမ်းမရှိသည်ကိုသာ ဆိုလိုပြီး ထိုအချက်သည် မှတ်ပုံတင်စာရင်းအကြောင်း ဖြစ်ကာ ထုတ်ဝေခဲ့သည်များအကြောင်း မဟုတ်ပါ။
@@ -166,9 +176,89 @@ trust.copy.verifyreleasechecksonev2recorditwalksfromyo = verify-release သည�
 
 trust.copy.wecouldntcompletethecheckusuallyanetworkora = စစ်ဆေးမှု မပြီးမြောက်ခဲ့ပါ။ အများအားဖြင့် ကွန်ရက် သို့မဟုတ် ဤဘက်က ဝန်ဆောင်မှုရရှိနိုင်မှု ပြဿနာကြောင့် ဖြစ်သည်။ စစ်ဆေးမှု မအောင်မြင်ခြင်းနှင့် သီးခြားဖြစ်ပြီး မှတ်တမ်း မှားနေကြောင်း သက်သေမဟုတ်ပါ။
 
+trust.diag.artifactsmanifestsproofsmusteachbearrays = artifacts/manifests/proofs must each be arrays
+
+trust.diag.brokenchainlinkentrydeclaresprevsha256declare = broken chain link: entry declares prev_sha256={ $declared } but the actual previous entry hashes to { $actual }
+
+trust.diag.candidatewasnotalreadyinnormalizedformrefusin = candidate was not already in normalized form — refusing to link a URL that differs from what it will actually resolve to
+
+trust.diag.couldnotfetchthepinnedpublickey = could not fetch the pinned public key
+
+trust.diag.couldnotparseminisignkeyidfromthepublickey = could not parse minisign key id from the public-key file
+
+trust.diag.couldnotruntheverifiererror = could not run the verifier: { $error }
+
+trust.diag.credentialsnotallowedinarawlink = credentials not allowed in a raw link
+
+trust.diag.entrybodyisnotvalidjson = entry body is not valid JSON
+
+trust.diag.entryhasnoproductfield = entry has no product field
+
+trust.diag.entryhasnoversionfield = entry has no version field
+
+trust.diag.fragmentnotallowedinarawlink = fragment not allowed in a raw link
+
+trust.diag.hostmustbeexpectedgothost = host must be { $expected }, got { $host }
+
+trust.diag.minisignverificationfailederror = minisign verification failed: { $error }
+
+trust.diag.nocanonicalartifactrouteforproductproduct = no canonical artifact route for product { $product }
+
+trust.diag.nonasciivalueatpath = non-ASCII value at { $path }
+
+trust.diag.nondefaultportnotallowed = non-default port not allowed
+
+trust.diag.notaparseableurl = not a parseable URL
+
 trust.diag.operatordecision2026081218 = လည်ပတ်သူ၏ ဆုံးဖြတ်ချက်၊ 2026-08-12/18
 
 trust.diag.operatordecision2026081218publicationisdelib = လည်ပတ်သူ၏ ဆုံးဖြတ်ချက်၊ 2026-08-12/18: ထုတ်ပြန်မှုကို ရည်ရွယ်ချက်ရှိရှိ ရပ်ထားသည်။
+
+trust.diag.pathcontainsadoubledseparator = path contains a doubled separator
+
+trust.diag.pathcontainsanencodedseparatorordotsegmentam = path contains an encoded separator or dot-segment ambiguity
+
+trust.diag.pathmustnameonefiledirectlyunderprefix = path must name one file directly under { $prefix }
+
+trust.diag.pointerbodyisnotvalidjson = pointer body is not valid JSON
+
+trust.diag.pointerismissingarequiredfield = pointer is missing a required field
+
+trust.diag.prevmismatchcommentcommentbodybody = prev mismatch: comment={ $comment } body={ $body }
+
+trust.diag.prevsha256mustbeexactly64lowercasehexcharact = prev_sha256 must be exactly 64 lowercase hex characters
+
+trust.diag.prevversionfieldmissinguseemptystringatgenes = prev_version field missing (use empty string at genesis)
+
+trust.diag.productmismatchcommentcommentbodybody = product mismatch: comment={ $comment } body={ $body }
+
+trust.diag.publishedutcmustbeexactlyyyyymmddthhmmsszg = published_utc must be exactly YYYY-MM-DDTHH:MM:SSZ, got { $value }
+
+trust.diag.querystringnotallowedinarawlink = query string not allowed in a raw link
+
+trust.diag.schememustbehttpsgotscheme = scheme must be https, got { $scheme }
+
+trust.diag.seq1mustbegenesisprevsha256allzeroandprev = seq=1 must be genesis: prev_sha256 all-zero and prev_version empty
+
+trust.diag.seqmismatchcommentcommentbodybody = seq mismatch: comment={ $comment } body={ $body }
+
+trust.diag.seqmustbeapositiveintegergotvalue = seq must be a positive integer, got { $value }
+
+trust.diag.sha256mismatchcommentcommentbodybody = sha256 mismatch: comment={ $comment } body={ $body }
+
+trust.diag.signatureverifiedbutnotrustedcommentwasreturn = signature verified but no trusted comment was returned
+
+trust.diag.signedatvaliduntilmustbeexactlyyyyymmddthh = signed_at/valid_until must be exactly YYYY-MM-DDTHH:MM:SSZ
+
+trust.diag.thesignedfreshnesspointercouldnotbefetched = the signed freshness pointer could not be fetched
+
+trust.diag.thesignedfreshnesspointerdidnotverifydetail = the signed freshness pointer did not verify: { $detail }
+
+trust.diag.trustedcommentbindingfaileddetail = trusted-comment binding failed: { $detail }
+
+trust.diag.trustedcommentisnotav1entrycommentcomment = trusted comment is not a v1 entry comment: { $comment }
+
+trust.diag.versionmismatchcommentcommentbodybody = version mismatch: comment={ $comment } body={ $body }
 
 trust.evidence.linkcount = { $count ->
     *[other] အောက်တွင် အတိအကျ ညွှန်းထားသည့် လင့်ခ် { $count } ခု
@@ -202,6 +292,10 @@ trust.keys.thewitnesslogonsolpbcorg = solpbc.org ရှိ သက်သေမှ
 trust.page.aboutthisregister = ဤမှတ်ပုံတင်စာရင်းအကြောင်း
 
 trust.page.aboutthisregistertrustsolstoneapp = ဤမှတ်ပုံတင်စာရင်းအကြောင်း — trust.solstone.app
+
+trust.page.acceptedexit0 = { $tok }၊ ထွက်ကုဒ် 0
+
+trust.page.acceptedreleaserecordexit0 = { $tok }၊ ထွက်ကုဒ် 0
 
 trust.page.active = အသုံးပြုနေသည်
 
@@ -279,11 +373,15 @@ trust.page.minisignsignatureovertheentry = ထည့်သွင်းချက�
 
 trust.page.minisignsignatureoverthepointer = ညွှန်းချက်အတွက် minisign လက်မှတ်
 
+trust.page.missingsubject = စစ်ဆေးသည့်အရာ မရှိပါ
+
 trust.page.mutablelatestpointer = ပြောင်းလဲနိုင်သည့် နောက်ဆုံး ညွှန်းချက်
 
 trust.page.namesand = { $items }
 
 trust.page.nativeproofreceipts = စက်စနစ်သုံး စစ်ဆေးအထောက်အထားများ
+
+trust.page.noevidenceobjectatname = { $name } တွင် အထောက်အထားအရာ မရှိပါ
 
 trust.page.nopublishdate = ထုတ်ပြန်ရက် မရှိ
 
@@ -295,7 +393,11 @@ trust.page.norecordatthisversiontrustsolstoneapp = ဤဗားရှင်း�
 
 trust.page.norecordsinthisregister = ဤမှတ်ပုံတင်စာရင်းတွင် မှတ်တမ်းမရှိ
 
+trust.page.norecordwasconstructedforthisproduct = ဤထုတ်ကုန်အတွက် မှတ်တမ်း မတည်ဆောက်နိုင်ခဲ့ပါ
+
 trust.page.notarawlink = မူရင်းလင့်ခ် မဟုတ်ပါ
+
+trust.page.notcheckedbecausethetipentryitselfcouldnotb = နောက်ဆုံးထည့်သွင်းချက် ကိုယ်တိုင်ကိုပင် မတည်ဆောက်နိုင်ခဲ့သဖြင့် မစစ်ဆေးခဲ့ပါ
 
 trust.page.notfoundtrustsolstoneapp = ရှာမတွေ့ပါ — trust.solstone.app
 
@@ -328,6 +430,10 @@ trust.page.record = မှတ်တမ်း
 trust.page.recordedbytes = မှတ်တမ်းတင်ထားသည့် ဘိုက်များ
 
 trust.page.recordproduct = မှတ်တမ်းပါ ထုတ်ကုန်
+
+trust.page.rejectedexit11 = { $tok }၊ ထွက်ကုဒ် 1
+
+trust.page.rejectedexit12 = { $tok }၊ ထွက်ကုဒ် 1
 
 trust.page.releasemanifests = ထုတ်ဝေမှု ဖိုင်စာရင်းများ
 
@@ -374,6 +480,8 @@ trust.page.softwarepublicationregistersummary = ဆော့ဖ်ဝဲ ထု�
 trust.page.softwareregister = ဆော့ဖ်ဝဲ မှတ်ပုံတင်စာရင်း
 
 trust.page.softwaretrustsolstoneapp = ဆော့ဖ်ဝဲ — trust.solstone.app
+
+trust.page.state = { $state }
 
 trust.page.status = အခြေအနေ
 
@@ -457,6 +565,39 @@ trust.product.summaryjournalcount = { $count ->
 
 trust.software.journalplatforms = ဂျာနယ်၏ နောက်ဆုံးမှတ်တမ်း { $version } က { $platforms } အတွက် ဖိုင်အမည်များကို ဖော်ပြသည်။
 
+trust.verify.accepted = { $tok }
+
+trust.verify.acceptedreleaserecordproductversion = { $tok } { $product } { $version }
+
+trust.verify.advisoriesbody = { $kind ->
+     [none] { $sp2 }advisories     none
+    *[list] { $sp2 }advisories     { $body }
+}
+
+trust.verify.detailline = { $sp2 }detail: { $detail }
+
+trust.verify.evaluatedat = { $sp2 }evaluated at   { $when }
+
+trust.verify.fetchedcountobjects = { $count ->
+    *[other] { $sp2 }fetched { $count } object(s)
+}
+
+trust.verify.fetchedcountobjectsbeforerejecting = { $count ->
+    *[other] { $sp2 }fetched { $count } object(s) before rejecting
+}
+
+trust.verify.fingerprintline = { $sp2 }fingerprint    { $fingerprint }
+
+trust.verify.rejectedlinkreason = { $tok } { $link }/{ $reason }
+
+trust.verify.rejectedreason = { $tok } { $reason }
+
+trust.verify.rolefailedreason = { $sp4 }{ $role } failed ({ $reason })
+
+trust.verify.rolestate = { $sp4 }{ $role } { $state }
+
+trust.verify.rolestatevversion = { $sp4 }{ $role } { $state } (v{ $version })
+
 trust.vocab.afiledidnotmatchitssigneddescription = ဖိုင်တစ်ခုက လက်မှတ်ထိုးထားသည့် ဖော်ပြချက်နှင့် မကိုက်ညီပါ။
 
 trust.vocab.afiledidnotparse = ဖိုင်တစ်ခုကို ခွဲခြမ်းဖတ်ရှုမရပါ။
@@ -532,6 +673,8 @@ trust.vocab.solstonetransparencyverifyreleaseroottufrootj2 = { $cmd }{ $product 
 trust.vocab.solstonetransparencyverifyv2roottufrootjsonm = { $cmd }{ $metadata }{ $cmd2 }{ $targets }
 
 trust.vocab.thecheckersownsavedstatedidnotreadback = စစ်ဆေးကိရိယာက သူသိမ်းထားသည့် အခြေအနေကို ပြန်ဖတ်မရပါ။
+
+trust.vocab.thecheckreportedreason = စစ်ဆေးချက်က "{ $reason }" ဟု ဖော်ပြခဲ့သည်
 
 trust.vocab.thejournal = ဂျာနယ်
 
