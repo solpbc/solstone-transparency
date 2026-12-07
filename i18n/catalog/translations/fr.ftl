@@ -1,3 +1,5 @@
+trust.about.body = sol pbc release transparency — { $url }{ $nl }{ $nl }what this surface attests:{ $nl }- what sol pbc released: for each product release, a signed ledger entry{ $nl }  naming the exact artifacts, their sizes, and their SHA-256 digests, plus{ $nl }  the companion release manifests and install/smoke proof receipts.{ $nl }- that it is immutable: release entries and keys live under create-only,{ $nl }  indefinitely retained object paths; nothing under releases/{ $tok }/v/{ $nl }  or releases/keys/ is ever overwritten or deleted.{ $nl }- that history is publicly reconstructible: entries are hash-chained,{ $nl }  signed with the key below, and independently witnessed; anyone can{ $nl }  re-derive and verify the full chain from this surface alone.{ $nl }{ $nl }what this surface does NOT claim:{ $nl }- it does not claim the released binaries provably match their source (no{ $nl }  reproducible-build claim). the guarantee is that any later rewrite of{ $nl }  history is detectable, not that the original attestation is infallible.{ $nl }{ $nl }signing key: releases/keys/solpbc-transparency-1.pub (minisign). rotation{ $nl }publishes a successor key cross-signed by its predecessor in the same{ $nl }directory.{ $nl }{ $nl }delivery surfaces (where the attested bytes are actually served):{ $nl }- solstone-journal: { $url2 } (with the{ $nl }  solstone, solstone-core, solstone-journal-cuda, and{ $nl }  solstone-journal-models packages on the same index){ $nl }- solstone-windows: { $url3 }{ $nl }- solstone-linux: { $url4 }{ $nl }{ $nl }note: "schema" URLs inside ledger entries are version identifiers, not{ $nl }dereferenceable documents.
+
 trust.axis.asserteduntilwhen = déclaré à jour jusqu’au { $when }
 
 trust.axis.detail = détail
@@ -88,6 +90,14 @@ trust.copy.thecommandexited2becauseitcouldntreaditsinp = la commande s’est ter
 
 trust.copy.thecommandexited2becausethepinnedrootcouldnt = la commande s’est terminée avec le code 2, car la racine épinglée n’a pas pu être lue. la vérification n’a pas eu lieu. cela se distingue d’un échec de vérification et ne permet pas de conclure sur le registre.
 
+trust.copy.thecommandprintedacceptedandexited0theregist = la commande a affiché { $tok } et s’est terminée avec le code 0 : le registre récupéré correspond à ce qu’ont signé les clés autorisées par ta racine épinglée, les octets de chaque fiche correspondent à leur description signée, et aucune période de validité signée n’était expirée quand tu l’as lancée.
+
+trust.copy.thecommandprintedacceptedreleaserecordandexit = la commande a affiché { $tok } et s’est terminée avec le code 0 : la fiche a passé la vérification via ta racine épinglée, sa signature a été contrôlée avec une clé autorisée, et chaque fichier qu’elle nomme a été récupéré et correspondait à sa taille et à son { $tok2 } consignés.
+
+trust.copy.thecommandprintedrejectedwithareasonandexite1 = la commande a affiché { $tok } avec un motif et s’est terminée avec le code 1 ; lis le motif. "{ $tok2 }" signifie qu’une des périodes de validité signées de sol pbc a expiré (un fait sur la déclaration de sol pbc, pas sur la signature d’une fiche). "{ $tok3 }" ou "{ $tok4 }" signifie qu’un objet n’a pas pu être récupéré et que la vérification ne s’est pas terminée. "{ $tok5 }" désigne un fichier sur ta machine, pas le registre ; "{ $tok6 }" signifie qu’un fichier n’a pas pu être lu ou analysé ; la ligne de détail nomme le champ, pas toujours le fichier, donc lors d’une première exécution, vérifie d’abord le fichier de racine que tu as enregistré. tout autre motif signifie que ce que { $tok7 } a servi n’était pas conforme.
+
+trust.copy.thecommandprintedrejectedwithareasonandexite2 = la commande a affiché { $tok } avec un motif et s’est terminée avec le code 1 ; lis le motif. { $tok2 } signifie que l’identifiant de produit ou la version saisis ne sont pas un nom valide ; { $tok3 } signifie qu’aucune fiche n’existe sous cet identifiant de produit et cette version, ce qui indique une lacune du registre et non un constat sur une publication. un motif lié au magasin de confiance désigne un fichier sur ta machine. un motif lié à une récupération signifie qu’un fichier n’a pas pu être récupéré et que la vérification ne s’est pas terminée. { $tok4 } a le même sens que dans la méthode 2. tout autre motif, avec la commande telle qu’elle figure ici, signifie que le registre, la fiche ou un fichier qu’elle nomme ne correspondait pas à ce qui t’a été servi.
+
 trust.copy.thedistributedfilesthemselvesarenthostedonthi = ce site de preuves n’héberge pas les fichiers distribués. la fiche signée ci-dessus indique leurs noms et leurs empreintes. pour vérifier un fichier, calcule son empreinte et compare-la à celle indiquée ici, sans suivre de lien.
 
 trust.copy.theproductsbelowaretheoneswevepublishedatle = nous avons publié au moins une fiche signée pour chacun des produits ci-dessous. l’absence d’un produit ou une lacune entre deux versions consignées n’indique pas qu’il n’y a eu aucune publication. cela indique uniquement l’absence d’une fiche dans notre registre, pas ce que nous avons publié.
@@ -174,9 +184,89 @@ trust.copy.verifyreleasechecksonev2recorditwalksfromyo = verify-release vérifie
 
 trust.copy.wecouldntcompletethecheckusuallyanetworkora = nous n’avons pas pu terminer la vérification, généralement à cause d’un problème de réseau ou de disponibilité de notre côté. cela se distingue d’un échec de vérification et ne prouve pas que la fiche est incorrecte.
 
+trust.diag.artifactsmanifestsproofsmusteachbearrays = artifacts/manifests/proofs must each be arrays
+
+trust.diag.brokenchainlinkentrydeclaresprevsha256declare = broken chain link: entry declares prev_sha256={ $declared } but the actual previous entry hashes to { $actual }
+
+trust.diag.candidatewasnotalreadyinnormalizedformrefusin = candidate was not already in normalized form — refusing to link a URL that differs from what it will actually resolve to
+
+trust.diag.couldnotfetchthepinnedpublickey = could not fetch the pinned public key
+
+trust.diag.couldnotparseminisignkeyidfromthepublickey = could not parse minisign key id from the public-key file
+
+trust.diag.couldnotruntheverifiererror = could not run the verifier: { $error }
+
+trust.diag.credentialsnotallowedinarawlink = credentials not allowed in a raw link
+
+trust.diag.entrybodyisnotvalidjson = entry body is not valid JSON
+
+trust.diag.entryhasnoproductfield = entry has no product field
+
+trust.diag.entryhasnoversionfield = entry has no version field
+
+trust.diag.fragmentnotallowedinarawlink = fragment not allowed in a raw link
+
+trust.diag.hostmustbeexpectedgothost = host must be { $expected }, got { $host }
+
+trust.diag.minisignverificationfailederror = minisign verification failed: { $error }
+
+trust.diag.nocanonicalartifactrouteforproductproduct = no canonical artifact route for product { $product }
+
+trust.diag.nonasciivalueatpath = non-ASCII value at { $path }
+
+trust.diag.nondefaultportnotallowed = non-default port not allowed
+
+trust.diag.notaparseableurl = not a parseable URL
+
 trust.diag.operatordecision2026081218 = décision de l’opérateur, 2026-08-12/18
 
 trust.diag.operatordecision2026081218publicationisdelib = décision de l’opérateur, 2026-08-12/18 : publication délibérément suspendue
+
+trust.diag.pathcontainsadoubledseparator = path contains a doubled separator
+
+trust.diag.pathcontainsanencodedseparatorordotsegmentam = path contains an encoded separator or dot-segment ambiguity
+
+trust.diag.pathmustnameonefiledirectlyunderprefix = path must name one file directly under { $prefix }
+
+trust.diag.pointerbodyisnotvalidjson = pointer body is not valid JSON
+
+trust.diag.pointerismissingarequiredfield = pointer is missing a required field
+
+trust.diag.prevmismatchcommentcommentbodybody = prev mismatch: comment={ $comment } body={ $body }
+
+trust.diag.prevsha256mustbeexactly64lowercasehexcharact = prev_sha256 must be exactly 64 lowercase hex characters
+
+trust.diag.prevversionfieldmissinguseemptystringatgenes = prev_version field missing (use empty string at genesis)
+
+trust.diag.productmismatchcommentcommentbodybody = product mismatch: comment={ $comment } body={ $body }
+
+trust.diag.publishedutcmustbeexactlyyyyymmddthhmmsszg = published_utc must be exactly YYYY-MM-DDTHH:MM:SSZ, got { $value }
+
+trust.diag.querystringnotallowedinarawlink = query string not allowed in a raw link
+
+trust.diag.schememustbehttpsgotscheme = scheme must be https, got { $scheme }
+
+trust.diag.seq1mustbegenesisprevsha256allzeroandprev = seq=1 must be genesis: prev_sha256 all-zero and prev_version empty
+
+trust.diag.seqmismatchcommentcommentbodybody = seq mismatch: comment={ $comment } body={ $body }
+
+trust.diag.seqmustbeapositiveintegergotvalue = seq must be a positive integer, got { $value }
+
+trust.diag.sha256mismatchcommentcommentbodybody = sha256 mismatch: comment={ $comment } body={ $body }
+
+trust.diag.signatureverifiedbutnotrustedcommentwasreturn = signature verified but no trusted comment was returned
+
+trust.diag.signedatvaliduntilmustbeexactlyyyyymmddthh = signed_at/valid_until must be exactly YYYY-MM-DDTHH:MM:SSZ
+
+trust.diag.thesignedfreshnesspointercouldnotbefetched = the signed freshness pointer could not be fetched
+
+trust.diag.thesignedfreshnesspointerdidnotverifydetail = the signed freshness pointer did not verify: { $detail }
+
+trust.diag.trustedcommentbindingfaileddetail = trusted-comment binding failed: { $detail }
+
+trust.diag.trustedcommentisnotav1entrycommentcomment = trusted comment is not a v1 entry comment: { $comment }
+
+trust.diag.versionmismatchcommentcommentbodybody = version mismatch: comment={ $comment } body={ $body }
 
 trust.evidence.linkcount = { $count ->
     [one] { $count } lien exact ci-dessous
@@ -214,6 +304,10 @@ trust.keys.thewitnesslogonsolpbcorg = le registre des témoins sur solpbc.org
 trust.page.aboutthisregister = à propos de ce registre
 
 trust.page.aboutthisregistertrustsolstoneapp = à propos de ce registre — trust.solstone.app
+
+trust.page.acceptedexit0 = { $tok }, code de sortie 0
+
+trust.page.acceptedreleaserecordexit0 = { $tok }, code de sortie 0
 
 trust.page.active = active
 
@@ -291,11 +385,15 @@ trust.page.minisignsignatureovertheentry = signature minisign de l’entrée
 
 trust.page.minisignsignatureoverthepointer = signature minisign du pointeur
 
+trust.page.missingsubject = sujet manquant
+
 trust.page.mutablelatestpointer = pointeur modifiable vers la dernière version
 
 trust.page.namesand = { $items }
 
 trust.page.nativeproofreceipts = justificatifs de vérification native
+
+trust.page.noevidenceobjectatname = aucun objet de preuve à { $name }
 
 trust.page.nopublishdate = aucune date de publication
 
@@ -307,7 +405,11 @@ trust.page.norecordatthisversiontrustsolstoneapp = aucune fiche pour cette versi
 
 trust.page.norecordsinthisregister = aucune fiche dans ce registre
 
+trust.page.norecordwasconstructedforthisproduct = aucune fiche n’a été construite pour ce produit
+
 trust.page.notarawlink = pas un lien brut
+
+trust.page.notcheckedbecausethetipentryitselfcouldnotb = non vérifié, car la dernière entrée elle-même n’a pas pu être construite
 
 trust.page.notfoundtrustsolstoneapp = introuvable — trust.solstone.app
 
@@ -340,6 +442,10 @@ trust.page.record = fiche
 trust.page.recordedbytes = octets consignés
 
 trust.page.recordproduct = produit de la fiche
+
+trust.page.rejectedexit11 = { $tok }, code de sortie 1
+
+trust.page.rejectedexit12 = { $tok }, code de sortie 1
 
 trust.page.releasemanifests = manifestes de publication
 
@@ -388,6 +494,8 @@ trust.page.softwarepublicationregistersummary = résumé du registre des publica
 trust.page.softwareregister = registre des logiciels
 
 trust.page.softwaretrustsolstoneapp = logiciels — trust.solstone.app
+
+trust.page.state = { $state }
 
 trust.page.status = état
 
@@ -473,6 +581,43 @@ trust.product.summaryjournalcount = { $count ->
 
 trust.software.journalplatforms = la dernière fiche du journal, { $version }, désigne des fichiers pour { $platforms }.
 
+trust.verify.accepted = { $tok }
+
+trust.verify.acceptedreleaserecordproductversion = { $tok } { $product } { $version }
+
+trust.verify.advisoriesbody = { $kind ->
+     [none] { $sp2 }advisories     none
+    *[list] { $sp2 }advisories     { $body }
+}
+
+trust.verify.detailline = { $sp2 }detail: { $detail }
+
+trust.verify.evaluatedat = { $sp2 }evaluated at   { $when }
+
+trust.verify.fetchedcountobjects = { $count ->
+     [one] { $sp2 }fetched { $count } object(s)
+     [many] { $sp2 }fetched { $count } object(s)
+    *[other] { $sp2 }fetched { $count } object(s)
+}
+
+trust.verify.fetchedcountobjectsbeforerejecting = { $count ->
+     [one] { $sp2 }fetched { $count } object(s) before rejecting
+     [many] { $sp2 }fetched { $count } object(s) before rejecting
+    *[other] { $sp2 }fetched { $count } object(s) before rejecting
+}
+
+trust.verify.fingerprintline = { $sp2 }fingerprint    { $fingerprint }
+
+trust.verify.rejectedlinkreason = { $tok } { $link }/{ $reason }
+
+trust.verify.rejectedreason = { $tok } { $reason }
+
+trust.verify.rolefailedreason = { $sp4 }{ $role } failed ({ $reason })
+
+trust.verify.rolestate = { $sp4 }{ $role } { $state }
+
+trust.verify.rolestatevversion = { $sp4 }{ $role } { $state } (v{ $version })
+
 trust.vocab.afiledidnotmatchitssigneddescription = un fichier ne correspondait pas à sa description signée
 
 trust.vocab.afiledidnotparse = un fichier n’a pas pu être analysé
@@ -502,6 +647,8 @@ trust.vocab.method1av1recordwithminisign = méthode 1 : une fiche v1, avec mini
 trust.vocab.method2thev2registerwithverifyv2 = méthode 2 : le registre v2, avec verify-v2
 
 trust.vocab.method3onev2recordwithverifyrelease = méthode 3 : une fiche v2, avec verify-release
+
+trust.vocab.minisignvmledgerentryjsonpfilenamexledgeren = { $cmd }{ $filename }{ $cmd2 }
 
 trust.vocab.norecordyet = aucune fiche pour l’instant
 
@@ -539,7 +686,15 @@ trust.vocab.solstonefortmux = solstone pour tmux
 
 trust.vocab.solstoneforwindows = solstone pour windows
 
+trust.vocab.solstonetransparencyverifyreleaseroottufrootj1 = { $cmd }{ $metadata }{ $cmd2 }{ $targets }
+
+trust.vocab.solstonetransparencyverifyreleaseroottufrootj2 = { $cmd }{ $product }{ $cmd2 }{ $version }{ $cmd3 }{ $metadata }{ $cmd4 }{ $targets }
+
+trust.vocab.solstonetransparencyverifyv2roottufrootjsonm = { $cmd }{ $metadata }{ $cmd2 }{ $targets }
+
 trust.vocab.thecheckersownsavedstatedidnotreadback = impossible de relire l’état enregistré par le vérificateur
+
+trust.vocab.thecheckreportedreason = la vérification a signalé "{ $reason }"
 
 trust.vocab.thejournal = le journal
 
