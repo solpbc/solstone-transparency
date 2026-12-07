@@ -206,8 +206,33 @@ function renderHreflangLinks(ctx: PageContext): string {
 	return `\n${lines.join("\n")}`;
 }
 
+const PICKER_LOCALE_ORDER: readonly string[] = [
+	"en-US",
+	"de",
+	"es-419",
+	"fr",
+	"it",
+	"hi",
+	"te",
+	"th",
+	"my",
+	"zh-Hans",
+];
+
+const PICKER_GLOBE_SVG =
+	'<svg class="lang-picker-globe" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.3 3.7 5.4 3.7 8.5S14.4 18.2 12 20.5C9.6 18.2 8.3 15.1 8.3 12S9.6 5.8 12 3.5Z"/></svg>';
+
+function pickerDisplayOrder(packaged: readonly string[]): string[] {
+	const rank = new Map(PICKER_LOCALE_ORDER.map((loc, idx) => [loc, idx]));
+	return [...new Set(packaged)].sort((a, b) => {
+		const ra = rank.get(a) ?? PICKER_LOCALE_ORDER.length;
+		const rb = rank.get(b) ?? PICKER_LOCALE_ORDER.length;
+		return ra !== rb ? ra - rb : a.localeCompare(b, "en");
+	});
+}
+
 function renderLanguagePicker(ctx: PageContext): string {
-	const packaged = orderedPackagedLocales();
+	const packaged = pickerDisplayOrder(orderedPackagedLocales());
 	if (packaged.length <= 1) return "";
 	const active = currentLocale();
 	const activeLang = htmlLang(active);
@@ -216,7 +241,7 @@ function renderLanguagePicker(ctx: PageContext): string {
 	const items: string[] = [];
 	if (ctx.explicit) {
 		items.push(
-			`<li><a href="${escapeHtml(targetBare)}" hreflang="x-default">${trustedText(t("trust.picker.browser"))}</a></li>`,
+			`<li class="lang-picker-auto"><a href="${escapeHtml(targetBare)}" hreflang="x-default">${trustedText(t("trust.picker.browser"))}</a></li>`,
 		);
 	}
 	for (const loc of packaged) {
@@ -232,7 +257,7 @@ function renderLanguagePicker(ctx: PageContext): string {
 	}
 	const summaryLabel = t("trust.picker.current", { language: activeName });
 	const navLabel = t("trust.picker.label");
-	return `\n<details class="lang-picker"><summary aria-label="${escapeHtml(summaryLabel)}"><span lang="${escapeHtml(activeLang)}">${trustedText(activeName)}</span></summary><nav aria-label="${escapeHtml(navLabel)}"><ul>${items.join("")}</ul></nav></details>`;
+	return `\n<details class="lang-picker"><summary aria-label="${escapeHtml(summaryLabel)}">${PICKER_GLOBE_SVG}<span lang="${escapeHtml(activeLang)}">${trustedText(activeName)}</span></summary><nav aria-label="${escapeHtml(navLabel)}"><ul>${items.join("")}</ul></nav></details>`;
 }
 
 type NavCurrent = "home" | "software" | "verify" | "keys" | "about" | "none";
