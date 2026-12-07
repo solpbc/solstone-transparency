@@ -78,9 +78,9 @@ trust.copy.thatsolpbcssigningkeyattestedtheseexactartif = คีย์ลงล�
 
 trust.copy.thatsolstonehasneverbeenreleasedforwindows = solstone ไม่เคยออกบน windows
 
-trust.copy.thattheseareallthejournalversionsweverelease = รุ่นของ journal ที่แสดงเป็นทุกรุ่นที่เราเผยแพร่ หรือรุ่นที่ระบุเป็นรุ่นที่คุณใช้อยู่
-
 trust.copy.thatthesourcecodewepointtoproducedtheseexac = ซอร์สโค้ดที่เราอ้างถึงสร้างไฟล์ที่ตรงกันทุกไบต์ (เราไม่ได้อ้างว่าสร้างซ้ำแล้วได้ไฟล์เดิม) หรือรุ่นนี้คือรุ่นที่ติดตั้งอยู่หรือดาวน์โหลดได้ในขณะนี้
+
+trust.copy.thattheseareallthejournalversionsweverelease = รุ่นของ journal ที่แสดงเป็นทุกรุ่นที่เราเผยแพร่ หรือรุ่นที่ระบุเป็นรุ่นที่คุณใช้อยู่
 
 trust.copy.thatthisistheonlylinuxreleasewevemadeortha = รุ่นนี้เป็นรุ่นเดียวที่เราเคยเผยแพร่สำหรับ linux หรือเป็นรุ่นที่คุณใช้อยู่
 
@@ -88,25 +88,23 @@ trust.copy.thecommandexited2becauseitcouldntreaditsinp = คำสั่งจ�
 
 trust.copy.thecommandexited2becausethepinnedrootcouldnt = คำสั่งจบด้วยรหัส 2 เพราะอ่านรากที่ตรึงไว้ไม่ได้ จึงยังไม่ได้ตรวจสอบ ต่างจากการตรวจสอบไม่ผ่าน และใช้เป็นหลักฐานเกี่ยวกับทะเบียนไม่ได้
 
+trust.copy.thecommandprintedacceptedandexited0theregist = คำสั่งแสดง { $tok } และจบด้วยรหัส 0: ทะเบียนที่คุณดึงมาตรงกับฉบับที่ลงลายเซ็นด้วยคีย์ซึ่งรากที่ตรึงไว้อนุญาต ไบต์ของทุกรายการตรงกับรายละเอียดที่ลงลายเซ็นไว้ และไม่มีช่วงเวลาที่ลงลายเซ็นรับรองใดสิ้นสุดลงขณะที่คุณรันคำสั่ง
+
+trust.copy.thecommandprintedacceptedreleaserecordandexit = คำสั่งแสดง { $tok } และจบด้วยรหัส 0: รายการตรวจสอบผ่านรากที่คุณตรึงไว้ ลายเซ็นผ่านการตรวจสอบกับคีย์ที่ได้รับอนุญาต และทุกไฟล์ที่รายการระบุดึงมาได้ครบพร้อมขนาดและ { $tok2 } ตรงตามที่บันทึกไว้
+
+trust.copy.thecommandprintedrejectedwithareasonandexite1 = คำสั่งแสดง { $tok } พร้อมเหตุผลและจบด้วยรหัส 1 ให้อ่านเหตุผลที่แสดง "{ $tok2 }" หมายความว่าช่วงเวลาหนึ่งที่ sol pbc ลงลายเซ็นรับรองได้สิ้นสุดลงแล้ว (เป็นข้อเท็จจริงเกี่ยวกับคำยืนยันของ sol pbc ไม่ใช่เรื่องลายเซ็นของรายการใด) "{ $tok3 }" หรือ "{ $tok4 }" หมายความว่าดึงออบเจ็กต์ไม่ได้และการตรวจสอบจึงยังไม่เสร็จสมบูรณ์ "{ $tok5 }" ชี้ไปที่ไฟล์บนเครื่องของคุณ ไม่ใช่ที่ทะเบียน ส่วน "{ $tok6 }" หมายความว่าอ่านหรือแยกวิเคราะห์ไฟล์ไม่ได้ โดยบรรทัด detail จะระบุชื่อฟิลด์ ไม่ได้ระบุชื่อไฟล์เสมอไป ดังนั้นในการรันครั้งแรกให้ตรวจไฟล์รากที่คุณบันทึกไว้ก่อน ส่วนเหตุผลอื่นใดหมายความว่าข้อมูลที่ { $tok7 } ส่งให้ไม่ผ่านการตรวจสอบ
+
+trust.copy.thecommandprintedrejectedwithareasonandexite2 = คำสั่งแสดง { $tok } พร้อมเหตุผลและจบด้วยรหัส 1 ให้อ่านเหตุผลที่แสดง { $tok2 } หมายความว่ารหัสผลิตภัณฑ์หรือเวอร์ชันที่คุณพิมพ์ไม่ใช่ชื่อที่ถูกต้อง { $tok3 } หมายความว่าไม่มีรายการข้อมูลภายใต้รหัสผลิตภัณฑ์และเวอร์ชันนั้น ซึ่งเป็นช่องว่างในทะเบียน ไม่ใช่หลักฐานเกี่ยวกับการเผยแพร่รุ่น เหตุผลด้าน trust-store ชี้ไปที่ไฟล์บนเครื่องของคุณ เหตุผลเกี่ยวกับการดึงข้อมูลหมายความว่าดึงไฟล์ไม่ได้และการตรวจสอบจึงยังไม่เสร็จสมบูรณ์ { $tok4 } มีความหมายเดียวกับในวิธีที่ 2 ส่วนเหตุผลอื่นใดเมื่อใช้คำสั่งตามที่แสดงไว้ที่นี่ หมายความว่าทะเบียน รายการข้อมูล หรือไฟล์ที่รายการระบุไม่ผ่านการตรวจสอบตามที่ส่งมาถึงคุณ
+
 trust.copy.thedistributedfilesthemselvesarenthostedonthi = เว็บไซต์หลักฐานนี้ไม่ได้โฮสต์ไฟล์ที่แจกจ่าย รายการที่ลงลายเซ็นด้านบนระบุชื่อและค่าแฮชของไฟล์ไว้แล้ว ตรวจสอบโดยคำนวณค่าแฮชของไฟล์ที่คุณมีแล้วเทียบกับค่าที่นี่ โดยไม่ต้องเปิดลิงก์
 
 trust.copy.theproductsbelowaretheoneswevepublishedatle = ผลิตภัณฑ์ด้านล่างมีรายการข้อมูลที่เราลงลายเซ็นและเผยแพร่อย่างน้อย 1 รายการ ถ้าไม่มีชื่อผลิตภัณฑ์หรือมีช่องว่างระหว่างเวอร์ชันในทะเบียน ก็ใช้สรุปว่าไม่ได้เผยแพร่ไม่ได้ ทะเบียนของเราเพียงไม่มีรายการข้อมูลนั้น
-
-trust.copy.therearethreewaystocheckwhatisherev1record = ตรวจสอบข้อมูลที่นี่ได้ 3 วิธี ใช้ minisign กับคีย์ v1 เพื่อตรวจรายการ v1 ใช้ verify-v2 กับราก v2 ที่ตรึงไว้เพื่อตรวจทะเบียน v2 ทั้งหมด หรือใช้ verify-release เพื่อตรวจรายการ v2 ฉบับเดียว ซึ่งจะตรวจลายเซ็นของรายการเองและดึงไฟล์ที่รายการระบุ หน้าของแต่ละรายการบอกว่าอยู่ในสายโซ่ใด
 
 trust.copy.therecordforversiondidnotverifyreasonsonoth = ตรวจสอบรายการของ { $version } ไม่ผ่าน ({ $reason }) หน้านี้จึงไม่แสดงสิ่งที่รายการนั้นอ้าง
 
 trust.copy.therecordstateswhatitdoesanddoesnotprovebo = รายการระบุว่ายืนยันอะไรได้และยืนยันอะไรไม่ได้ รายการทั้งสองด้านล่างแสดงข้อความตรงตามรายการข้อมูลที่ลงลายเซ็นทุกคำ
 
 trust.copy.theregistermovesfromthev1tipprevtothefirst = ทะเบียนต่อจากรายการสุดท้ายของ v1 คือ { $prev } ไปยังรายการแรกของ v2 คือ { $next } เวอร์ชันระหว่างสองรายการนี้ไม่มีบันทึกที่นี่ ข้อมูลนี้บอกเพียงสิ่งที่มีในทะเบียน
-
-trust.copy.theresnorecordhereforthatversionthatisntevi = ไม่มีรายการของเวอร์ชันนี้ที่นี่ จึงสรุปไม่ได้ว่าไม่ได้เผยแพร่ ทะเบียนของเราเพียงไม่มีรายการที่ลงลายเซ็นสำหรับเวอร์ชันนี้
-
-trust.copy.theresnorecordhereforversionthechainrunsfro = ไม่มีรายการของ { $version } ที่นี่ สายโซ่ต่อจาก { $prev } ไปยัง { $next } ช่องว่างในทะเบียนนี้ใช้ยืนยันไม่ได้ว่า { $version } ไม่เคยเผยแพร่
-
-trust.copy.theresnothingatthisaddressheadbacktothetrus = ไม่มีข้อมูลที่ที่อยู่นี้ กลับไปหน้าหลักของหน้าความน่าเชื่อถือ หรือตรวจทะเบียนซอฟต์แวร์เพื่อหาผลิตภัณฑ์ที่ต้องการ
-
-trust.copy.theselinesarepublishedatmorethanonelocation = บรรทัดเหล่านี้เผยแพร่ในหลายตำแหน่งที่ sol pbc ควบคุมตามรายการด้านล่าง ใช้ตรวจเทียบรากที่คุณตรึงไว้แล้ว บรรทัดเหล่านี้เองใช้เป็นรากความเชื่อถือไม่ได้ ในบันทึกระบบของพยาน รากแต่ละเวอร์ชันเพิ่มบรรทัด sha256 หนึ่งบรรทัด บรรทัดรหัสคีย์ครอบคลุมทุกบรรทัด sha256 ถัดลงไปและจะปรากฏอีกครั้งเมื่อชุดคีย์เปลี่ยนเท่านั้น
 
 trust.copy.thesignaturechecksoutthisexactrecordmatchesw = ลายเซ็นผ่านการตรวจสอบ รายการนี้ตรงกับฉบับที่เราลงลายเซ็นและไม่ได้ถูกแก้ไข
 
@@ -125,6 +123,16 @@ trust.copy.thev1releaserecordsofproductscountobjectsare = { $count ->
 }
 
 trust.copy.thev2registerdidnotverifywhenthispagewasbu = ตรวจสอบทะเบียน v2 ไม่ผ่านตอนสร้างหน้านี้ ({ $reason }) จึงไม่แสดงข้อมูลจากทะเบียนนั้น ข้อความนี้บอกผลการตรวจครั้งนี้เท่านั้น โดยไม่ได้ตัดสินรายการใด
+
+trust.copy.therearethreewaystocheckwhatisherev1record = ตรวจสอบข้อมูลที่นี่ได้ 3 วิธี ใช้ minisign กับคีย์ v1 เพื่อตรวจรายการ v1 ใช้ verify-v2 กับราก v2 ที่ตรึงไว้เพื่อตรวจทะเบียน v2 ทั้งหมด หรือใช้ verify-release เพื่อตรวจรายการ v2 ฉบับเดียว ซึ่งจะตรวจลายเซ็นของรายการเองและดึงไฟล์ที่รายการระบุ หน้าของแต่ละรายการบอกว่าอยู่ในสายโซ่ใด
+
+trust.copy.theresnorecordhereforthatversionthatisntevi = ไม่มีรายการของเวอร์ชันนี้ที่นี่ จึงสรุปไม่ได้ว่าไม่ได้เผยแพร่ ทะเบียนของเราเพียงไม่มีรายการที่ลงลายเซ็นสำหรับเวอร์ชันนี้
+
+trust.copy.theresnorecordhereforversionthechainrunsfro = ไม่มีรายการของ { $version } ที่นี่ สายโซ่ต่อจาก { $prev } ไปยัง { $next } ช่องว่างในทะเบียนนี้ใช้ยืนยันไม่ได้ว่า { $version } ไม่เคยเผยแพร่
+
+trust.copy.theresnothingatthisaddressheadbacktothetrus = ไม่มีข้อมูลที่ที่อยู่นี้ กลับไปหน้าหลักของหน้าความน่าเชื่อถือ หรือตรวจทะเบียนซอฟต์แวร์เพื่อหาผลิตภัณฑ์ที่ต้องการ
+
+trust.copy.theselinesarepublishedatmorethanonelocation = บรรทัดเหล่านี้เผยแพร่ในหลายตำแหน่งที่ sol pbc ควบคุมตามรายการด้านล่าง ใช้ตรวจเทียบรากที่คุณตรึงไว้แล้ว บรรทัดเหล่านี้เองใช้เป็นรากความเชื่อถือไม่ได้ ในบันทึกระบบของพยาน รากแต่ละเวอร์ชันเพิ่มบรรทัด sha256 หนึ่งบรรทัด บรรทัดรหัสคีย์ครอบคลุมทุกบรรทัด sha256 ถัดลงไปและจะปรากฏอีกครั้งเมื่อชุดคีย์เปลี่ยนเท่านั้น
 
 trust.copy.thisfiledescribesthev1chaininthev1chainsow = ไฟล์นี้อธิบายสายโซ่ v1 ด้วยข้อความจากสายโซ่นั้น และแสดงตรงตามที่เผยแพร่
 
@@ -168,9 +176,89 @@ trust.copy.verifyreleasechecksonev2recorditwalksfromyo = verify-release ตร�
 
 trust.copy.wecouldntcompletethecheckusuallyanetworkora = เราตรวจสอบให้เสร็จไม่ได้ ส่วนใหญ่มาจากปัญหาเครือข่ายหรือความพร้อมใช้งานฝั่งเรา กรณีนี้ต่างจากการตรวจสอบไม่ผ่าน และใช้เป็นหลักฐานว่ารายการผิดไม่ได้
 
+trust.diag.artifactsmanifestsproofsmusteachbearrays = artifacts/manifests/proofs must each be arrays
+
+trust.diag.brokenchainlinkentrydeclaresprevsha256declare = broken chain link: entry declares prev_sha256={ $declared } but the actual previous entry hashes to { $actual }
+
+trust.diag.candidatewasnotalreadyinnormalizedformrefusin = candidate was not already in normalized form — refusing to link a URL that differs from what it will actually resolve to
+
+trust.diag.couldnotfetchthepinnedpublickey = could not fetch the pinned public key
+
+trust.diag.couldnotparseminisignkeyidfromthepublickey = could not parse minisign key id from the public-key file
+
+trust.diag.couldnotruntheverifiererror = could not run the verifier: { $error }
+
+trust.diag.credentialsnotallowedinarawlink = credentials not allowed in a raw link
+
+trust.diag.entrybodyisnotvalidjson = entry body is not valid JSON
+
+trust.diag.entryhasnoproductfield = entry has no product field
+
+trust.diag.entryhasnoversionfield = entry has no version field
+
+trust.diag.fragmentnotallowedinarawlink = fragment not allowed in a raw link
+
+trust.diag.hostmustbeexpectedgothost = host must be { $expected }, got { $host }
+
+trust.diag.minisignverificationfailederror = minisign verification failed: { $error }
+
+trust.diag.nocanonicalartifactrouteforproductproduct = no canonical artifact route for product { $product }
+
+trust.diag.nonasciivalueatpath = non-ASCII value at { $path }
+
+trust.diag.nondefaultportnotallowed = non-default port not allowed
+
+trust.diag.notaparseableurl = not a parseable URL
+
 trust.diag.operatordecision2026081218 = ผู้ดำเนินการตัดสินใจเมื่อ 2026-08-12/18
 
 trust.diag.operatordecision2026081218publicationisdelib = ผู้ดำเนินการตัดสินใจเมื่อ 2026-08-12/18 ให้พักการเผยแพร่
+
+trust.diag.pathcontainsadoubledseparator = path contains a doubled separator
+
+trust.diag.pathcontainsanencodedseparatorordotsegmentam = path contains an encoded separator or dot-segment ambiguity
+
+trust.diag.pathmustnameonefiledirectlyunderprefix = path must name one file directly under { $prefix }
+
+trust.diag.pointerbodyisnotvalidjson = pointer body is not valid JSON
+
+trust.diag.pointerismissingarequiredfield = pointer is missing a required field
+
+trust.diag.prevmismatchcommentcommentbodybody = prev mismatch: comment={ $comment } body={ $body }
+
+trust.diag.prevsha256mustbeexactly64lowercasehexcharact = prev_sha256 must be exactly 64 lowercase hex characters
+
+trust.diag.prevversionfieldmissinguseemptystringatgenes = prev_version field missing (use empty string at genesis)
+
+trust.diag.productmismatchcommentcommentbodybody = product mismatch: comment={ $comment } body={ $body }
+
+trust.diag.publishedutcmustbeexactlyyyyymmddthhmmsszg = published_utc must be exactly YYYY-MM-DDTHH:MM:SSZ, got { $value }
+
+trust.diag.querystringnotallowedinarawlink = query string not allowed in a raw link
+
+trust.diag.schememustbehttpsgotscheme = scheme must be https, got { $scheme }
+
+trust.diag.seq1mustbegenesisprevsha256allzeroandprev = seq=1 must be genesis: prev_sha256 all-zero and prev_version empty
+
+trust.diag.seqmismatchcommentcommentbodybody = seq mismatch: comment={ $comment } body={ $body }
+
+trust.diag.seqmustbeapositiveintegergotvalue = seq must be a positive integer, got { $value }
+
+trust.diag.sha256mismatchcommentcommentbodybody = sha256 mismatch: comment={ $comment } body={ $body }
+
+trust.diag.signatureverifiedbutnotrustedcommentwasreturn = signature verified but no trusted comment was returned
+
+trust.diag.signedatvaliduntilmustbeexactlyyyyymmddthh = signed_at/valid_until must be exactly YYYY-MM-DDTHH:MM:SSZ
+
+trust.diag.thesignedfreshnesspointercouldnotbefetched = the signed freshness pointer could not be fetched
+
+trust.diag.thesignedfreshnesspointerdidnotverifydetail = the signed freshness pointer did not verify: { $detail }
+
+trust.diag.trustedcommentbindingfaileddetail = trusted-comment binding failed: { $detail }
+
+trust.diag.trustedcommentisnotav1entrycommentcomment = trusted comment is not a v1 entry comment: { $comment }
+
+trust.diag.versionmismatchcommentcommentbodybody = version mismatch: comment={ $comment } body={ $body }
 
 trust.evidence.linkcount = { $count ->
     *[other] ลิงก์ตรงด้านล่าง { $count } ลิงก์
@@ -204,6 +292,10 @@ trust.keys.thewitnesslogonsolpbcorg = บันทึกระบบของพ
 trust.page.aboutthisregister = เกี่ยวกับทะเบียนนี้
 
 trust.page.aboutthisregistertrustsolstoneapp = เกี่ยวกับทะเบียนนี้ — trust.solstone.app
+
+trust.page.acceptedexit0 = { $tok }, รหัสออก 0
+
+trust.page.acceptedreleaserecordexit0 = { $tok }, รหัสออก 0
 
 trust.page.active = ใช้งานอยู่
 
@@ -257,9 +349,9 @@ trust.page.home = หน้าหลัก
 
 trust.page.immutableentry = รายการที่แก้ไขไม่ได้
 
-trust.page.issuedat = ออกเมื่อ
-
 trust.page.issuetime = เวลาที่ออก
+
+trust.page.issuedat = ออกเมื่อ
 
 trust.page.keys = คีย์
 
@@ -281,11 +373,15 @@ trust.page.minisignsignatureovertheentry = ลายเซ็น minisign ขอ
 
 trust.page.minisignsignatureoverthepointer = ลายเซ็น minisign ของตัวชี้
 
+trust.page.missingsubject = ไม่มีหัวข้อรายการ
+
 trust.page.mutablelatestpointer = ตัวชี้รุ่นล่าสุดที่แก้ไขได้
 
 trust.page.namesand = { $items }
 
 trust.page.nativeproofreceipts = หลักฐานการทดสอบแบบเนทีฟ
+
+trust.page.noevidenceobjectatname = ไม่มีออบเจ็กต์หลักฐานที่ { $name }
 
 trust.page.nopublishdate = ไม่มีวันที่เผยแพร่
 
@@ -295,9 +391,13 @@ trust.page.norecordatthisversion = ไม่มีรายการของเ
 
 trust.page.norecordatthisversiontrustsolstoneapp = ไม่มีรายการของเวอร์ชันนี้ — trust.solstone.app
 
+trust.page.norecordwasconstructedforthisproduct = ไม่ได้สร้างรายการข้อมูลสำหรับผลิตภัณฑ์นี้
+
 trust.page.norecordsinthisregister = ไม่มีรายการในทะเบียนนี้
 
 trust.page.notarawlink = ไม่ใช่ลิงก์ข้อมูลดิบ
+
+trust.page.notcheckedbecausethetipentryitselfcouldnotb = ไม่ได้ตรวจสอบ เพราะสร้างรายการสุดท้ายเองไม่ได้
 
 trust.page.notfoundtrustsolstoneapp = ไม่พบ — trust.solstone.app
 
@@ -311,11 +411,11 @@ trust.page.policysha256 = sha256 ของนโยบาย
 
 trust.page.product = ผลิตภัณฑ์
 
-trust.page.products = ผลิตภัณฑ์
-
 trust.page.producttrustsolstoneapp = { $product } — { $tok }
 
 trust.page.productversiontrustsolstoneapp = { $product } { $version } — { $tok }
+
+trust.page.products = ผลิตภัณฑ์
 
 trust.page.rawevidence = หลักฐานดิบ
 
@@ -327,9 +427,13 @@ trust.page.readingtheresult = วิธีอ่านผล
 
 trust.page.record = รายการข้อมูล
 
+trust.page.recordproduct = ผลิตภัณฑ์ในรายการ
+
 trust.page.recordedbytes = ไบต์ที่บันทึกไว้
 
-trust.page.recordproduct = ผลิตภัณฑ์ในรายการ
+trust.page.rejectedexit11 = { $tok }, รหัสออก 1
+
+trust.page.rejectedexit12 = { $tok }, รหัสออก 1
 
 trust.page.releasemanifests = แมนิเฟสต์รุ่น
 
@@ -376,6 +480,8 @@ trust.page.softwarepublicationregistersummary = สรุปทะเบีย�
 trust.page.softwareregister = ทะเบียนซอฟต์แวร์
 
 trust.page.softwaretrustsolstoneapp = ซอฟต์แวร์ — trust.solstone.app
+
+trust.page.state = { $state }
 
 trust.page.status = สถานะ
 
@@ -459,17 +565,42 @@ trust.product.summaryjournalcount = { $count ->
 
 trust.software.journalplatforms = รายการล่าสุดของ journal คือ { $version } ระบุไฟล์สำหรับ { $platforms }
 
+trust.verify.accepted = { $tok }
+
+trust.verify.acceptedreleaserecordproductversion = { $tok } { $product } { $version }
+
+trust.verify.advisoriesbody = { $kind ->
+     [none] { $sp2 }advisories     none
+    *[list] { $sp2 }advisories     { $body }
+}
+
+trust.verify.fetchedcountobjects = { $count ->
+    *[other] { $sp2 }fetched { $count } object(s)
+}
+
+trust.verify.fetchedcountobjectsbeforerejecting = { $count ->
+    *[other] { $sp2 }fetched { $count } object(s) before rejecting
+}
+
+trust.verify.rejectedlinkreason = { $tok } { $link }/{ $reason }
+
+trust.verify.rejectedreason = { $tok } { $reason }
+
+trust.verify.rolefailedreason = { $sp4 }{ $role } failed ({ $reason })
+
+trust.verify.rolestatevversion = { $sp4 }{ $role } { $state } (v{ $version })
+
 trust.vocab.afiledidnotmatchitssigneddescription = ไฟล์ไม่ตรงกับรายละเอียดที่ลงลายเซ็นไว้
 
 trust.vocab.afiledidnotparse = แยกวิเคราะห์ไฟล์ไม่ได้
 
-trust.vocab.anolderversionwasservedthanonealreadyseen = ได้รับเวอร์ชันเก่ากว่าเวอร์ชันที่เคยได้รับแล้ว
-
 trust.vocab.asignaturedidnotcheckout = ลายเซ็นไม่ผ่านการตรวจสอบ
 
-trust.vocab.asserteduntil = ยืนยันไว้ถึง
-
 trust.vocab.av1objectdidnotmatchthemanifest = ออบเจ็กต์ v1 ไม่ตรงกับแมนิเฟสต์
+
+trust.vocab.anolderversionwasservedthanonealreadyseen = ได้รับเวอร์ชันเก่ากว่าเวอร์ชันที่เคยได้รับแล้ว
+
+trust.vocab.asserteduntil = ยืนยันไว้ถึง
 
 trust.vocab.couldnotbechecked = ตรวจสอบไม่ได้
 
@@ -533,6 +664,8 @@ trust.vocab.solstonetransparencyverifyreleaseroottufrootj2 = { $cmd }{ $product 
 
 trust.vocab.solstonetransparencyverifyv2roottufrootjsonm = { $cmd }{ $metadata }{ $cmd2 }{ $targets }
 
+trust.vocab.thecheckreportedreason = การตรวจสอบรายงานว่า "{ $reason }"
+
 trust.vocab.thecheckersownsavedstatedidnotreadback = อ่านสถานะที่ตัวตรวจสอบบันทึกเองกลับมาไม่ได้
 
 trust.vocab.thejournal = journal
@@ -580,3 +713,11 @@ trust.vocab.whatthev1recordsdonotprove = สิ่งที่รายการ
 trust.vocab.whatthev1recordsprove = สิ่งที่รายการ v1 ยืนยันได้
 
 trust.vocab.withthesamepinnedtufrootjsonnametherecordb = ใช้ tuf-root.json ที่ตรึงไว้ฉบับเดิม ระบุรายการด้วยรหัสผลิตภัณฑ์และเวอร์ชันตามพาธของรายการ software/PRODUCT/VERSION โดยไม่ใช้ชื่อที่แสดง แล้วรันคำสั่งนี้:
+
+trust.verify.detailline = { $sp2 }detail: { $detail }
+
+trust.verify.evaluatedat = { $sp2 }evaluated at   { $when }
+
+trust.verify.fingerprintline = { $sp2 }fingerprint    { $fingerprint }
+
+trust.verify.rolestate = { $sp4 }{ $role } { $state }
