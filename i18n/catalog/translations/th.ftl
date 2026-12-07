@@ -373,7 +373,7 @@ trust.page.minisignsignatureovertheentry = ลายเซ็น minisign ขอ
 
 trust.page.minisignsignatureoverthepointer = ลายเซ็น minisign ของตัวชี้
 
-trust.page.missingsubject = ไม่มีหัวข้อรายการ
+trust.page.missingsubject = ไม่ระบุเรื่อง
 
 trust.page.mutablelatestpointer = ตัวชี้รุ่นล่าสุดที่แก้ไขได้
 
@@ -397,7 +397,7 @@ trust.page.norecordsinthisregister = ไม่มีรายการในท�
 
 trust.page.notarawlink = ไม่ใช่ลิงก์ข้อมูลดิบ
 
-trust.page.notcheckedbecausethetipentryitselfcouldnotb = ไม่ได้ตรวจสอบ เพราะสร้างรายการสุดท้ายเองไม่ได้
+trust.page.notcheckedbecausethetipentryitselfcouldnotb = ไม่ได้ตรวจสอบ เพราะสร้างตัวรายการล่าสุดไม่ได้
 
 trust.page.notfoundtrustsolstoneapp = ไม่พบ — trust.solstone.app
 
