@@ -297,7 +297,7 @@ trust.page.acceptedexit0 = { $tok }，退出码 0
 
 trust.page.acceptedreleaserecordexit0 = { $tok }，退出码 0
 
-trust.page.active = 有效
+trust.page.active = 在用
 
 trust.page.algorithm = 算法
 
@@ -674,7 +674,7 @@ trust.vocab.solstonetransparencyverifyv2roottufrootjsonm = { $cmd }{ $metadata }
 
 trust.vocab.thecheckersownsavedstatedidnotreadback = 无法读回验证器保存的状态
 
-trust.vocab.thecheckreportedreason = 检查报告“{ $reason }”
+trust.vocab.thecheckreportedreason = 检查报出“{ $reason }”
 
 trust.vocab.thejournal = journal
 
