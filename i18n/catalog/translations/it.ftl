@@ -90,6 +90,14 @@ trust.copy.thecommandexited2becauseitcouldntreaditsinp = il comando è uscito co
 
 trust.copy.thecommandexited2becausethepinnedrootcouldnt = il comando è uscito con 2 perché non è stato possibile leggere la radice con pin; il controllo non è avvenuto, il che è diverso da un controllo non riuscito e non è una prova sull'albo.
 
+trust.copy.thecommandprintedacceptedandexited0theregist = il comando ha stampato { $tok } ed è uscito con 0: l'albo che hai recuperato corrisponde a ciò che è stato firmato dalle chiavi autorizzate dalla tua radice con pin, i byte di ogni registro corrispondono alla loro descrizione firmata e nessuna finestra di validità firmata era scaduta quando lo hai eseguito.
+
+trust.copy.thecommandprintedacceptedreleaserecordandexit = il comando ha stampato { $tok } ed è uscito con 0: il registro ha superato la verifica attraverso la tua radice con pin, la sua firma è risultata valida rispetto a una chiave autorizzata e ogni file che nomina è stato recuperato e corrispondeva alla lunghezza messa a registro e allo { $tok2 }.
+
+trust.copy.thecommandprintedrejectedwithareasonandexite1 = il comando ha stampato { $tok } con un motivo ed è uscito con 1; leggi il motivo. "{ $tok2 }" significa che una delle finestre di validità firmate di sol pbc è scaduta (un fatto sull'asserzione di sol pbc, non sulla firma di alcun registro). "{ $tok3 }" o "{ $tok4 }" significa che non è stato possibile recuperare un oggetto e il controllo non è stato completato. "{ $tok5 }" indica un file sulla tua macchina, non l'albo; "{ $tok6 }" significa che non è stato possibile leggere o interpretare un file; la riga di dettaglio nomina il campo, non sempre il file, quindi al primo avvio controlla per primo il file della radice che hai salvato. qualsiasi altro motivo significa che ciò che { $tok7 } ha servito non ha superato il controllo.
+
+trust.copy.thecommandprintedrejectedwithareasonandexite2 = il comando ha stampato { $tok } con un motivo ed è uscito con 1; leggi il motivo. { $tok2 } significa che l'id del prodotto o la versione che hai digitato non è un nome valido; { $tok3 } significa che non esiste nessun registro con quell'id di prodotto e quella versione, il che è una lacuna nell'albo, non una prova su una versione. un motivo legato al trust-store indica un file sulla tua macchina. un motivo legato a un recupero significa che non è stato possibile recuperare un file e il controllo non è stato completato. { $tok4 } significa lo stesso che nel metodo 2. qualsiasi altro motivo, con il comando stampato qui, significa che l'albo, il registro o un file che esso nomina non ha superato il controllo per come ti è stato servito.
+
 trust.copy.thedistributedfilesthemselvesarenthostedonthi = i file distribuiti stessi non sono ospitati su questa superficie di prova. i loro nomi e hash sono dichiarati nel registro firmato sopra. verificali calcolando l'hash del file che hai e confrontandolo con l'hash qui, non seguendo un link.
 
 trust.copy.theproductsbelowaretheoneswevepublishedatle = i prodotti sotto sono quelli per cui abbiamo pubblicato almeno un registro firmato. un prodotto che non è elencato, o una lacuna tra due versioni messe a registro di un prodotto che lo è, non è una prova che non sia stato rilasciato niente. vuol dire che il nostro albo non ne ha un registro, il che è un fatto sul nostro albo, non su ciò che abbiamo distribuito.
@@ -176,9 +184,89 @@ trust.copy.verifyreleasechecksonev2recorditwalksfromyo = verify-release controll
 
 trust.copy.wecouldntcompletethecheckusuallyanetworkora = non è stato possibile completare il controllo, di solito un problema di rete o di disponibilità dalla nostra parte; è diverso da un controllo non riuscito e non è una prova che il registro sia sbagliato.
 
+trust.diag.artifactsmanifestsproofsmusteachbearrays = artifacts/manifests/proofs must each be arrays
+
+trust.diag.brokenchainlinkentrydeclaresprevsha256declare = broken chain link: entry declares prev_sha256={ $declared } but the actual previous entry hashes to { $actual }
+
+trust.diag.candidatewasnotalreadyinnormalizedformrefusin = candidate was not already in normalized form — refusing to link a URL that differs from what it will actually resolve to
+
+trust.diag.couldnotfetchthepinnedpublickey = could not fetch the pinned public key
+
+trust.diag.couldnotparseminisignkeyidfromthepublickey = could not parse minisign key id from the public-key file
+
+trust.diag.couldnotruntheverifiererror = could not run the verifier: { $error }
+
+trust.diag.credentialsnotallowedinarawlink = credentials not allowed in a raw link
+
+trust.diag.entrybodyisnotvalidjson = entry body is not valid JSON
+
+trust.diag.entryhasnoproductfield = entry has no product field
+
+trust.diag.entryhasnoversionfield = entry has no version field
+
+trust.diag.fragmentnotallowedinarawlink = fragment not allowed in a raw link
+
+trust.diag.hostmustbeexpectedgothost = host must be { $expected }, got { $host }
+
+trust.diag.minisignverificationfailederror = minisign verification failed: { $error }
+
+trust.diag.nocanonicalartifactrouteforproductproduct = no canonical artifact route for product { $product }
+
+trust.diag.nonasciivalueatpath = non-ASCII value at { $path }
+
+trust.diag.nondefaultportnotallowed = non-default port not allowed
+
+trust.diag.notaparseableurl = not a parseable URL
+
 trust.diag.operatordecision2026081218 = decisione dell'operatore, 2026-08-12/18
 
 trust.diag.operatordecision2026081218publicationisdelib = decisione dell'operatore, 2026-08-12/18: la pubblicazione è deliberatamente in pausa
+
+trust.diag.pathcontainsadoubledseparator = path contains a doubled separator
+
+trust.diag.pathcontainsanencodedseparatorordotsegmentam = path contains an encoded separator or dot-segment ambiguity
+
+trust.diag.pathmustnameonefiledirectlyunderprefix = path must name one file directly under { $prefix }
+
+trust.diag.pointerbodyisnotvalidjson = pointer body is not valid JSON
+
+trust.diag.pointerismissingarequiredfield = pointer is missing a required field
+
+trust.diag.prevmismatchcommentcommentbodybody = prev mismatch: comment={ $comment } body={ $body }
+
+trust.diag.prevsha256mustbeexactly64lowercasehexcharact = prev_sha256 must be exactly 64 lowercase hex characters
+
+trust.diag.prevversionfieldmissinguseemptystringatgenes = prev_version field missing (use empty string at genesis)
+
+trust.diag.productmismatchcommentcommentbodybody = product mismatch: comment={ $comment } body={ $body }
+
+trust.diag.publishedutcmustbeexactlyyyyymmddthhmmsszg = published_utc must be exactly YYYY-MM-DDTHH:MM:SSZ, got { $value }
+
+trust.diag.querystringnotallowedinarawlink = query string not allowed in a raw link
+
+trust.diag.schememustbehttpsgotscheme = scheme must be https, got { $scheme }
+
+trust.diag.seq1mustbegenesisprevsha256allzeroandprev = seq=1 must be genesis: prev_sha256 all-zero and prev_version empty
+
+trust.diag.seqmismatchcommentcommentbodybody = seq mismatch: comment={ $comment } body={ $body }
+
+trust.diag.seqmustbeapositiveintegergotvalue = seq must be a positive integer, got { $value }
+
+trust.diag.sha256mismatchcommentcommentbodybody = sha256 mismatch: comment={ $comment } body={ $body }
+
+trust.diag.signatureverifiedbutnotrustedcommentwasreturn = signature verified but no trusted comment was returned
+
+trust.diag.signedatvaliduntilmustbeexactlyyyyymmddthh = signed_at/valid_until must be exactly YYYY-MM-DDTHH:MM:SSZ
+
+trust.diag.thesignedfreshnesspointercouldnotbefetched = the signed freshness pointer could not be fetched
+
+trust.diag.thesignedfreshnesspointerdidnotverifydetail = the signed freshness pointer did not verify: { $detail }
+
+trust.diag.trustedcommentbindingfaileddetail = trusted-comment binding failed: { $detail }
+
+trust.diag.trustedcommentisnotav1entrycommentcomment = trusted comment is not a v1 entry comment: { $comment }
+
+trust.diag.versionmismatchcommentcommentbodybody = version mismatch: comment={ $comment } body={ $body }
 
 trust.evidence.linkcount = { $count ->
     [one] { $count } link esatto sotto
@@ -216,6 +304,10 @@ trust.keys.thewitnesslogonsolpbcorg = il registro dei testimoni su solpbc.org
 trust.page.aboutthisregister = informazioni su questo albo
 
 trust.page.aboutthisregistertrustsolstoneapp = informazioni su questo albo — trust.solstone.app
+
+trust.page.acceptedexit0 = { $tok }, exit 0
+
+trust.page.acceptedreleaserecordexit0 = { $tok }, exit 0
 
 trust.page.active = attivo
 
@@ -293,11 +385,15 @@ trust.page.minisignsignatureovertheentry = firma minisign sull'elemento
 
 trust.page.minisignsignatureoverthepointer = firma minisign sul puntatore
 
+trust.page.missingsubject = soggetto mancante
+
 trust.page.mutablelatestpointer = puntatore mutabile all'ultimo
 
 trust.page.namesand = { $items }
 
 trust.page.nativeproofreceipts = ricevute di prova native
+
+trust.page.noevidenceobjectatname = nessun oggetto di prova in { $name }
 
 trust.page.nopublishdate = nessuna data di pubblicazione
 
@@ -309,7 +405,11 @@ trust.page.norecordatthisversiontrustsolstoneapp = nessun registro per questa ve
 
 trust.page.norecordsinthisregister = nessun registro in questo albo
 
+trust.page.norecordwasconstructedforthisproduct = nessun registro è stato costruito per questo prodotto
+
 trust.page.notarawlink = non un link grezzo
+
+trust.page.notcheckedbecausethetipentryitselfcouldnotb = non controllato perché non è stato possibile costruire l'ultimo elemento stesso
 
 trust.page.notfoundtrustsolstoneapp = non trovato — trust.solstone.app
 
@@ -342,6 +442,10 @@ trust.page.record = registro
 trust.page.recordedbytes = byte registrati
 
 trust.page.recordproduct = prodotto del registro
+
+trust.page.rejectedexit11 = { $tok }, exit 1
+
+trust.page.rejectedexit12 = { $tok }, exit 1
 
 trust.page.releasemanifests = manifest delle versioni
 
@@ -390,6 +494,8 @@ trust.page.softwarepublicationregistersummary = riepilogo dell'albo di pubblicaz
 trust.page.softwareregister = albo del software
 
 trust.page.softwaretrustsolstoneapp = software — trust.solstone.app
+
+trust.page.state = { $state }
 
 trust.page.status = stato
 
@@ -475,6 +581,43 @@ trust.product.summaryjournalcount = { $count ->
 
 trust.software.journalplatforms = il registro più recente del diario, { $version }, nomina i file per { $platforms }.
 
+trust.verify.accepted = { $tok }
+
+trust.verify.acceptedreleaserecordproductversion = { $tok } { $product } { $version }
+
+trust.verify.advisoriesbody = { $kind ->
+     [none] { $sp2 }advisories     none
+    *[list] { $sp2 }advisories     { $body }
+}
+
+trust.verify.detailline = { $sp2 }detail: { $detail }
+
+trust.verify.evaluatedat = { $sp2 }evaluated at   { $when }
+
+trust.verify.fetchedcountobjects = { $count ->
+     [one] { $sp2 }fetched { $count } object(s)
+     [many] { $sp2 }fetched { $count } object(s)
+    *[other] { $sp2 }fetched { $count } object(s)
+}
+
+trust.verify.fetchedcountobjectsbeforerejecting = { $count ->
+     [one] { $sp2 }fetched { $count } object(s) before rejecting
+     [many] { $sp2 }fetched { $count } object(s) before rejecting
+    *[other] { $sp2 }fetched { $count } object(s) before rejecting
+}
+
+trust.verify.fingerprintline = { $sp2 }fingerprint    { $fingerprint }
+
+trust.verify.rejectedlinkreason = { $tok } { $link }/{ $reason }
+
+trust.verify.rejectedreason = { $tok } { $reason }
+
+trust.verify.rolefailedreason = { $sp4 }{ $role } failed ({ $reason })
+
+trust.verify.rolestate = { $sp4 }{ $role } { $state }
+
+trust.verify.rolestatevversion = { $sp4 }{ $role } { $state } (v{ $version })
+
 trust.vocab.afiledidnotmatchitssigneddescription = un file non corrispondeva alla sua descrizione firmata
 
 trust.vocab.afiledidnotparse = non è stato possibile interpretare il formato di un file
@@ -550,6 +693,8 @@ trust.vocab.solstonetransparencyverifyreleaseroottufrootj2 = { $cmd }{ $product 
 trust.vocab.solstonetransparencyverifyv2roottufrootjsonm = { $cmd }{ $metadata }{ $cmd2 }{ $targets }
 
 trust.vocab.thecheckersownsavedstatedidnotreadback = il verificatore non è riuscito a rileggere il proprio stato salvato
+
+trust.vocab.thecheckreportedreason = il controllo ha riportato "{ $reason }"
 
 trust.vocab.thejournal = il diario
 
