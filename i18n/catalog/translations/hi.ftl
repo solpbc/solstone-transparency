@@ -89,6 +89,14 @@ trust.copy.thecommandexited2becauseitcouldntreaditsinp = कमांड अप�
 
 trust.copy.thecommandexited2becausethepinnedrootcouldnt = पिन किया गया रूट पढ़ा नहीं जा सका, इसलिए कमांड एग्ज़िट कोड 2 के साथ बंद हुई। जाँच हुई ही नहीं। यह जाँच में विफलता से अलग है और रजिस्टर के बारे में कोई प्रमाण नहीं है।
 
+trust.copy.thecommandprintedacceptedandexited0theregist = कमांड ने { $tok } दिखाया और एग्ज़िट कोड 0 के साथ पूरी हुई: आपने जो रजिस्टर मँगाया, वह आपके पिन किए गए रूट की अधिकृत कुंजियों से हस्ताक्षरित रजिस्टर से मेल खाता है, हर रिकॉर्ड के बाइट उसके हस्ताक्षरित वर्णन से मेल खाते हैं, और इसे चलाते समय कोई हस्ताक्षरित वैधता अवधि बीती नहीं थी।
+
+trust.copy.thecommandprintedacceptedreleaserecordandexit = कमांड ने { $tok } दिखाया और एग्ज़िट कोड 0 के साथ पूरी हुई: रिकॉर्ड आपके पिन किए गए रूट से सत्यापित हुआ, उसके हस्ताक्षर की जाँच एक अधिकृत कुंजी से हुई, और उसमें दर्ज हर फ़ाइल लाकर उसकी दर्ज लंबाई और { $tok2 } से मिलाई गई।
+
+trust.copy.thecommandprintedrejectedwithareasonandexite1 = कमांड ने एक कारण के साथ { $tok } दिखाया और एग्ज़िट कोड 1 के साथ बंद हुई; कारण पढ़ें। "{ $tok2 }" का अर्थ है कि sol pbc की एक हस्ताक्षरित वैधता अवधि बीत चुकी है (यह sol pbc के दावे के बारे में है, किसी रिकॉर्ड के हस्ताक्षर के बारे में नहीं)। "{ $tok3 }" या "{ $tok4 }" का अर्थ है कि कोई ऑब्जेक्ट लाया नहीं जा सका और जाँच पूरी नहीं हुई। "{ $tok5 }" रजिस्टर की नहीं, आपके कंप्यूटर की किसी फ़ाइल की समस्या दिखाता है; "{ $tok6 }" का अर्थ है कि कोई फ़ाइल पढ़ी या पार्स नहीं की जा सकी; विवरण पंक्ति हमेशा फ़ाइल नहीं, बल्कि फ़ील्ड का नाम बताती है, इसलिए पहली बार चलाने पर पहले अपनी सहेजी गई रूट फ़ाइल जाँचें। किसी भी अन्य कारण का अर्थ है कि { $tok7 } से मिला डेटा जाँच में सही नहीं निकला।
+
+trust.copy.thecommandprintedrejectedwithareasonandexite2 = कमांड ने एक कारण के साथ { $tok } दिखाया और एग्ज़िट कोड 1 के साथ बंद हुई; कारण पढ़ें। { $tok2 } का अर्थ है कि आपने जो उत्पाद ID या वर्शन टाइप किया वह मान्य नाम नहीं है; { $tok3 } का अर्थ है कि उस उत्पाद ID और वर्शन के तहत कोई रिकॉर्ड मौजूद नहीं है, जो रजिस्टर में कमी है, न कि किसी रिलीज़ के बारे में प्रमाण। ट्रस्ट-स्टोर से जुड़ा कारण आपके कंप्यूटर की किसी फ़ाइल की ओर इशारा करता है। डेटा लाने से जुड़ा कारण बताता है कि कोई फ़ाइल प्राप्त नहीं हो सकी और जाँच पूरी नहीं हुई। { $tok4 } का वही अर्थ है जो तरीका 2 में है। यहाँ दी गई कमांड के साथ किसी अन्य कारण का अर्थ है कि आपको मिला रजिस्टर, रिकॉर्ड या उसमें दर्ज कोई फ़ाइल जाँच में सही नहीं निकली।
+
 trust.copy.thedistributedfilesthemselvesarenthostedonthi = वितरित फ़ाइलें खुद इस प्रमाण साइट पर होस्ट नहीं की जातीं। ऊपर के हस्ताक्षरित रिकॉर्ड में उनके नाम और डाइजेस्ट दिए हैं। इनकी जाँच के लिए आपके पास जो फ़ाइल है उसका हैश निकालें और यहाँ दिए डाइजेस्ट से मिलाएँ। लिंक खोलकर यह जाँच नहीं होती।
 
 trust.copy.theproductsbelowaretheoneswevepublishedatle = नीचे वे उत्पाद हैं जिनका हमने कम से कम एक हस्ताक्षरित रिकॉर्ड प्रकाशित किया है। किसी उत्पाद का नाम न होना या किसी सूचीबद्ध उत्पाद के दो दर्ज वर्शन के बीच कोई रिकॉर्ड न होना इस बात का प्रमाण नहीं है कि उस बीच कुछ जारी नहीं हुआ। बस हमारे रजिस्टर में उसका रिकॉर्ड नहीं है। यह हमारे रजिस्टर के बारे में है। हमने क्या जारी किया, इसके बारे में कोई दावा नहीं है।
@@ -172,9 +180,89 @@ trust.copy.verifyreleasechecksonev2recorditwalksfromyo = verify-release एक v
 
 trust.copy.wecouldntcompletethecheckusuallyanetworkora = हम जाँच पूरी नहीं कर सके। आम तौर पर ऐसा हमारी तरफ़ के नेटवर्क या उपलब्धता की समस्या से होता है। यह जाँच में विफलता से अलग है और रिकॉर्ड के गलत होने का प्रमाण नहीं है।
 
+trust.diag.artifactsmanifestsproofsmusteachbearrays = artifacts/manifests/proofs must each be arrays
+
+trust.diag.brokenchainlinkentrydeclaresprevsha256declare = broken chain link: entry declares prev_sha256={ $declared } but the actual previous entry hashes to { $actual }
+
+trust.diag.candidatewasnotalreadyinnormalizedformrefusin = candidate was not already in normalized form — refusing to link a URL that differs from what it will actually resolve to
+
+trust.diag.couldnotfetchthepinnedpublickey = could not fetch the pinned public key
+
+trust.diag.couldnotparseminisignkeyidfromthepublickey = could not parse minisign key id from the public-key file
+
+trust.diag.couldnotruntheverifiererror = could not run the verifier: { $error }
+
+trust.diag.credentialsnotallowedinarawlink = credentials not allowed in a raw link
+
+trust.diag.entrybodyisnotvalidjson = entry body is not valid JSON
+
+trust.diag.entryhasnoproductfield = entry has no product field
+
+trust.diag.entryhasnoversionfield = entry has no version field
+
+trust.diag.fragmentnotallowedinarawlink = fragment not allowed in a raw link
+
+trust.diag.hostmustbeexpectedgothost = host must be { $expected }, got { $host }
+
+trust.diag.minisignverificationfailederror = minisign verification failed: { $error }
+
+trust.diag.nocanonicalartifactrouteforproductproduct = no canonical artifact route for product { $product }
+
+trust.diag.nonasciivalueatpath = non-ASCII value at { $path }
+
+trust.diag.nondefaultportnotallowed = non-default port not allowed
+
+trust.diag.notaparseableurl = not a parseable URL
+
 trust.diag.operatordecision2026081218 = संचालक का फ़ैसला, 2026-08-12/18
 
 trust.diag.operatordecision2026081218publicationisdelib = संचालक का फ़ैसला, 2026-08-12/18: प्रकाशन जानबूझकर रोका गया है
+
+trust.diag.pathcontainsadoubledseparator = path contains a doubled separator
+
+trust.diag.pathcontainsanencodedseparatorordotsegmentam = path contains an encoded separator or dot-segment ambiguity
+
+trust.diag.pathmustnameonefiledirectlyunderprefix = path must name one file directly under { $prefix }
+
+trust.diag.pointerbodyisnotvalidjson = pointer body is not valid JSON
+
+trust.diag.pointerismissingarequiredfield = pointer is missing a required field
+
+trust.diag.prevmismatchcommentcommentbodybody = prev mismatch: comment={ $comment } body={ $body }
+
+trust.diag.prevsha256mustbeexactly64lowercasehexcharact = prev_sha256 must be exactly 64 lowercase hex characters
+
+trust.diag.prevversionfieldmissinguseemptystringatgenes = prev_version field missing (use empty string at genesis)
+
+trust.diag.productmismatchcommentcommentbodybody = product mismatch: comment={ $comment } body={ $body }
+
+trust.diag.publishedutcmustbeexactlyyyyymmddthhmmsszg = published_utc must be exactly YYYY-MM-DDTHH:MM:SSZ, got { $value }
+
+trust.diag.querystringnotallowedinarawlink = query string not allowed in a raw link
+
+trust.diag.schememustbehttpsgotscheme = scheme must be https, got { $scheme }
+
+trust.diag.seq1mustbegenesisprevsha256allzeroandprev = seq=1 must be genesis: prev_sha256 all-zero and prev_version empty
+
+trust.diag.seqmismatchcommentcommentbodybody = seq mismatch: comment={ $comment } body={ $body }
+
+trust.diag.seqmustbeapositiveintegergotvalue = seq must be a positive integer, got { $value }
+
+trust.diag.sha256mismatchcommentcommentbodybody = sha256 mismatch: comment={ $comment } body={ $body }
+
+trust.diag.signatureverifiedbutnotrustedcommentwasreturn = signature verified but no trusted comment was returned
+
+trust.diag.signedatvaliduntilmustbeexactlyyyyymmddthh = signed_at/valid_until must be exactly YYYY-MM-DDTHH:MM:SSZ
+
+trust.diag.thesignedfreshnesspointercouldnotbefetched = the signed freshness pointer could not be fetched
+
+trust.diag.thesignedfreshnesspointerdidnotverifydetail = the signed freshness pointer did not verify: { $detail }
+
+trust.diag.trustedcommentbindingfaileddetail = trusted-comment binding failed: { $detail }
+
+trust.diag.trustedcommentisnotav1entrycommentcomment = trusted comment is not a v1 entry comment: { $comment }
+
+trust.diag.versionmismatchcommentcommentbodybody = version mismatch: comment={ $comment } body={ $body }
 
 trust.evidence.linkcount = { $count ->
     [one] नीचे { $count } सटीक लिंक
@@ -211,6 +299,10 @@ trust.keys.thewitnesslogonsolpbcorg = solpbc.org पर गवाह लॉग
 trust.page.aboutthisregister = इस रजिस्टर के बारे में
 
 trust.page.aboutthisregistertrustsolstoneapp = इस रजिस्टर के बारे में · trust.solstone.app
+
+trust.page.acceptedexit0 = { $tok }, एग्ज़िट कोड 0
+
+trust.page.acceptedreleaserecordexit0 = { $tok }, एग्ज़िट कोड 0
 
 trust.page.active = सक्रिय
 
@@ -288,11 +380,15 @@ trust.page.minisignsignatureovertheentry = प्रविष्टि पर mi
 
 trust.page.minisignsignatureoverthepointer = पॉइंटर पर minisign हस्ताक्षर
 
+trust.page.missingsubject = विषय मौजूद नहीं
+
 trust.page.mutablelatestpointer = बदला जा सकने वाला नवीनतम पॉइंटर
 
 trust.page.namesand = { $items }
 
 trust.page.nativeproofreceipts = मूल जाँच की पुष्टियाँ
+
+trust.page.noevidenceobjectatname = { $name } पर कोई प्रमाण ऑब्जेक्ट नहीं
 
 trust.page.nopublishdate = प्रकाशन की तारीख नहीं है
 
@@ -304,7 +400,11 @@ trust.page.norecordatthisversiontrustsolstoneapp = इस वर्शन का
 
 trust.page.norecordsinthisregister = इस रजिस्टर में कोई रिकॉर्ड नहीं है
 
+trust.page.norecordwasconstructedforthisproduct = इस उत्पाद का कोई रिकॉर्ड तैयार नहीं हुआ
+
 trust.page.notarawlink = मूल फ़ाइल का सीधा लिंक नहीं है
+
+trust.page.notcheckedbecausethetipentryitselfcouldnotb = जाँच नहीं हुई क्योंकि आखिरी प्रविष्टि ही तैयार नहीं हो सकी
 
 trust.page.notfoundtrustsolstoneapp = नहीं मिला · trust.solstone.app
 
@@ -337,6 +437,10 @@ trust.page.record = रिकॉर्ड
 trust.page.recordedbytes = दर्ज बाइट
 
 trust.page.recordproduct = रिकॉर्ड में दर्ज उत्पाद
+
+trust.page.rejectedexit11 = { $tok }, एग्ज़िट कोड 1
+
+trust.page.rejectedexit12 = { $tok }, एग्ज़िट कोड 1
 
 trust.page.releasemanifests = रिलीज़ के मैनिफ़ेस्ट
 
@@ -384,6 +488,8 @@ trust.page.softwarepublicationregistersummary = सॉफ़्टवेयर �
 trust.page.softwareregister = सॉफ़्टवेयर रजिस्टर
 
 trust.page.softwaretrustsolstoneapp = सॉफ़्टवेयर · trust.solstone.app
+
+trust.page.state = { $state }
 
 trust.page.status = स्थिति
 
@@ -468,6 +574,41 @@ trust.product.summaryjournalcount = { $count ->
 
 trust.software.journalplatforms = जर्नल का सबसे नया रिकॉर्ड { $version } है। उसमें { $platforms } के लिए फ़ाइलें दर्ज हैं।
 
+trust.verify.accepted = { $tok }
+
+trust.verify.acceptedreleaserecordproductversion = { $tok } { $product } { $version }
+
+trust.verify.advisoriesbody = { $kind ->
+     [none] { $sp2 }advisories     none
+    *[list] { $sp2 }advisories     { $body }
+}
+
+trust.verify.detailline = { $sp2 }detail: { $detail }
+
+trust.verify.evaluatedat = { $sp2 }evaluated at   { $when }
+
+trust.verify.fetchedcountobjects = { $count ->
+     [one] { $sp2 }fetched { $count } object(s)
+    *[other] { $sp2 }fetched { $count } object(s)
+}
+
+trust.verify.fetchedcountobjectsbeforerejecting = { $count ->
+     [one] { $sp2 }fetched { $count } object(s) before rejecting
+    *[other] { $sp2 }fetched { $count } object(s) before rejecting
+}
+
+trust.verify.fingerprintline = { $sp2 }fingerprint    { $fingerprint }
+
+trust.verify.rejectedlinkreason = { $tok } { $link }/{ $reason }
+
+trust.verify.rejectedreason = { $tok } { $reason }
+
+trust.verify.rolefailedreason = { $sp4 }{ $role } failed ({ $reason })
+
+trust.verify.rolestate = { $sp4 }{ $role } { $state }
+
+trust.verify.rolestatevversion = { $sp4 }{ $role } { $state } (v{ $version })
+
 trust.vocab.afiledidnotmatchitssigneddescription = एक फ़ाइल उसके हस्ताक्षरित वर्णन से मेल नहीं खाई
 
 trust.vocab.afiledidnotparse = एक फ़ाइल पढ़ी नहीं जा सकी
@@ -543,6 +684,8 @@ trust.vocab.solstonetransparencyverifyreleaseroottufrootj2 = { $cmd }{ $product 
 trust.vocab.solstonetransparencyverifyv2roottufrootjsonm = { $cmd }{ $metadata }{ $cmd2 }{ $targets }
 
 trust.vocab.thecheckersownsavedstatedidnotreadback = जाँच करने वाले टूल की अपनी सहेजी स्थिति वापस पढ़ी नहीं जा सकी
+
+trust.vocab.thecheckreportedreason = जाँच ने "{ $reason }" बताया
 
 trust.vocab.thejournal = जर्नल
 
