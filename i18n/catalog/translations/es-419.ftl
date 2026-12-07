@@ -596,3 +596,148 @@ trust.vocab.whatthev1recordsdonotprove = qué no demuestran los registros v1
 trust.vocab.whatthev1recordsprove = qué demuestran los registros v1
 
 trust.vocab.withthesamepinnedtufrootjsonnametherecordb = con el mismo tuf-root.json anclado, nombra el registro por su id de producto y su versión tal como aparecen en la ruta del registro, software/PRODUCT/VERSION, no por su nombre visible, después ejecuta:
+
+trust.copy.thecommandprintedacceptedandexited0theregist = el comando imprimió { $tok } y salió con 0: el índice que obtuviste coincide con lo que firmaron las claves que autoriza tu raíz anclada, los bytes de cada registro coinciden con su descripción firmada y ningún plazo de validez firmado había vencido cuando lo ejecutaste.
+
+trust.copy.thecommandprintedacceptedreleaserecordandexit = el comando imprimió { $tok } y salió con 0: el registro se verificó a través de tu raíz anclada, su firma pasó la revisión frente a una clave autorizada y cada archivo que nombra se obtuvo y coincidió con su longitud registrada y su { $tok2 }.
+
+trust.copy.thecommandprintedrejectedwithareasonandexite1 = el comando imprimió { $tok } con un motivo y salió con 1; lee el motivo. "{ $tok2 }" significa que venció uno de los plazos de validez firmados de sol pbc (un hecho sobre la afirmación de sol pbc, no sobre la firma de ningún registro). "{ $tok3 }" o "{ $tok4 }" significa que no se pudo obtener un objeto y la revisión no se completó. "{ $tok5 }" apunta a un archivo en tu computadora, no al índice; "{ $tok6 }" significa que no se pudo leer o analizar un archivo; la línea de detalle nombra el campo, no siempre el archivo, así que en una primera ejecución revisa primero el archivo raíz que guardaste. cualquier otro motivo significa que lo que sirvió { $tok7 } no pasó la revisión.
+
+trust.copy.thecommandprintedrejectedwithareasonandexite2 = el comando imprimió { $tok } con un motivo y salió con 1; lee el motivo. { $tok2 } significa que el id de producto o la versión que escribiste no es un nombre válido; { $tok3 } significa que no existe ningún registro con ese id de producto y esa versión, lo que es un hueco en el índice, no evidencia sobre una publicación. un motivo sobre el almacén de confianza apunta a un archivo en tu computadora. un motivo sobre una obtención significa que no se pudo recuperar un archivo y la revisión no se completó. { $tok4 } significa lo mismo que en el método 2. cualquier otro motivo, con el comando tal como aparece aquí, significa que el índice, el registro o un archivo que nombra no pasó la revisión tal como se te sirvió.
+
+trust.diag.artifactsmanifestsproofsmusteachbearrays = artifacts/manifests/proofs must each be arrays
+
+trust.diag.brokenchainlinkentrydeclaresprevsha256declare = broken chain link: entry declares prev_sha256={ $declared } but the actual previous entry hashes to { $actual }
+
+trust.diag.candidatewasnotalreadyinnormalizedformrefusin = candidate was not already in normalized form — refusing to link a URL that differs from what it will actually resolve to
+
+trust.diag.couldnotfetchthepinnedpublickey = could not fetch the pinned public key
+
+trust.diag.couldnotparseminisignkeyidfromthepublickey = could not parse minisign key id from the public-key file
+
+trust.diag.couldnotruntheverifiererror = could not run the verifier: { $error }
+
+trust.diag.credentialsnotallowedinarawlink = credentials not allowed in a raw link
+
+trust.diag.entrybodyisnotvalidjson = entry body is not valid JSON
+
+trust.diag.entryhasnoproductfield = entry has no product field
+
+trust.diag.entryhasnoversionfield = entry has no version field
+
+trust.diag.fragmentnotallowedinarawlink = fragment not allowed in a raw link
+
+trust.diag.hostmustbeexpectedgothost = host must be { $expected }, got { $host }
+
+trust.diag.minisignverificationfailederror = minisign verification failed: { $error }
+
+trust.diag.nocanonicalartifactrouteforproductproduct = no canonical artifact route for product { $product }
+
+trust.diag.nonasciivalueatpath = non-ASCII value at { $path }
+
+trust.diag.nondefaultportnotallowed = non-default port not allowed
+
+trust.diag.notaparseableurl = not a parseable URL
+
+trust.diag.pathcontainsadoubledseparator = path contains a doubled separator
+
+trust.diag.pathcontainsanencodedseparatorordotsegmentam = path contains an encoded separator or dot-segment ambiguity
+
+trust.diag.pathmustnameonefiledirectlyunderprefix = path must name one file directly under { $prefix }
+
+trust.diag.pointerbodyisnotvalidjson = pointer body is not valid JSON
+
+trust.diag.pointerismissingarequiredfield = pointer is missing a required field
+
+trust.diag.prevmismatchcommentcommentbodybody = prev mismatch: comment={ $comment } body={ $body }
+
+trust.diag.prevsha256mustbeexactly64lowercasehexcharact = prev_sha256 must be exactly 64 lowercase hex characters
+
+trust.diag.prevversionfieldmissinguseemptystringatgenes = prev_version field missing (use empty string at genesis)
+
+trust.diag.productmismatchcommentcommentbodybody = product mismatch: comment={ $comment } body={ $body }
+
+trust.diag.publishedutcmustbeexactlyyyyymmddthhmmsszg = published_utc must be exactly YYYY-MM-DDTHH:MM:SSZ, got { $value }
+
+trust.diag.querystringnotallowedinarawlink = query string not allowed in a raw link
+
+trust.diag.schememustbehttpsgotscheme = scheme must be https, got { $scheme }
+
+trust.diag.seq1mustbegenesisprevsha256allzeroandprev = seq=1 must be genesis: prev_sha256 all-zero and prev_version empty
+
+trust.diag.seqmismatchcommentcommentbodybody = seq mismatch: comment={ $comment } body={ $body }
+
+trust.diag.seqmustbeapositiveintegergotvalue = seq must be a positive integer, got { $value }
+
+trust.diag.sha256mismatchcommentcommentbodybody = sha256 mismatch: comment={ $comment } body={ $body }
+
+trust.diag.signatureverifiedbutnotrustedcommentwasreturn = signature verified but no trusted comment was returned
+
+trust.diag.signedatvaliduntilmustbeexactlyyyyymmddthh = signed_at/valid_until must be exactly YYYY-MM-DDTHH:MM:SSZ
+
+trust.diag.thesignedfreshnesspointercouldnotbefetched = the signed freshness pointer could not be fetched
+
+trust.diag.thesignedfreshnesspointerdidnotverifydetail = the signed freshness pointer did not verify: { $detail }
+
+trust.diag.trustedcommentbindingfaileddetail = trusted-comment binding failed: { $detail }
+
+trust.diag.trustedcommentisnotav1entrycommentcomment = trusted comment is not a v1 entry comment: { $comment }
+
+trust.diag.versionmismatchcommentcommentbodybody = version mismatch: comment={ $comment } body={ $body }
+
+trust.page.acceptedexit0 = { $tok }, salida 0
+
+trust.page.acceptedreleaserecordexit0 = { $tok }, salida 0
+
+trust.page.missingsubject = falta el sujeto
+
+trust.page.noevidenceobjectatname = no hay objeto de evidencia en { $name }
+
+trust.page.norecordwasconstructedforthisproduct = no se construyó ningún registro para este producto
+
+trust.page.notcheckedbecausethetipentryitselfcouldnotb = no se revisó porque no se pudo construir la última entrada en sí
+
+trust.page.rejectedexit11 = { $tok }, salida 1
+
+trust.page.rejectedexit12 = { $tok }, salida 1
+
+trust.page.state = { $state }
+
+trust.verify.accepted = { $tok }
+
+trust.verify.acceptedreleaserecordproductversion = { $tok } { $product } { $version }
+
+trust.verify.advisoriesbody = { $kind ->
+     [none] { $sp2 }advisories     none
+    *[list] { $sp2 }advisories     { $body }
+}
+
+trust.verify.detailline = { $sp2 }detail: { $detail }
+
+trust.verify.evaluatedat = { $sp2 }evaluated at   { $when }
+
+trust.verify.fetchedcountobjects = { $count ->
+     [one] { $sp2 }fetched { $count } object(s)
+     [many] { $sp2 }fetched { $count } object(s)
+    *[other] { $sp2 }fetched { $count } object(s)
+}
+
+trust.verify.fetchedcountobjectsbeforerejecting = { $count ->
+     [one] { $sp2 }fetched { $count } object(s) before rejecting
+     [many] { $sp2 }fetched { $count } object(s) before rejecting
+    *[other] { $sp2 }fetched { $count } object(s) before rejecting
+}
+
+trust.verify.fingerprintline = { $sp2 }fingerprint    { $fingerprint }
+
+trust.verify.rejectedlinkreason = { $tok } { $link }/{ $reason }
+
+trust.verify.rejectedreason = { $tok } { $reason }
+
+trust.verify.rolefailedreason = { $sp4 }{ $role } failed ({ $reason })
+
+trust.verify.rolestate = { $sp4 }{ $role } { $state }
+
+trust.verify.rolestatevversion = { $sp4 }{ $role } { $state } (v{ $version })
+
+trust.vocab.thecheckreportedreason = la revisión informó "{ $reason }"
