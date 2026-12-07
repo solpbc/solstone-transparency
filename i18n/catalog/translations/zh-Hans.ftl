@@ -1,3 +1,5 @@
+trust.about.body = sol pbc release transparency — { $url }{ $nl }{ $nl }what this surface attests:{ $nl }- what sol pbc released: for each product release, a signed ledger entry{ $nl }  naming the exact artifacts, their sizes, and their SHA-256 digests, plus{ $nl }  the companion release manifests and install/smoke proof receipts.{ $nl }- that it is immutable: release entries and keys live under create-only,{ $nl }  indefinitely retained object paths; nothing under releases/{ $tok }/v/{ $nl }  or releases/keys/ is ever overwritten or deleted.{ $nl }- that history is publicly reconstructible: entries are hash-chained,{ $nl }  signed with the key below, and independently witnessed; anyone can{ $nl }  re-derive and verify the full chain from this surface alone.{ $nl }{ $nl }what this surface does NOT claim:{ $nl }- it does not claim the released binaries provably match their source (no{ $nl }  reproducible-build claim). the guarantee is that any later rewrite of{ $nl }  history is detectable, not that the original attestation is infallible.{ $nl }{ $nl }signing key: releases/keys/solpbc-transparency-1.pub (minisign). rotation{ $nl }publishes a successor key cross-signed by its predecessor in the same{ $nl }directory.{ $nl }{ $nl }delivery surfaces (where the attested bytes are actually served):{ $nl }- solstone-journal: { $url2 } (with the{ $nl }  solstone, solstone-core, solstone-journal-cuda, and{ $nl }  solstone-journal-models packages on the same index){ $nl }- solstone-windows: { $url3 }{ $nl }- solstone-linux: { $url4 }{ $nl }{ $nl }note: "schema" URLs inside ledger entries are version identifiers, not{ $nl }dereferenceable documents.
+
 trust.axis.asserteduntilwhen = 声明有效至 { $when }
 
 trust.axis.detail = 详细信息
@@ -27,6 +29,10 @@ trust.axis.verified = 已验证
 trust.axis.verifiedwhen = 验证于 { $when }
 
 trust.chrome.backto = 返回 { $product }
+
+trust.claims.doesnotprove = { $claim }
+
+trust.claims.doesprove = { $claim }
 
 trust.copy.amanifestbindingthev1releaserecordsintothev = 把 v1 发布记录绑定到 v2 根的清单在构建此页面时未通过验证（{ $reason }）。检查到此为止，无法据此判定任何 v1 记录。各条记录的检查结果可在对应页面查看。
 
@@ -81,6 +87,14 @@ trust.copy.thatthisistheonlylinuxreleasewevemadeortha = 这是我们做过的唯
 trust.copy.thecommandexited2becauseitcouldntreaditsinp = 命令以退出码 2 结束，因为它读不到输入，最常见的是已固定的根文件。检查没有发生。这和检查失败不同，也不是关于这条记录的证据。
 
 trust.copy.thecommandexited2becausethepinnedrootcouldnt = 命令以退出码 2 结束，因为已固定的根无法读取。检查没有发生。这和检查失败不同，也不是关于此登记册的证据。
+
+trust.copy.thecommandprintedacceptedandexited0theregist = 命令输出 { $tok } 并以退出码 0 结束：你获取的登记册与已固定的根所授权密钥签署的内容一致，每条记录的字节均符合其已签名描述，且你运行时没有任何经签名确认的有效期已经届满。
+
+trust.copy.thecommandprintedacceptedreleaserecordandexit = 命令输出 { $tok } 并以退出码 0 结束：该记录已通过已固定的根验证，其签名已核对获授权密钥，且记录中列明的每个文件均已获取，并与所记录的长度和 { $tok2 } 一致。
+
+trust.copy.thecommandprintedrejectedwithareasonandexite1 = 命令输出 { $tok } 并附带原因，以退出码 1 结束，可据此查看具体原因。若为 "{ $tok2 }"，表示 sol pbc 的一项经签名确认的有效期已经届满（这说明的是 sol pbc 的声明，而非任何记录的签名）。若为 "{ $tok3 }" 或 "{ $tok4 }"，表示某个对象无法获取，检查未能完成。若为 "{ $tok5 }"，则指向你本机上的文件，而不是登记册；若为 "{ $tok6 }"，表示文件无法读取或无法解析——详情行给出的是字段名，未必总是文件名，因此首次运行时先检查你保存的根文件。其他任何原因都说明 { $tok7 } 提供的内容未能验证通过。
+
+trust.copy.thecommandprintedrejectedwithareasonandexite2 = 命令输出 { $tok } 并附带原因，以退出码 1 结束，可据此查看具体原因。{ $tok2 } 表示你输入的产品 id 或版本不是有效名称；{ $tok3 } 表示该产品 id 和版本下没有任何记录——这是登记册中的一处缺失，而非关于该发布的证据。与信任存储相关的原因指向你本机上的文件。与获取相关的原因表示某个文件无法获取，检查未能完成。{ $tok4 } 的含义与方法 2 中的相同。若使用此处给出的命令出现其他任何原因，则说明向你提供的登记册、记录或其列明的文件未能验证通过。
 
 trust.copy.thedistributedfilesthemselvesarenthostedonthi = 分发的文件本身不放在这个证据面上。它们的名称和摘要写在上面的已签名记录里。验证时，对你手头的文件做哈希，再和这里的摘要比较，而不是顺着链接去找。
 
@@ -162,9 +176,89 @@ trust.copy.verifyreleasechecksonev2recorditwalksfromyo = verify-release 验证�
 
 trust.copy.wecouldntcompletethecheckusuallyanetworkora = 我们未能完成检查，通常是我们这边的网络或可用性问题。这和检查失败不同，也不是记录有误的证据。
 
+trust.diag.artifactsmanifestsproofsmusteachbearrays = artifacts/manifests/proofs must each be arrays
+
+trust.diag.brokenchainlinkentrydeclaresprevsha256declare = broken chain link: entry declares prev_sha256={ $declared } but the actual previous entry hashes to { $actual }
+
+trust.diag.candidatewasnotalreadyinnormalizedformrefusin = candidate was not already in normalized form — refusing to link a URL that differs from what it will actually resolve to
+
+trust.diag.couldnotfetchthepinnedpublickey = could not fetch the pinned public key
+
+trust.diag.couldnotparseminisignkeyidfromthepublickey = could not parse minisign key id from the public-key file
+
+trust.diag.couldnotruntheverifiererror = could not run the verifier: { $error }
+
+trust.diag.credentialsnotallowedinarawlink = credentials not allowed in a raw link
+
+trust.diag.entrybodyisnotvalidjson = entry body is not valid JSON
+
+trust.diag.entryhasnoproductfield = entry has no product field
+
+trust.diag.entryhasnoversionfield = entry has no version field
+
+trust.diag.fragmentnotallowedinarawlink = fragment not allowed in a raw link
+
+trust.diag.hostmustbeexpectedgothost = host must be { $expected }, got { $host }
+
+trust.diag.minisignverificationfailederror = minisign verification failed: { $error }
+
+trust.diag.nocanonicalartifactrouteforproductproduct = no canonical artifact route for product { $product }
+
+trust.diag.nonasciivalueatpath = non-ASCII value at { $path }
+
+trust.diag.nondefaultportnotallowed = non-default port not allowed
+
+trust.diag.notaparseableurl = not a parseable URL
+
 trust.diag.operatordecision2026081218 = 运营决定，2026-08-12/18
 
 trust.diag.operatordecision2026081218publicationisdelib = 运营决定，2026-08-12/18：公布被有意暂停
+
+trust.diag.pathcontainsadoubledseparator = path contains a doubled separator
+
+trust.diag.pathcontainsanencodedseparatorordotsegmentam = path contains an encoded separator or dot-segment ambiguity
+
+trust.diag.pathmustnameonefiledirectlyunderprefix = path must name one file directly under { $prefix }
+
+trust.diag.pointerbodyisnotvalidjson = pointer body is not valid JSON
+
+trust.diag.pointerismissingarequiredfield = pointer is missing a required field
+
+trust.diag.prevmismatchcommentcommentbodybody = prev mismatch: comment={ $comment } body={ $body }
+
+trust.diag.prevsha256mustbeexactly64lowercasehexcharact = prev_sha256 must be exactly 64 lowercase hex characters
+
+trust.diag.prevversionfieldmissinguseemptystringatgenes = prev_version field missing (use empty string at genesis)
+
+trust.diag.productmismatchcommentcommentbodybody = product mismatch: comment={ $comment } body={ $body }
+
+trust.diag.publishedutcmustbeexactlyyyyymmddthhmmsszg = published_utc must be exactly YYYY-MM-DDTHH:MM:SSZ, got { $value }
+
+trust.diag.querystringnotallowedinarawlink = query string not allowed in a raw link
+
+trust.diag.schememustbehttpsgotscheme = scheme must be https, got { $scheme }
+
+trust.diag.seq1mustbegenesisprevsha256allzeroandprev = seq=1 must be genesis: prev_sha256 all-zero and prev_version empty
+
+trust.diag.seqmismatchcommentcommentbodybody = seq mismatch: comment={ $comment } body={ $body }
+
+trust.diag.seqmustbeapositiveintegergotvalue = seq must be a positive integer, got { $value }
+
+trust.diag.sha256mismatchcommentcommentbodybody = sha256 mismatch: comment={ $comment } body={ $body }
+
+trust.diag.signatureverifiedbutnotrustedcommentwasreturn = signature verified but no trusted comment was returned
+
+trust.diag.signedatvaliduntilmustbeexactlyyyyymmddthh = signed_at/valid_until must be exactly YYYY-MM-DDTHH:MM:SSZ
+
+trust.diag.thesignedfreshnesspointercouldnotbefetched = the signed freshness pointer could not be fetched
+
+trust.diag.thesignedfreshnesspointerdidnotverifydetail = the signed freshness pointer did not verify: { $detail }
+
+trust.diag.trustedcommentbindingfaileddetail = trusted-comment binding failed: { $detail }
+
+trust.diag.trustedcommentisnotav1entrycommentcomment = trusted comment is not a v1 entry comment: { $comment }
+
+trust.diag.versionmismatchcommentcommentbodybody = version mismatch: comment={ $comment } body={ $body }
 
 trust.evidence.linkcount = { $count ->
     *[other] 下方 { $count } 条确切链接
@@ -199,6 +293,12 @@ trust.page.aboutthisregister = 关于此登记册
 
 trust.page.aboutthisregistertrustsolstoneapp = 关于此登记册 — trust.solstone.app
 
+trust.page.acceptedexit0 = { $tok }，退出码 0
+
+trust.page.acceptedreleaserecordexit0 = { $tok }，退出码 0
+
+trust.page.active = 有效
+
 trust.page.algorithm = 算法
 
 trust.page.authorizationpolicy = 授权策略
@@ -226,6 +326,8 @@ trust.page.confidentialprocessingwhitepaper = solstone 里的 confidential proce
 trust.page.couldnotrunexit2 = 无法运行，退出码 2
 
 trust.page.curlorfetchfails = curl 或 fetch 失败
+
+trust.page.ed25519 = ed25519
 
 trust.page.entrysha256 = 条目 sha256
 
@@ -271,11 +373,15 @@ trust.page.minisignsignatureovertheentry = 覆盖条目的 minisign 签名
 
 trust.page.minisignsignatureoverthepointer = 覆盖指针的 minisign 签名
 
+trust.page.missingsubject = 缺少主题
+
 trust.page.mutablelatestpointer = 可变的最新指针
 
 trust.page.namesand = { $items }
 
 trust.page.nativeproofreceipts = 原生证明回执
+
+trust.page.noevidenceobjectatname = { $name } 处没有证据对象
 
 trust.page.nopublishdate = 无公布日期
 
@@ -287,7 +393,11 @@ trust.page.norecordatthisversiontrustsolstoneapp = 此版本无记录 — trust.
 
 trust.page.norecordsinthisregister = 此登记册中无记录
 
+trust.page.norecordwasconstructedforthisproduct = 未能为此产品构建任何记录
+
 trust.page.notarawlink = 不是原始链接
+
+trust.page.notcheckedbecausethetipentryitselfcouldnotb = 未能检查，因为无法构建末条记录本身
 
 trust.page.notfoundtrustsolstoneapp = 未找到 — trust.solstone.app
 
@@ -320,6 +430,10 @@ trust.page.record = 记录
 trust.page.recordedbytes = 已记录的字节
 
 trust.page.recordproduct = 记录的产品
+
+trust.page.rejectedexit11 = { $tok }，退出码 1
+
+trust.page.rejectedexit12 = { $tok }，退出码 1
 
 trust.page.releasemanifests = 发布清单
 
@@ -366,6 +480,8 @@ trust.page.softwarepublicationregistersummary = 软件公布登记册摘要
 trust.page.softwareregister = 软件登记册
 
 trust.page.softwaretrustsolstoneapp = 软件 — trust.solstone.app
+
+trust.page.state = { $state }
 
 trust.page.status = 状态
 
@@ -449,6 +565,39 @@ trust.product.summaryjournalcount = { $count ->
 
 trust.software.journalplatforms = journal 的最新记录 { $version } 列出了 { $platforms } 的文件。
 
+trust.verify.accepted = { $tok }
+
+trust.verify.acceptedreleaserecordproductversion = { $tok } { $product } { $version }
+
+trust.verify.advisoriesbody = { $kind ->
+     [none] { $sp2 }advisories     none
+    *[list] { $sp2 }advisories     { $body }
+}
+
+trust.verify.detailline = { $sp2 }detail: { $detail }
+
+trust.verify.evaluatedat = { $sp2 }evaluated at   { $when }
+
+trust.verify.fetchedcountobjects = { $count ->
+    *[other] { $sp2 }fetched { $count } object(s)
+}
+
+trust.verify.fetchedcountobjectsbeforerejecting = { $count ->
+    *[other] { $sp2 }fetched { $count } object(s) before rejecting
+}
+
+trust.verify.fingerprintline = { $sp2 }fingerprint    { $fingerprint }
+
+trust.verify.rejectedlinkreason = { $tok } { $link }/{ $reason }
+
+trust.verify.rejectedreason = { $tok } { $reason }
+
+trust.verify.rolefailedreason = { $sp4 }{ $role } failed ({ $reason })
+
+trust.verify.rolestate = { $sp4 }{ $role } { $state }
+
+trust.verify.rolestatevversion = { $sp4 }{ $role } { $state } (v{ $version })
+
 trust.vocab.afiledidnotmatchitssigneddescription = 有一个文件与它的已签名描述不符
 
 trust.vocab.afiledidnotparse = 有一个文件无法解析
@@ -478,6 +627,8 @@ trust.vocab.method1av1recordwithminisign = 方法 1：一条 v1 记录，用 min
 trust.vocab.method2thev2registerwithverifyv2 = 方法 2：v2 登记册，用 verify-v2
 
 trust.vocab.method3onev2recordwithverifyrelease = 方法 3：一条 v2 记录，用 verify-release
+
+trust.vocab.minisignvmledgerentryjsonpfilenamexledgeren = { $cmd }{ $filename }{ $cmd2 }
 
 trust.vocab.norecordyet = 还没有记录
 
@@ -515,7 +666,15 @@ trust.vocab.solstonefortmux = 用于 tmux 的 solstone
 
 trust.vocab.solstoneforwindows = 用于 windows 的 solstone
 
+trust.vocab.solstonetransparencyverifyreleaseroottufrootj1 = { $cmd }{ $metadata }{ $cmd2 }{ $targets }
+
+trust.vocab.solstonetransparencyverifyreleaseroottufrootj2 = { $cmd }{ $product }{ $cmd2 }{ $version }{ $cmd3 }{ $metadata }{ $cmd4 }{ $targets }
+
+trust.vocab.solstonetransparencyverifyv2roottufrootjsonm = { $cmd }{ $metadata }{ $cmd2 }{ $targets }
+
 trust.vocab.thecheckersownsavedstatedidnotreadback = 无法读回验证器保存的状态
+
+trust.vocab.thecheckreportedreason = 检查报告“{ $reason }”
 
 trust.vocab.thejournal = journal
 
