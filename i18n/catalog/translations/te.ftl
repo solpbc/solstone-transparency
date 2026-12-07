@@ -89,6 +89,14 @@ trust.copy.thecommandexited2becauseitcouldntreaditsinp = ఇన్‌పుట�
 
 trust.copy.thecommandexited2becausethepinnedrootcouldnt = పిన్ చేసిన రూట్‌ను చదవలేక కమాండ్ 2 కోడ్‌తో ముగిసింది. సరిచూపు జరగలేదు. ఇది సరిచూపు విఫలమైనట్లూ కాదు, రిజిస్టర్ గురించిన ఆధారమూ కాదు.
 
+trust.copy.thecommandprintedacceptedandexited0theregist = కమాండ్ { $tok } ను ప్రింట్ చేసి exit 0 తో ముగిసింది: తీసుకున్న రిజిస్టర్ మీ పిన్ చేసిన రూట్ అనుమతించే కీల సంతకంతో సరిపోలుతుంది, ప్రతి నమోదు బైట్లు సంతక వివరణతో సరిపోలుతాయి, మీరు నడిపినప్పుడు సంతకం చేసిన చెల్లుబాటు గడువేదీ దాటలేదు.
+
+trust.copy.thecommandprintedacceptedreleaserecordandexit = కమాండ్ { $tok } ను ప్రింట్ చేసి exit 0 తో ముగిసింది: ఈ నమోదు మీ పిన్ చేసిన రూట్ ద్వారా ధృవీకరణ అయింది, దాని సంతకం అనుమతించిన కీతో సరిపోయింది, అది పేర్కొన్న ప్రతి ఫైల్ అందింది, నమోదైన పరిమాణం, { $tok2 } తో సరిపోలింది.
+
+trust.copy.thecommandprintedrejectedwithareasonandexite1 = కమాండ్ కారణంతో { $tok } ను ప్రింట్ చేసి exit 1 తో ముగిసింది; ఆ కారణాన్ని చదవండి. "{ $tok2 }" అంటే sol pbc సంతకం చేసిన చెల్లుబాటు గడువులో ఒకటి ముగిసిందని అర్థం (sol pbc ప్రకటన వాస్తవం, ఏ నమోదు సంతకం గురించి కాదు). "{ $tok3 }" లేదా "{ $tok4 }" అంటే ఆబ్జెక్ట్ అందలేదని, సరిచూపు పూర్తి కాలేదని అర్థం. "{ $tok5 }" రిజిస్టర్ కాకుండా మీ మెషీన్‌లోని ఫైల్‌ను చూపిస్తుంది; "{ $tok6 }" అంటే ఫైల్ చదవలేకపోయామని లేదా పార్స్ కాలేదని అర్థం; వివరాల పంక్తి ఎప్పుడూ ఫైల్‌ను కాకుండా ఫీల్డ్‌ను పేర్కొంటుంది, కనుక మొదటిసారి నడిపేటప్పుడు మీరు సేవ్ చేసిన రూట్ ఫైల్‌ను ముందుగా సరిచూడండి. మరో కారణం వస్తే { $tok7 } అందించినది సరిపడలేదని అర్థం.
+
+trust.copy.thecommandprintedrejectedwithareasonandexite2 = కమాండ్ కారణంతో { $tok } ను ప్రింట్ చేసి exit 1 తో ముగిసింది; ఆ కారణాన్ని చదవండి. { $tok2 } అంటే మీరు టైప్ చేసిన ఉత్పత్తి ID లేదా వెర్షన్ చెల్లుబాటు అయ్యే పేరు కాదని అర్థం; { $tok3 } అంటే ఆ ఉత్పత్తి ID, వెర్షన్ కింద ఏ నమోదూ లేదని అర్థం, ఇది రిజిస్టర్ లోటు మాత్రమే తప్ప రిలీజ్ గురించిన ఆధారం కాదు. ట్రస్ట్-స్టోర్ కారణం మీ మెషీన్‌లోని ఫైల్‌ను సూచిస్తుంది. fetch కారణం అంటే ఫైల్ అందలేదని, సరిచూపు పూర్తి కాలేదని అర్థం. { $tok4 } కు పద్ధతి 2 లో ఉన్న అర్థమే ఇక్కడా వర్తిస్తుంది. ఇక్కడ చూపిన కమాండ్‌తో మరో కారణం ఏదైనా వస్తే, రిజిస్టర్, నమోదు లేదా అది పేర్కొన్న ఫైల్ మీకు అందిన రూపంలో సరిపడలేదని అర్థం.
+
 trust.copy.thedistributedfilesthemselvesarenthostedonthi = పంపిణీ చేసిన ఫైల్‌లు ఈ ఆధార పేజీలో హోస్ట్ చేయబడవు. వాటి పేర్లు, డైజెస్ట్‌లు పైన సంతకం చేసిన నమోదులో ఉన్నాయి. మీ దగ్గరున్న ఫైల్‌కు హాష్ లెక్కించి ఇక్కడి డైజెస్ట్‌తో పోల్చి ధృవీకరించండి. దానికి లింక్ తెరవాల్సిన అవసరం లేదు.
 
 trust.copy.theproductsbelowaretheoneswevepublishedatle = కింద ఉన్న ప్రాడక్ట్‌లలో ప్రతిదానికీ కనీసం ఒక సంతకం చేసిన నమోదును ప్రచురించాం. ఏ ప్రాడక్ట్ జాబితాలో లేకపోయినా, నమోదైన రెండు వెర్షన్‌ల మధ్య లోటు ఉన్నా, ఏదీ రిలీజ్ కాలేదని నిర్ధారణ కాదు. మా రిజిస్టర్‌లో దానికి నమోదు లేదని మాత్రమే అర్థం.
@@ -172,9 +180,89 @@ trust.copy.verifyreleasechecksonev2recorditwalksfromyo = verify-release ఒక v
 
 trust.copy.wecouldntcompletethecheckusuallyanetworkora = సరిచూపును పూర్తి చేయలేకపోయాం. సాధారణంగా మా వైపు నెట్‌వర్క్ లేదా అందుబాటు సమస్యే కారణం. ఇది సరిచూపు విఫలమైందని కాదు. నమోదు తప్పు అనడానికి ఆధారమూ కాదు.
 
+trust.diag.artifactsmanifestsproofsmusteachbearrays = artifacts/manifests/proofs must each be arrays
+
+trust.diag.brokenchainlinkentrydeclaresprevsha256declare = broken chain link: entry declares prev_sha256={ $declared } but the actual previous entry hashes to { $actual }
+
+trust.diag.candidatewasnotalreadyinnormalizedformrefusin = candidate was not already in normalized form — refusing to link a URL that differs from what it will actually resolve to
+
+trust.diag.couldnotfetchthepinnedpublickey = could not fetch the pinned public key
+
+trust.diag.couldnotparseminisignkeyidfromthepublickey = could not parse minisign key id from the public-key file
+
+trust.diag.couldnotruntheverifiererror = could not run the verifier: { $error }
+
+trust.diag.credentialsnotallowedinarawlink = credentials not allowed in a raw link
+
+trust.diag.entrybodyisnotvalidjson = entry body is not valid JSON
+
+trust.diag.entryhasnoproductfield = entry has no product field
+
+trust.diag.entryhasnoversionfield = entry has no version field
+
+trust.diag.fragmentnotallowedinarawlink = fragment not allowed in a raw link
+
+trust.diag.hostmustbeexpectedgothost = host must be { $expected }, got { $host }
+
+trust.diag.minisignverificationfailederror = minisign verification failed: { $error }
+
+trust.diag.nocanonicalartifactrouteforproductproduct = no canonical artifact route for product { $product }
+
+trust.diag.nonasciivalueatpath = non-ASCII value at { $path }
+
+trust.diag.nondefaultportnotallowed = non-default port not allowed
+
+trust.diag.notaparseableurl = not a parseable URL
+
 trust.diag.operatordecision2026081218 = నిర్వాహక నిర్ణయం, 2026-08-12/18
 
 trust.diag.operatordecision2026081218publicationisdelib = నిర్వాహక నిర్ణయం, 2026-08-12/18: ఉద్దేశపూర్వకంగా ప్రచురణను పాజ్ చేశారు
+
+trust.diag.pathcontainsadoubledseparator = path contains a doubled separator
+
+trust.diag.pathcontainsanencodedseparatorordotsegmentam = path contains an encoded separator or dot-segment ambiguity
+
+trust.diag.pathmustnameonefiledirectlyunderprefix = path must name one file directly under { $prefix }
+
+trust.diag.pointerbodyisnotvalidjson = pointer body is not valid JSON
+
+trust.diag.pointerismissingarequiredfield = pointer is missing a required field
+
+trust.diag.prevmismatchcommentcommentbodybody = prev mismatch: comment={ $comment } body={ $body }
+
+trust.diag.prevsha256mustbeexactly64lowercasehexcharact = prev_sha256 must be exactly 64 lowercase hex characters
+
+trust.diag.prevversionfieldmissinguseemptystringatgenes = prev_version field missing (use empty string at genesis)
+
+trust.diag.productmismatchcommentcommentbodybody = product mismatch: comment={ $comment } body={ $body }
+
+trust.diag.publishedutcmustbeexactlyyyyymmddthhmmsszg = published_utc must be exactly YYYY-MM-DDTHH:MM:SSZ, got { $value }
+
+trust.diag.querystringnotallowedinarawlink = query string not allowed in a raw link
+
+trust.diag.schememustbehttpsgotscheme = scheme must be https, got { $scheme }
+
+trust.diag.seq1mustbegenesisprevsha256allzeroandprev = seq=1 must be genesis: prev_sha256 all-zero and prev_version empty
+
+trust.diag.seqmismatchcommentcommentbodybody = seq mismatch: comment={ $comment } body={ $body }
+
+trust.diag.seqmustbeapositiveintegergotvalue = seq must be a positive integer, got { $value }
+
+trust.diag.sha256mismatchcommentcommentbodybody = sha256 mismatch: comment={ $comment } body={ $body }
+
+trust.diag.signatureverifiedbutnotrustedcommentwasreturn = signature verified but no trusted comment was returned
+
+trust.diag.signedatvaliduntilmustbeexactlyyyyymmddthh = signed_at/valid_until must be exactly YYYY-MM-DDTHH:MM:SSZ
+
+trust.diag.thesignedfreshnesspointercouldnotbefetched = the signed freshness pointer could not be fetched
+
+trust.diag.thesignedfreshnesspointerdidnotverifydetail = the signed freshness pointer did not verify: { $detail }
+
+trust.diag.trustedcommentbindingfaileddetail = trusted-comment binding failed: { $detail }
+
+trust.diag.trustedcommentisnotav1entrycommentcomment = trusted comment is not a v1 entry comment: { $comment }
+
+trust.diag.versionmismatchcommentcommentbodybody = version mismatch: comment={ $comment } body={ $body }
 
 trust.evidence.linkcount = { $count ->
     [one] కింద { $count } ఖచ్చితమైన లింక్
@@ -210,6 +298,10 @@ trust.keys.thewitnesslogonsolpbcorg = solpbc.org వద్ద విట్నె
 trust.page.aboutthisregister = ఈ రిజిస్టర్ గురించి
 
 trust.page.aboutthisregistertrustsolstoneapp = ఈ రిజిస్టర్ గురించి — trust.solstone.app
+
+trust.page.acceptedexit0 = { $tok }, exit 0
+
+trust.page.acceptedreleaserecordexit0 = { $tok }, exit 0
 
 trust.page.active = యాక్టివ్
 
@@ -287,11 +379,15 @@ trust.page.minisignsignatureovertheentry = ఎంట్రీ పైన minisign
 
 trust.page.minisignsignatureoverthepointer = పాయింటర్ పైన minisign సంతకం
 
+trust.page.missingsubject = విషయం లేదు
+
 trust.page.mutablelatestpointer = మార్చగలిగే చివరి పాయింటర్
 
 trust.page.namesand = { $items }
 
 trust.page.nativeproofreceipts = స్థానిక రుజువు పత్రాలు
+
+trust.page.noevidenceobjectatname = { $name } వద్ద ఆధార ఆబ్జెక్ట్ లేదు
 
 trust.page.nopublishdate = ప్రచురణ తేదీ లేదు
 
@@ -303,7 +399,11 @@ trust.page.norecordatthisversiontrustsolstoneapp = ఈ వెర్షన్‌�
 
 trust.page.norecordsinthisregister = ఈ రిజిస్టర్‌లో నమోదులు లేవు
 
+trust.page.norecordwasconstructedforthisproduct = ఈ ఉత్పత్తికి ఏ నమోదూ రూపొందలేదు
+
 trust.page.notarawlink = అసలు ఆధారపు లింక్ కాదు
+
+trust.page.notcheckedbecausethetipentryitselfcouldnotb = తాజా ఎంట్రీనే రూపొందించలేకపోవడంతో సరిచూడలేదు
 
 trust.page.notfoundtrustsolstoneapp = కనబడలేదు — trust.solstone.app
 
@@ -336,6 +436,10 @@ trust.page.record = నమోదు
 trust.page.recordedbytes = నమోదు అయిన బైట్లు
 
 trust.page.recordproduct = నమోదు ఉత్పత్తి
+
+trust.page.rejectedexit11 = { $tok }, exit 1
+
+trust.page.rejectedexit12 = { $tok }, exit 1
 
 trust.page.releasemanifests = రిలీజ్ మానిఫెస్ట్‌లు
 
@@ -383,6 +487,8 @@ trust.page.softwarepublicationregistersummary = సాఫ్ట్‌వేర�
 trust.page.softwareregister = సాఫ్ట్‌వేర్ రిజిస్టర్
 
 trust.page.softwaretrustsolstoneapp = సాఫ్ట్‌వేర్ — trust.solstone.app
+
+trust.page.state = { $state }
 
 trust.page.status = స్థితి
 
@@ -467,6 +573,44 @@ trust.product.summaryjournalcount = { $count ->
 
 trust.software.journalplatforms = జర్నల్‌కు సంబంధించిన తాజా నమోదు { $version }. అందులో { $platforms } కోసం ఫైల్‌లు పేర్కొన్నారు.
 
+trust.verify.accepted = { $tok }
+
+trust.verify.acceptedreleaserecordproductversion = { $tok } { $product } { $version }
+
+trust.verify.advisoriesbody =
+    { $kind ->
+     [none] { $sp2 }advisories     none
+    *[list] { $sp2 }advisories     { $body }
+    }
+
+trust.verify.detailline = { $sp2 }detail: { $detail }
+
+trust.verify.evaluatedat = { $sp2 }evaluated at   { $when }
+
+trust.verify.fetchedcountobjects =
+    { $count ->
+     [one] { $sp2 }fetched { $count } object(s)
+    *[other] { $sp2 }fetched { $count } object(s)
+    }
+
+trust.verify.fetchedcountobjectsbeforerejecting =
+    { $count ->
+     [one] { $sp2 }fetched { $count } object(s) before rejecting
+    *[other] { $sp2 }fetched { $count } object(s) before rejecting
+    }
+
+trust.verify.fingerprintline = { $sp2 }fingerprint    { $fingerprint }
+
+trust.verify.rejectedlinkreason = { $tok } { $link }/{ $reason }
+
+trust.verify.rejectedreason = { $tok } { $reason }
+
+trust.verify.rolefailedreason = { $sp4 }{ $role } failed ({ $reason })
+
+trust.verify.rolestate = { $sp4 }{ $role } { $state }
+
+trust.verify.rolestatevversion = { $sp4 }{ $role } { $state } (v{ $version })
+
 trust.vocab.afiledidnotmatchitssigneddescription = ఒక ఫైల్ దాని సంతకమైన వివరణకు సరిపోలలేదు
 
 trust.vocab.afiledidnotparse = ఒక ఫైల్‌ను పార్స్ చేయలేకపోయారు
@@ -542,6 +686,8 @@ trust.vocab.solstonetransparencyverifyreleaseroottufrootj2 = { $cmd }{ $product 
 trust.vocab.solstonetransparencyverifyv2roottufrootjsonm = { $cmd }{ $metadata }{ $cmd2 }{ $targets }
 
 trust.vocab.thecheckersownsavedstatedidnotreadback = వెరిఫైయర్ తన సేవ్ చేసిన స్థితిని మళ్ళీ చదవలేకపోయింది
+
+trust.vocab.thecheckreportedreason = సరిచూపు "{ $reason }" నివేదించింది
 
 trust.vocab.thejournal = జర్నల్
 
