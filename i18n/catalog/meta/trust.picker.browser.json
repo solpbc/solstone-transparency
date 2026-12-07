@@ -1,0 +1,16 @@
+{
+  "description": "Reset link inside the trust.solstone.app footer language picker that returns from an explicit language URL to the browser-negotiated URL.",
+  "context": "Shown only on explicit /<locale>/ URLs as a plain link back to the unprefixed URL negotiated from Accept-Language.",
+  "surfaces": [
+    "trust.solstone.app"
+  ],
+  "bundles": [
+    "transparency"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 48,
+  "source_revision": "5822f03349ec9856d7ef8fd5d2348c5e003448d7d3dbcea36ac10bf18c048f26",
+  "risk": "routine",
+  "auto_merge": true
+}

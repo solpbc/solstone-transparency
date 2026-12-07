@@ -1790,6 +1790,25 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "trust.picker.browser": {
+    resourceKey: "m74727573742e7069636b65722e62726f77736572",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "trust.picker.current": {
+    resourceKey: "m74727573742e7069636b65722e63757272656e74",
+    formatIntent: "text",
+    arguments: [
+      { name: "language", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "trust.picker.label": {
+    resourceKey: "m74727573742e7069636b65722e6c6162656c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "trust.product.summaryjournalcount": {
     resourceKey: "m74727573742e70726f647563742e73756d6d6172796a6f75726e616c636f756e74",
     formatIntent: "cardinal",

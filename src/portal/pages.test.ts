@@ -4,17 +4,17 @@
 import { beforeAll, describe, expect, test } from "bun:test";
 import { buildPortalModel } from "../legacy/adapter";
 import {
-	HOME_HERO_EXPLAINER,
-	HOME_PUBLICATION_DECLARATION,
-	KEYS_ROLE_STATEMENT,
-	SOFTWARE_COVERAGE_CAVEAT,
-	VERIFY_METHOD_INTRO,
-	VERIFY_OUTCOME_FAIL,
-	VERIFY_OUTCOME_PASS,
-	VERIFY_OUTCOME_UNREACHABLE,
-	VERSION_ARTIFACT_NOTE,
-	WINDOWS_ABSENCE_EXPLAINER,
+	homeHeroExplainer,
+	homePublicationDeclaration,
 	homeRegisterSummaryRow,
+	keysRoleStatement,
+	softwareCoverageCaveat,
+	verifyMethodIntro,
+	verifyOutcomeFail,
+	verifyOutcomePass,
+	verifyOutcomeUnreachable,
+	versionArtifactNote,
+	windowsAbsenceExplainer,
 } from "../legacy/copy";
 import { HOSTILE_DISPLAY_STRING } from "../legacy/fixtures";
 import { JOURNAL_GAP } from "../legacy/inventory";
@@ -34,14 +34,14 @@ import { trustedText } from "./escape";
 import { handle } from "./handle";
 import { versionPath } from "./routes";
 import {
-	KIND_DECLARATION,
-	KIND_REGISTER,
-	KIND_SIGNED,
-	KIND_VERIFIER,
-	PRODUCT_DISPLAY,
-	VERIFY_LEAD_IN,
-	WINDOWS_ONE_FACT,
+	kindDeclaration,
+	kindRegister,
+	kindSigned,
+	kindVerifier,
+	productDisplay,
 	verifyCommand,
+	verifyLeadIn,
+	windowsOneFact,
 } from "./vocab";
 
 const NOW = new Date("2026-06-01T00:00:00Z");
@@ -90,15 +90,15 @@ function tipOf(subject: ProductHistory): EntryRecord {
 describe("AC-3 home destinations and absence copy", () => {
 	test("home presents software/verify/keys/about, not services or coming soon", () => {
 		const body = handle("/", defaultResult).body;
-		expect(body).toContain(trustedText(HOME_HERO_EXPLAINER));
-		expect(body).toContain(trustedText(HOME_PUBLICATION_DECLARATION));
+		expect(body).toContain(trustedText(homeHeroExplainer()));
+		expect(body).toContain(trustedText(homePublicationDeclaration()));
 		expect(body).toContain("/software/");
 		expect(body).toContain("/verify/");
 		expect(body).toContain("/keys/");
 		expect(body).toContain("/about/");
-		expect(body).toContain(PRODUCT_DISPLAY.journal);
-		expect(body).toContain(PRODUCT_DISPLAY.linux);
-		expect(body).toContain(PRODUCT_DISPLAY.windows);
+		expect(body).toContain(productDisplay("journal"));
+		expect(body).toContain(productDisplay("linux"));
+		expect(body).toContain(productDisplay("windows"));
 		expect(body).toContain(trustedText(homeRegisterSummaryRow(false)));
 		expect(body.toLowerCase()).not.toContain("coming soon");
 		expect(body).not.toContain("/services/");
@@ -115,11 +115,11 @@ describe("AC-4 journal and linux axes stay separate", () => {
 			expect(body).toContain("evidence freshness");
 			expect(body).toContain("verification");
 			expect(body).toContain("rebuild");
-			expect(body).toContain(KIND_DECLARATION);
+			expect(body).toContain(kindDeclaration());
 			expect(body).toContain("paused");
 			expect(body).toContain("expired");
-			expect(body).toContain(KIND_SIGNED);
-			expect(body).toContain(KIND_VERIFIER);
+			expect(body).toContain(kindSigned());
+			expect(body).toContain(kindVerifier());
 			expect(body).toContain("verified");
 			expect(body.toLowerCase()).not.toContain("tampered");
 			expect(body.toLowerCase()).not.toContain("insecure");
@@ -203,9 +203,9 @@ describe("version summary must not fabricate valid_until", () => {
 describe("AC-5 windows absence", () => {
 	test("one fact, approved explainer, structural sentence, not a release verdict", () => {
 		const body = handle("/software/windows/", defaultResult).body;
-		expect(body).toContain(trustedText(WINDOWS_ABSENCE_EXPLAINER));
-		expect(body).toContain(trustedText(WINDOWS_ONE_FACT));
-		expect(body).toContain(KIND_REGISTER);
+		expect(body).toContain(trustedText(windowsAbsenceExplainer()));
+		expect(body).toContain(trustedText(windowsOneFact()));
+		expect(body).toContain(kindRegister());
 		expect(body).not.toContain("axis-block");
 		expect(body).not.toContain("never been released");
 		expect(body).not.toContain("never released");
@@ -228,13 +228,13 @@ describe("AC-6 mixed valid and unavailable release", () => {
 		const linuxPage = handle("/software/linux/", result).body;
 		expect(linuxPage).toContain("0.0.1");
 		expect(linuxPage).toContain("0.0.2");
-		expect(linuxPage).toContain(KIND_VERIFIER);
+		expect(linuxPage).toContain(kindVerifier());
 		const v1 = handle("/software/linux/0.0.1/", result);
 		expect(v1.status).toBe(200);
 		expect(v1.body).toContain("axis-block");
 		const v2 = handle("/software/linux/0.0.2/", result);
 		expect(v2.status).toBe(200);
-		expect(v2.body).toContain(KIND_VERIFIER);
+		expect(v2.body).toContain(kindVerifier());
 		expect(v2.body).not.toContain("axis-block");
 		expect(v2.body).toContain("0.0.2");
 	});
@@ -268,7 +268,7 @@ describe("AC-8 unavailable member (unhosted artifact)", () => {
 	test("artifacts are named, digested, and never given a raw href", () => {
 		const tip = tipOf(linux());
 		const body = handle(versionPath("linux", tip.version), defaultResult).body;
-		expect(body).toContain(trustedText(VERSION_ARTIFACT_NOTE));
+		expect(body).toContain(trustedText(versionArtifactNote()));
 		expect(body).toContain("not a raw link");
 		const artifact = tip.artifacts[0];
 		if (artifact === undefined) throw new Error("expected an artifact");
@@ -297,9 +297,9 @@ describe("AC-9 invalid evidence with a fresh pointer", () => {
 		if (!result.ok) return;
 		const body = handle("/software/linux/0.0.1/", result).body;
 		expect(body).toContain("did not verify");
-		expect(body).toContain(KIND_VERIFIER);
+		expect(body).toContain(kindVerifier());
 		expect(body).toContain("fresh until");
-		expect(body).toContain(KIND_SIGNED);
+		expect(body).toContain(kindSigned());
 		expect(body).toContain("paused");
 		expect(body).toContain("raw evidence");
 		expect(body).not.toContain("trust score");
@@ -404,7 +404,7 @@ describe("AC-12 release detail member accounting and exact layout", () => {
 		expect(tipPage).toContain("ledger-entry.json");
 		expect(tipPage).toContain("ledger-entry.json.minisig");
 		expect(tipPage).toContain('<details class="tech" open>');
-		expect(tipPage).toContain(trustedText(VERSION_ARTIFACT_NOTE));
+		expect(tipPage).toContain(trustedText(versionArtifactNote()));
 		expect(tipPage).toContain("/releases/keys/");
 		for (const m of tip.manifests) expect(tipPage).toContain(m.ref.name);
 		for (const p of tip.proofs) expect(tipPage).toContain(p.ref.name);
@@ -437,12 +437,12 @@ describe("AC-12 release detail member accounting and exact layout", () => {
 describe("AC-13 provenance kinds", () => {
 	test("every axis/declaration carries a kind string; construction failure is verifier", async () => {
 		const home = handle("/", defaultResult).body;
-		expect(home).toContain(KIND_DECLARATION);
+		expect(home).toContain(kindDeclaration());
 		expect(handle("/software/windows/", defaultResult).body).toContain(
-			KIND_REGISTER,
+			kindRegister(),
 		);
 		expect(handle("/software/journal/", defaultResult).body).toContain(
-			KIND_SIGNED,
+			kindSigned(),
 		);
 		const fetcher = new FakeFetcher();
 		fetcher.setText(`releases/keys/${TEST_KEY_FILENAME}`, kp.pubKeyText);
@@ -460,10 +460,10 @@ describe("AC-13 provenance kinds", () => {
 		expect(result.ok).toBe(true);
 		if (!result.ok) return;
 		const history = handle("/software/linux/", result).body;
-		expect(history).toContain(KIND_VERIFIER);
+		expect(history).toContain(kindVerifier());
 		expect(history).toContain("0.0.1");
 		const failPage = handle("/software/linux/0.0.1/", result).body;
-		expect(failPage).toContain(KIND_VERIFIER);
+		expect(failPage).toContain(kindVerifier());
 		expect(failPage).not.toContain("axis-block");
 	});
 });
@@ -553,7 +553,7 @@ describe("AC-19 verify and keys pages", () => {
 		const keys = handle("/keys/", defaultResult).body;
 		const key = defaultModel.keys[0];
 		if (!key) throw new Error("missing key");
-		expect(keys).toContain(trustedText(KEYS_ROLE_STATEMENT));
+		expect(keys).toContain(trustedText(keysRoleStatement()));
 		expect(keys).toContain("ed25519");
 		expect(keys).toContain(key.publicKeyText.split("\n")[0] ?? "");
 		if (key.fingerprint.status === "known") {
@@ -562,12 +562,12 @@ describe("AC-19 verify and keys pages", () => {
 		expect(keys).toContain('<details class="tech" open>');
 		expect(keys).toContain("https://transparency.solstone.app/releases/keys/");
 		const verify = handle("/verify/", defaultResult).body;
-		expect(verify).toContain(trustedText(VERIFY_METHOD_INTRO));
-		expect(verify).toContain(trustedText(VERIFY_LEAD_IN));
+		expect(verify).toContain(trustedText(verifyMethodIntro()));
+		expect(verify).toContain(trustedText(verifyLeadIn()));
 		expect(verify).toContain(trustedText(verifyCommand(key.filename)));
-		expect(verify).toContain(trustedText(VERIFY_OUTCOME_PASS));
-		expect(verify).toContain(trustedText(VERIFY_OUTCOME_FAIL));
-		expect(verify).toContain(trustedText(VERIFY_OUTCOME_UNREACHABLE));
+		expect(verify).toContain(trustedText(verifyOutcomePass()));
+		expect(verify).toContain(trustedText(verifyOutcomeFail()));
+		expect(verify).toContain(trustedText(verifyOutcomeUnreachable()));
 		expect(verify).not.toContain("solpbc.org/schemas");
 		expect(verify).toContain("/keys/");
 	});
@@ -611,7 +611,7 @@ describe("coverage caveat on software index", () => {
 	test("software index carries the approved caveat at #coverage", () => {
 		const body = handle("/software/", defaultResult).body;
 		expect(body).toContain('id="coverage"');
-		expect(body).toContain(trustedText(SOFTWARE_COVERAGE_CAVEAT));
+		expect(body).toContain(trustedText(softwareCoverageCaveat()));
 	});
 });
 

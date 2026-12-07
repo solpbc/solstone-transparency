@@ -1,0 +1,16 @@
+{
+  "description": "Accessible navigation label for the trust.solstone.app footer language picker link list.",
+  "context": "Used as aria-label on the <nav> wrapping the list of language autonym links inside the footer picker.",
+  "surfaces": [
+    "trust.solstone.app"
+  ],
+  "bundles": [
+    "transparency"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 32,
+  "source_revision": "a22707f5d7a090b1298317080a3b74f4259a3a6831f5d050ccbcce825da1e148",
+  "risk": "routine",
+  "auto_merge": true
+}

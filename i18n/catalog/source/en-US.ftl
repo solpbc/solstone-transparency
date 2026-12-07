@@ -576,6 +576,12 @@ trust.page.whycoverageisstatednotimplied = why coverage is stated, not implied
 
 trust.page.windows = windows
 
+trust.picker.browser = browser language
+
+trust.picker.current = language: { $language }
+
+trust.picker.label = language
+
 trust.product.summaryjournalcount = { $count ->
      [one] this register holds { $count } signed records for solstone's journal release, most recently version { $version }, signed { $date }.
     *[other] this register holds { $count } signed records for solstone's journal release, most recently version { $version }, signed { $date }.

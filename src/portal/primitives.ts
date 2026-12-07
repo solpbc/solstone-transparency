@@ -7,24 +7,24 @@
  */
 
 import { t } from "../../i18n/lookup";
-import { VERSION_ARTIFACT_NOTE } from "../legacy/copy";
+import { versionArtifactNote } from "../legacy/copy";
 import type { AxisBlock, Provenance, UnhostedArtifact } from "../legacy/types";
 import { htmlCatalog } from "./copyfill";
 import { escapeHtml, trustedText, untrustedText } from "./escape";
 import {
-	AXIS_FRESHNESS,
-	AXIS_PUBLICATION,
-	AXIS_REBUILD,
-	AXIS_VERIFICATION,
-	KIND_DECLARATION,
-	KIND_REGISTER,
-	KIND_SIGNED,
-	KIND_VERIFIER,
-	STATE_COULD_NOT_BE_CHECKED,
-	STATE_DID_NOT_VERIFY,
-	STATE_NOT_ATTEMPTED,
-	STATE_NOT_TIME_BOUND,
-	STATE_PAUSED,
+	axisFreshness,
+	axisPublication,
+	axisRebuild,
+	axisVerification,
+	kindDeclaration,
+	kindRegister,
+	kindSigned,
+	kindVerifier,
+	stateCouldNotBeChecked,
+	stateDidNotVerify,
+	stateNotAttempted,
+	stateNotTimeBound,
+	statePaused,
 } from "./vocab";
 
 export type StateTone = "success" | "neutral" | "warn" | "danger";
@@ -38,12 +38,12 @@ export function kindTag(
 ): string {
 	const label =
 		kind === "signed"
-			? KIND_SIGNED
+			? kindSigned()
 			: kind === "register"
-				? KIND_REGISTER
+				? kindRegister()
 				: kind === "declaration"
-					? KIND_DECLARATION
-					: KIND_VERIFIER;
+					? kindDeclaration()
+					: kindVerifier();
 	return `<span class="kind kind-${kind}">${trustedText(label)}</span>`;
 }
 
@@ -81,13 +81,13 @@ export function axisBlock(
 	const pub =
 		publication === undefined
 			? axisRow(
-					AXIS_PUBLICATION,
+					axisPublication(),
 					kindFromProvenance(axes.publication.provenance),
-					stateSpan("neutral", trustedText(STATE_PAUSED)),
+					stateSpan("neutral", trustedText(statePaused())),
 					`<span class="basis">${trustedText(axes.publication.basis)}</span>`,
 				)
 			: axisRow(
-					AXIS_PUBLICATION,
+					axisPublication(),
 					publication.kind,
 					stateSpan(publication.tone, trustedText(publication.label)),
 					publication.basis === undefined
@@ -116,9 +116,9 @@ export function axisBlock(
 		);
 		freshnessExtra = `<span class="as-of">${htmlCatalog("trust.axis.signedwhen", { when: axes.freshness.signedAt }, ["when"])}</span>`;
 	} else if (axes.freshness.state === "not-time-bound") {
-		freshnessState = stateSpan("neutral", trustedText(STATE_NOT_TIME_BOUND));
+		freshnessState = stateSpan("neutral", trustedText(stateNotTimeBound()));
 	} else {
-		freshnessState = stateSpan("warn", trustedText(STATE_COULD_NOT_BE_CHECKED));
+		freshnessState = stateSpan("warn", trustedText(stateCouldNotBeChecked()));
 		freshnessExtra = `<span class="basis">${untrustedText(axes.freshness.reason)}</span>`;
 	}
 	if (axes.freshness.provenance.kind === "signed") {
@@ -126,7 +126,7 @@ export function axisBlock(
 		freshnessExtra += ` <a class="raw-link" href="${escapeHtml(src)}">${untrustedText(src)}</a>`;
 	}
 	const freshness = axisRow(
-		AXIS_FRESHNESS,
+		axisFreshness(),
 		kindFromProvenance(axes.freshness.provenance),
 		freshnessState,
 		freshnessExtra,
@@ -146,10 +146,10 @@ export function axisBlock(
 	} else if (axes.verification.state === "invalid") {
 		// "did not verify", never "signature did not verify": v1 invalid outcomes
 		// include chain-link and trusted-comment failures where minisign passed.
-		verifyState = stateSpan("danger", trustedText(STATE_DID_NOT_VERIFY));
+		verifyState = stateSpan("danger", trustedText(stateDidNotVerify()));
 		verifyExtra = `<span class="basis">${untrustedText(axes.verification.reason)}</span>`;
 	} else {
-		verifyState = stateSpan("warn", trustedText(STATE_COULD_NOT_BE_CHECKED));
+		verifyState = stateSpan("warn", trustedText(stateCouldNotBeChecked()));
 		verifyExtra = `<span class="basis">${untrustedText(axes.verification.reason)}</span>`;
 	}
 	if (links?.verifyHref) {
@@ -159,16 +159,16 @@ export function axisBlock(
 		verifyExtra += ` <a href="${escapeHtml(links.keysHref)}">${trustedText(t("trust.axis.key"))}</a>`;
 	}
 	const verification = axisRow(
-		AXIS_VERIFICATION,
+		axisVerification(),
 		kindFromProvenance(axes.verification.provenance),
 		verifyState,
 		verifyExtra,
 	);
 
 	const rebuild = axisRow(
-		AXIS_REBUILD,
+		axisRebuild(),
 		kindFromProvenance(axes.rebuild.provenance),
-		stateSpan("neutral", trustedText(STATE_NOT_ATTEMPTED)),
+		stateSpan("neutral", trustedText(stateNotAttempted())),
 		"",
 	);
 
@@ -188,7 +188,7 @@ export function v2AxisBlock(args: {
 	links?: { verifyHref?: string; keysHref?: string };
 }): string {
 	const pub = axisRow(
-		AXIS_PUBLICATION,
+		axisPublication(),
 		args.publication.kind,
 		stateSpan(args.publication.tone, trustedText(args.publication.label)),
 		args.publication.basis === undefined
@@ -198,7 +198,7 @@ export function v2AxisBlock(args: {
 	let freshness: string;
 	if (args.freshness.state === "asserted") {
 		freshness = axisRow(
-			AXIS_FRESHNESS,
+			axisFreshness(),
 			"signed",
 			stateSpan(
 				"success",
@@ -212,7 +212,7 @@ export function v2AxisBlock(args: {
 		);
 	} else {
 		freshness = axisRow(
-			AXIS_FRESHNESS,
+			axisFreshness(),
 			"verifier",
 			stateSpan(
 				"neutral",
@@ -235,10 +235,10 @@ export function v2AxisBlock(args: {
 			),
 		);
 	} else if (args.verification.state === "invalid") {
-		verifyState = stateSpan("danger", trustedText(STATE_DID_NOT_VERIFY));
+		verifyState = stateSpan("danger", trustedText(stateDidNotVerify()));
 		verifyExtra = `<span class="basis">${untrustedText(args.verification.reason)}</span>`;
 	} else {
-		verifyState = stateSpan("warn", trustedText(STATE_COULD_NOT_BE_CHECKED));
+		verifyState = stateSpan("warn", trustedText(stateCouldNotBeChecked()));
 		verifyExtra = `<span class="basis">${untrustedText(args.verification.reason)}</span>`;
 	}
 	if (args.links?.verifyHref)
@@ -246,15 +246,15 @@ export function v2AxisBlock(args: {
 	if (args.links?.keysHref)
 		verifyExtra += ` <a href="${escapeHtml(args.links.keysHref)}">${trustedText(t("trust.axis.key"))}</a>`;
 	const verification = axisRow(
-		AXIS_VERIFICATION,
+		axisVerification(),
 		"verifier",
 		verifyState,
 		verifyExtra,
 	);
 	const rebuild = axisRow(
-		AXIS_REBUILD,
+		axisRebuild(),
 		"register",
-		stateSpan("neutral", trustedText(STATE_NOT_ATTEMPTED)),
+		stateSpan("neutral", trustedText(stateNotAttempted())),
 		"",
 	);
 	return `<div class="axis-block">${pub}${freshness}${verification}${rebuild}</div>`;
@@ -291,7 +291,7 @@ export function evidenceTable(rows: EvidenceRow[]): string {
 				return `<tr><td>${trustedText(row.item)}</td><td>${trustedText(row.detail)}</td><td>${linkedCell(row.url)}</td></tr>`;
 			}
 			if (row.type === "unhosted") {
-				return `<tr><td>${untrustedText(row.artifact.name)}</td><td>${htmlCatalog("trust.axis.notesha256digestbyteslength", { note: VERSION_ARTIFACT_NOTE, digest: row.artifact.sha256, length: row.artifact.bytes }, ["digest"])}</td><td>${trustedText(t("trust.page.notarawlink"))}</td></tr>`;
+				return `<tr><td>${untrustedText(row.artifact.name)}</td><td>${htmlCatalog("trust.axis.notesha256digestbyteslength", { note: versionArtifactNote(), digest: row.artifact.sha256, length: row.artifact.bytes }, ["digest"])}</td><td>${trustedText(t("trust.page.notarawlink"))}</td></tr>`;
 			}
 			if (row.type === "rejected") {
 				return `<tr><td>${untrustedText(row.item)}</td><td>${htmlCatalog("trust.page.unavailablereason", { reason: row.reason }, ["reason"])}</td><td>${trustedText(t("trust.page.notarawlink"))}</td></tr>`;

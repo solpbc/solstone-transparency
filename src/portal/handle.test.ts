@@ -411,14 +411,14 @@ describe("aria-current page uniqueness", () => {
 });
 
 describe("details remain open", () => {
-	test("every details tag in renderAll HTML has the literal open attribute", () => {
+	test("every technical evidence details tag in renderAll HTML has the literal open attribute", () => {
 		expect(defaultResult.ok).toBe(true);
 		if (!defaultResult.ok) return;
 		const pages = renderAll(defaultResult);
 		let seen = 0;
 		for (const [path, res] of pages) {
 			if (path === STYLESHEET_PATH) continue;
-			const tags = res.body.match(/<details\b[^>]*>/gi) ?? [];
+			const tags = res.body.match(/<details\b[^>]*class="tech"[^>]*>/gi) ?? [];
 			for (const tag of tags) {
 				expect(tag).toContain("open");
 				seen += 1;

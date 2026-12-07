@@ -18,10 +18,10 @@
 import { beforeAll, describe, expect, test } from "bun:test";
 import { buildPortalModel } from "../legacy/adapter";
 import {
-	HOME_PUBLICATION_DECLARATION,
-	KEYS_ROLE_STATEMENT,
-	VERIFY_METHOD_INTRO,
-	WINDOWS_ABSENCE_EXPLAINER,
+	homePublicationDeclaration,
+	keysRoleStatement,
+	verifyMethodIntro,
+	windowsAbsenceExplainer,
 } from "../legacy/copy";
 import {
 	FakeFetcher,
@@ -32,16 +32,16 @@ import {
 import type { PortalModelResult } from "../legacy/types";
 import { buildV2Model } from "../v2view/build";
 import {
-	APPS_SEPARATE_LINE,
-	AXIS_PUBLICATION_A,
-	AXIS_PUBLICATION_B,
-	HOME_PUBLICATION_DECLARATION_A,
-	HOME_PUBLICATION_DECLARATION_A_UNBOUND,
-	HOME_PUBLICATION_DECLARATION_UNVERIFIED,
-	KEYS_V1_STATUS,
-	VERIFY_METHOD_INTRO_V2,
-	VERSION_RECORD_CLAIMS_LEAD,
-	WINDOWS_ABSENCE_EXPLAINER_STATE_A,
+	appsSeparateLine,
+	axisPublicationA,
+	axisPublicationB,
+	homePublicationDeclarationA,
+	homePublicationDeclarationAUnbound,
+	homePublicationDeclarationUnverified,
+	keysV1Status,
+	verifyMethodIntroV2,
+	versionRecordClaimsLead,
+	windowsAbsenceExplainerStateA,
 } from "../v2view/copy";
 import {
 	type FixtureRelease,
@@ -59,9 +59,9 @@ import {
 	renderAll,
 } from "./handle";
 import {
-	KIND_DECLARATION,
-	KIND_SIGNED,
-	KIND_VERIFIER,
+	kindDeclaration,
+	kindSigned,
+	kindVerifier,
 	verifyReleaseRecordCommand,
 } from "./vocab";
 
@@ -188,9 +188,9 @@ describe("absent: no pinned root", () => {
 		expect(a.size).toBe(b.size);
 		for (const [path, res] of a) expect(b.get(path)?.body).toBe(res.body);
 		expect(a.get("/")?.body).toContain(
-			trustedText(HOME_PUBLICATION_DECLARATION),
+			trustedText(homePublicationDeclaration()),
 		);
-		expect(a.get("/keys/")?.body).toContain(trustedText(KEYS_ROLE_STATEMENT));
+		expect(a.get("/keys/")?.body).toContain(trustedText(keysRoleStatement()));
 		expect(a.get("/")?.body).not.toContain("v2");
 	});
 });
@@ -199,16 +199,16 @@ describe("state (a): root and legacy binding, no release record", () => {
 	test("home carries the one permitted declaration, the legacy binding, and no release", () => {
 		const body = handle("/", v1, stateA).body;
 		// The synthetic manifest binds one made-up product, so the "whole register" declaration must NOT render; the scoped one does.
-		expect(body).not.toContain(trustedText(HOME_PUBLICATION_DECLARATION_A));
+		expect(body).not.toContain(trustedText(homePublicationDeclarationA()));
 		expect(body).toContain(
 			"bound the v1 release records of legacy-corpus into it",
 		);
 		expect(body).toContain(
 			"the rest of the v1 release records are not yet bound",
 		);
-		expect(body).not.toContain(trustedText(HOME_PUBLICATION_DECLARATION));
+		expect(body).not.toContain(trustedText(homePublicationDeclaration()));
 		expect(body).toContain("bound into the v2 root by signed manifests");
-		expect(body).toContain(trustedText(AXIS_PUBLICATION_A));
+		expect(body).toContain(trustedText(axisPublicationA()));
 		expect(body).toContain("v1 chain closed at");
 		expect(text(body)).not.toMatch(/\bpaused\b/);
 	});
@@ -217,7 +217,7 @@ describe("state (a): root and legacy binding, no release record", () => {
 		const body = handle("/software/journal/", v1, stateA).body;
 		expect(body).toContain("closed at");
 		expect(body).toContain("v1 release timeline (closed chain)");
-		expect(body).toContain(trustedText(AXIS_PUBLICATION_A));
+		expect(body).toContain(trustedText(axisPublicationA()));
 		expect(body).not.toContain("v2 release records");
 		expect(body).toContain("evidence freshness");
 		expect(body).toContain("rebuild");
@@ -225,13 +225,13 @@ describe("state (a): root and legacy binding, no release record", () => {
 
 	test("windows renders the decided closed-fact framing once a root is known, and today's framing when none is", () => {
 		const body = handle("/software/windows/", v1, stateA).body;
-		expect(body).toContain(trustedText(WINDOWS_ABSENCE_EXPLAINER_STATE_A));
+		expect(body).toContain(trustedText(windowsAbsenceExplainerStateA()));
 		expect(body).toContain(
 			"recorded no release of solstone for windows and is closed",
 		);
-		expect(body).not.toContain(trustedText(WINDOWS_ABSENCE_EXPLAINER));
+		expect(body).not.toContain(trustedText(windowsAbsenceExplainer()));
 		expect(handle("/software/windows/", v1, ABSENT_NO_PIN).body).toContain(
-			trustedText(WINDOWS_ABSENCE_EXPLAINER),
+			trustedText(windowsAbsenceExplainer()),
 		);
 	});
 
@@ -254,7 +254,7 @@ describe("state (a): root and legacy binding, no release record", () => {
 		for (const keyid of stateA.root.keyids) expect(body).toContain(keyid);
 		expect(body).toContain(trustedText(stateA.root.keyidLine));
 		expect(body).toContain(trustedText(stateA.root.digestLine));
-		expect(body).toContain(trustedText(KEYS_V1_STATUS));
+		expect(body).toContain(trustedText(keysV1Status()));
 		expect(body).not.toContain("<td>active</td>");
 		expect(body).toContain("https://solpbc.org/transparency/tuf-root.txt");
 		// A third-party witness location is named, never linked.
@@ -265,8 +265,8 @@ describe("state (a): root and legacy binding, no release record", () => {
 	test("/verify/ carries three methods, keeps the v1 safety sentence verbatim, and no longer promises a command to come", () => {
 		if (stateA.state !== "verified") throw new Error("expected verified");
 		const body = handle("/verify/", v1, stateA).body;
-		expect(body).toContain(trustedText(VERIFY_METHOD_INTRO));
-		expect(body).toContain(trustedText(VERIFY_METHOD_INTRO_V2));
+		expect(body).toContain(trustedText(verifyMethodIntro()));
+		expect(body).toContain(trustedText(verifyMethodIntroV2()));
 		expect(body).toContain("minisign -Vm ledger-entry.json");
 		expect(body).toContain(
 			`verify-v2 --root tuf-root.json --metadata-base ${stateA.metadataBase}`,
@@ -292,7 +292,7 @@ describe("state (a): root and legacy binding, no release record", () => {
 		if (model.state !== "verified") throw new Error("expected verified");
 		expect(model.legacy.state).toBe("not-verified");
 		const body = handle("/", v1, model).body;
-		expect(body).toContain(trustedText(HOME_PUBLICATION_DECLARATION_A_UNBOUND));
+		expect(body).toContain(trustedText(homePublicationDeclarationAUnbound()));
 		expect(body).not.toContain("bound the v1 release records");
 		expect(body).not.toContain("for  into");
 		expect(body).toContain(
@@ -318,7 +318,7 @@ describe("state (b): a release record", () => {
 		const body = handle("/", v1, stateB).body;
 		expect(body).toContain("the first is the journal 2.0.0");
 		expect(body).toContain("newest recorded release 2.0.0");
-		expect(body).toContain(trustedText(AXIS_PUBLICATION_B));
+		expect(body).toContain(trustedText(axisPublicationB()));
 		expect(body).toContain("v1 chain closed at"); // linux, no v2 record
 	});
 
@@ -341,10 +341,10 @@ describe("state (b): a release record", () => {
 		if (record?.kind !== "release") throw new Error("expected release");
 		expect(body).toContain("v2 record");
 		expect(body).toContain("asserted until");
-		expect(body).toContain(KIND_SIGNED);
-		expect(body).toContain(KIND_VERIFIER);
-		expect(body).toContain(KIND_DECLARATION);
-		expect(body).toContain(trustedText(VERSION_RECORD_CLAIMS_LEAD));
+		expect(body).toContain(kindSigned());
+		expect(body).toContain(kindVerifier());
+		expect(body).toContain(kindDeclaration());
+		expect(body).toContain(trustedText(versionRecordClaimsLead()));
 		expect(body).toContain(
 			"that builds shipped through app stores are these bytes",
 		);
@@ -467,7 +467,7 @@ describe("state (b): a release record", () => {
 			"the journal's newest record, 2.0.1, names files for mac, windows and linux.";
 		const home = text(handle("/", v1, model).body);
 		expect(home).toContain(line);
-		expect(home).toContain(APPS_SEPARATE_LINE);
+		expect(home).toContain(appsSeparateLine());
 		// Above the rows it explains, not after them.
 		expect(home.indexOf(line)).toBeLessThan(
 			home.indexOf("solstone for windows ▤"),
@@ -496,7 +496,7 @@ describe("state (b): a release record", () => {
 			]) {
 				const t = text(handle(path, v1, model).body);
 				expect(t).not.toContain("names files for");
-				expect(t).not.toContain(APPS_SEPARATE_LINE);
+				expect(t).not.toContain(appsSeparateLine());
 				expect(t).not.toContain("this page is about");
 			}
 		}
@@ -542,12 +542,10 @@ describe("the verifier's own report", () => {
 	test("expired: home says the register did not verify and why; the expiry is its own sentence; nothing renders as a release", () => {
 		expect(expired.state).toBe("unverified");
 		const body = handle("/", v1, expired).body;
-		expect(body).toContain(
-			trustedText(HOME_PUBLICATION_DECLARATION_UNVERIFIED),
-		);
+		expect(body).toContain(trustedText(homePublicationDeclarationUnverified()));
 		expect(body).toContain("did not verify when this page was built");
 		expect(body).toContain("had passed by 2026-08-08T00:00:00Z");
-		expect(body).toContain(KIND_VERIFIER);
+		expect(body).toContain(kindVerifier());
 		expect(body).not.toContain("recorded release 2.0.0");
 		expect(text(body)).not.toMatch(/\b(tampered|insecure|invalid)\b/);
 		expect(handle("/software/journal/2.0.0/", v1, expired).status).toBe(404);

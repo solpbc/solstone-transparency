@@ -29,11 +29,8 @@ import modelV2 from "./model-v2.generated.json";
 // missing file fails the bundle loudly at deploy time rather than shipping
 // an out-of-date register silently.
 import model from "./model.generated.json";
-import { ASSET_HEADERS, HTML_HEADERS } from "./src/legacy/response-policy";
 import type { PortalModelResult } from "./src/legacy/types";
-import { handle } from "./src/portal";
-import { STYLESHEET_PATH } from "./src/portal/routes";
-import { buildSitemap } from "./src/portal/sitemap";
+import { type WorkerEnv, handleWorkerRequest } from "./src/portal";
 import type { V2Model } from "./src/v2view/types";
 
 const result = model as PortalModelResult;
@@ -43,43 +40,8 @@ const result = model as PortalModelResult;
 // the file is absent. The builder wrote this file, so the shape is its own.
 const v2 = modelV2 as unknown as V2Model;
 
-interface Env {
-	ASSETS: { fetch(request: Request): Promise<Response> };
-}
-
 export default {
-	async fetch(request: Request, env: Env): Promise<Response> {
-		const url = new URL(request.url);
-		if (url.pathname === "/sitemap.xml") {
-			const headers = new Headers(HTML_HEADERS);
-			headers.set("Content-Type", "application/xml; charset=utf-8");
-			return new Response(buildSitemap(result, v2), {
-				status: 200,
-				headers,
-			});
-		}
-		if (
-			url.pathname === "/robots.txt" ||
-			(url.pathname !== STYLESHEET_PATH && url.pathname.startsWith("/static/"))
-		) {
-			const assetRes = await env.ASSETS.fetch(request);
-			// Every ASSET_HEADERS value except Content-Type: a real static file's
-			// own auto-detected media type (e.g. font/woff2) is correct and must
-			// not be overwritten by the CSS-specific value this policy also names.
-			const headers = new Headers(assetRes.headers);
-			for (const [k, v] of Object.entries(ASSET_HEADERS)) {
-				if (k === "Content-Type") continue;
-				headers.set(k, v);
-			}
-			return new Response(assetRes.body, {
-				status: assetRes.status,
-				headers,
-			});
-		}
-		const res = handle(url.pathname, result, v2);
-		return new Response(res.body, {
-			status: res.status,
-			headers: res.headers,
-		});
+	fetch(request: Request, env: WorkerEnv): Promise<Response> {
+		return handleWorkerRequest(request, env, result, v2);
 	},
 };

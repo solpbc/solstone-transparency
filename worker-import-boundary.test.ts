@@ -25,6 +25,7 @@ async function reachableInputs(entrypoint: string): Promise<Set<string>> {
 	const result = await Bun.build({
 		entrypoints: [entrypoint],
 		target: "browser",
+		external: ["node:async_hooks"],
 		metafile: true,
 		plugins: [
 			{

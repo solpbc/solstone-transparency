@@ -6,6 +6,7 @@
  * are model-supplied identifiers: no case-fold, unicode normalize, or slugify.
  */
 
+import { activePackagedLocales, localeSlug } from "../../i18n/lookup";
 import type {
 	EntryRecord,
 	ModelConstructionFailure,
@@ -113,6 +114,63 @@ export function buildRouteTable(
 
 /** Model-independent stylesheet path. Not a member of STATIC_PATHS. */
 export const STYLESHEET_PATH = "/static/portal.css";
+
+export type LocalePrefixResult =
+	| { kind: "bare"; path: string }
+	| { kind: "explicit"; locale: string; slug: string; barePath: string }
+	| { kind: "redirect"; location: string };
+
+/**
+ * Match and strip at most one leading packaged locale segment before any
+ * percent-decoding, preserving collision-safe version segments.
+ * Case variants and exact source-tag aliases (e.g. `/zh-Hans/`, `/en-US/`)
+ * yield a 301 redirect location rooted at `/${slug}/`.
+ */
+export function parseLocalePrefix(
+	rawPath: string,
+	packaged: readonly string[] = activePackagedLocales(),
+	search = "",
+): LocalePrefixResult {
+	const hashIdx = rawPath.indexOf("#");
+	const noHash = hashIdx >= 0 ? rawPath.slice(0, hashIdx) : rawPath;
+	const queryIdx = noHash.indexOf("?");
+	const pathname = queryIdx >= 0 ? noHash.slice(0, queryIdx) : noHash;
+	const rawSearch = search || (queryIdx >= 0 ? noHash.slice(queryIdx) : "");
+	const safeSearch =
+		rawSearch.startsWith("?") && !/[\r\n]/.test(rawSearch) ? rawSearch : "";
+	const p = pathname.startsWith("/") ? pathname : `/${pathname}`;
+	const firstSlashEnd = p.indexOf("/", 1);
+	const rawFirst = firstSlashEnd >= 0 ? p.slice(1, firstSlashEnd) : p.slice(1);
+	const rawTail = firstSlashEnd >= 0 ? p.slice(firstSlashEnd) : "";
+	if (rawFirst === "") {
+		return { kind: "bare", path: p };
+	}
+	const lowered = rawFirst.toLowerCase();
+	for (const loc of packaged) {
+		const slug = localeSlug(loc);
+		if (rawFirst === slug) {
+			return {
+				kind: "explicit",
+				locale: loc,
+				slug,
+				barePath: rawTail === "" ? "/" : rawTail,
+			};
+		}
+		if (lowered === slug || lowered === loc.toLowerCase()) {
+			if (/[\r\n]/.test(rawTail)) {
+				return { kind: "bare", path: p };
+			}
+			const dest =
+				rawTail === "" || rawTail === "/"
+					? `/${slug}/`
+					: rawTail.endsWith("/")
+						? `/${slug}${rawTail}`
+						: `/${slug}${rawTail}/`;
+			return { kind: "redirect", location: `${dest}${safeSearch}` };
+		}
+	}
+	return { kind: "bare", path: p };
+}
 
 /** Strip query/hash, force a leading slash, and a trailing slash except for `/` and STYLESHEET_PATH. */
 export function normalizePath(path: string): string {

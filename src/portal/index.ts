@@ -12,8 +12,16 @@ export {
 	handle,
 	headersFor,
 	renderAll,
+	type HandleOptions,
 	type HeaderKind,
 	type PortalResponse,
 } from "./handle";
-export { STYLESHEET_PATH, buildRouteTable, versionPath } from "./routes";
+export {
+	STYLESHEET_PATH,
+	buildRouteTable,
+	parseLocalePrefix,
+	versionPath,
+	type LocalePrefixResult,
+} from "./routes";
 export { PORTAL_CSS } from "./stylesheet";
+export { handleWorkerRequest, type WorkerEnv } from "./worker-handler";

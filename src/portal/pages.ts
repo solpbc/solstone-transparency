@@ -1,7 +1,18 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 // Copyright (c) 2026 sol pbc
 
-import { HTML_LANG, t } from "../../i18n/lookup";
+import {
+	SOURCE_LOCALE,
+	currentLocale,
+	hreflangFor,
+	htmlLang,
+	localeAutonym,
+	localeDir,
+	localeSlug,
+	orderedPackagedLocales,
+	resolveCatalogText,
+	t,
+} from "../../i18n/lookup";
 
 /**
  * Per-route HTML renderers for the portal. No JavaScript ships; CSS is
@@ -17,30 +28,30 @@ import { HTML_LANG, t } from "../../i18n/lookup";
  */
 
 import {
-	ABOUT_READABLE_BODY,
-	FOOTER_OWNERSHIP_LINE,
-	HOME_HERO_EXPLAINER,
-	HOME_PUBLICATION_DECLARATION,
-	HOME_REGISTER_SUMMARY_LEAD,
-	KEYS_ROLE_STATEMENT,
-	NOT_FOUND_GENERIC,
-	NOT_FOUND_VERSION_SHAPED,
 	PRODUCT_GAP_NOTE,
-	SOFTWARE_COVERAGE_CAVEAT,
-	SOFTWARE_INDEX_LEAD,
-	VERIFY_METHOD_INTRO,
-	VERIFY_OUTCOME_FAIL,
-	VERIFY_OUTCOME_PASS,
-	VERIFY_OUTCOME_UNREACHABLE,
-	VERSION_DOES_NOT_PROVE,
-	VERSION_DOES_PROVE,
 	VERSION_PLAIN_SUMMARY,
-	WINDOWS_ABSENCE_EXPLAINER,
+	aboutReadableBody,
+	footerOwnershipLine,
+	homeHeroExplainer,
+	homePublicationDeclaration,
+	homeRegisterSummaryLead,
 	homeRegisterSummaryRow,
+	keysRoleStatement,
+	notFoundGeneric,
+	notFoundVersionShaped,
 	productDoesNotProve,
 	productDoesProve,
 	productPlainSummary,
 	productPlainSummaryUnfilled,
+	softwareCoverageCaveat,
+	softwareIndexLead,
+	verifyMethodIntro,
+	verifyOutcomeFail,
+	verifyOutcomePass,
+	verifyOutcomeUnreachable,
+	versionDoesNotProve,
+	versionDoesProve,
+	windowsAbsenceExplainer,
 } from "../legacy/copy";
 import { aboutUrl, validateRawLink } from "../legacy/rawlink";
 import type {
@@ -57,25 +68,15 @@ import type {
 	TimelineEntry,
 } from "../legacy/types";
 import {
-	ABOUT_READABLE_BODY_LEAD,
-	APPS_SEPARATE_LINE,
 	APP_PAGE_SCOPE_LINE,
-	AXIS_PUBLICATION_A,
-	AXIS_PUBLICATION_B,
-	HOME_PUBLICATION_DECLARATION_A,
 	HOME_PUBLICATION_DECLARATION_A_PARTIAL,
-	HOME_PUBLICATION_DECLARATION_A_UNBOUND,
 	HOME_PUBLICATION_DECLARATION_B,
-	HOME_PUBLICATION_DECLARATION_UNVERIFIED,
 	HOME_REGISTER_SUMMARY_ROW_V1_CLOSED,
 	HOME_REGISTER_SUMMARY_ROW_V1_CLOSED_UNCHECKED,
 	HOME_REGISTER_SUMMARY_ROW_V2,
 	JOURNAL_PLATFORMS_LINE,
-	KEYS_V1_ROLE_STATEMENT_A,
-	KEYS_V1_STATUS,
 	KEYS_V2_ROOT_INTRO,
 	KEYS_V2_ROOT_INTRO_SINGLE,
-	KEYS_WITNESS_LEAD,
 	LEGACY_BINDING_BOUND,
 	LEGACY_BINDING_NOT_VERIFIED,
 	LEGACY_BINDING_PARTIAL,
@@ -85,23 +86,33 @@ import {
 	PRODUCT_PLAIN_SUMMARY_A,
 	PRODUCT_PLAIN_SUMMARY_B,
 	PRODUCT_RECORD_FAILED,
-	SOFTWARE_COVERAGE_CAVEAT_B,
 	SOFTWARE_UNMAPPED_PRODUCTS,
 	V2_EXPIRED,
 	V2_UNVERIFIED,
-	VERIFY_METHOD_INTRO_V2,
-	VERIFY_METHOD_INTRO_V3,
-	VERIFY_OUTCOME_V2_ACCEPTED,
-	VERIFY_OUTCOME_V2_COULD_NOT_RUN,
-	VERIFY_OUTCOME_V2_REJECTED,
-	VERIFY_OUTCOME_V3_ACCEPTED,
-	VERIFY_OUTCOME_V3_COULD_NOT_RUN,
-	VERIFY_OUTCOME_V3_REJECTED,
-	VERIFY_TWO_METHODS_LEAD,
 	VERSION_PLAIN_SUMMARY_V1_CLOSED,
 	VERSION_PLAIN_SUMMARY_V2,
-	VERSION_RECORD_CLAIMS_LEAD,
-	WINDOWS_ABSENCE_EXPLAINER_STATE_A,
+	aboutReadableBodyLead,
+	appsSeparateLine,
+	axisPublicationA,
+	axisPublicationB,
+	homePublicationDeclarationA,
+	homePublicationDeclarationAUnbound,
+	homePublicationDeclarationUnverified,
+	keysV1RoleStatementA,
+	keysV1Status,
+	keysWitnessLead,
+	softwareCoverageCaveatB,
+	verifyMethodIntroV2,
+	verifyMethodIntroV3,
+	verifyOutcomeV2Accepted,
+	verifyOutcomeV2CouldNotRun,
+	verifyOutcomeV2Rejected,
+	verifyOutcomeV3Accepted,
+	verifyOutcomeV3CouldNotRun,
+	verifyOutcomeV3Rejected,
+	verifyTwoMethodsLead,
+	versionRecordClaimsLead,
+	windowsAbsenceExplainerStateA,
 } from "../v2view/copy";
 import {
 	type V2Model,
@@ -126,39 +137,103 @@ import {
 } from "./primitives";
 import { STYLESHEET_PATH, versionPath } from "./routes";
 import {
-	HEADING_RECORD_CLAIMS,
-	HEADING_V1_DOES_NOT_PROVE,
-	HEADING_V1_KEY,
-	HEADING_V1_METHOD,
-	HEADING_V1_PROVES,
-	HEADING_V1_TIMELINE_CLOSED,
-	HEADING_V2_METHOD,
-	HEADING_V2_RECORDS,
-	HEADING_V2_ROOT,
-	HEADING_V3_METHOD,
-	HEADING_WITNESS_LINES,
-	KEYS_PAGE_TITLE_V2,
-	PRODUCT_DISPLAY,
-	SOFTWARE_SCOPE_LINE,
-	STATE_COULD_NOT_BE_CHECKED,
-	STATE_DID_NOT_VERIFY,
-	STATE_NO_RECORD_YET,
-	STATE_V2_NOT_CHECKED,
-	V1_RECORD_TAG,
-	V2_RECORD_TAG,
-	VERIFY_LEAD_IN,
-	VERIFY_V2_LEAD_IN,
-	VERIFY_V3_LEAD_IN,
 	VERSION_SUMMARY_NOT_TIME_BOUND,
 	VERSION_SUMMARY_NOT_TIME_BOUND_V2,
 	VERSION_SUMMARY_UNAVAILABLE,
-	WINDOWS_ONE_FACT,
+	headingRecordClaims,
+	headingV1DoesNotProve,
+	headingV1Key,
+	headingV1Method,
+	headingV1Proves,
+	headingV1TimelineClosed,
+	headingV2Method,
+	headingV2Records,
+	headingV2Root,
+	headingV3Method,
+	headingWitnessLines,
+	keysPageTitleV2,
+	productDisplay,
 	readerReason,
+	softwareScopeLine,
+	stateCouldNotBeChecked,
+	stateDidNotVerify,
+	stateNoRecordYet,
+	stateV2NotChecked,
+	v1RecordTag,
+	v2RecordTag,
 	verifyCommand,
+	verifyLeadIn,
 	verifyReleaseCommand,
 	verifyReleaseRecordCommand,
 	verifyV2Command,
+	verifyV2LeadIn,
+	verifyV3LeadIn,
+	windowsOneFact,
 } from "./vocab";
+
+export interface PageContext {
+	readonly barePath: string;
+	readonly canonicalPath: string;
+	readonly explicit: boolean;
+	readonly indexable: boolean;
+	readonly linkPrefix: string;
+}
+
+const PORTAL_ORIGIN = "https://trust.solstone.app";
+
+function portalHref(path: string, linkPrefix: string): string {
+	return linkPrefix === "" ? path : `${linkPrefix}${path}`;
+}
+
+function renderHreflangLinks(ctx: PageContext): string {
+	if (!ctx.indexable) return "";
+	const packaged = orderedPackagedLocales();
+	if (packaged.length <= 1) return "";
+	if (ctx.explicit && currentLocale() === SOURCE_LOCALE) return "";
+	const bareUrl = `${PORTAL_ORIGIN}${escapeHtml(ctx.barePath)}`;
+	const lines = [
+		`<link rel="alternate" hreflang="x-default" href="${bareUrl}">`,
+	];
+	for (const loc of packaged) {
+		const altPath =
+			loc === SOURCE_LOCALE
+				? ctx.barePath
+				: `/${localeSlug(loc)}${ctx.barePath}`;
+		lines.push(
+			`<link rel="alternate" hreflang="${escapeHtml(hreflangFor(loc))}" href="${PORTAL_ORIGIN}${escapeHtml(altPath)}">`,
+		);
+	}
+	return `\n${lines.join("\n")}`;
+}
+
+function renderLanguagePicker(ctx: PageContext): string {
+	const packaged = orderedPackagedLocales();
+	if (packaged.length <= 1) return "";
+	const active = currentLocale();
+	const activeLang = htmlLang(active);
+	const activeName = localeAutonym(active);
+	const targetBare = ctx.indexable ? ctx.barePath : "/";
+	const items: string[] = [];
+	if (ctx.explicit) {
+		items.push(
+			`<li><a href="${escapeHtml(targetBare)}" hreflang="x-default">${trustedText(t("trust.picker.browser"))}</a></li>`,
+		);
+	}
+	for (const loc of packaged) {
+		const slug = localeSlug(loc);
+		const target = `/${slug}${targetBare}`;
+		const lang = htmlLang(loc);
+		const hlang = hreflangFor(loc);
+		const name = localeAutonym(loc);
+		const current = loc === active ? ` aria-current="true"` : "";
+		items.push(
+			`<li><a href="${escapeHtml(target)}" lang="${escapeHtml(lang)}" hreflang="${escapeHtml(hlang)}"${current}>${trustedText(name)}</a></li>`,
+		);
+	}
+	const summaryLabel = t("trust.picker.current", { language: activeName });
+	const navLabel = t("trust.picker.label");
+	return `\n<details class="lang-picker"><summary aria-label="${escapeHtml(summaryLabel)}"><span lang="${escapeHtml(activeLang)}">${trustedText(activeName)}</span></summary><nav aria-label="${escapeHtml(navLabel)}"><ul>${items.join("")}</ul></nav></details>`;
+}
 
 type NavCurrent = "home" | "software" | "verify" | "keys" | "about" | "none";
 
@@ -186,43 +261,47 @@ function verificationTone(
 function shell(args: {
 	title: string;
 	current: NavCurrent;
-	path: string;
+	ctx: PageContext;
 	breadcrumbs?: { href?: string; label: string }[];
 	main: string;
 }): string {
+	const { ctx } = args;
+	const href = (p: string) => portalHref(p, ctx.linkPrefix);
 	const crumbs =
 		args.breadcrumbs && args.breadcrumbs.length > 0
-			? `<nav class="breadcrumbs" aria-label="${t("trust.page.breadcrumb")}"><ol>${args.breadcrumbs
+			? `<nav class="breadcrumbs" aria-label="${escapeHtml(t("trust.page.breadcrumb"))}"><ol>${args.breadcrumbs
 					.map((c, i) => {
 						const last = i === (args.breadcrumbs?.length ?? 0) - 1;
 						if (last) {
 							return `<li><span aria-current="page">${trustedText(c.label)}</span></li>`;
 						}
-						const href = c.href ?? "/";
-						return `<li><a href="${escapeHtml(href)}">${trustedText(c.label)}</a></li>`;
+						const target = href(c.href ?? "/");
+						return `<li><a href="${escapeHtml(target)}">${trustedText(c.label)}</a></li>`;
 					})
 					.join("")}</ol></nav>`
 			: "";
+	const alternates = renderHreflangLinks(ctx);
+	const picker = renderLanguagePicker(ctx);
 	return `<!DOCTYPE html>
-<html lang="${HTML_LANG}" dir="ltr">
+<html lang="${escapeHtml(htmlLang())}" dir="${localeDir()}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${trustedText(args.title)}</title>
 <link rel="icon" href="/static/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${STYLESHEET_PATH}">
-<link rel="canonical" href="https://trust.solstone.app${escapeHtml(args.path)}">
+<link rel="canonical" href="${PORTAL_ORIGIN}${escapeHtml(ctx.canonicalPath)}">${alternates}
 </head>
 <body>
 <a href="#main" class="skip-link">${trustedText(t("trust.page.skiptocontent"))}</a>
 <header class="shell-header">
 <div class="shell-header__inner">
-<a class="lockup" href="/">${trustedText(t("trust.page.trustsolstoneapp"))}</a>
-<nav class="primary-nav" aria-label="${t("trust.page.mainnavigation")}">
-${navLink("/", t("trust.page.home"), "home", args.current)}
-${navLink("/software/", t("trust.page.software"), "software", args.current)}
-${navLink("/verify/", t("trust.page.verify"), "verify", args.current)}
-${navLink("/keys/", t("trust.page.keys"), "keys", args.current)}
+<a class="lockup" href="${escapeHtml(href("/"))}">${trustedText(t("trust.page.trustsolstoneapp"))}</a>
+<nav class="primary-nav" aria-label="${escapeHtml(t("trust.page.mainnavigation"))}">
+${navLink(href("/"), t("trust.page.home"), "home", args.current)}
+${navLink(href("/software/"), t("trust.page.software"), "software", args.current)}
+${navLink(href("/verify/"), t("trust.page.verify"), "verify", args.current)}
+${navLink(href("/keys/"), t("trust.page.keys"), "keys", args.current)}
 </nav>
 </div>
 </header>
@@ -230,14 +309,14 @@ ${crumbs}
 <main id="main">${args.main}</main>
 <footer class="shell-footer">
 <div class="inner">
-<div>${trustedText(FOOTER_OWNERSHIP_LINE)}</div>
-<nav aria-label="${t("trust.page.footer")}"><ul>
-<li><a href="/software/">${trustedText(t("trust.page.software"))}</a></li>
-<li><a href="/verify/">${trustedText(t("trust.page.verify"))}</a></li>
-<li><a href="/keys/">${trustedText(t("trust.page.keys"))}</a></li>
-<li><a href="/about/">${trustedText(t("trust.page.aboutthisregister"))}</a></li>
+<div>${trustedText(footerOwnershipLine())}</div>
+<nav aria-label="${escapeHtml(t("trust.page.footer"))}"><ul>
+<li><a href="${escapeHtml(href("/software/"))}">${trustedText(t("trust.page.software"))}</a></li>
+<li><a href="${escapeHtml(href("/verify/"))}">${trustedText(t("trust.page.verify"))}</a></li>
+<li><a href="${escapeHtml(href("/keys/"))}">${trustedText(t("trust.page.keys"))}</a></li>
+<li><a href="${escapeHtml(href("/about/"))}">${trustedText(t("trust.page.aboutthisregister"))}</a></li>
 <li><a href="https://transparency.solstone.app/">${trustedText(t("trust.page.rawevidence"))}</a></li>
-</ul></nav>
+</ul></nav>${picker}
 </div>
 </footer>
 </body>
@@ -268,13 +347,13 @@ function v2EntriesFor(v2: V2Model, slug: ProductSlug): V2SoftwareEntry[] {
 
 function appRecordState(v2: V2Model, slug: ProductSlug): string {
 	if (v2.state === "absent") return t("trust.vocab.notattempted");
-	if (v2.state === "unverified") return STATE_COULD_NOT_BE_CHECKED;
+	if (v2.state === "unverified") return stateCouldNotBeChecked();
 	const entries = v2EntriesFor(v2, slug);
 	const record = entries.find((entry) => entry.kind === "release");
 	if (record?.kind === "release")
 		return record.verification.state === "invalid"
-			? STATE_DID_NOT_VERIFY
-			: STATE_COULD_NOT_BE_CHECKED;
+			? stateDidNotVerify()
+			: stateCouldNotBeChecked();
 	return entries.length > 0
 		? t("trust.page.expectedrecordmissing")
 		: t("trust.page.norecordsinthisregister");
@@ -310,7 +389,7 @@ function displayFor(record: {
 }): string {
 	return record.slug === undefined
 		? record.product
-		: PRODUCT_DISPLAY[record.slug];
+		: productDisplay(record.slug);
 }
 
 /**
@@ -328,18 +407,26 @@ function publicationOverride(
 	if (v2.state === "unverified") {
 		return {
 			kind: "declaration",
-			label: STATE_V2_NOT_CHECKED,
+			label: stateV2NotChecked(),
 			tone: "neutral",
 			basis: unverifiedReason(v2),
 		};
 	}
 	if (!anyValidV2(v2)) {
-		return { kind: "declaration", label: AXIS_PUBLICATION_A, tone: "neutral" };
+		return {
+			kind: "declaration",
+			label: axisPublicationA(),
+			tone: "neutral",
+		};
 	}
 	if (slug !== undefined && latestV2(v2, slug) === undefined) {
-		return { kind: "declaration", label: STATE_NO_RECORD_YET, tone: "neutral" };
+		return {
+			kind: "declaration",
+			label: stateNoRecordYet(),
+			tone: "neutral",
+		};
 	}
-	return { kind: "declaration", label: AXIS_PUBLICATION_B, tone: "neutral" };
+	return { kind: "declaration", label: axisPublicationB(), tone: "neutral" };
 }
 
 /** The verifier's reason in reader words; the reason code stays in the model. */
@@ -364,7 +451,7 @@ function boundProducts(v2: V2VerifiedModel): string {
 	if (v2.legacy.state !== "bound") return "";
 	const names = v2.legacy.products.map((p) => {
 		const slug = slugForProduct(p.product);
-		return slug === undefined ? p.product : PRODUCT_DISPLAY[slug];
+		return slug === undefined ? p.product : productDisplay(slug);
 	});
 	return andList(names);
 }
@@ -380,11 +467,11 @@ function andList(words: readonly string[]): string {
 	return t("trust.page.namesand", { items });
 }
 
-/** File-name platform tokens in reading order, with their reader words. */
-const PLATFORM_WORDS = [
-	["macos", t("trust.page.mac")],
-	["windows", t("trust.page.windows")],
-	["linux", t("trust.page.linux")],
+/** File-name platform tokens in reading order, with their catalog message ids. */
+const PLATFORM_WORD_IDS = [
+	["macos", "trust.page.mac"],
+	["windows", "trust.page.windows"],
+	["linux", "trust.page.linux"],
 ] as const;
 
 /**
@@ -399,8 +486,8 @@ export function recordPlatforms(record: V2ReleaseRecord): string[] {
 		const m = /-(macos|windows|linux)-/.exec(name);
 		if (m?.[1] !== undefined) found.add(m[1]);
 	}
-	return PLATFORM_WORDS.filter(([token]) => found.has(token)).map(
-		([, word]) => word,
+	return PLATFORM_WORD_IDS.filter(([token]) => found.has(token)).map(([, id]) =>
+		t(id),
 	);
 }
 
@@ -425,17 +512,18 @@ function journalPlatformsLine(v2: V2Model): string {
 function appRowsCoverage(v2: V2Model): string {
 	const platforms = journalPlatformsLine(v2);
 	if (platforms === "") return "";
-	return `${platforms}\n<p>${trustedText(APPS_SEPARATE_LINE)}</p>`;
+	return `${platforms}\n<p>${trustedText(appsSeparateLine())}</p>`;
 }
 
 /** The same coverage at the top of an app's own page, with the way to the journal. */
 function appPageCoverage(
 	v2: V2Model,
 	product: Exclude<ProductSlug, "journal">,
+	linkPrefix: string,
 ): string {
 	const platforms = journalPlatformsLine(v2);
 	if (platforms === "") return "";
-	return `<p>${substituteCopy(APP_PAGE_SCOPE_LINE, { product: PRODUCT_DISPLAY[product] })}</p>\n${platforms}\n<p><a href="/software/journal/">${trustedText(t("trust.page.thejournalsrecords"))}</a></p>`;
+	return `<p>${substituteCopy(APP_PAGE_SCOPE_LINE, { product: productDisplay(product) })}</p>\n${platforms}\n<p><a href="${escapeHtml(portalHref("/software/journal/", linkPrefix))}">${trustedText(t("trust.page.thejournalsrecords"))}</a></p>`;
 }
 
 function legacyBindingLine(v2: V2VerifiedModel): string {
@@ -548,8 +636,8 @@ function proveColumns(
 	does: string,
 	doesNot: string,
 	headings: { does: string; doesNot: string } = {
-		does: "what this proves",
-		doesNot: "what this does not prove",
+		does: t("trust.page.whatthisproves"),
+		doesNot: t("trust.page.whatthisdoesnotprove"),
 	},
 ): string {
 	return `<div class="prove-columns"><div class="does"><h3>${trustedText(headings.does)}</h3><p>${does}</p></div><div class="does-not"><h3>${trustedText(headings.doesNot)}</h3><p>${doesNot}</p></div></div>`;
@@ -685,14 +773,14 @@ function summaryForProduct(
 	const latest = latestV2(v2, product);
 	if (latest !== undefined) {
 		return substituteCopy(PRODUCT_PLAIN_SUMMARY_B, {
-			product: PRODUCT_DISPLAY[product],
+			product: productDisplay(product),
 			version: latest.version,
 			issued_at: latest.issuedAt,
 		});
 	}
 	if (v2Known(v2) && tip) {
 		return substituteCopy(PRODUCT_PLAIN_SUMMARY_A, {
-			product: PRODUCT_DISPLAY[product],
+			product: productDisplay(product),
 			version: tip.version,
 		});
 	}
@@ -709,34 +797,35 @@ function summaryForProduct(
 function timelineHtml(
 	product: "journal" | "linux",
 	timeline: TimelineEntry[],
+	linkPrefix: string,
 ): string {
 	const items = timeline
 		.map((item) => {
 			if (item.kind === "gap") {
-				return gapRow(item);
+				return gapRow(item, linkPrefix);
 			}
 			if (item.kind === "entry") {
-				const href = versionPath(product, item.version);
+				const href = portalHref(versionPath(product, item.version), linkPrefix);
 				const fresh =
 					item.axes.freshness.state === "expired"
 						? ` ${stateSpan("neutral", trustedText(t("trust.vocab.expired")))}`
 						: "";
 				return `<li><span class="v">${untrustedText(item.version)}</span> · ${untrustedText(item.publishedUtc)} · ${kindTag(item.axes.verification.provenance.kind)} ${stateSpan(verificationTone(item.axes.verification.state), trustedText(t("trust.page.state", { state: item.axes.verification.state })))}${fresh} · <a href="${escapeHtml(href)}">${trustedText(t("trust.page.record"))}</a></li>`;
 			}
-			const href = versionPath(product, item.version);
+			const href = portalHref(versionPath(product, item.version), linkPrefix);
 			return `<li><span class="v">${untrustedText(item.version)}</span> · ${trustedText(t("trust.page.nopublishdate"))} · ${kindTag("verifier")} ${stateSpan("danger", untrustedText(failureReason(item)))} · <a href="${escapeHtml(href)}">${trustedText(t("trust.page.record"))}</a></li>`;
 		})
 		.join("");
 	return `<ol class="timeline">${items}</ol>`;
 }
 
-function gapRow(gap: GapRecord): string {
+function gapRow(gap: GapRecord, linkPrefix: string): string {
 	const note = substituteCopy(PRODUCT_GAP_NOTE, {
 		version: gap.absentVersion,
 		prev: gap.afterVersion,
 		next: gap.beforeVersion,
 	});
-	return `<li class="is-gap"><span class="v">${untrustedText(gap.absentVersion)}</span> · ${kindTag("register")} ${stateSpan("neutral", trustedText(t("trust.page.norecord")))}<div class="gap-note">${note} <a href="/software/#coverage">${trustedText(t("trust.page.whycoverageisstatednotimplied"))}</a></div></li>`;
+	return `<li class="is-gap"><span class="v">${untrustedText(gap.absentVersion)}</span> · ${kindTag("register")} ${stateSpan("neutral", trustedText(t("trust.page.norecord")))}<div class="gap-note">${note} <a href="${escapeHtml(portalHref("/software/#coverage", linkPrefix))}">${trustedText(t("trust.page.whycoverageisstatednotimplied"))}</a></div></li>`;
 }
 
 /** The v2 records section of a product page: the v1→v2 gap note, then every record and gap the register carries for this product. */
@@ -744,6 +833,7 @@ function v2RecordsSection(
 	v2: V2Model,
 	slug: ProductSlug,
 	v1Tip: string | undefined,
+	linkPrefix: string,
 ): string {
 	const entries = v2EntriesFor(v2, slug);
 	if (v2.state !== "verified" || entries.length === 0) return "";
@@ -755,7 +845,7 @@ function v2RecordsSection(
 			next: firstValid.version,
 		});
 		items.push(
-			`<li class="is-gap">${kindTag("register")} ${stateSpan("neutral", trustedText(t("trust.page.v1tiptofirstv2record")))}<div class="gap-note">${note} <a href="/software/#coverage">${trustedText(t("trust.page.whycoverageisstatednotimplied"))}</a></div></li>`,
+			`<li class="is-gap">${kindTag("register")} ${stateSpan("neutral", trustedText(t("trust.page.v1tiptofirstv2record")))}<div class="gap-note">${note} <a href="${escapeHtml(portalHref("/software/#coverage", linkPrefix))}">${trustedText(t("trust.page.whycoverageisstatednotimplied"))}</a></div></li>`,
 		);
 	}
 	for (const entry of entries) {
@@ -763,14 +853,14 @@ function v2RecordsSection(
 			const note = substituteCopy(PRODUCT_EXPECTED_GAP, {
 				product: displayFor(entry),
 				version: entry.version,
-				basis: entry.basis,
+				basis: resolveCatalogText(entry.basis),
 			});
 			items.push(
 				`<li class="is-gap"><span class="v">${untrustedText(entry.version)}</span> · ${kindTag("declaration")} ${stateSpan("warn", trustedText(t("trust.page.expectedrecordmissing")))}<div class="gap-note">${note}</div></li>`,
 			);
 			continue;
 		}
-		const href = versionPath(slug, entry.version);
+		const href = portalHref(versionPath(slug, entry.version), linkPrefix);
 		if (entry.verification.state === "valid") {
 			items.push(
 				`<li><span class="v">${untrustedText(entry.version)}</span> · ${untrustedText(entry.issuedAt)} · ${kindTag("verifier")} ${stateSpan("success", trustedText(t("trust.page.valid")))} · <a href="${escapeHtml(href)}">${trustedText(t("trust.page.record"))}</a></li>`,
@@ -782,10 +872,10 @@ function v2RecordsSection(
 			reason: readerReason(entry.verification.reasonCode),
 		});
 		items.push(
-			`<li><span class="v">${untrustedText(entry.version)}</span> · ${kindTag("verifier")} ${stateSpan(verificationTone(entry.verification.state), trustedText(entry.verification.state === "invalid" ? STATE_DID_NOT_VERIFY : STATE_COULD_NOT_BE_CHECKED))}<div class="gap-note">${failed} <a href="${escapeHtml(href)}">${trustedText(t("trust.page.record"))}</a></div></li>`,
+			`<li><span class="v">${untrustedText(entry.version)}</span> · ${kindTag("verifier")} ${stateSpan(verificationTone(entry.verification.state), trustedText(entry.verification.state === "invalid" ? stateDidNotVerify() : stateCouldNotBeChecked()))}<div class="gap-note">${failed} <a href="${escapeHtml(href)}">${trustedText(t("trust.page.record"))}</a></div></li>`,
 		);
 	}
-	return `<h2>${trustedText(HEADING_V2_RECORDS)}</h2><ol class="timeline">${items.join("")}</ol>`;
+	return `<h2>${trustedText(headingV2Records())}</h2><ol class="timeline">${items.join("")}</ol>`;
 }
 
 // ---- pages -------------------------------------------------------------------
@@ -793,8 +883,9 @@ function v2RecordsSection(
 export function renderHome(
 	model: PortalModel,
 	v2: V2Model,
-	path: string,
+	ctx: PageContext,
 ): string {
+	const href = (p: string) => portalHref(p, ctx.linkPrefix);
 	const journal = historySubject(model, "journal");
 	const linux = historySubject(model, "linux");
 	const jTip = tipEntry(journal.timeline);
@@ -804,17 +895,17 @@ export function renderHome(
 		if (v2.state === "absent")
 			return declaration({
 				kind: "declaration",
-				text: HOME_PUBLICATION_DECLARATION,
+				text: homePublicationDeclaration(),
 			});
 		if (v2.state === "unverified") {
-			return `${declaration({ kind: "declaration", text: HOME_PUBLICATION_DECLARATION_UNVERIFIED })}${unverifiedCallout(v2)}`;
+			return `${declaration({ kind: "declaration", text: homePublicationDeclarationUnverified() })}${unverifiedCallout(v2)}`;
 		}
 		const first = firstValidV2(v2);
 		const stateA = () => {
 			if (v2.legacy.state !== "bound")
-				return trustedText(HOME_PUBLICATION_DECLARATION_A_UNBOUND);
+				return trustedText(homePublicationDeclarationAUnbound());
 			if (v2.legacy.coverage === "complete")
-				return trustedText(HOME_PUBLICATION_DECLARATION_A);
+				return trustedText(homePublicationDeclarationA());
 			return substituteCopy(HOME_PUBLICATION_DECLARATION_A_PARTIAL, {
 				products: boundProducts(v2),
 			});
@@ -876,7 +967,7 @@ export function renderHome(
 		if (v2.state === "unverified" && tip === undefined) {
 			return {
 				publication: publicationCell(slug),
-				latest: trustedText(STATE_COULD_NOT_BE_CHECKED),
+				latest: trustedText(stateCouldNotBeChecked()),
 			};
 		}
 		if (tip === undefined) {
@@ -901,43 +992,43 @@ export function renderHome(
 	const extraRows = (["macos"] as const)
 		.map((slug) => {
 			const row = rowFor(slug, undefined);
-			return `<tr><td><a href="/software/${slug}/">${trustedText(PRODUCT_DISPLAY[slug])}</a></td><td>${row.publication}</td><td>${row.latest}</td></tr>`;
+			return `<tr><td><a href="${escapeHtml(href(`/software/${slug}/`))}">${trustedText(productDisplay(slug))}</a></td><td>${row.publication}</td><td>${row.latest}</td></tr>`;
 		})
 		.join("");
 
 	const main = `
 <h1>${trustedText(t("trust.page.trustsolstoneapp"))}</h1>
-<p>${trustedText(HOME_HERO_EXPLAINER)}</p>
+<p>${trustedText(homeHeroExplainer())}</p>
 ${declarationBlock}
 <h2>${trustedText(t("trust.page.theregisterataglance"))}</h2>
-<p>${trustedText(HOME_REGISTER_SUMMARY_LEAD)}</p>
+<p>${trustedText(homeRegisterSummaryLead())}</p>
 ${appRowsCoverage(v2)}
 <div class="table-scroll"><table class="register-table">
 <caption class="sr-only">${trustedText(t("trust.page.softwarepublicationregistersummary"))}</caption>
 <thead><tr><th scope="col">${trustedText(t("trust.page.product"))}</th><th scope="col">${trustedText(t("trust.vocab.publication"))}</th><th scope="col">${trustedText(t("trust.page.latestrecordedrelease"))}</th></tr></thead>
 <tbody>
-<tr><td><a href="/software/journal/">${trustedText(PRODUCT_DISPLAY.journal)}</a></td><td>${j.publication}</td><td>${j.latest}</td></tr>
-<tr><td><a href="/software/linux/">${trustedText(PRODUCT_DISPLAY.linux)}</a></td><td>${l.publication}</td><td>${l.latest}</td></tr>
-<tr><td><a href="/software/windows/">${trustedText(PRODUCT_DISPLAY.windows)}</a></td><td>${w.publication}</td><td>${w.latest}</td></tr>
+<tr><td><a href="${escapeHtml(href("/software/journal/"))}">${trustedText(productDisplay("journal"))}</a></td><td>${j.publication}</td><td>${j.latest}</td></tr>
+<tr><td><a href="${escapeHtml(href("/software/linux/"))}">${trustedText(productDisplay("linux"))}</a></td><td>${l.publication}</td><td>${l.latest}</td></tr>
+<tr><td><a href="${escapeHtml(href("/software/windows/"))}">${trustedText(productDisplay("windows"))}</a></td><td>${w.publication}</td><td>${w.latest}</td></tr>
 ${extraRows}
 </tbody>
 </table></div>
 <h2>${trustedText(t("trust.page.godeeper"))}</h2>
 <ul>
-<li><a href="/software/">${trustedText(t("trust.page.softwareregister"))}</a></li>
+<li><a href="${escapeHtml(href("/software/"))}">${trustedText(t("trust.page.softwareregister"))}</a></li>
 <li><a href="/static/confidential-processing-whitepaper.pdf">${trustedText(t("trust.page.confidentialprocessingwhitepaper"))}</a></li>
 <li><a href="https://transparency.solstone.app/software/spp/1630bf4/index.html">${trustedText(t("trust.page.confidentialprocessingappliancerecord1630bf4pub"))}</a></li>
 <li><a href="https://transparency.solstone.app/software/spp/9968c21/index.html">${trustedText(t("trust.page.confidentialprocessingappliancerecord9968c21pub"))}</a></li>
 <li><a href="https://transparency.solstone.app/software/spp/8e4291d/index.html">${trustedText(t("trust.page.confidentialprocessingappliancerecord8e4291dpub"))}</a></li>
 <li><a href="https://transparency.solstone.app/software/spp/34a6c82/index.html">${trustedText(t("trust.page.confidentialprocessingappliance"))}</a> ${trustedText(t("trust.page.buildandverificationreportid", { id: "34a6c82" }))}</li>
-<li><a href="/verify/">${trustedText(v2Known(v2) ? t("trust.home.verifylead", { lead: "v2" }) : t("trust.home.verifylead", { lead: "v1" }))}</a></li>
-<li><a href="/keys/">${trustedText(v2Known(v2) ? t("trust.keys.linklabel", { label: "v2" }) : t("trust.keys.linklabel", { label: "v1" }))}</a></li>
-<li><a href="/about/">${trustedText(t("trust.page.aboutthisregister"))}</a></li>
+<li><a href="${escapeHtml(href("/verify/"))}">${trustedText(v2Known(v2) ? t("trust.home.verifylead", { lead: "v2" }) : t("trust.home.verifylead", { lead: "v1" }))}</a></li>
+<li><a href="${escapeHtml(href("/keys/"))}">${trustedText(v2Known(v2) ? t("trust.keys.linklabel", { label: "v2" }) : t("trust.keys.linklabel", { label: "v1" }))}</a></li>
+<li><a href="${escapeHtml(href("/about/"))}">${trustedText(t("trust.page.aboutthisregister"))}</a></li>
 </ul>`;
 	return shell({
 		title: t("trust.page.trustsolstoneapp"),
 		current: "home",
-		path,
+		ctx,
 		main,
 	});
 }
@@ -945,8 +1036,9 @@ ${extraRows}
 export function renderSoftwareIndex(
 	model: PortalModel,
 	v2: V2Model,
-	path: string,
+	ctx: PageContext,
 ): string {
+	const href = (p: string) => portalHref(p, ctx.linkPrefix);
 	const journal = historySubject(model, "journal");
 	const linux = historySubject(model, "linux");
 	const jTip = tipEntry(journal.timeline);
@@ -966,8 +1058,8 @@ export function renderSoftwareIndex(
 		kind: "declaration",
 		text:
 			anyValidV2(v2) && v2.state === "verified"
-				? SOFTWARE_COVERAGE_CAVEAT_B
-				: SOFTWARE_COVERAGE_CAVEAT,
+				? softwareCoverageCaveatB()
+				: softwareCoverageCaveat(),
 	}).replace(
 		'<div class="declaration">',
 		'<div class="declaration" id="coverage">',
@@ -988,21 +1080,21 @@ export function renderSoftwareIndex(
 	})();
 	const main = `
 <h1>${trustedText(t("trust.page.thesoftwareregister"))}</h1>
-<p>${trustedText(SOFTWARE_INDEX_LEAD)}</p>
-<p>${trustedText(SOFTWARE_SCOPE_LINE)}</p>
+<p>${trustedText(softwareIndexLead())}</p>
+<p>${trustedText(softwareScopeLine())}</p>
 ${coverage}${unmapped}
 <h2>${trustedText(t("trust.page.products"))}</h2>
 ${appRowsCoverage(v2)}
 <div class="card-grid">
-<div class="card"><a class="card-link" href="/software/journal/"><h3>${trustedText(PRODUCT_DISPLAY.journal)}</h3><p>${card("journal", jTip)}</p></a></div>
-<div class="card"><a class="card-link" href="/software/linux/"><h3>${trustedText(PRODUCT_DISPLAY.linux)}</h3><p>${card("linux", lTip)}</p></a></div>
-<div class="card"><a class="card-link" href="/software/windows/"><h3>${trustedText(PRODUCT_DISPLAY.windows)}</h3><p>${card("windows", undefined)}</p></a></div>
-${(["macos"] as const).map((slug) => `<div class="card"><a class="card-link" href="/software/${slug}/"><h3>${trustedText(PRODUCT_DISPLAY[slug])}</h3><p>${card(slug, undefined)}</p></a></div>`).join("")}
+<div class="card"><a class="card-link" href="${escapeHtml(href("/software/journal/"))}"><h3>${trustedText(productDisplay("journal"))}</h3><p>${card("journal", jTip)}</p></a></div>
+<div class="card"><a class="card-link" href="${escapeHtml(href("/software/linux/"))}"><h3>${trustedText(productDisplay("linux"))}</h3><p>${card("linux", lTip)}</p></a></div>
+<div class="card"><a class="card-link" href="${escapeHtml(href("/software/windows/"))}"><h3>${trustedText(productDisplay("windows"))}</h3><p>${card("windows", undefined)}</p></a></div>
+${(["macos"] as const).map((slug) => `<div class="card"><a class="card-link" href="${escapeHtml(href(`/software/${slug}/`))}"><h3>${trustedText(productDisplay(slug))}</h3><p>${card(slug, undefined)}</p></a></div>`).join("")}
 </div>`;
 	return shell({
 		title: t("trust.page.softwaretrustsolstoneapp"),
 		current: "software",
-		path,
+		ctx,
 		breadcrumbs: [
 			{ href: "/", label: t("trust.page.home") },
 			{ label: t("trust.page.software") },
@@ -1017,13 +1109,14 @@ function productAxes(
 	v2: V2Model,
 	slug: "journal" | "linux",
 	subject: ProductHistory,
+	linkPrefix: string,
 ): string {
 	const latest = latestV2(v2, slug);
 	if (latest !== undefined && v2.state === "verified") {
 		return v2AxisBlock({
 			publication: {
 				kind: "declaration",
-				label: AXIS_PUBLICATION_B,
+				label: axisPublicationB(),
 				tone: "neutral",
 			},
 			freshness: {
@@ -1032,12 +1125,12 @@ function productAxes(
 				sourceUrl: v2.freshness.provenance.sourceUrl,
 			},
 			verification: latest.verification,
-			links: { verifyHref: "/verify/#v2" },
+			links: { verifyHref: portalHref("/verify/#v2", linkPrefix) },
 		});
 	}
 	return axisBlock(
 		axesForProduct(model, subject),
-		{ verifyHref: "/verify/" },
+		{ verifyHref: portalHref("/verify/", linkPrefix) },
 		publicationOverride(v2, slug),
 	);
 }
@@ -1046,24 +1139,27 @@ export function renderProduct(
 	model: PortalModel,
 	v2: V2Model,
 	product: ProductSlug,
-	path: string,
+	ctx: PageContext,
 ): string {
+	const href = (p: string) => portalHref(p, ctx.linkPrefix);
+	const display = productDisplay(product);
+	const title = t("trust.page.producttrustsolstoneapp", { product: display });
 	const crumbs = [
 		{ href: "/", label: t("trust.page.home") },
 		{ href: "/software/", label: t("trust.page.software") },
-		{ label: PRODUCT_DISPLAY[product] },
+		{ label: display },
 	];
 	if (product === "windows" || product === "macos" || product === "tmux") {
 		const latest = latestV2(v2, product);
 		if (latest !== undefined && v2.state === "verified") {
 			const main = `
-<h1>${trustedText(PRODUCT_DISPLAY[product])}</h1>
-${appPageCoverage(v2, product)}
-<p>${substituteCopy(PRODUCT_NO_V1_SUMMARY_B, { product: PRODUCT_DISPLAY[product], version: latest.version, issued_at: latest.issuedAt })}</p>
+<h1>${trustedText(display)}</h1>
+${appPageCoverage(v2, product, ctx.linkPrefix)}
+<p>${substituteCopy(PRODUCT_NO_V1_SUMMARY_B, { product: display, version: latest.version, issued_at: latest.issuedAt })}</p>
 ${v2AxisBlock({
 	publication: {
 		kind: "declaration",
-		label: AXIS_PUBLICATION_B,
+		label: axisPublicationB(),
 		tone: "neutral",
 	},
 	freshness: {
@@ -1072,41 +1168,39 @@ ${v2AxisBlock({
 		sourceUrl: v2.freshness.provenance.sourceUrl,
 	},
 	verification: latest.verification,
-	links: { verifyHref: "/verify/#v2" },
+	links: { verifyHref: href("/verify/#v2") },
 })}
-${v2RecordsSection(v2, product, undefined)}
-<p><a href="/software/">${trustedText(t("trust.page.backtothesoftwareregister"))}</a></p>`;
+${v2RecordsSection(v2, product, undefined, ctx.linkPrefix)}
+<p><a href="${escapeHtml(href("/software/"))}">${trustedText(t("trust.page.backtothesoftwareregister"))}</a></p>`;
 			return shell({
-				title: t("trust.page.producttrustsolstoneapp", {
-					product: PRODUCT_DISPLAY[product],
-				}),
+				title,
 				current: "software",
-				path,
+				ctx,
 				breadcrumbs: crumbs,
 				main,
 			});
 		}
 		if (v2.state === "unverified") {
 			return shell({
-				title: `${PRODUCT_DISPLAY[product]} — trust.solstone.app`,
+				title,
 				current: "software",
-				path,
+				ctx,
 				breadcrumbs: crumbs,
-				main: `<h1>${trustedText(PRODUCT_DISPLAY[product])}</h1>${unverifiedCallout(v2)}`,
+				main: `<h1>${trustedText(display)}</h1>${unverifiedCallout(v2)}`,
 			});
 		}
 		const entries = v2EntriesFor(v2, product);
 		const main = `
-<h1>${trustedText(PRODUCT_DISPLAY[product])}</h1>
-${appPageCoverage(v2, product)}
-${entries.length === 0 ? declaration({ kind: "register", text: product === "windows" ? (v2.state === "absent" ? WINDOWS_ABSENCE_EXPLAINER : WINDOWS_ABSENCE_EXPLAINER_STATE_A) : appRecordState(v2, product), tone: "neutral" }) : ""}
-${entries.length === 0 && (product === "windows" || v2.state === "verified") ? `<p>${trustedText(WINDOWS_ONE_FACT)}</p>` : ""}
-${v2RecordsSection(v2, product, undefined)}
-<p><a href="/software/">${trustedText(t("trust.page.backtothesoftwareregister"))}</a></p>`;
+<h1>${trustedText(display)}</h1>
+${appPageCoverage(v2, product, ctx.linkPrefix)}
+${entries.length === 0 ? declaration({ kind: "register", text: product === "windows" ? (v2.state === "absent" ? windowsAbsenceExplainer() : windowsAbsenceExplainerStateA()) : appRecordState(v2, product), tone: "neutral" }) : ""}
+${entries.length === 0 && (product === "windows" || v2.state === "verified") ? `<p>${trustedText(windowsOneFact())}</p>` : ""}
+${v2RecordsSection(v2, product, undefined, ctx.linkPrefix)}
+<p><a href="${escapeHtml(href("/software/"))}">${trustedText(t("trust.page.backtothesoftwareregister"))}</a></p>`;
 		return shell({
-			title: `${PRODUCT_DISPLAY[product]} — trust.solstone.app`,
+			title,
 			current: "software",
-			path,
+			ctx,
 			breadcrumbs: crumbs,
 			main,
 		});
@@ -1118,29 +1212,29 @@ ${v2RecordsSection(v2, product, undefined)}
 			? `<a class="raw-link" href="${escapeHtml(subject.ledger.link.link.url)}">${untrustedText(subject.ledger.link.link.url)}</a>`
 			: trustedText(t("trust.page.unavailable"));
 	const timelineHeading = v2Known(v2)
-		? HEADING_V1_TIMELINE_CLOSED
+		? headingV1TimelineClosed()
 		: "release timeline";
 	const main = `
-<h1>${trustedText(PRODUCT_DISPLAY[product])}</h1>
-${product === "linux" ? appPageCoverage(v2, "linux") : ""}
+<h1>${trustedText(display)}</h1>
+${product === "linux" ? appPageCoverage(v2, "linux", ctx.linkPrefix) : ""}
 <p>${summaryForProduct(product, subject.timeline, v2)}</p>
-${productAxes(model, v2, product, subject)}
+${productAxes(model, v2, product, subject, ctx.linkPrefix)}
 ${proveColumns(
 	trustedText(productDoesProve(product)),
 	trustedText(productDoesNotProve(product)),
 	latestV2(v2, product) === undefined
 		? undefined
-		: { does: HEADING_V1_PROVES, doesNot: HEADING_V1_DOES_NOT_PROVE },
-)}${v2RecordsSection(v2, product, tip?.version)}
+		: { does: headingV1Proves(), doesNot: headingV1DoesNotProve() },
+)}${v2RecordsSection(v2, product, tip?.version, ctx.linkPrefix)}
 <h2>${trustedText(timelineHeading)}</h2>
-${timelineHtml(product, subject.timeline)}
+${timelineHtml(product, subject.timeline, ctx.linkPrefix)}
 <h2>${trustedText(t("trust.page.thederivedchainledger"))}</h2>
 ${kindTag("signed")}
 <div class="table-scroll"><table class="evidence-table"><tbody><tr><td>${trustedText(t("trust.page.chainledgerderived"))}</td><td>${ledgerCell}</td></tr></tbody></table></div>`;
 	return shell({
-		title: `${PRODUCT_DISPLAY[product]} — trust.solstone.app`,
+		title,
 		current: "software",
-		path,
+		ctx,
 		breadcrumbs: crumbs,
 		main,
 	});
@@ -1198,12 +1292,13 @@ export function renderVersion(
 	model: PortalModel,
 	v2: V2Model,
 	entry: EntryRecord,
-	path: string,
+	ctx: PageContext,
 ): string {
-	const display = PRODUCT_DISPLAY[entry.product];
+	const href = (p: string) => portalHref(p, ctx.linkPrefix);
+	const display = productDisplay(entry.product);
 	const summary = versionSummary(entry, display, v2);
 	const tag = v2Known(v2)
-		? ` <span class="chain-tag">${trustedText(V1_RECORD_TAG)}</span>`
+		? ` <span class="chain-tag">${trustedText(v1RecordTag())}</span>`
 		: "";
 	const tech = `<details class="tech" open><summary>${trustedText(t("trust.page.technicalfields"))}</summary><div class="body"><div class="table-scroll"><table class="evidence-table"><tbody>
 <tr><td>${trustedText(t("trust.page.subject"))}</td><td>${untrustedText(display)} ${untrustedText(entry.version)}</td></tr>
@@ -1214,19 +1309,19 @@ export function renderVersion(
 	const main = `
 <h1>${trustedText(display)} <span class="mono">${untrustedText(entry.version)}</span>${tag}</h1>
 <p>${summary}</p>
-${axisBlock(entry.axes, { keysHref: "/keys/" }, publicationOverride(v2, entry.product))}
-${proveColumns(trustedText(VERSION_DOES_PROVE), trustedText(VERSION_DOES_NOT_PROVE))}
+${axisBlock(entry.axes, { keysHref: href("/keys/") }, publicationOverride(v2, entry.product))}
+${proveColumns(trustedText(versionDoesProve()), trustedText(versionDoesNotProve()))}
 <h2>${trustedText(t("trust.page.rawevidence"))}</h2>
 ${evidenceTable(evidenceRows(model, entry))}
 ${tech}
-<p><a href="/verify/">${trustedText(t("trust.page.verifythisrecordyourself"))}</a></p>`;
+<p><a href="${escapeHtml(href("/verify/"))}">${trustedText(t("trust.page.verifythisrecordyourself"))}</a></p>`;
 	return shell({
 		title: t("trust.page.productversiontrustsolstoneapp", {
 			product: display,
 			version: entry.version,
 		}),
 		current: "software",
-		path,
+		ctx,
 		breadcrumbs: [
 			{ href: "/", label: t("trust.page.home") },
 			{ href: "/software/", label: t("trust.page.software") },
@@ -1242,8 +1337,9 @@ export function renderV2Version(
 	_model: PortalModel,
 	v2: V2Model,
 	record: V2ReleaseRecord,
-	path: string,
+	ctx: PageContext,
 ): string {
+	const href = (p: string) => portalHref(p, ctx.linkPrefix);
 	const display = displayFor(record);
 	const slug = record.slug ?? "journal";
 	const crumbs = [
@@ -1252,8 +1348,11 @@ export function renderV2Version(
 		{ href: `/software/${slug}/`, label: display },
 		{ label: record.version },
 	];
-	const title = `${display} ${record.version} — trust.solstone.app`;
-	const heading = `<h1>${trustedText(display)} <span class="mono">${untrustedText(record.version)}</span> <span class="chain-tag">${trustedText(V2_RECORD_TAG)}</span></h1>`;
+	const title = t("trust.page.productversiontrustsolstoneapp", {
+		product: display,
+		version: record.version,
+	});
+	const heading = `<h1>${trustedText(display)} <span class="mono">${untrustedText(record.version)}</span> <span class="chain-tag">${trustedText(v2RecordTag())}</span></h1>`;
 	if (record.verification.state !== "valid" || v2.state !== "verified") {
 		const reason =
 			record.verification.state === "valid"
@@ -1265,14 +1364,14 @@ export function renderV2Version(
 		});
 		const main = `
 ${heading}
-<p>${kindTag("verifier")} ${stateSpan(record.verification.state === "invalid" ? "danger" : "warn", trustedText(record.verification.state === "invalid" ? STATE_DID_NOT_VERIFY : STATE_COULD_NOT_BE_CHECKED))}</p>
+<p>${kindTag("verifier")} ${stateSpan(record.verification.state === "invalid" ? "danger" : "warn", trustedText(record.verification.state === "invalid" ? stateDidNotVerify() : stateCouldNotBeChecked()))}</p>
 <p>${failed}</p>
 <div class="table-scroll"><table class="evidence-table"><tbody><tr><td>${trustedText(t("trust.page.releaserecord"))}</td><td>${rawLinkCell(record.recordLink)}</td></tr></tbody></table></div>
-<p><a href="/software/${escapeHtml(slug)}/">${trustedText(t("trust.chrome.backto", { product: display }))}</a></p>`;
+<p><a href="${escapeHtml(href(`/software/${slug}/`))}">${trustedText(t("trust.chrome.backto", { product: display }))}</a></p>`;
 		return shell({
 			title,
 			current: "software",
-			path,
+			ctx,
 			breadcrumbs: crumbs,
 			main,
 		});
@@ -1286,7 +1385,7 @@ ${heading}
 	const axes = v2AxisBlock({
 		publication: {
 			kind: "declaration",
-			label: AXIS_PUBLICATION_B,
+			label: axisPublicationB(),
 			tone: "neutral",
 		},
 		freshness: {
@@ -1295,14 +1394,14 @@ ${heading}
 			sourceUrl: v2.freshness.provenance.sourceUrl,
 		},
 		verification: record.verification,
-		links: { keysHref: "/keys/", verifyHref: "/verify/#v2" },
+		links: { keysHref: href("/keys/"), verifyHref: href("/verify/#v2") },
 	});
 	const list = (
 		items: readonly string[],
 		id: "trust.claims.doesprove" | "trust.claims.doesnotprove",
 	) =>
 		`<ul>${items.map((i) => `<li>${untrustedText(i.length === 0 ? i : t(id, { claim: i }))}</li>`).join("")}</ul>`;
-	const claims = `<h2>${trustedText(HEADING_RECORD_CLAIMS)}</h2><p>${trustedText(VERSION_RECORD_CLAIMS_LEAD)}</p><div class="prove-columns"><div class="does"><h3>${trustedText(t("trust.page.whatthisproves"))}</h3>${list(record.doesProve, "trust.claims.doesprove")}</div><div class="does-not"><h3>${trustedText(t("trust.page.whatthisdoesnotprove"))}</h3>${list(record.doesNotProve, "trust.claims.doesnotprove")}</div></div>`;
+	const claims = `<h2>${trustedText(headingRecordClaims())}</h2><p>${trustedText(versionRecordClaimsLead())}</p><div class="prove-columns"><div class="does"><h3>${trustedText(t("trust.page.whatthisproves"))}</h3>${list(record.doesProve, "trust.claims.doesprove")}</div><div class="does-not"><h3>${trustedText(t("trust.page.whatthisdoesnotprove"))}</h3>${list(record.doesNotProve, "trust.claims.doesnotprove")}</div></div>`;
 	const rows: EvidenceRow[] = [];
 	pushLink(
 		rows,
@@ -1382,25 +1481,29 @@ ${evidenceTable(rows)}
 ${tech}
 <h2>${trustedText(t("trust.page.verifythisrecordyourself"))}</h2>
 <pre class="mono">${untrustedText(verifyRecord)}</pre>
-<p><a href="/verify/#v3">${trustedText(t("trust.page.readingtheresult"))}</a></p>`;
-	return shell({ title, current: "software", path, breadcrumbs: crumbs, main });
+<p><a href="${escapeHtml(href("/verify/#v3"))}">${trustedText(t("trust.page.readingtheresult"))}</a></p>`;
+	return shell({ title, current: "software", ctx, breadcrumbs: crumbs, main });
 }
 
 export function renderVersionFailure(
 	_model: PortalModel,
 	failure: ModelConstructionFailure,
-	path: string,
+	ctx: PageContext,
 ): string {
-	const display = PRODUCT_DISPLAY[failure.product];
+	const href = (p: string) => portalHref(p, ctx.linkPrefix);
+	const display = productDisplay(failure.product);
 	const main = `
 <h1>${trustedText(display)} <span class="mono">${untrustedText(failure.version)}</span></h1>
 <p>${kindTag("verifier")} ${untrustedText(failureReason(failure))}</p>
 <p>${trustedText(t("trust.page.thisrecordcouldnotbeconstructednofieldsfrom"))}</p>
-<p><a href="/software/${escapeHtml(failure.product)}/">${trustedText(t("trust.chrome.backto", { product: display }))}</a></p>`;
+<p><a href="${escapeHtml(href(`/software/${failure.product}/`))}">${trustedText(t("trust.chrome.backto", { product: display }))}</a></p>`;
 	return shell({
-		title: `${display} ${failure.version} — trust.solstone.app`,
+		title: t("trust.page.productversiontrustsolstoneapp", {
+			product: display,
+			version: failure.version,
+		}),
 		current: "software",
-		path,
+		ctx,
 		breadcrumbs: [
 			{ href: "/", label: t("trust.page.home") },
 			{ href: "/software/", label: t("trust.page.software") },
@@ -1414,32 +1517,33 @@ export function renderVersionFailure(
 export function renderVerify(
 	model: PortalModel,
 	v2: V2Model,
-	path: string,
+	ctx: PageContext,
 ): string {
+	const href = (p: string) => portalHref(p, ctx.linkPrefix);
 	const filename = model.keys[0]?.filename ?? "solpbc-transparency-1.pub";
 	const cmd = verifyCommand(filename);
 	const v1Table = `<div class="table-scroll"><table class="evidence-table">
 <thead><tr><th>${trustedText(t("trust.page.outcome"))}</th><th>${trustedText(t("trust.page.whatitmeans"))}</th></tr></thead>
 <tbody>
-<tr><td>${trustedText(t("trust.page.signatureverifies"))}</td><td>${trustedText(VERIFY_OUTCOME_PASS)}</td></tr>
-<tr><td>${trustedText(t("trust.page.signaturefailstoverify"))}</td><td>${trustedText(VERIFY_OUTCOME_FAIL)}</td></tr>
-<tr><td>${trustedText(t("trust.page.curlorfetchfails"))}</td><td>${trustedText(VERIFY_OUTCOME_UNREACHABLE)}</td></tr>
+<tr><td>${trustedText(t("trust.page.signatureverifies"))}</td><td>${trustedText(verifyOutcomePass())}</td></tr>
+<tr><td>${trustedText(t("trust.page.signaturefailstoverify"))}</td><td>${trustedText(verifyOutcomeFail())}</td></tr>
+<tr><td>${trustedText(t("trust.page.curlorfetchfails"))}</td><td>${trustedText(verifyOutcomeUnreachable())}</td></tr>
 </tbody>
 </table></div>`;
 	if (!v2Known(v2)) {
 		const main = `
 <h1>${trustedText(t("trust.page.verifyarecordyourself"))}</h1>
-<p>${trustedText(VERIFY_METHOD_INTRO)}</p>
+<p>${trustedText(verifyMethodIntro())}</p>
 <h2>${trustedText(t("trust.page.thecommand"))}</h2>
-<p>${trustedText(VERIFY_LEAD_IN)}</p>
+<p>${trustedText(verifyLeadIn())}</p>
 <pre class="mono">${trustedText(cmd)}</pre>
 <h2>${trustedText(t("trust.page.readingtheresult"))}</h2>
 ${v1Table}
-<p><a href="/keys/">${trustedText(t("trust.keys.linklabel", { label: "v1" }))}</a></p>`;
+<p><a href="${escapeHtml(href("/keys/"))}">${trustedText(t("trust.keys.linklabel", { label: "v1" }))}</a></p>`;
 		return shell({
 			title: t("trust.page.verifytrustsolstoneapp"),
 			current: "verify",
-			path,
+			ctx,
 			breadcrumbs: [
 				{ href: "/", label: t("trust.page.home") },
 				{ label: t("trust.page.verify") },
@@ -1451,44 +1555,44 @@ ${v1Table}
 	const v3cmd = verifyReleaseCommand(v2.metadataBase, v2.targetsBase);
 	const main = `
 <h1>${trustedText(t("trust.page.verifywhatishereyourself"))}</h1>
-<p>${trustedText(VERIFY_TWO_METHODS_LEAD)}</p>
-<h2 id="v1">${trustedText(HEADING_V1_METHOD)}</h2>
-<p>${trustedText(VERIFY_METHOD_INTRO)}</p>
-<p>${trustedText(VERIFY_LEAD_IN)}</p>
+<p>${trustedText(verifyTwoMethodsLead())}</p>
+<h2 id="v1">${trustedText(headingV1Method())}</h2>
+<p>${trustedText(verifyMethodIntro())}</p>
+<p>${trustedText(verifyLeadIn())}</p>
 <pre class="mono">${trustedText(cmd)}</pre>
 <h3>${trustedText(t("trust.page.readingtheresult"))}</h3>
 ${v1Table}
-<h2 id="v2">${trustedText(HEADING_V2_METHOD)}</h2>
-<p>${trustedText(VERIFY_METHOD_INTRO_V2)}</p>
-<p>${trustedText(VERIFY_V2_LEAD_IN)}</p>
+<h2 id="v2">${trustedText(headingV2Method())}</h2>
+<p>${trustedText(verifyMethodIntroV2())}</p>
+<p>${trustedText(verifyV2LeadIn())}</p>
 <pre class="mono">${untrustedText(v2cmd)}</pre>
 <h3>${trustedText(t("trust.page.readingtheresult"))}</h3>
 <div class="table-scroll"><table class="evidence-table">
 <thead><tr><th>${trustedText(t("trust.page.outcome"))}</th><th>${trustedText(t("trust.page.whatitmeans"))}</th></tr></thead>
 <tbody>
-<tr><td>${trustedText(t("trust.page.acceptedexit0"))}</td><td>${trustedText(VERIFY_OUTCOME_V2_ACCEPTED)}</td></tr>
-<tr><td>${trustedText(t("trust.page.rejectedexit11"))}</td><td>${trustedText(VERIFY_OUTCOME_V2_REJECTED)}</td></tr>
-<tr><td>${trustedText(t("trust.page.couldnotrunexit2"))}</td><td>${trustedText(VERIFY_OUTCOME_V2_COULD_NOT_RUN)}</td></tr>
+<tr><td>${trustedText(t("trust.page.acceptedexit0"))}</td><td>${trustedText(verifyOutcomeV2Accepted())}</td></tr>
+<tr><td>${trustedText(t("trust.page.rejectedexit11"))}</td><td>${trustedText(verifyOutcomeV2Rejected())}</td></tr>
+<tr><td>${trustedText(t("trust.page.couldnotrunexit2"))}</td><td>${trustedText(verifyOutcomeV2CouldNotRun())}</td></tr>
 </tbody>
 </table></div>
-<h2 id="v3">${trustedText(HEADING_V3_METHOD)}</h2>
-<p>${trustedText(VERIFY_METHOD_INTRO_V3)}</p>
-<p>${trustedText(VERIFY_V3_LEAD_IN)}</p>
+<h2 id="v3">${trustedText(headingV3Method())}</h2>
+<p>${trustedText(verifyMethodIntroV3())}</p>
+<p>${trustedText(verifyV3LeadIn())}</p>
 <pre class="mono">${untrustedText(v3cmd)}</pre>
 <h3>${trustedText(t("trust.page.readingtheresult"))}</h3>
 <div class="table-scroll"><table class="evidence-table">
 <thead><tr><th>${trustedText(t("trust.page.outcome"))}</th><th>${trustedText(t("trust.page.whatitmeans"))}</th></tr></thead>
 <tbody>
-<tr><td>${trustedText(t("trust.page.acceptedreleaserecordexit0"))}</td><td>${trustedText(VERIFY_OUTCOME_V3_ACCEPTED)}</td></tr>
-<tr><td>${trustedText(t("trust.page.rejectedexit12"))}</td><td>${trustedText(VERIFY_OUTCOME_V3_REJECTED)}</td></tr>
-<tr><td>${trustedText(t("trust.page.couldnotrunexit2"))}</td><td>${trustedText(VERIFY_OUTCOME_V3_COULD_NOT_RUN)}</td></tr>
+<tr><td>${trustedText(t("trust.page.acceptedreleaserecordexit0"))}</td><td>${trustedText(verifyOutcomeV3Accepted())}</td></tr>
+<tr><td>${trustedText(t("trust.page.rejectedexit12"))}</td><td>${trustedText(verifyOutcomeV3Rejected())}</td></tr>
+<tr><td>${trustedText(t("trust.page.couldnotrunexit2"))}</td><td>${trustedText(verifyOutcomeV3CouldNotRun())}</td></tr>
 </tbody>
 </table></div>
-<p><a href="/keys/">${trustedText(t("trust.keys.linklabel", { label: "v2" }))}</a></p>`;
+<p><a href="${escapeHtml(href("/keys/"))}">${trustedText(t("trust.keys.linklabel", { label: "v2" }))}</a></p>`;
 	return shell({
 		title: t("trust.page.verifytrustsolstoneapp"),
 		current: "verify",
-		path,
+		ctx,
 		breadcrumbs: [
 			{ href: "/", label: t("trust.page.home") },
 			{ label: t("trust.page.verify") },
@@ -1500,7 +1604,7 @@ ${v1Table}
 export function renderKeys(
 	model: PortalModel,
 	v2: V2Model,
-	path: string,
+	ctx: PageContext,
 ): string {
 	const key = model.keys[0];
 	const fingerprint =
@@ -1526,7 +1630,7 @@ export function renderKeys(
 				: trustedText(key.status);
 		const main = `
 <h1>${trustedText(t("trust.vocab.thev1signingkey"))}</h1>
-${declaration({ kind: "declaration", text: KEYS_ROLE_STATEMENT })}
+${declaration({ kind: "declaration", text: keysRoleStatement() })}
 <div class="table-scroll"><table class="evidence-table"><tbody>
 <tr><td>${trustedText(t("trust.page.algorithm"))}</td><td>${algorithm}</td></tr>
 <tr><td>${trustedText(t("trust.page.fingerprint"))}</td><td class="mono">${fingerprint}</td></tr>
@@ -1537,7 +1641,7 @@ ${declaration({ kind: "declaration", text: KEYS_ROLE_STATEMENT })}
 		return shell({
 			title: t("trust.page.keystrustsolstoneapp"),
 			current: "keys",
-			path,
+			ctx,
 			breadcrumbs: crumbs,
 			main,
 		});
@@ -1553,21 +1657,21 @@ ${declaration({ kind: "declaration", text: KEYS_ROLE_STATEMENT })}
 			const location = own
 				? `<a class="raw-link" href="${escapeHtml(w.url)}">${untrustedText(w.url)}</a>`
 				: `<span class="mono">${untrustedText(w.url)}</span>`;
-			return `<li>${untrustedText(w.label)}: ${location}</li>`;
+			return `<li>${untrustedText(resolveCatalogText(w.label))}: ${location}</li>`;
 		})
 		.join("");
 	const main = `
-<h1>${trustedText(KEYS_PAGE_TITLE_V2)}</h1>
-<h2>${trustedText(HEADING_V1_KEY)}</h2>
-${declaration({ kind: "declaration", text: KEYS_V1_ROLE_STATEMENT_A })}
+<h1>${trustedText(keysPageTitleV2())}</h1>
+<h2>${trustedText(headingV1Key())}</h2>
+${declaration({ kind: "declaration", text: keysV1RoleStatementA() })}
 <div class="table-scroll"><table class="evidence-table"><tbody>
 <tr><td>${trustedText(t("trust.page.algorithm"))}</td><td>${algorithm}</td></tr>
 <tr><td>${trustedText(t("trust.page.fingerprint"))}</td><td class="mono">${fingerprint}</td></tr>
-<tr><td>${trustedText(t("trust.page.status"))}</td><td>${trustedText(KEYS_V1_STATUS)}</td></tr>
+<tr><td>${trustedText(t("trust.page.status"))}</td><td>${trustedText(keysV1Status())}</td></tr>
 <tr><td>${trustedText(t("trust.page.rawkeyfile"))}</td><td>${raw}</td></tr>
 </tbody></table></div>
 <details class="tech" open><summary>${trustedText(t("trust.page.fullpublickeytext"))}</summary><div class="body"><pre class="mono">${keyText}</pre></div></details>
-<h2 id="v2">${trustedText(HEADING_V2_ROOT)}</h2>
+<h2 id="v2">${trustedText(headingV2Root())}</h2>
 <div class="declaration">${kindTag("declaration")}<p>${
 		root.keyids.length === 1
 			? substituteCopy(KEYS_V2_ROOT_INTRO_SINGLE, {
@@ -1586,36 +1690,36 @@ ${declaration({ kind: "declaration", text: KEYS_V1_ROLE_STATEMENT_A })}
 <tr><td>${trustedText(t("trust.page.rootfilesha256"))}</td><td class="mono">${untrustedText(root.rootSha256)}</td></tr>
 <tr><td>${trustedText(t("trust.page.rawrootfile"))}</td><td>${rawLinkCell(root.rootLink)}</td></tr>
 </tbody></table></div>
-<h3>${trustedText(HEADING_WITNESS_LINES)}</h3>
+<h3>${trustedText(headingWitnessLines())}</h3>
 <pre class="mono">${untrustedText(root.keyidLine)}
 ${untrustedText(root.digestLine)}</pre>
-<div class="declaration">${kindTag("declaration")}<p>${trustedText(KEYS_WITNESS_LEAD)}</p><ul>${witnessItems}</ul></div>`;
+<div class="declaration">${kindTag("declaration")}<p>${trustedText(keysWitnessLead())}</p><ul>${witnessItems}</ul></div>`;
 	return shell({
 		title: t("trust.page.keystrustsolstoneapp"),
 		current: "keys",
-		path,
+		ctx,
 		breadcrumbs: crumbs,
 		main,
 	});
 }
 
-export function renderAbout(v2: V2Model, path: string): string {
+export function renderAbout(v2: V2Model, ctx: PageContext): string {
 	const link = aboutUrl();
 	const raw =
 		link.status === "linked"
 			? `<a class="raw-link" href="${escapeHtml(link.url)}">${untrustedText(link.url)}</a>`
 			: trustedText(t("trust.page.unavailable"));
 	const lead = v2Known(v2)
-		? `<p>${kindTag("declaration")} ${trustedText(ABOUT_READABLE_BODY_LEAD)}</p>`
+		? `<p>${kindTag("declaration")} ${trustedText(aboutReadableBodyLead())}</p>`
 		: "";
 	const main = `
 <h1>${trustedText(t("trust.page.aboutthisregister"))}</h1>
-${lead}<pre class="mono">${trustedText(ABOUT_READABLE_BODY)}</pre>
+${lead}<pre class="mono">${trustedText(aboutReadableBody())}</pre>
 <p>${raw}</p>`;
 	return shell({
 		title: t("trust.page.aboutthisregistertrustsolstoneapp"),
 		current: "about",
-		path,
+		ctx,
 		breadcrumbs: [
 			{ href: "/", label: t("trust.page.home") },
 			{ label: t("trust.page.aboutthisregister") },
@@ -1626,30 +1730,31 @@ ${lead}<pre class="mono">${trustedText(ABOUT_READABLE_BODY)}</pre>
 
 export function renderNotFound(
 	variant: "generic" | "version-shaped",
-	path: string,
+	ctx: PageContext,
 	product?: ProductSlug,
 ): string {
+	const href = (p: string) => portalHref(p, ctx.linkPrefix);
 	if (variant === "version-shaped" && product !== undefined) {
-		const display = PRODUCT_DISPLAY[product];
+		const display = productDisplay(product);
 		const main = `
 <h1>${trustedText(t("trust.page.norecordatthisversion"))}</h1>
-<p>${trustedText(NOT_FOUND_VERSION_SHAPED)}</p>
-<p><a href="/software/${escapeHtml(product)}/">${trustedText(t("trust.page.viewproduct", { product: display }))}</a></p>`;
+<p>${trustedText(notFoundVersionShaped())}</p>
+<p><a href="${escapeHtml(href(`/software/${product}/`))}">${trustedText(t("trust.page.viewproduct", { product: display }))}</a></p>`;
 		return shell({
 			title: t("trust.page.norecordatthisversiontrustsolstoneapp"),
 			current: "none",
-			path,
+			ctx,
 			main,
 		});
 	}
 	const main = `
 <h1>${trustedText(t("trust.page.wedonthaveapageatthataddress"))}</h1>
-<p>${trustedText(NOT_FOUND_GENERIC)}</p>
-<p><a href="/">${trustedText(t("trust.page.trustportalhome"))}</a> · <a href="/software/">${trustedText(t("trust.page.softwareregister"))}</a></p>`;
+<p>${trustedText(notFoundGeneric())}</p>
+<p><a href="${escapeHtml(href("/"))}">${trustedText(t("trust.page.trustportalhome"))}</a> · <a href="${escapeHtml(href("/software/"))}">${trustedText(t("trust.page.softwareregister"))}</a></p>`;
 	return shell({
 		title: t("trust.page.notfoundtrustsolstoneapp"),
 		current: "none",
-		path,
+		ctx,
 		main,
 	});
 }
@@ -1658,7 +1763,10 @@ function degradedLine(marker: "degraded", reason: string): string {
 	return `<span class="marker">${trustedText(marker)}</span> ${untrustedText(reason)}`;
 }
 
-export function renderDegraded(degraded: ModelDegraded, path: string): string {
+export function renderDegraded(
+	degraded: ModelDegraded,
+	ctx: PageContext,
+): string {
 	const main = `
 <h1>${trustedText(t("trust.page.thisportalcannotpresenttheregisterrightnow"))}</h1>
 <p>${degradedLine(degraded.marker, degraded.reason)}</p>
@@ -1666,7 +1774,7 @@ export function renderDegraded(degraded: ModelDegraded, path: string): string {
 	return shell({
 		title: t("trust.page.unavailabletrustsolstoneapp"),
 		current: "none",
-		path,
+		ctx,
 		main,
 	});
 }
@@ -1674,7 +1782,7 @@ export function renderDegraded(degraded: ModelDegraded, path: string): string {
 export function renderCollision(
 	left: { product: string; version: string },
 	right: { product: string; version: string },
-	path: string,
+	ctx: PageContext,
 ): string {
 	const main = `
 <h1>${trustedText(t("trust.page.thisportalcannotpresentcollidingrecords"))}</h1>
@@ -1682,7 +1790,7 @@ export function renderCollision(
 	return shell({
 		title: t("trust.page.thisportalcannotpresentcollidingrecordstrusts"),
 		current: "none",
-		path,
+		ctx,
 		main,
 	});
 }

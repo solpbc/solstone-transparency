@@ -11,28 +11,24 @@ import { type CatalogRef, msg, t } from "../../i18n/lookup";
  * claim is: "These are historical records of what sol pbc published."
  * Nothing here may be read to assert more.
  *
- * `{version}`, `{date}`, `{count}`, `{product}`, `{prev}`, `{next}`, and
- * `{published_utc}` / `{valid_until}` are literal placeholder tokens the
- * presentation layer substitutes from the typed model at render time. The
- * sentence around each token is the approved copy; only the token itself is
- * ever replaced.
+ * All lookups happen on call so every request renders in its active locale.
  */
 
 import type { ProductSlug } from "./types";
 
 type LegacyProductSlug = Exclude<ProductSlug, "macos" | "tmux">;
 
-export const HOME_HERO_EXPLAINER = t(
-	"trust.copy.trustsolstoneappiswheresolpbcexplainsinplai",
-);
+export function homeHeroExplainer(): string {
+	return t("trust.copy.trustsolstoneappiswheresolpbcexplainsinplai");
+}
 
-export const HOME_PUBLICATION_DECLARATION = t(
-	"trust.copy.publicationtothisregisterispausedrightnowby",
-);
+export function homePublicationDeclaration(): string {
+	return t("trust.copy.publicationtothisregisterispausedrightnowby");
+}
 
-export const HOME_REGISTER_SUMMARY_LEAD = t(
-	"trust.copy.solpbchaspublishedsignedrecordsforsomeofits",
-);
+export function homeRegisterSummaryLead(): string {
+	return t("trust.copy.solpbchaspublishedsignedrecordsforsomeofits");
+}
 
 /** One row per product on the home page's at-a-glance table. */
 export function homeRegisterSummaryRow(hasRecords: true): CatalogRef;
@@ -50,23 +46,21 @@ export function homeRegisterSummaryRow(
 	});
 }
 
-export const SOFTWARE_COVERAGE_CAVEAT = t(
-	"trust.copy.theproductsbelowaretheoneswevepublishedatle",
-);
+export function softwareCoverageCaveat(): string {
+	return t("trust.copy.theproductsbelowaretheoneswevepublishedatle");
+}
 
-export const SOFTWARE_INDEX_LEAD = t(
-	"trust.copy.solpbchaspublishedsignedrecordsforsomeofits",
-);
+export function softwareIndexLead(): string {
+	return t("trust.copy.solpbchaspublishedsignedrecordsforsomeofits");
+}
 
-const PRODUCT_PLAIN_SUMMARY: Record<LegacyProductSlug, string | CatalogRef> = {
-	journal: msg("trust.product.summaryjournalcount"),
-	linux: msg("trust.copy.thisregisterholdscountsignedrecordforsolstone"),
-	windows: t("trust.copy.thisregisterholdsnosignedrecordsforsolstones"),
-};
 export function productPlainSummary(
 	product: LegacyProductSlug,
 ): string | CatalogRef {
-	return PRODUCT_PLAIN_SUMMARY[product];
+	if (product === "journal") return msg("trust.product.summaryjournalcount");
+	if (product === "linux")
+		return msg("trust.copy.thisregisterholdscountsignedrecordforsolstone");
+	return t("trust.copy.thisregisterholdsnosignedrecordsforsolstones");
 }
 
 /**
@@ -82,65 +76,65 @@ export function productPlainSummaryUnfilled(
 	return "this register holds {count} signed record for solstone's linux release, version {version}, signed {date}.";
 }
 
-const PRODUCT_DOES_PROVE: Record<LegacyProductSlug, string> = {
-	journal: t("trust.copy.thatsolpbcsignedarecordnamingtheseexactarti"),
-	linux: t("trust.copy.thatsolpbcsignedarecordnamingthisreleasesex"),
-	windows: t("trust.copy.thatourregistercurrentlyhasnosignedrecordfor"),
-};
 export function productDoesProve(product: LegacyProductSlug): string {
-	return PRODUCT_DOES_PROVE[product];
+	if (product === "journal")
+		return t("trust.copy.thatsolpbcsignedarecordnamingtheseexactarti");
+	if (product === "linux")
+		return t("trust.copy.thatsolpbcsignedarecordnamingthisreleasesex");
+	return t("trust.copy.thatourregistercurrentlyhasnosignedrecordfor");
 }
 
-const PRODUCT_DOES_NOT_PROVE: Record<LegacyProductSlug, string> = {
-	journal: t("trust.copy.thattheseareallthejournalversionsweverelease"),
-	linux: t("trust.copy.thatthisistheonlylinuxreleasewevemadeortha"),
-	windows: t("trust.copy.thatsolstonehasneverbeenreleasedforwindows"),
-};
 export function productDoesNotProve(product: LegacyProductSlug): string {
-	return PRODUCT_DOES_NOT_PROVE[product];
+	if (product === "journal")
+		return t("trust.copy.thattheseareallthejournalversionsweverelease");
+	if (product === "linux")
+		return t("trust.copy.thatthisistheonlylinuxreleasewevemadeortha");
+	return t("trust.copy.thatsolstonehasneverbeenreleasedforwindows");
 }
 
 export const PRODUCT_GAP_NOTE = msg(
 	"trust.copy.theresnorecordhereforversionthechainrunsfro",
 );
 
-export const WINDOWS_ABSENCE_EXPLAINER = t(
-	"trust.copy.thisregisterhasnosignedrecordsforawindowsre",
-);
+export function windowsAbsenceExplainer(): string {
+	return t("trust.copy.thisregisterhasnosignedrecordsforawindowsre");
+}
 
 export const VERSION_PLAIN_SUMMARY = msg(
 	"trust.copy.thisisthesignedrecordofproductversionpublish2",
 );
 
-export const VERSION_DOES_PROVE = t(
-	"trust.copy.thatsolpbcssigningkeyattestedtheseexactartif",
-);
+export function versionDoesProve(): string {
+	return t("trust.copy.thatsolpbcssigningkeyattestedtheseexactartif");
+}
 
-export const VERSION_DOES_NOT_PROVE = t(
-	"trust.copy.thatthesourcecodewepointtoproducedtheseexac",
-);
+export function versionDoesNotProve(): string {
+	return t("trust.copy.thatthesourcecodewepointtoproducedtheseexac");
+}
 
-export const VERSION_ARTIFACT_NOTE = t(
-	"trust.copy.thedistributedfilesthemselvesarenthostedonthi",
-);
+export function versionArtifactNote(): string {
+	return t("trust.copy.thedistributedfilesthemselvesarenthostedonthi");
+}
 
-export const VERIFY_METHOD_INTRO = t(
-	"trust.copy.everyrecordonthissiteissignedandyoucanchec",
-);
+export function verifyMethodIntro(): string {
+	return t("trust.copy.everyrecordonthissiteissignedandyoucanchec");
+}
 
-export const VERIFY_OUTCOME_PASS = t(
-	"trust.copy.thesignaturechecksoutthisexactrecordmatchesw",
-);
-export const VERIFY_OUTCOME_FAIL = t(
-	"trust.copy.thesignaturedoesntcheckoutdonttrustthiscopy",
-);
-export const VERIFY_OUTCOME_UNREACHABLE = t(
-	"trust.copy.wecouldntcompletethecheckusuallyanetworkora",
-);
+export function verifyOutcomePass(): string {
+	return t("trust.copy.thesignaturechecksoutthisexactrecordmatchesw");
+}
 
-export const KEYS_ROLE_STATEMENT = t(
-	"trust.copy.thiskeyverifieseverysignedrecordpublishedint",
-);
+export function verifyOutcomeFail(): string {
+	return t("trust.copy.thesignaturedoesntcheckoutdonttrustthiscopy");
+}
+
+export function verifyOutcomeUnreachable(): string {
+	return t("trust.copy.wecouldntcompletethecheckusuallyanetworkora");
+}
+
+export function keysRoleStatement(): string {
+	return t("trust.copy.thiskeyverifieseverysignedrecordpublishedint");
+}
 
 /**
  * Verbatim reflow of the live `releases/ABOUT.txt` object (fetched and
@@ -148,16 +142,18 @@ export const KEYS_ROLE_STATEMENT = t(
  * at build time — the object is outside this repository's control and could
  * change before deploy; if it has, render the live bytes, not this copy.
  */
-export const ABOUT_READABLE_BODY = t("trust.about.body");
+export function aboutReadableBody(): string {
+	return t("trust.about.body");
+}
 
-export const NOT_FOUND_GENERIC = t(
-	"trust.copy.theresnothingatthisaddressheadbacktothetrus",
-);
+export function notFoundGeneric(): string {
+	return t("trust.copy.theresnothingatthisaddressheadbacktothetrus");
+}
 
-export const NOT_FOUND_VERSION_SHAPED = t(
-	"trust.copy.theresnorecordhereforthatversionthatisntevi",
-);
+export function notFoundVersionShaped(): string {
+	return t("trust.copy.theresnorecordhereforthatversionthatisntevi");
+}
 
-export const FOOTER_OWNERSHIP_LINE = t(
-	"trust.copy.solstoneisatrademarkofsolpbc",
-);
+export function footerOwnershipLine(): string {
+	return t("trust.copy.solstoneisatrademarkofsolpbc");
+}

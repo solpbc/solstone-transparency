@@ -10,6 +10,7 @@
  */
 
 import { describe, expect, test } from "bun:test";
+import { msg } from "../../i18n/lookup";
 import { TOP_LEVEL_ROLES } from "../v2/tuf/role-config";
 import { buildV2Model, parseExpectation } from "./build";
 import {
@@ -526,7 +527,7 @@ describe("parseExpectation", () => {
 		expect(parseExpectation("solstone-journal@2.0.0")).toEqual({
 			product: "solstone-journal",
 			version: "2.0.0",
-			basis: "named as expected at build time",
+			basis: msg("trust.keys.namedasexpectedatbuildtime"),
 		});
 		expect(
 			parseExpectation("solstone-journal@2.0.0:release lane listing"),

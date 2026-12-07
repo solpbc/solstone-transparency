@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 // Copyright (c) 2026 sol pbc
 
-import { t } from "../../i18n/lookup";
+import { type CatalogRef, msg } from "../../i18n/lookup";
 
 /**
  * Builds the v2 portal model (`src/v2view/types.ts`) from a pinned root and a
@@ -85,11 +85,11 @@ export interface V2Expectation {
 	product: string;
 	version: string;
 	/** Named so the gap row can say where the expectation came from. */
-	basis: string;
+	basis: string | CatalogRef;
 }
 
 export interface V2Witness {
-	label: string;
+	label: string | CatalogRef;
 	url: string;
 }
 
@@ -117,11 +117,11 @@ export interface BuildV2ModelOptions {
  */
 export const DEFAULT_WITNESSES: readonly V2Witness[] = [
 	{
-		label: t("trust.keys.thepinnedrootinthepublicverifierrepository"),
+		label: msg("trust.keys.thepinnedrootinthepublicverifierrepository"),
 		url: "https://github.com/solpbc/solstone-transparency/blob/main/protocol/tuf-root.json",
 	},
 	{
-		label: t("trust.keys.thewitnesslogonsolpbcorg"),
+		label: msg("trust.keys.thewitnesslogonsolpbcorg"),
 		url: "https://solpbc.org/transparency/tuf-root.txt",
 	},
 ];
@@ -1002,6 +1002,6 @@ export function parseExpectation(text: string): V2Expectation | undefined {
 	return {
 		product: match[1] ?? "",
 		version: match[2] ?? "",
-		basis: match[3] ?? t("trust.keys.namedasexpectedatbuildtime"),
+		basis: match[3] ?? msg("trust.keys.namedasexpectedatbuildtime"),
 	};
 }

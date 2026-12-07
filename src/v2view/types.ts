@@ -27,6 +27,7 @@
  *               claim-ceiling spec's state (a)) or carry records (state (b)).
  */
 
+import type { CatalogRef } from "../../i18n/lookup";
 import type {
 	EvidenceLinkStatus,
 	Iso8601,
@@ -49,7 +50,7 @@ export interface V2RootView {
 	/** The sha256 line for this root version in the witness log's format. Each root version adds exactly one of these to the log. */
 	digestLine: string;
 	/** Where the witness lines are published. Organizational declaration: the builder is told these, it does not verify them. */
-	witnesses: readonly { label: string; url: string }[];
+	witnesses: readonly { label: string | CatalogRef; url: string }[];
 	/** Raw link to the pinned root object on the evidence host, when the base is the evidence host. */
 	rootLink: EvidenceLinkStatus;
 }
@@ -138,8 +139,8 @@ export interface V2GapRecord {
 	slug: ProductSlug | undefined;
 	version: string;
 	/** Where the expectation came from, named so a reader can judge it. */
-	basis: string;
-	provenance: Extract<Provenance, { kind: "declaration" }>;
+	basis: string | CatalogRef;
+	provenance: { kind: "declaration"; basis: string | CatalogRef };
 }
 
 export type V2SoftwareEntry = V2ReleaseRecord | V2GapRecord;

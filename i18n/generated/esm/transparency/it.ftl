@@ -570,6 +570,12 @@ m74727573742e706167652e776879636f76657261676569737374617465646e6f74696d706c69656
 
 m74727573742e706167652e77696e646f7773 = windows
 
+m74727573742e7069636b65722e62726f77736572 = browser language
+
+m74727573742e7069636b65722e63757272656e74 = language: { $language }
+
+m74727573742e7069636b65722e6c6162656c = language
+
 m74727573742e70726f647563742e73756d6d6172796a6f75726e616c636f756e74 = { $i18nCategory ->
     [one] questo albo contiene { NUMBER($count, useGrouping: 0) } registro firmato per la versione del diario di solstone, più di recente la versione { $version }, firmato il { $date }.
     [many] questo albo contiene { NUMBER($count, useGrouping: 0) } di registri firmati per la versione del diario di solstone, più di recente la versione { $version }, firmato il { $date }.

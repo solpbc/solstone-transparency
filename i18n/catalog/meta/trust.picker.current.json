@@ -1,0 +1,21 @@
+{
+  "description": "Accessible label for the trust.solstone.app footer language picker toggle showing the active language name.",
+  "context": "Used as aria-label on the <summary> element whose visible text is the active language autonym ($language, e.g. Deutsch or English).",
+  "surfaces": [
+    "trust.solstone.app"
+  ],
+  "bundles": [
+    "transparency"
+  ],
+  "arguments": [
+    {
+      "name": "language",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 64,
+  "source_revision": "1b105794ea079169a757d65b31160e71d1699cc12636e2b16e85941b67a7d18e",
+  "risk": "routine",
+  "auto_merge": true
+}

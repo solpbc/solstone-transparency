@@ -8909,6 +8909,104 @@
     {
       "bundle": "transparency",
       "call_contract": {
+        "arguments": [],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.picker.browser\u0004m74727573742e7069636b65722e62726f77736572",
+        "gettext_plural_key": "m74727573742e7069636b65722e62726f77736572_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "de",
+        "message_id": "trust.picker.browser",
+        "resource_key": "m74727573742e7069636b65722e62726f77736572",
+        "signed_quantity": null
+      },
+      "cardinal": "en",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {},
+      "locale": "de",
+      "logical_expected": "browser language",
+      "message_id": "trust.picker.browser",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"de\", \"trust.picker.browser\", [])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e7069636b65722e62726f77736572",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [
+          {
+            "name": "language",
+            "type": "string",
+            "value": "sample"
+          }
+        ],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.picker.current\u0004m74727573742e7069636b65722e63757272656e74",
+        "gettext_plural_key": "m74727573742e7069636b65722e63757272656e74_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "de",
+        "message_id": "trust.picker.current",
+        "resource_key": "m74727573742e7069636b65722e63757272656e74",
+        "signed_quantity": null
+      },
+      "cardinal": "en",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {
+        "language": "sample"
+      },
+      "locale": "de",
+      "logical_expected": "language: ⁨sample⁩",
+      "message_id": "trust.picker.current",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"de\", \"trust.picker.current\", [[\"language\", \"sample\"]])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e7069636b65722e63757272656e74",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.picker.label\u0004m74727573742e7069636b65722e6c6162656c",
+        "gettext_plural_key": "m74727573742e7069636b65722e6c6162656c_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "de",
+        "message_id": "trust.picker.label",
+        "resource_key": "m74727573742e7069636b65722e6c6162656c",
+        "signed_quantity": null
+      },
+      "cardinal": "en",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {},
+      "locale": "de",
+      "logical_expected": "language",
+      "message_id": "trust.picker.label",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"de\", \"trust.picker.label\", [])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e7069636b65722e6c6162656c",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
         "arguments": [
           {
             "name": "count",
@@ -20428,6 +20526,104 @@
       "own_reader_call": "render(\"en-US\", \"trust.page.windows\", [])",
       "platform_reader": "pending",
       "resource_key": "m74727573742e706167652e77696e646f7773",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.picker.browser\u0004m74727573742e7069636b65722e62726f77736572",
+        "gettext_plural_key": "m74727573742e7069636b65722e62726f77736572_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "en-US",
+        "message_id": "trust.picker.browser",
+        "resource_key": "m74727573742e7069636b65722e62726f77736572",
+        "signed_quantity": null
+      },
+      "cardinal": "en",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {},
+      "locale": "en-US",
+      "logical_expected": "browser language",
+      "message_id": "trust.picker.browser",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"en-US\", \"trust.picker.browser\", [])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e7069636b65722e62726f77736572",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [
+          {
+            "name": "language",
+            "type": "string",
+            "value": "sample"
+          }
+        ],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.picker.current\u0004m74727573742e7069636b65722e63757272656e74",
+        "gettext_plural_key": "m74727573742e7069636b65722e63757272656e74_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "en-US",
+        "message_id": "trust.picker.current",
+        "resource_key": "m74727573742e7069636b65722e63757272656e74",
+        "signed_quantity": null
+      },
+      "cardinal": "en",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {
+        "language": "sample"
+      },
+      "locale": "en-US",
+      "logical_expected": "language: ⁨sample⁩",
+      "message_id": "trust.picker.current",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"en-US\", \"trust.picker.current\", [[\"language\", \"sample\"]])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e7069636b65722e63757272656e74",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.picker.label\u0004m74727573742e7069636b65722e6c6162656c",
+        "gettext_plural_key": "m74727573742e7069636b65722e6c6162656c_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "en-US",
+        "message_id": "trust.picker.label",
+        "resource_key": "m74727573742e7069636b65722e6c6162656c",
+        "signed_quantity": null
+      },
+      "cardinal": "en",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {},
+      "locale": "en-US",
+      "logical_expected": "language",
+      "message_id": "trust.picker.label",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"en-US\", \"trust.picker.label\", [])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e7069636b65722e6c6162656c",
       "target": "esm"
     },
     {
@@ -31957,6 +32153,104 @@
     {
       "bundle": "transparency",
       "call_contract": {
+        "arguments": [],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.picker.browser\u0004m74727573742e7069636b65722e62726f77736572",
+        "gettext_plural_key": "m74727573742e7069636b65722e62726f77736572_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "es-419",
+        "message_id": "trust.picker.browser",
+        "resource_key": "m74727573742e7069636b65722e62726f77736572",
+        "signed_quantity": null
+      },
+      "cardinal": "one-many",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {},
+      "locale": "es-419",
+      "logical_expected": "browser language",
+      "message_id": "trust.picker.browser",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"es-419\", \"trust.picker.browser\", [])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e7069636b65722e62726f77736572",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [
+          {
+            "name": "language",
+            "type": "string",
+            "value": "sample"
+          }
+        ],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.picker.current\u0004m74727573742e7069636b65722e63757272656e74",
+        "gettext_plural_key": "m74727573742e7069636b65722e63757272656e74_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "es-419",
+        "message_id": "trust.picker.current",
+        "resource_key": "m74727573742e7069636b65722e63757272656e74",
+        "signed_quantity": null
+      },
+      "cardinal": "one-many",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {
+        "language": "sample"
+      },
+      "locale": "es-419",
+      "logical_expected": "language: ⁨sample⁩",
+      "message_id": "trust.picker.current",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"es-419\", \"trust.picker.current\", [[\"language\", \"sample\"]])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e7069636b65722e63757272656e74",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.picker.label\u0004m74727573742e7069636b65722e6c6162656c",
+        "gettext_plural_key": "m74727573742e7069636b65722e6c6162656c_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "es-419",
+        "message_id": "trust.picker.label",
+        "resource_key": "m74727573742e7069636b65722e6c6162656c",
+        "signed_quantity": null
+      },
+      "cardinal": "one-many",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {},
+      "locale": "es-419",
+      "logical_expected": "language",
+      "message_id": "trust.picker.label",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"es-419\", \"trust.picker.label\", [])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e7069636b65722e6c6162656c",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
         "arguments": [
           {
             "name": "count",
@@ -43476,6 +43770,104 @@
       "own_reader_call": "render(\"fr\", \"trust.page.windows\", [])",
       "platform_reader": "pending",
       "resource_key": "m74727573742e706167652e77696e646f7773",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.picker.browser\u0004m74727573742e7069636b65722e62726f77736572",
+        "gettext_plural_key": "m74727573742e7069636b65722e62726f77736572_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "fr",
+        "message_id": "trust.picker.browser",
+        "resource_key": "m74727573742e7069636b65722e62726f77736572",
+        "signed_quantity": null
+      },
+      "cardinal": "one-zero-many",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {},
+      "locale": "fr",
+      "logical_expected": "browser language",
+      "message_id": "trust.picker.browser",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"fr\", \"trust.picker.browser\", [])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e7069636b65722e62726f77736572",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [
+          {
+            "name": "language",
+            "type": "string",
+            "value": "sample"
+          }
+        ],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.picker.current\u0004m74727573742e7069636b65722e63757272656e74",
+        "gettext_plural_key": "m74727573742e7069636b65722e63757272656e74_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "fr",
+        "message_id": "trust.picker.current",
+        "resource_key": "m74727573742e7069636b65722e63757272656e74",
+        "signed_quantity": null
+      },
+      "cardinal": "one-zero-many",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {
+        "language": "sample"
+      },
+      "locale": "fr",
+      "logical_expected": "language: ⁨sample⁩",
+      "message_id": "trust.picker.current",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"fr\", \"trust.picker.current\", [[\"language\", \"sample\"]])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e7069636b65722e63757272656e74",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.picker.label\u0004m74727573742e7069636b65722e6c6162656c",
+        "gettext_plural_key": "m74727573742e7069636b65722e6c6162656c_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "fr",
+        "message_id": "trust.picker.label",
+        "resource_key": "m74727573742e7069636b65722e6c6162656c",
+        "signed_quantity": null
+      },
+      "cardinal": "one-zero-many",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {},
+      "locale": "fr",
+      "logical_expected": "language",
+      "message_id": "trust.picker.label",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"fr\", \"trust.picker.label\", [])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e7069636b65722e6c6162656c",
       "target": "esm"
     },
     {
@@ -55005,6 +55397,104 @@
     {
       "bundle": "transparency",
       "call_contract": {
+        "arguments": [],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.picker.browser\u0004m74727573742e7069636b65722e62726f77736572",
+        "gettext_plural_key": "m74727573742e7069636b65722e62726f77736572_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "hi",
+        "message_id": "trust.picker.browser",
+        "resource_key": "m74727573742e7069636b65722e62726f77736572",
+        "signed_quantity": null
+      },
+      "cardinal": "one-zero",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {},
+      "locale": "hi",
+      "logical_expected": "browser language",
+      "message_id": "trust.picker.browser",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"hi\", \"trust.picker.browser\", [])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e7069636b65722e62726f77736572",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [
+          {
+            "name": "language",
+            "type": "string",
+            "value": "sample"
+          }
+        ],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.picker.current\u0004m74727573742e7069636b65722e63757272656e74",
+        "gettext_plural_key": "m74727573742e7069636b65722e63757272656e74_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "hi",
+        "message_id": "trust.picker.current",
+        "resource_key": "m74727573742e7069636b65722e63757272656e74",
+        "signed_quantity": null
+      },
+      "cardinal": "one-zero",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {
+        "language": "sample"
+      },
+      "locale": "hi",
+      "logical_expected": "language: ⁨sample⁩",
+      "message_id": "trust.picker.current",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"hi\", \"trust.picker.current\", [[\"language\", \"sample\"]])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e7069636b65722e63757272656e74",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.picker.label\u0004m74727573742e7069636b65722e6c6162656c",
+        "gettext_plural_key": "m74727573742e7069636b65722e6c6162656c_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "hi",
+        "message_id": "trust.picker.label",
+        "resource_key": "m74727573742e7069636b65722e6c6162656c",
+        "signed_quantity": null
+      },
+      "cardinal": "one-zero",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {},
+      "locale": "hi",
+      "logical_expected": "language",
+      "message_id": "trust.picker.label",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"hi\", \"trust.picker.label\", [])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e7069636b65722e6c6162656c",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
         "arguments": [
           {
             "name": "count",
@@ -66524,6 +67014,104 @@
       "own_reader_call": "render(\"it\", \"trust.page.windows\", [])",
       "platform_reader": "pending",
       "resource_key": "m74727573742e706167652e77696e646f7773",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.picker.browser\u0004m74727573742e7069636b65722e62726f77736572",
+        "gettext_plural_key": "m74727573742e7069636b65722e62726f77736572_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "it",
+        "message_id": "trust.picker.browser",
+        "resource_key": "m74727573742e7069636b65722e62726f77736572",
+        "signed_quantity": null
+      },
+      "cardinal": "one-many",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {},
+      "locale": "it",
+      "logical_expected": "browser language",
+      "message_id": "trust.picker.browser",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"it\", \"trust.picker.browser\", [])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e7069636b65722e62726f77736572",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [
+          {
+            "name": "language",
+            "type": "string",
+            "value": "sample"
+          }
+        ],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.picker.current\u0004m74727573742e7069636b65722e63757272656e74",
+        "gettext_plural_key": "m74727573742e7069636b65722e63757272656e74_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "it",
+        "message_id": "trust.picker.current",
+        "resource_key": "m74727573742e7069636b65722e63757272656e74",
+        "signed_quantity": null
+      },
+      "cardinal": "one-many",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {
+        "language": "sample"
+      },
+      "locale": "it",
+      "logical_expected": "language: ⁨sample⁩",
+      "message_id": "trust.picker.current",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"it\", \"trust.picker.current\", [[\"language\", \"sample\"]])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e7069636b65722e63757272656e74",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.picker.label\u0004m74727573742e7069636b65722e6c6162656c",
+        "gettext_plural_key": "m74727573742e7069636b65722e6c6162656c_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "it",
+        "message_id": "trust.picker.label",
+        "resource_key": "m74727573742e7069636b65722e6c6162656c",
+        "signed_quantity": null
+      },
+      "cardinal": "one-many",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {},
+      "locale": "it",
+      "logical_expected": "language",
+      "message_id": "trust.picker.label",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"it\", \"trust.picker.label\", [])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e7069636b65722e6c6162656c",
       "target": "esm"
     },
     {
@@ -78053,6 +78641,104 @@
     {
       "bundle": "transparency",
       "call_contract": {
+        "arguments": [],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.picker.browser\u0004m74727573742e7069636b65722e62726f77736572",
+        "gettext_plural_key": "m74727573742e7069636b65722e62726f77736572_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "my",
+        "message_id": "trust.picker.browser",
+        "resource_key": "m74727573742e7069636b65722e62726f77736572",
+        "signed_quantity": null
+      },
+      "cardinal": "other",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {},
+      "locale": "my",
+      "logical_expected": "browser language",
+      "message_id": "trust.picker.browser",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"my\", \"trust.picker.browser\", [])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e7069636b65722e62726f77736572",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [
+          {
+            "name": "language",
+            "type": "string",
+            "value": "sample"
+          }
+        ],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.picker.current\u0004m74727573742e7069636b65722e63757272656e74",
+        "gettext_plural_key": "m74727573742e7069636b65722e63757272656e74_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "my",
+        "message_id": "trust.picker.current",
+        "resource_key": "m74727573742e7069636b65722e63757272656e74",
+        "signed_quantity": null
+      },
+      "cardinal": "other",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {
+        "language": "sample"
+      },
+      "locale": "my",
+      "logical_expected": "language: ⁨sample⁩",
+      "message_id": "trust.picker.current",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"my\", \"trust.picker.current\", [[\"language\", \"sample\"]])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e7069636b65722e63757272656e74",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.picker.label\u0004m74727573742e7069636b65722e6c6162656c",
+        "gettext_plural_key": "m74727573742e7069636b65722e6c6162656c_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "my",
+        "message_id": "trust.picker.label",
+        "resource_key": "m74727573742e7069636b65722e6c6162656c",
+        "signed_quantity": null
+      },
+      "cardinal": "other",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {},
+      "locale": "my",
+      "logical_expected": "language",
+      "message_id": "trust.picker.label",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"my\", \"trust.picker.label\", [])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e7069636b65722e6c6162656c",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
         "arguments": [
           {
             "name": "count",
@@ -89572,6 +90258,104 @@
       "own_reader_call": "render(\"te\", \"trust.page.windows\", [])",
       "platform_reader": "pending",
       "resource_key": "m74727573742e706167652e77696e646f7773",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.picker.browser\u0004m74727573742e7069636b65722e62726f77736572",
+        "gettext_plural_key": "m74727573742e7069636b65722e62726f77736572_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "te",
+        "message_id": "trust.picker.browser",
+        "resource_key": "m74727573742e7069636b65722e62726f77736572",
+        "signed_quantity": null
+      },
+      "cardinal": "en",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {},
+      "locale": "te",
+      "logical_expected": "browser language",
+      "message_id": "trust.picker.browser",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"te\", \"trust.picker.browser\", [])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e7069636b65722e62726f77736572",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [
+          {
+            "name": "language",
+            "type": "string",
+            "value": "sample"
+          }
+        ],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.picker.current\u0004m74727573742e7069636b65722e63757272656e74",
+        "gettext_plural_key": "m74727573742e7069636b65722e63757272656e74_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "te",
+        "message_id": "trust.picker.current",
+        "resource_key": "m74727573742e7069636b65722e63757272656e74",
+        "signed_quantity": null
+      },
+      "cardinal": "en",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {
+        "language": "sample"
+      },
+      "locale": "te",
+      "logical_expected": "language: ⁨sample⁩",
+      "message_id": "trust.picker.current",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"te\", \"trust.picker.current\", [[\"language\", \"sample\"]])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e7069636b65722e63757272656e74",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.picker.label\u0004m74727573742e7069636b65722e6c6162656c",
+        "gettext_plural_key": "m74727573742e7069636b65722e6c6162656c_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "te",
+        "message_id": "trust.picker.label",
+        "resource_key": "m74727573742e7069636b65722e6c6162656c",
+        "signed_quantity": null
+      },
+      "cardinal": "en",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {},
+      "locale": "te",
+      "logical_expected": "language",
+      "message_id": "trust.picker.label",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"te\", \"trust.picker.label\", [])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e7069636b65722e6c6162656c",
       "target": "esm"
     },
     {
@@ -101101,6 +101885,104 @@
     {
       "bundle": "transparency",
       "call_contract": {
+        "arguments": [],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.picker.browser\u0004m74727573742e7069636b65722e62726f77736572",
+        "gettext_plural_key": "m74727573742e7069636b65722e62726f77736572_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "th",
+        "message_id": "trust.picker.browser",
+        "resource_key": "m74727573742e7069636b65722e62726f77736572",
+        "signed_quantity": null
+      },
+      "cardinal": "other",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {},
+      "locale": "th",
+      "logical_expected": "browser language",
+      "message_id": "trust.picker.browser",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"th\", \"trust.picker.browser\", [])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e7069636b65722e62726f77736572",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [
+          {
+            "name": "language",
+            "type": "string",
+            "value": "sample"
+          }
+        ],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.picker.current\u0004m74727573742e7069636b65722e63757272656e74",
+        "gettext_plural_key": "m74727573742e7069636b65722e63757272656e74_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "th",
+        "message_id": "trust.picker.current",
+        "resource_key": "m74727573742e7069636b65722e63757272656e74",
+        "signed_quantity": null
+      },
+      "cardinal": "other",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {
+        "language": "sample"
+      },
+      "locale": "th",
+      "logical_expected": "language: ⁨sample⁩",
+      "message_id": "trust.picker.current",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"th\", \"trust.picker.current\", [[\"language\", \"sample\"]])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e7069636b65722e63757272656e74",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.picker.label\u0004m74727573742e7069636b65722e6c6162656c",
+        "gettext_plural_key": "m74727573742e7069636b65722e6c6162656c_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "th",
+        "message_id": "trust.picker.label",
+        "resource_key": "m74727573742e7069636b65722e6c6162656c",
+        "signed_quantity": null
+      },
+      "cardinal": "other",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {},
+      "locale": "th",
+      "logical_expected": "language",
+      "message_id": "trust.picker.label",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"th\", \"trust.picker.label\", [])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e7069636b65722e6c6162656c",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
         "arguments": [
           {
             "name": "count",
@@ -112620,6 +113502,104 @@
       "own_reader_call": "render(\"zh-Hans\", \"trust.page.windows\", [])",
       "platform_reader": "pending",
       "resource_key": "m74727573742e706167652e77696e646f7773",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.picker.browser\u0004m74727573742e7069636b65722e62726f77736572",
+        "gettext_plural_key": "m74727573742e7069636b65722e62726f77736572_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "zh-Hans",
+        "message_id": "trust.picker.browser",
+        "resource_key": "m74727573742e7069636b65722e62726f77736572",
+        "signed_quantity": null
+      },
+      "cardinal": "other",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {},
+      "locale": "zh-Hans",
+      "logical_expected": "browser language",
+      "message_id": "trust.picker.browser",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"zh-Hans\", \"trust.picker.browser\", [])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e7069636b65722e62726f77736572",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [
+          {
+            "name": "language",
+            "type": "string",
+            "value": "sample"
+          }
+        ],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.picker.current\u0004m74727573742e7069636b65722e63757272656e74",
+        "gettext_plural_key": "m74727573742e7069636b65722e63757272656e74_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "zh-Hans",
+        "message_id": "trust.picker.current",
+        "resource_key": "m74727573742e7069636b65722e63757272656e74",
+        "signed_quantity": null
+      },
+      "cardinal": "other",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {
+        "language": "sample"
+      },
+      "locale": "zh-Hans",
+      "logical_expected": "language: ⁨sample⁩",
+      "message_id": "trust.picker.current",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"zh-Hans\", \"trust.picker.current\", [[\"language\", \"sample\"]])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e7069636b65722e63757272656e74",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.picker.label\u0004m74727573742e7069636b65722e6c6162656c",
+        "gettext_plural_key": "m74727573742e7069636b65722e6c6162656c_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "zh-Hans",
+        "message_id": "trust.picker.label",
+        "resource_key": "m74727573742e7069636b65722e6c6162656c",
+        "signed_quantity": null
+      },
+      "cardinal": "other",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {},
+      "locale": "zh-Hans",
+      "logical_expected": "language",
+      "message_id": "trust.picker.label",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"zh-Hans\", \"trust.picker.label\", [])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e7069636b65722e6c6162656c",
       "target": "esm"
     },
     {
