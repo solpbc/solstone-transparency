@@ -721,3 +721,9 @@ trust.vocab.whatthev1recordsdonotprove = v1 မှတ်တမ်းများ
 trust.vocab.whatthev1recordsprove = v1 မှတ်တမ်းများက သက်သေပြသည့် အချက်များ
 
 trust.vocab.withthesamepinnedtufrootjsonnametherecordb = တွယ်ထားသည့် tuf-root.json ဖိုင်ကိုပင် သုံးပါ။ ပြထားသည့် အမည်အစား မှတ်တမ်း၏ software/PRODUCT/VERSION လမ်းကြောင်းထဲတွင် ပါဝင်သည့် ထုတ်ကုန် ID နှင့် ဗားရှင်းကို သုံး၍ မှတ်တမ်းကို သတ်မှတ်ပါ။ ထို့နောက် အောက်ပါကွန်မန်းကို လုပ်ဆောင်ပါ:
+
+trust.picker.label = ဘာသာစကား
+
+trust.picker.current = ဘာသာစကား: { $language }
+
+trust.picker.browser = ဘရောက်ဇာ ဘာသာစကား

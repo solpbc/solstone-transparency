@@ -741,3 +741,9 @@ trust.vocab.whatthev1recordsdonotprove = ce que les fiches v1 ne prouvent pas
 trust.vocab.whatthev1recordsprove = ce que les fiches v1 prouvent
 
 trust.vocab.withthesamepinnedtufrootjsonnametherecordb = avec le même tuf-root.json épinglé, désigne la fiche par l’identifiant du produit et la version tels qu’ils figurent dans son chemin software/PRODUCT/VERSION, sans utiliser son nom d’affichage. lance ensuite la commande :
+
+trust.picker.label = langue
+
+trust.picker.current = langue : { $language }
+
+trust.picker.browser = langue du navigateur

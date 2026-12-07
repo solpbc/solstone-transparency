@@ -741,3 +741,9 @@ trust.vocab.whatthev1recordsdonotprove = cosa non dimostrano i registri v1
 trust.vocab.whatthev1recordsprove = cosa dimostrano i registri v1
 
 trust.vocab.withthesamepinnedtufrootjsonnametherecordb = con lo stesso tuf-root.json fissato, nomina il registro in base al suo id di prodotto e alla sua versione come compaiono nel percorso del registro, software/PRODUCT/VERSION, non in base al suo nome visibile, poi esegui:
+
+trust.picker.label = lingua
+
+trust.picker.current = lingua: { $language }
+
+trust.picker.browser = lingua del browser

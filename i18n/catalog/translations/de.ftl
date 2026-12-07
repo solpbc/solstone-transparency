@@ -731,3 +731,9 @@ trust.verify.evaluatedat = { $sp2 }evaluated at   { $when }
 trust.verify.fingerprintline = { $sp2 }fingerprint    { $fingerprint }
 
 trust.verify.rolestate = { $sp4 }{ $role } { $state }
+
+trust.picker.label = Sprache
+
+trust.picker.current = Sprache: { $language }
+
+trust.picker.browser = Browsersprache

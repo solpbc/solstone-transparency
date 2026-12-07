@@ -721,3 +721,9 @@ trust.verify.evaluatedat = { $sp2 }evaluated at   { $when }
 trust.verify.fingerprintline = { $sp2 }fingerprint    { $fingerprint }
 
 trust.verify.rolestate = { $sp4 }{ $role } { $state }
+
+trust.picker.label = ภาษา
+
+trust.picker.current = ภาษา: { $language }
+
+trust.picker.browser = ภาษาของเบราว์เซอร์

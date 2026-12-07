@@ -741,3 +741,9 @@ trust.verify.rolestate = { $sp4 }{ $role } { $state }
 trust.verify.rolestatevversion = { $sp4 }{ $role } { $state } (v{ $version })
 
 trust.vocab.thecheckreportedreason = la revisión informó "{ $reason }"
+
+trust.picker.label = idioma
+
+trust.picker.current = idioma: { $language }
+
+trust.picker.browser = idioma del navegador

@@ -734,3 +734,9 @@ trust.vocab.whatthev1recordsdonotprove = v1 నమోదులు ఏమి ర�
 trust.vocab.whatthev1recordsprove = v1 నమోదులు ఏమి రుజువు చేస్తాయి
 
 trust.vocab.withthesamepinnedtufrootjsonnametherecordb = అదే పిన్ చేసిన tuf-root.json వాడండి. నమోదును ఎంచుకోవడానికి దాని మార్గం software/PRODUCT/VERSIONలో ఉన్న ప్రాడక్ట్ id, వెర్షన్ ఇవ్వండి. తెరపై కనిపించే పేరు వాడవద్దు. తర్వాత ఈ కమాండ్‌ను నడపండి:
+
+trust.picker.label = భాష
+
+trust.picker.current = భాష: { $language }
+
+trust.picker.browser = బ్రౌజర్ భాష

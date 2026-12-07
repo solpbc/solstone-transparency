@@ -721,3 +721,9 @@ trust.vocab.whatthev1recordsdonotprove = v1 记录不证明什么
 trust.vocab.whatthev1recordsprove = v1 记录证明什么
 
 trust.vocab.withthesamepinnedtufrootjsonnametherecordb = 用同一份已固定的 tuf-root.json，按记录路径里的产品 id 和版本来点名这条记录，也就是 software/PRODUCT/VERSION，而不是用显示名称。然后运行：
+
+trust.picker.label = 语言
+
+trust.picker.current = 语言：{ $language }
+
+trust.picker.browser = 浏览器语言
