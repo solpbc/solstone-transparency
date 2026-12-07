@@ -299,9 +299,9 @@ trust.page.aboutthisregister = ఈ రిజిస్టర్ గురిం�
 
 trust.page.aboutthisregistertrustsolstoneapp = ఈ రిజిస్టర్ గురించి — trust.solstone.app
 
-trust.page.acceptedexit0 = { $tok }, exit 0
+trust.page.acceptedexit0 = { $tok }, ఎగ్జిట్ 0
 
-trust.page.acceptedreleaserecordexit0 = { $tok }, exit 0
+trust.page.acceptedreleaserecordexit0 = { $tok }, ఎగ్జిట్ 0
 
 trust.page.active = యాక్టివ్
 
@@ -437,9 +437,9 @@ trust.page.recordedbytes = నమోదు అయిన బైట్లు
 
 trust.page.recordproduct = నమోదు ఉత్పత్తి
 
-trust.page.rejectedexit11 = { $tok }, exit 1
+trust.page.rejectedexit11 = { $tok }, ఎగ్జిట్ 1
 
-trust.page.rejectedexit12 = { $tok }, exit 1
+trust.page.rejectedexit12 = { $tok }, ఎగ్జిట్ 1
 
 trust.page.releasemanifests = రిలీజ్ మానిఫెస్ట్‌లు
 
