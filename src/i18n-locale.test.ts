@@ -227,3 +227,46 @@ describe("withLocale async isolation", () => {
 		expect(htmlLang()).toBe("en");
 	});
 });
+
+describe("shared generated Accept-Language negotiator parity", () => {
+	const ALL_TEN = [
+		"en-US",
+		"es-419",
+		"de",
+		"it",
+		"te",
+		"th",
+		"hi",
+		"my",
+		"zh-Hans",
+		"fr",
+	];
+
+	test("matches strict RFC 9110 weights, CLDR es-419, script guards, and parent precedence", () => {
+		for (const [header, expected] of [
+			["de;q=1.,fr;q=0.9", "de"],
+			["de;q=0.,th;q=0.5", "th"],
+			["en-Cyrl-US,de;q=0.8", "de"],
+			["de;,fr;q=0.5", "fr"],
+			["de;ext=1,fr;q=0.5", "fr"],
+			["de;q=0.9;q=0.5,my;q=0.4", "my"],
+			["es", "es-419"],
+			["es-ES", "es-419"],
+			["es-Latn", "es-419"],
+			["es-Latn-ES", "es-419"],
+			["es-JP", "es-419"],
+			["es-1996", "en-US"],
+			["es-ES-1996", "en-US"],
+			["zh-TW,zh-CN;q=0.8", "zh-Hans"],
+			["zh-TW,zh-Hans;q=0.8", "zh-Hans"],
+		] as const) {
+			expect(resolveLocale(header, ALL_TEN)).toBe(expected);
+		}
+		expect(
+			resolveLocale("zh-TW,zh;q=0.9,de;q=0.8", ["en-US", "zh", "de"]),
+		).toBe("de");
+		expect(resolveLocale("zh-CN", ["en-US", "zh", "zh-Hans"])).toBe("zh");
+		expect(resolveLocale("en-GB", ["en", "en-US"])).toBe("en");
+		expect(resolveLocale("zh-CN", ["zh-Hans"])).toBe("zh-Hans");
+	});
+});
