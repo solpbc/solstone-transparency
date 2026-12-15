@@ -70,7 +70,19 @@ export interface ComponentChange {
 	to: ComponentSnapshot | null;
 }
 
+const ALLOWED_BUILD_INPUT_NAMES = [
+	"SOLSTONE_GMAIL_CLIENT_ID",
+	"SOLSTONE_MICROSOFT_CLIENT_ID",
+] as const;
+
+export interface ReleaseBuildInput {
+	target: string;
+	name: (typeof ALLOWED_BUILD_INPUT_NAMES)[number];
+	value: string;
+}
+
 export interface ReleaseRecordPredicate {
+	build_inputs?: readonly ReleaseBuildInput[];
 	_comment: readonly string[];
 	schema: typeof RELEASE_RECORD_SCHEMA;
 	product: string;
@@ -860,6 +872,71 @@ function parseComponentStatement(
 	};
 }
 
+/** A producer file supplies a single target outside its rows. */
+export function parseBuildInputs(
+	value: unknown,
+	options: {
+		fileTarget?: string;
+		targets?: readonly string[];
+		allowEmpty?: boolean;
+	} = {},
+): TufResult<ReleaseBuildInput[]> {
+	const { fileTarget, targets, allowEmpty } = options;
+	if (!Array.isArray(value) || (!allowEmpty && value.length === 0))
+		return malformed(
+			["build_inputs"],
+			"a sorted array of public client IDs",
+			typeName(value),
+		);
+	const rows: ReleaseBuildInput[] = [];
+	const keys =
+		fileTarget === undefined ? ["target", "name", "value"] : ["name", "value"];
+	for (const [i, row] of value.entries()) {
+		const path = ["build_inputs", String(i)];
+		if (!isRecord(row) || !exactKeys(row, keys))
+			return malformed(path, "exact build input fields", typeName(row));
+		const target = fileTarget ?? row.target;
+		if (
+			typeof target !== "string" ||
+			!COMPONENT_NAME.test(target) ||
+			(targets && !targets.includes(target))
+		)
+			return malformed(
+				[...path, "target"],
+				"a covered target",
+				typeName(target),
+			);
+		const name = ALLOWED_BUILD_INPUT_NAMES.find(
+			(candidate) => candidate === row.name,
+		);
+		if (!name)
+			return malformed(
+				[...path, "name"],
+				"a public client ID name",
+				typeName(row.name),
+			);
+		if (typeof row.value !== "string" || !/^[!-~]{1,256}$/.test(row.value))
+			return malformed(
+				[...path, "value"],
+				"1 to 256 visible ASCII characters",
+				typeName(row.value),
+			);
+		const previous = rows.at(-1);
+		if (
+			previous &&
+			(previous.target > target ||
+				(previous.target === target && previous.name >= name))
+		)
+			return malformed(
+				path,
+				"unique rows sorted by target and name",
+				"out of order or duplicate",
+			);
+		rows.push({ target, name, value: row.value });
+	}
+	return { ok: true, value: rows };
+}
+
 /**
  * Validates a candidate release-record predicate body.
  * Fails closed on any shape or claim violation.
@@ -947,6 +1024,13 @@ export async function validateReleaseRecordPredicate(
 	// exactly the shape it had before they existed.
 	const statement = parseComponentStatement(value, value.version);
 	if (!statement.ok) return statement;
+	const inputs =
+		value.build_inputs === undefined
+			? undefined
+			: parseBuildInputs(value.build_inputs, {
+					targets: statement.value?.component_targets,
+				});
+	if (inputs && !inputs.ok) return inputs;
 	return {
 		ok: true,
 		value: {
@@ -956,6 +1040,7 @@ export async function validateReleaseRecordPredicate(
 			version: value.version,
 			artifacts,
 			...statement.value,
+			...(inputs ? { build_inputs: inputs.value } : {}),
 			does_prove: value.does_prove as string[],
 			does_not_prove: value.does_not_prove as string[],
 		},
@@ -986,6 +1071,12 @@ export function admitReleaseComponentDeclaration(
 	);
 	if (!parsed.ok) return parsed;
 	const statement = parsed.value;
+	if (predicate.build_inputs !== undefined) {
+		const inputs = parseBuildInputs(predicate.build_inputs, {
+			targets: statement?.component_targets,
+		});
+		if (!inputs.ok) return inputs;
+	}
 	if (statement === undefined) {
 		return { ok: true, value: undefined };
 	}

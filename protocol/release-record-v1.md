@@ -59,6 +59,18 @@ Historical predicates retain their original meaning and remain readable. They ar
 
 A record's components are carried as listed by the producer; the record does not, by itself, show that the release packages contain the listed members. The subject digest described below binds only the artifact descriptors. All component inventory and declaration members are covered by the DSSE signature over the statement.
 
+## Build inputs (optional)
+
+When a release embeds public OAuth client IDs, the publisher lists them in `build_inputs`. Omit this member when there are no rows. Older records without it make no statement about build inputs.
+
+If present, `build_inputs` must be a non-empty array. Each row has exactly three string members.
+
+- `target` matches `^[a-z0-9][a-z0-9._-]*$` and must appear in `component_targets` if that member is present.
+- `name` is either `SOLSTONE_GMAIL_CLIENT_ID` or `SOLSTONE_MICROSOFT_CLIENT_ID`.
+- `value` is the public client ID embedded in that target, from 1 to 256 ASCII characters in the range `0x21` through `0x7e`. Never include a client secret.
+
+Sort rows by `target`, then by `name`, in UTF-16 code-unit order. Each pair can appear only once. The `producer.release` DSSE signature covers these rows. The subject digest still covers only the artifact descriptors.
+
 ## Publication and verification
 
 The [evidence record](evidence-record-v1.md) is a `targets-software` target at `software/<product>/<version>/release-record.json`. A consistent-snapshot repository stores it as `<sha256>.release-record.json` in that directory; signed metadata keeps the logical filename.

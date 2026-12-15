@@ -23,6 +23,7 @@ import {
 	admitReleaseComponentDeclaration,
 	validateReleaseRecordPredicate,
 } from "./records/release-record";
+import { admitTufJson } from "./tuf/admission";
 import { type TufTargetDescription, buildRepository } from "./tuf/builder";
 import { canonicalizeTufJson } from "./tuf/canonical";
 import { loadRepositorySigningKeys } from "./tuf/keyset";
@@ -53,20 +54,19 @@ export async function publishRepository(
 	options: PublishOptions,
 ): Promise<number> {
 	// 1. Read and validate artifacts input file
-	let artifactsJson: unknown;
+	let artifactsJson: TufJsonValue;
 	try {
-		const raw = await readFile(options.artifactsPath, "utf-8");
-		artifactsJson = JSON.parse(raw);
-	} catch (error) {
-		console.error(
-			`could not read or parse artifacts file: ${error instanceof Error ? error.message : String(error)}`,
-		);
+		const admitted = admitTufJson(await readFile(options.artifactsPath));
+		if (!admitted.ok) {
+			console.error("invalid release record artifacts: malformed JSON");
+			return 1;
+		}
+		artifactsJson = admitted.value;
+	} catch {
+		console.error("could not read or parse artifacts file");
 		return 1;
 	}
-
-	const validatedRelease = await validateReleaseRecordPredicate(
-		artifactsJson as TufJsonValue,
-	);
+	const validatedRelease = await validateReleaseRecordPredicate(artifactsJson);
 	if (!validatedRelease.ok) {
 		console.error(
 			`invalid release record artifacts: ${validatedRelease.reason} (path: ${validatedRelease.detail?.path?.join(".") ?? "root"})`,

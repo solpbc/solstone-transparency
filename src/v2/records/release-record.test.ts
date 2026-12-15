@@ -925,3 +925,54 @@ describe("release-record component inventory", () => {
 		expect(result.ok).toBe(true);
 	});
 });
+
+test("public build inputs survive parsing and are checked before signing even without components", async () => {
+	const row = {
+		target: "linux-x86_64",
+		name: "SOLSTONE_GMAIL_CLIENT_ID" as const,
+		value: "!".repeat(256),
+	};
+	const other = {
+		...row,
+		name: "SOLSTONE_MICROSOFT_CLIENT_ID" as const,
+		value: "~",
+	};
+	const mac = { ...row, target: "macos-arm64" };
+	for (const build_inputs of [undefined, [row, other, mac]]) {
+		const predicate = {
+			...validPredicate(),
+			...(build_inputs ? { build_inputs } : {}),
+		};
+		expect(await validateReleaseRecordPredicate(predicate as never)).toEqual({
+			ok: true,
+			value: predicate,
+		});
+		expect(admitReleaseComponentDeclaration(predicate as never).ok).toBe(true);
+	}
+	for (const build_inputs of [
+		[],
+		null,
+		{},
+		[null],
+		[row, row],
+		[other, row],
+		[mac, row],
+		[{ ...row, extra: 1 }],
+		[{ ...row, target: "A" }],
+		[{ ...row, name: "SOLSTONE_GMAIL_CLIENT_SECRET" }],
+		[{ ...row, name: "SOLSTONE_GMAIL_SIGN_IN_OFFERED" }],
+		...["", "a b", "a\n", "ä", "\x7f", "x".repeat(257), true].map((value) => [
+			{ ...row, value },
+		]),
+	]) {
+		const predicate = { ...validPredicate(), build_inputs } as never;
+		expect(await validateReleaseRecordPredicate(predicate)).toMatchObject({
+			ok: false,
+			reason: "malformed",
+		});
+		expect(admitReleaseComponentDeclaration(predicate)).toMatchObject({
+			ok: false,
+			reason: "malformed",
+		});
+	}
+});

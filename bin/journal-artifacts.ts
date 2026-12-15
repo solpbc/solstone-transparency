@@ -37,6 +37,8 @@ try {
 			version: { type: "string" },
 			lane: { type: "string" },
 			claims: { type: "string" },
+			"build-inputs": { type: "string", multiple: true },
+			"declared-build-inputs": { type: "string", multiple: true },
 			components: { type: "string", multiple: true },
 			changes: { type: "string" },
 			"previous-record": { type: "string" },
@@ -48,7 +50,7 @@ try {
 		allowPositionals: false,
 	});
 	if (values.help) {
-		console.log(`Usage: bun bin/journal-artifacts.ts --manifest FILE [--manifest FILE ...] --version VERSION --lane release|staging|dev --claims FILE [--components FILE ...] [--changes FILE] [--previous-record FILE] [--initialize-target TARGET ...] [--out FILE]
+		console.log(`Usage: bun bin/journal-artifacts.ts --manifest FILE [--manifest FILE ...] --version VERSION --lane release|staging|dev --claims FILE [--components FILE ...] [--build-inputs FILE ...] [--declared-build-inputs FILE] [--changes FILE] [--previous-record FILE] [--initialize-target TARGET ...] [--out FILE]
 
 Prepare release-record input from local journal distribution manifests and their adjacent files.
 Pass the output file directly as --release-record to release prepare.
@@ -58,6 +60,9 @@ and checksum sidecar must agree. A Windows x86_64 or ARM64 manifest has no relea
 Setup, the full package and the checksum file naming those two, all under the Windows origin
 prefix, and is accepted only for the release lane.
 Claims JSON supplies _comment, does_prove, and does_not_prove.
+Pass --build-inputs once per manifest, including targets with an empty build_inputs array.
+When any target embeds a public client ID, supply --declared-build-inputs with the matching
+array of {target, name, value} rows sorted by target and name. Keep secrets out of both files.
 A target's third-party components are listed either in its manifest, under a components key, or
 in a components file given with --components. Each component is delivered either inside the release
 package (bundled, with the installed paths and SHA256 of its files) or fetched after installation
@@ -106,7 +111,17 @@ JSON goes to stdout unless --out selects a new file. Existing output files are r
 				"Supply --manifest, --version, --lane, and --claims. Use --help for the input contract.",
 			);
 		}
+		const declarations = values["declared-build-inputs"] ?? [];
+		if (declarations.length > 1)
+			throw new JournalAdapterError(
+				"invalid-build-inputs",
+				"Supply one declaration.",
+			);
 		const result = await prepareJournalReleaseRecord({
+			buildInputsPaths: values["build-inputs"] ?? [],
+			...(declarations[0] === undefined
+				? {}
+				: { declaredBuildInputsPath: declarations[0] }),
 			manifestPaths: values.manifest,
 			version: values.version,
 			lane: values.lane as JournalLane,

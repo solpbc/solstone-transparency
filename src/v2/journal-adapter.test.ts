@@ -1973,3 +1973,113 @@ describe("components files", () => {
 		);
 	});
 });
+
+describe("public build input evidence", () => {
+	const gmail = { name: "SOLSTONE_GMAIL_CLIENT_ID" as const, value: "fixture" };
+	const microsoft = {
+		name: "SOLSTONE_MICROSOFT_CLIENT_ID" as const,
+		value: "other",
+	};
+	const invalid = {
+		name: "SOLSTONE_GMAIL_CLIENT_SECRET",
+		value: "rejected-fixture",
+	};
+	function body(f: Fixture, build_inputs: unknown) {
+		const { product, version, target } = f.manifest;
+		return { product, version, target, build_inputs };
+	}
+	test("requires a matching independent declaration across the full manifest set", async () => {
+		const a = await fixture();
+		const b = await fixture("macos-arm64");
+		const path = join(a.root, "inputs");
+		const empty = join(b.root, "empty");
+		const declaration = join(a.root, "declaration");
+		const sets = [a, b];
+		const rows = [gmail, microsoft].map((row) => ({
+			...row,
+			target: a.manifest.target,
+		}));
+		const files = { buildInputsPaths: [empty, path] };
+		const declared = { ...files, declaredBuildInputsPath: declaration };
+		await writeFile(empty, JSON.stringify(body(b, [])));
+		await writeFile(path, JSON.stringify(body(a, [])));
+		const original = await prepare(sets);
+		expect(JSON.stringify(await prepare(sets, files))).toBe(
+			JSON.stringify(original),
+		);
+		await writeFile(declaration, "[]");
+		expect(await prepare(sets, declared)).toEqual(original);
+		await writeFile(path, JSON.stringify(body(a, [gmail, microsoft])));
+		for (const [options, reason] of [
+			[
+				{ declaredBuildInputsPath: declaration },
+				"declared-build-inputs-without-evidence",
+			],
+			[{ buildInputsPaths: [path] }, "missing-build-inputs"],
+			[{ buildInputsPaths: [path, path] }, "duplicate-build-inputs-source"],
+			[files, "undeclared-build-inputs"],
+		] as const)
+			await expect(prepare(sets, options)).rejects.toMatchObject({ reason });
+		await expect(prepare([a], files)).rejects.toMatchObject({
+			reason: "build-inputs-target-mismatch",
+		});
+		for (const wrong of [
+			[],
+			rows.slice(1),
+			rows.map((row) => ({ ...row, value: `${row.value}x` })),
+			rows.map((row) => ({ ...row, target: b.manifest.target })),
+			[...rows, { ...gmail, target: b.manifest.target }],
+		]) {
+			await writeFile(declaration, JSON.stringify(wrong));
+			await expect(prepare(sets, declared)).rejects.toMatchObject({
+				reason: "build-inputs-declaration-mismatch",
+			});
+		}
+		await writeFile(
+			declaration,
+			JSON.stringify([{ ...invalid, target: a.manifest.target }]),
+		);
+		await expect(prepare(sets, declared)).rejects.toMatchObject({
+			reason: "invalid-build-inputs",
+		});
+		await writeFile(declaration, JSON.stringify(rows));
+		expect(await prepare(sets, declared)).toEqual({
+			...original,
+			build_inputs: rows,
+		});
+	});
+	test("refuses malformed, duplicate-key, oversized, linked or unrelated evidence", async () => {
+		const a = await fixture();
+		const path = join(a.root, "inputs");
+		const options = { buildInputsPaths: [path] };
+		const clean = JSON.stringify(body(a, []));
+		for (const text of [
+			clean.padEnd(1024 * 1024),
+			clean.replace("{", '{"target":"other",'),
+			JSON.stringify({ ...body(a, []), extra: true }),
+			...[
+				[invalid],
+				[gmail, gmail],
+				[microsoft, gmail],
+				[{ ...gmail, target: a.manifest.target }],
+				null,
+			].map((rows) => JSON.stringify(body(a, rows))),
+		]) {
+			await writeFile(path, text);
+			await expect(prepare([a], options)).rejects.toMatchObject({
+				reason: "invalid-build-inputs",
+			});
+		}
+		await writeFile(path, JSON.stringify({ ...body(a, []), version: "old" }));
+		await expect(prepare([a], options)).rejects.toMatchObject({
+			reason: "build-inputs-release-mismatch",
+		});
+		await writeFile(path, clean.padEnd(1024 * 1024 - 1));
+		expect(await prepare([a], options)).toEqual(await prepare([a]));
+		const link = `${path}.link`;
+		await symlink(path, link);
+		await expect(
+			prepare([a], { buildInputsPaths: [link] }),
+		).rejects.toMatchObject({ reason: "invalid-build-inputs" });
+	});
+});

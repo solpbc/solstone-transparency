@@ -366,6 +366,13 @@ describe("state (b): a release record", () => {
 					product: "solstone-journal",
 					version: "2.0.0",
 					predicateExtra: {
+						build_inputs: [
+							{
+								target: "linux-x86_64",
+								name: "SOLSTONE_GMAIL_CLIENT_ID",
+								value: "fixture",
+							},
+						],
 						component_targets: ["linux-x86_64"],
 						components,
 						component_baseline: "1.9.0",

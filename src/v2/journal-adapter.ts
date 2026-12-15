@@ -11,10 +11,12 @@ import {
 	INITIALIZABLE_COMPONENT_TARGETS,
 	RELEASE_RECORD_SCHEMA,
 	type ReleaseArtifact,
+	type ReleaseBuildInput,
 	type ReleaseComponent,
 	type ReleaseRecordPredicate,
 	componentChangesEqual,
 	componentSnapshotsEqual,
+	parseBuildInputs,
 	parseComponentChanges,
 	parseManifestComponents,
 	validReleaseVersion,
@@ -43,6 +45,8 @@ export type JournalSetInput = Omit<JournalAdapterInput, "manifestPath"> & {
 	 * manifest is supplied and whose manifest has no components key.
 	 */
 	componentsPaths?: readonly string[];
+	buildInputsPaths?: readonly string[];
+	declaredBuildInputsPath?: string;
 };
 
 interface AdaptedSet {
@@ -120,9 +124,11 @@ async function adaptSet(input: JournalSetInput): Promise<AdaptedSet> {
 	const componentTargets =
 		listed.size === 0 ? undefined : [...listed.keys()].sort(compareText);
 	const components = [...listed.values()].flat();
+	const rows = await matchBuildInputs(input, manifestTargets, componentTargets);
 	return {
 		predicate: {
 			...combined,
+			...(rows.length ? { build_inputs: rows } : {}),
 			artifacts: [...artifacts.values()].sort((left, right) =>
 				compareText(left.url, right.url),
 			),
@@ -134,6 +140,109 @@ async function adaptSet(input: JournalSetInput): Promise<AdaptedSet> {
 					components: components.sort(compareComponentKey),
 				}),
 	};
+}
+
+async function readBuildInputs(path: string): Promise<TufJsonValue> {
+	try {
+		const { bytes } = await measure(path, true);
+		if (bytes.length < 1024 * 1024) {
+			const result = admitTufJson(bytes);
+			if (result.ok) return result.value;
+		}
+	} catch {
+		// Keep input bytes and rejected fields out of diagnostics.
+	}
+	refuse(
+		"invalid-build-inputs",
+		"Supply a regular JSON file smaller than 1 MiB with unique keys.",
+	);
+}
+
+async function matchBuildInputs(
+	input: JournalSetInput,
+	manifests: Set<string>,
+	targets?: string[],
+): Promise<ReleaseBuildInput[]> {
+	const paths = input.buildInputsPaths ?? [];
+	const declaration = input.declaredBuildInputsPath;
+	if (!paths.length) {
+		if (declaration !== undefined)
+			refuse(
+				"declared-build-inputs-without-evidence",
+				"Supply build input evidence for every manifest.",
+			);
+		return [];
+	}
+	const byTarget = new Map<string, ReleaseBuildInput[]>();
+	for (const path of paths) {
+		const file = await readBuildInputs(path);
+		if (
+			!object(file) ||
+			Object.keys(file).length !== 4 ||
+			!["product", "version", "target", "build_inputs"].every((key) =>
+				Object.hasOwn(file, key),
+			) ||
+			typeof file.target !== "string" ||
+			!/^[a-z0-9][a-z0-9._-]*$/.test(file.target)
+		)
+			refuse(
+				"invalid-build-inputs",
+				"Expected product, version, target and build_inputs.",
+			);
+		if (file.product !== "solstone-journal" || file.version !== input.version)
+			refuse(
+				"build-inputs-release-mismatch",
+				"Build inputs must match the journal release.",
+			);
+		if (!manifests.has(file.target))
+			refuse(
+				"build-inputs-target-mismatch",
+				"Supply a matching manifest for each build input file.",
+			);
+		if (byTarget.has(file.target))
+			refuse(
+				"duplicate-build-inputs-source",
+				"Supply one build input file per target.",
+			);
+		const rows = parseBuildInputs(file.build_inputs, {
+			fileTarget: file.target,
+			allowEmpty: true,
+			targets,
+		});
+		if (!rows.ok)
+			refuse(
+				"invalid-build-inputs",
+				"Expected sorted public client IDs for a covered target.",
+			);
+		byTarget.set(file.target, rows.value);
+	}
+	if (byTarget.size !== manifests.size)
+		refuse("missing-build-inputs", "Supply build inputs for every manifest.");
+	const expected = [...byTarget.entries()]
+		.sort(([a], [b]) => compareText(a, b))
+		.flatMap(([, rows]) => rows);
+	if (declaration === undefined) {
+		if (expected.length)
+			refuse(
+				"undeclared-build-inputs",
+				"Declare the public client IDs with --declared-build-inputs.",
+			);
+	} else {
+		const declared = parseBuildInputs(await readBuildInputs(declaration), {
+			allowEmpty: true,
+		});
+		if (!declared.ok)
+			refuse(
+				"invalid-build-inputs",
+				"Expected a sorted declaration of public client IDs.",
+			);
+		if (JSON.stringify(expected) !== JSON.stringify(declared.value))
+			refuse(
+				"build-inputs-declaration-mismatch",
+				"The declared public client IDs differ from the build evidence.",
+			);
+	}
+	return expected;
 }
 
 /**
@@ -256,7 +365,14 @@ async function measure(path: string, capture = false) {
  */
 export async function adaptJournalRelease(
 	input: JournalAdapterInput &
-		Pick<JournalRecordInput, "componentsPaths" | "changes" | "previousRecord">,
+		Pick<
+			JournalRecordInput,
+			| "buildInputsPaths"
+			| "declaredBuildInputsPath"
+			| "componentsPaths"
+			| "changes"
+			| "previousRecord"
+		>,
 ): Promise<ReleaseRecordPredicate> {
 	const { manifestPath, ...rest } = input;
 	return prepareJournalReleaseRecord({

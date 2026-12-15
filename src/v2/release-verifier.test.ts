@@ -79,6 +79,7 @@ interface FixtureOptions {
 	policyMismatch?: boolean;
 	subjectName?: string;
 	predicateProduct?: string;
+	buildInputs?: unknown;
 	emptyArtifacts?: boolean;
 	omitRecord?: boolean;
 	future?: boolean;
@@ -124,6 +125,9 @@ async function fixture(options: FixtureOptions = {}) {
 			predicate: {
 				_comment: ["synthetic release fixture"],
 				schema: RELEASE_RECORD_SCHEMA,
+				...(options.buildInputs === undefined
+					? {}
+					: { build_inputs: options.buildInputs }),
 				product: options.predicateProduct ?? "journal",
 				version: "2.0.0",
 				artifacts,
@@ -735,4 +739,24 @@ test("an unsuccessful trust-store commit cannot expose an authenticated reposito
 			},
 		}),
 	).rejects.toThrow("malformed");
+});
+
+test("a signed public client ID verifies and a signed unlisted input fails at the record", async () => {
+	const row = {
+		target: "linux-x86_64",
+		name: "SOLSTONE_GMAIL_CLIENT_ID",
+		value: "fixture",
+	};
+	expect(
+		await verify((await fixture({ buildInputs: [row] })).input),
+	).toMatchObject({ ok: true });
+	expect(
+		await verify(
+			(
+				await fixture({
+					buildInputs: [{ ...row, name: "SOLSTONE_GMAIL_CLIENT_SECRET" }],
+				})
+			).input,
+		),
+	).toMatchObject({ ok: false, link: "record", reason: "malformed" });
 });

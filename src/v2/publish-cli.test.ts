@@ -326,6 +326,13 @@ describe("publish-cli and end-to-end TUF round-trip", () => {
 			},
 		];
 		const artifactsWithChanges = {
+			build_inputs: [
+				{
+					target: "linux-x86_64",
+					name: "SOLSTONE_MICROSOFT_CLIENT_ID",
+					value: "fixture",
+				},
+			],
 			_comment: ["Release evidence fixture with component changes"],
 			schema: RELEASE_RECORD_SCHEMA,
 			product: "journal",
@@ -385,6 +392,9 @@ describe("publish-cli and end-to-end TUF round-trip", () => {
 		const releaseContent = await readFile(releaseRecordPath, "utf-8");
 		const evidenceRecord = JSON.parse(releaseContent);
 		const statement = JSON.parse(atob(evidenceRecord.envelope.payload));
+		expect(statement.predicate.build_inputs).toEqual(
+			artifactsWithChanges.build_inputs,
+		);
 		expect(statement.predicate.component_changes).toEqual(declaredChanges);
 		expect(statement.predicate.component_transitions).toBeUndefined();
 	});

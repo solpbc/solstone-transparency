@@ -568,6 +568,17 @@ test("validates typed component inventories before accessing the producer signin
 		component_changes: [],
 	};
 	const invalid: ReleaseRecordPredicate[] = [
+		{ ...built.input.releasePredicate, build_inputs: [] },
+		{
+			...valid,
+			build_inputs: [
+				{
+					target: "macos-arm64",
+					name: "SOLSTONE_GMAIL_CLIENT_ID",
+					value: "fixture",
+				},
+			],
+		},
 		{ ...valid, component_targets: [], components: [] },
 		{ ...valid, component_targets: ["windows-x86_64", row.target] },
 		{ ...valid, components: [row, row] },
