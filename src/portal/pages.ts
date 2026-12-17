@@ -1042,9 +1042,9 @@ ${extraRows}
 <ul>
 <li><a href="${escapeHtml(href("/software/"))}">${trustedText(t("trust.page.softwareregister"))}</a></li>
 <li><a href="/static/confidential-processing-whitepaper.pdf">${trustedText(t("trust.page.confidentialprocessingwhitepaper"))}</a></li>
-<li><a href="https://transparency.solstone.app/software/spp/1630bf4/index.html">${trustedText(t("trust.page.confidentialprocessingappliancerecord1630bf4pub"))}</a></li>
-<li><a href="https://transparency.solstone.app/software/spp/9968c21/index.html">${trustedText(t("trust.page.confidentialprocessingappliancerecord9968c21pub"))}</a></li>
-<li><a href="https://transparency.solstone.app/software/spp/8e4291d/index.html">${trustedText(t("trust.page.confidentialprocessingappliancerecord8e4291dpub"))}</a></li>
+<li><a href="https://transparency.solstone.app/software/spp/1630bf4/index.html?source=1">${trustedText(t("trust.page.confidentialprocessingappliancerecord1630bf4pub"))}</a></li>
+<li><a href="https://transparency.solstone.app/software/spp/9968c21/index.html?source=1">${trustedText(t("trust.page.confidentialprocessingappliancerecord9968c21pub"))}</a></li>
+<li><a href="https://transparency.solstone.app/software/spp/8e4291d/index.html?source=1">${trustedText(t("trust.page.confidentialprocessingappliancerecord8e4291dpub"))}</a></li>
 <li><a href="https://transparency.solstone.app/software/spp/34a6c82/index.html">${trustedText(t("trust.page.confidentialprocessingappliance"))}</a> ${trustedText(t("trust.page.buildandverificationreportid", { id: "34a6c82" }))}</li>
 <li><a href="${escapeHtml(href("/verify/"))}">${trustedText(v2Known(v2) ? t("trust.home.verifylead", { lead: "v2" }) : t("trust.home.verifylead", { lead: "v1" }))}</a></li>
 <li><a href="${escapeHtml(href("/keys/"))}">${trustedText(v2Known(v2) ? t("trust.keys.linklabel", { label: "v2" }) : t("trust.keys.linklabel", { label: "v1" }))}</a></li>
