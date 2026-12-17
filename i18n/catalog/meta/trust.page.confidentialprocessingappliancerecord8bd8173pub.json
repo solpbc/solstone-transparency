@@ -1,0 +1,16 @@
+{
+  "description": "Copy on trust.solstone.app (trust.page.confidential-processing-appliance-record-8bd8173-pub).",
+  "context": "found in the portal renderer. no defect class. the short id is baked into the label. it is not a live placeholder.",
+  "surfaces": [
+    "trust.solstone.app"
+  ],
+  "bundles": [
+    "transparency"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 60,
+  "source_revision": "7cbc873e67ebb02879eef28e8b591934e86b49fa11bb6ea6c7ff5f2fbc4b3c9f",
+  "risk": "routine",
+  "auto_merge": true
+}

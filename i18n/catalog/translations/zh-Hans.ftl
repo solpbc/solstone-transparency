@@ -316,6 +316,7 @@ trust.page.chainposition = 链上位置
 trust.page.confidentialprocessingappliance = confidential processing 设备
 
 trust.page.confidentialprocessingappliancerecord1630bf4pub = confidential processing 设备记录，1630bf4：已公布
+trust.page.confidentialprocessingappliancerecord8bd8173pub = confidential processing 设备记录，8bd8173：已公布
 
 trust.page.confidentialprocessingappliancerecord8e4291dpub = confidential processing 设备记录，8e4291d：已公布
 

@@ -331,6 +331,7 @@ trust.page.chainposition = chain position
 trust.page.confidentialprocessingappliance = confidential processing appliance
 
 trust.page.confidentialprocessingappliancerecord1630bf4pub = confidential processing appliance record, 1630bf4: published
+trust.page.confidentialprocessingappliancerecord8bd8173pub = confidential processing appliance record, 8bd8173: published
 
 trust.page.confidentialprocessingappliancerecord8e4291dpub = confidential processing appliance record, 8e4291d: published
 

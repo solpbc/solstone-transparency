@@ -328,6 +328,7 @@ trust.page.chainposition = position dans la chaîne
 trust.page.confidentialprocessingappliance = appareil de traitement confidentiel
 
 trust.page.confidentialprocessingappliancerecord1630bf4pub = fiche de l’appareil de traitement confidentiel, 1630bf4 : publiée
+trust.page.confidentialprocessingappliancerecord8bd8173pub = fiche de l’appareil de traitement confidentiel, 8bd8173 : publiée
 
 trust.page.confidentialprocessingappliancerecord8e4291dpub = fiche de l’appareil de traitement confidentiel, 8e4291d : publiée
 

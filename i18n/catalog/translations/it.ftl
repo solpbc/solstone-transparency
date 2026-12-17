@@ -328,6 +328,7 @@ trust.page.chainposition = posizione nella catena
 trust.page.confidentialprocessingappliance = apparato di elaborazione confidenziale
 
 trust.page.confidentialprocessingappliancerecord1630bf4pub = registro dell'apparato di elaborazione confidenziale, 1630bf4: pubblicato
+trust.page.confidentialprocessingappliancerecord8bd8173pub = registro dell'apparato di elaborazione confidenziale, 8bd8173: pubblicato
 
 trust.page.confidentialprocessingappliancerecord8e4291dpub = registro dell'apparato di elaborazione confidenziale, 8e4291d: pubblicato
 

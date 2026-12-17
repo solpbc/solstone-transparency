@@ -323,6 +323,7 @@ trust.page.chainposition = शृंखला में जगह
 trust.page.confidentialprocessingappliance = गोपनीय प्रोसेसिंग का उपकरण
 
 trust.page.confidentialprocessingappliancerecord1630bf4pub = गोपनीय प्रोसेसिंग के उपकरण का रिकॉर्ड, 1630bf4: प्रकाशित
+trust.page.confidentialprocessingappliancerecord8bd8173pub = गोपनीय प्रोसेसिंग के उपकरण का रिकॉर्ड, 8bd8173: प्रकाशित
 
 trust.page.confidentialprocessingappliancerecord8e4291dpub = गोपनीय प्रोसेसिंग के उपकरण का रिकॉर्ड, 8e4291d: प्रकाशित
 

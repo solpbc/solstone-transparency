@@ -1042,6 +1042,7 @@ ${extraRows}
 <ul>
 <li><a href="${escapeHtml(href("/software/"))}">${trustedText(t("trust.page.softwareregister"))}</a></li>
 <li><a href="/static/confidential-processing-whitepaper.pdf">${trustedText(t("trust.page.confidentialprocessingwhitepaper"))}</a></li>
+<li><a href="https://transparency.solstone.app/software/spp/8bd8173/index.html">${trustedText(t("trust.page.confidentialprocessingappliancerecord8bd8173pub"))}</a></li>
 <li><a href="https://transparency.solstone.app/software/spp/1630bf4/index.html?source=1">${trustedText(t("trust.page.confidentialprocessingappliancerecord1630bf4pub"))}</a></li>
 <li><a href="https://transparency.solstone.app/software/spp/9968c21/index.html?source=1">${trustedText(t("trust.page.confidentialprocessingappliancerecord9968c21pub"))}</a></li>
 <li><a href="https://transparency.solstone.app/software/spp/8e4291d/index.html?source=1">${trustedText(t("trust.page.confidentialprocessingappliancerecord8e4291dpub"))}</a></li>

@@ -316,6 +316,7 @@ trust.page.chainposition = ကွင်းဆက်အတွင်း နေရ�
 trust.page.confidentialprocessingappliance = လျှို့ဝှက် စီမံလုပ်ဆောင်မှု စနစ်
 
 trust.page.confidentialprocessingappliancerecord1630bf4pub = လျှို့ဝှက် စီမံလုပ်ဆောင်မှု စနစ် မှတ်တမ်း၊ 1630bf4 ထုတ်ပြန်ပြီး
+trust.page.confidentialprocessingappliancerecord8bd8173pub = လျှို့ဝှက် စီမံလုပ်ဆောင်မှု စနစ် မှတ်တမ်း၊ 8bd8173 ထုတ်ပြန်ပြီး
 
 trust.page.confidentialprocessingappliancerecord8e4291dpub = လျှို့ဝှက် စီမံလုပ်ဆောင်မှု စနစ် မှတ်တမ်း၊ 8e4291d ထုတ်ပြန်ပြီး
 

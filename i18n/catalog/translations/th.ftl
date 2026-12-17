@@ -316,6 +316,7 @@ trust.page.chainposition = ตำแหน่งในสายโซ่
 trust.page.confidentialprocessingappliance = อุปกรณ์ confidential processing
 
 trust.page.confidentialprocessingappliancerecord1630bf4pub = รายการข้อมูลอุปกรณ์ confidential processing, 1630bf4: เผยแพร่แล้ว
+trust.page.confidentialprocessingappliancerecord8bd8173pub = รายการข้อมูลอุปกรณ์ confidential processing, 8bd8173: เผยแพร่แล้ว
 
 trust.page.confidentialprocessingappliancerecord8e4291dpub = รายการข้อมูลอุปกรณ์ confidential processing, 8e4291d: เผยแพร่แล้ว
 

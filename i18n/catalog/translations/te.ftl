@@ -322,6 +322,7 @@ trust.page.chainposition = గొలుసు స్థానం
 trust.page.confidentialprocessingappliance = కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ అప్లయన్స్
 
 trust.page.confidentialprocessingappliancerecord1630bf4pub = కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ అప్లయన్స్ నమోదు, 1630bf4: ప్రచురించబడింది
+trust.page.confidentialprocessingappliancerecord8bd8173pub = కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ అప్లయన్స్ నమోదు, 8bd8173: ప్రచురించబడింది
 
 trust.page.confidentialprocessingappliancerecord8e4291dpub = కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ అప్లయన్స్ నమోదు, 8e4291d: ప్రచురించబడింది
 

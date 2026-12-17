@@ -322,6 +322,7 @@ trust.page.chainposition = Position in der Kette
 trust.page.confidentialprocessingappliance = Appliance für vertrauliche Verarbeitung
 
 trust.page.confidentialprocessingappliancerecord1630bf4pub = Datensatz der Appliance für vertrauliche Verarbeitung, 1630bf4: veröffentlicht
+trust.page.confidentialprocessingappliancerecord8bd8173pub = Datensatz der Appliance für vertrauliche Verarbeitung, 8bd8173: veröffentlicht
 
 trust.page.confidentialprocessingappliancerecord8e4291dpub = Datensatz der Appliance für vertrauliche Verarbeitung, 8e4291d: veröffentlicht
 
