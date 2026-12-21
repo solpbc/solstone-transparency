@@ -1,7 +1,7 @@
 # solstone-transparency
 # Toolchain is bun. Every target is hermetic to this repo checkout.
 
-.PHONY: install test ci format lint typecheck clean build-model deploy i18n-dev
+.PHONY: install test ci format lint typecheck clean build-model deploy i18n-dev pseudo-locale
 
 # Frozen install: fails if bun.lock is out of date rather than silently
 # rewriting it, so the committed lockfile is always what CI/gate ran against.
@@ -19,6 +19,10 @@ lint:
 
 format:
 	bun run biome format --write src/ bin/
+
+# Pre-interpolation en-XA pseudo-locale sweep across happy and fail-closed states.
+pseudo-locale:
+	bun run scripts/pseudo-locale.ts --strict
 
 # Full pre-commit gate: format+lint check (biome check covers both) + type check + test.
 ci: lint typecheck test
