@@ -139,9 +139,9 @@ m74727573742e636f70792e746865763272656769737465726469646e6f747665726966797768656
 
 m74727573742e636f70792e7468697366696c656465736372696265737468657631636861696e696e7468657631636861696e736f77 = diese Datei beschreibt die v1-Kette, in den eigenen Worten der v1-Kette, und wird genau so gezeigt, wie sie veröffentlicht wurde.
 
-m74727573742e636f70792e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736831 = das ist der signierte Datensatz von { $product } { $version }, veröffentlicht { $published_utc }. sol pbc hat ihn als gültig bis { $valid_until } signiert; dieses Fenster ist seitdem abgelaufen, und die v1-Kette, zu der dieser Datensatz gehört, ist geschlossen, also erneuert ihn kein späterer v1-Datensatz. der Datensatz und seine Signatur bleiben genau so wie veröffentlicht und lassen sich heute noch überprüfen.
+m74727573742e636f70792e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736831 = this is the signed record of { $product } { $version }, published { $published_utc }. the product's separately signed freshness pointer was valid through { $valid_until }; that window has since passed, and the v1 chain this record belongs to is closed, so no newer v1 pointer renews it. the record and its signature remain exactly as published and remain verifiable today.
 
-m74727573742e636f70792e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = das ist der signierte Datensatz von { $product } { $version }, veröffentlicht { $published_utc }. sol pbc hat ihn als gültig bis { $valid_until } signiert; dieses Fenster ist seitdem abgelaufen, was unsere Veröffentlichungspause widerspiegelt, nicht ein Problem des Datensatzes selbst. der Datensatz und seine Signatur bleiben genau so wie veröffentlicht und lassen sich heute noch überprüfen.
+m74727573742e636f70792e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = this is the signed record of { $product } { $version }, published { $published_utc }. the product's separately signed freshness pointer was valid through { $valid_until }; that window has since passed, which reflects our publication pause, not a problem with the record itself. the record and its signature remain exactly as published and remain verifiable today.
 
 m74727573742e636f70792e746869736973746865763272656c656173657265636f72646f6670726f6475637476657273696f6e736967 = das ist der v2-Veröffentlichungsdatensatz von { $product } { $version }, signiert { $issued_at }. er nennt die genauen endgültigen Bytes, die sol pbc als diese Veröffentlichung aufgezeichnet hat: url, Länge und { "sha256" } jeder Datei. die Frische des Registers ist bis { $asserted_until } zugesichert.
 
@@ -269,9 +269,9 @@ m74727573742e65766964656e63652e6c696e6b636f756e74 = { $i18nCategory ->
    *[other] { NUMBER($count, useGrouping: 0) } exact links below
 }
 
-m74727573742e686f6d652e7265676973746572726f77_v656d707479 = Veröffentlichung pausiert · keine Datensätze in diesem Register
+m74727573742e686f6d652e7265676973746572726f77_v656d707479 = publication paused · no records in this register
 
-m74727573742e686f6d652e7265676973746572726f77_v6861737265636f7264 = Veröffentlichung pausiert · zuletzt aufgezeichnete Veröffentlichung { $version } (signiert { $date })
+m74727573742e686f6d652e7265676973746572726f77_v6861737265636f7264 = publication paused · latest recorded release { $version } (published { $date })
 
 m74727573742e686f6d652e7665726966796c656164_v7631 = so überprüfst du einen Datensatz selbst
 
@@ -579,6 +579,8 @@ m74727573742e7069636b65722e63757272656e74 = Sprache: { $language }
 
 m74727573742e7069636b65722e6c6162656c = Sprache
 
+m74727573742e70726f647563742e7265636f7264756e617661696c61626c65 = the record for { $version } could not be checked ({ $reason }), so nothing it claims is shown here.
+
 m74727573742e70726f647563742e73756d6d617279656d707479 = this register holds no signed records for { $product }.
 
 m74727573742e70726f647563742e73756d6d6172796661696c6564 = no record for { $product } could be constructed from this register.
@@ -738,7 +740,7 @@ m74727573742e766f6361622e7468657769746e6573736c6f676c696e6573666f7274686973726f6
 
 m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736831 = das ist der signierte Datensatz von { $product } { $version }, veröffentlicht { $published_utc }. er ist nicht der letzte Eintrag in der v1-Kette, also trägt er kein eigenes Frischefenster; nur der letzte Eintrag der Kette tut das. seine Signatur bleibt genau so wie veröffentlicht und lässt sich heute überprüfen.
 
-m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = das ist der signierte Datensatz von { $product } { $version }, veröffentlicht { $published_utc }. abgelöste Einträge wie dieser bekommen kein eigenes Frischefenster — nur die aktuelle Spitze der Kette trägt eine getrennt signierte Frischezusicherung. die eigene Signatur dieses Eintrags bleibt genau so wie veröffentlicht und lässt sich heute unabhängig überprüfen.
+m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = this is the signed record of { $product } { $version }, published { $published_utc }. superseded entries like this one are not assigned their own freshness window; only the current tip of the chain carries a separately signed freshness assertion. this entry's own signature remains exactly as published and is independently verifiable today.
 
 m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736833 = das ist der signierte Datensatz von { $product } { $version }, veröffentlicht { $published_utc }. das ist die aktuelle Spitze der Kette, aber ihr getrennt signierter Frischezeiger konnte nicht geprüft werden ({ $reason }); das ist eine Aussage über diese Prüfung, nicht über die eigene Signatur des Eintrags, die genau so wie veröffentlicht bleibt und sich heute unabhängig überprüfen lässt.
 

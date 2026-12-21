@@ -13,7 +13,13 @@
  */
 
 import { createHash } from "node:crypto";
-import { mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from "node:fs";
+import {
+	mkdirSync,
+	readFileSync,
+	readdirSync,
+	statSync,
+	writeFileSync,
+} from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { ARG_TYPES, MESSAGE_IDS } from "../i18n/catalog-table";
 import { CATALOGS } from "../i18n/generated/esm/transparency/catalogs.mjs";
@@ -21,11 +27,7 @@ import {
 	FluentBundle,
 	FluentResource,
 } from "../i18n/generated/esm/vendor/fluent-bundle/index.js";
-import {
-	type LocaleRuntime,
-	localeAutonym,
-	withLocale,
-} from "../i18n/lookup";
+import { type LocaleRuntime, localeAutonym, withLocale } from "../i18n/lookup";
 import { buildPortalModel } from "../src/legacy/adapter";
 import {
 	FakeFetcher,
@@ -73,9 +75,7 @@ function isEnumSelectorArg(id: string, argName: string): boolean {
 	return selector === argName;
 }
 
-const CONSENT_LOCKED_IDS = new Set([
-	"trust.copy.solstoneisatrademarkofsolpbc",
-]);
+const CONSENT_LOCKED_IDS = new Set(["trust.copy.solstoneisatrademarkofsolpbc"]);
 const VERBATIM_LOCKED_IDS = new Set(["trust.about.body"]);
 
 const VOWEL_MAP: Record<string, string> = {
@@ -224,9 +224,26 @@ function transformPattern(node: unknown): unknown {
 	return node;
 }
 
+const VERIFY_ONLY_LITERAL_IDS = new Set([
+	"trust.copy.thecommandprintedacceptedandexited0theregist",
+	"trust.copy.thecommandprintedacceptedreleaserecordandexit",
+	"trust.copy.thecommandprintedrejectedwithareasonandexite1",
+	"trust.copy.thecommandprintedrejectedwithareasonandexite2",
+	"trust.page.acceptedexit0",
+	"trust.page.acceptedreleaserecordexit0",
+	"trust.page.rejectedexit11",
+	"trust.page.rejectedexit12",
+]);
+
+const VERSION_SEQ_LITERAL_IDS = new Set([
+	"trust.page.seqseqgenesis",
+	"trust.page.seqseqpreviousversion",
+]);
+
 interface PseudoSetup {
 	runtime: LocaleRuntime;
 	protectedLiterals: Set<string>;
+	verifyProtectedLiterals: Set<string>;
 	enumVariants: Map<string, string[]>;
 	diagRegexes: RegExp[];
 	aboutLines: Set<string>;
@@ -243,6 +260,7 @@ function buildPseudoSetup(): PseudoSetup {
 	}
 	const rawResource = new FluentResource(enUsCatalog);
 	const protectedLiterals = new Set<string>();
+	const verifyProtectedLiterals = new Set<string>();
 	const enumVariants = new Map<string, string[]>();
 	const resourceKeys = new Map<string, string>();
 	const diagRegexes: RegExp[] = [];
@@ -255,8 +273,15 @@ function buildPseudoSetup(): PseudoSetup {
 	const refBundle = new FluentBundle("en-US", { useIsolating: false });
 	refBundle.addResource(new FluentResource(enUsCatalog));
 
-	const msgToEntries = new Map<string, { id: string; msgId: string; value: unknown }[]>();
-	for (const rawEntry of rawResource.body as { id: string; value: unknown; attributes: Record<string, unknown> }[]) {
+	const msgToEntries = new Map<
+		string,
+		{ id: string; msgId: string; value: unknown }[]
+	>();
+	for (const rawEntry of rawResource.body as {
+		id: string;
+		value: unknown;
+		attributes: Record<string, unknown>;
+	}[]) {
 		const match = /^m([0-9a-f]+)(?:_v([0-9a-f]+))?$/.exec(rawEntry.id);
 		if (!match?.[1]) {
 			throw new Error(`unexpected resource key shape: ${rawEntry.id}`);
@@ -274,7 +299,15 @@ function buildPseudoSetup(): PseudoSetup {
 		entries.push({ id: rawEntry.id, msgId, value: rawEntry.value });
 		msgToEntries.set(msgId, entries);
 
-		collectStringLiterals(rawEntry.value, protectedLiterals);
+		if (VERIFY_ONLY_LITERAL_IDS.has(msgId)) {
+			collectStringLiterals(rawEntry.value, verifyProtectedLiterals);
+		} else if (
+			!msgId.startsWith("trust.verify.") &&
+			!VERBATIM_LOCKED_IDS.has(msgId) &&
+			!VERSION_SEQ_LITERAL_IDS.has(msgId)
+		) {
+			collectStringLiterals(rawEntry.value, protectedLiterals);
+		}
 
 		if (isLockedId(msgId)) {
 			transformedBody.push(rawEntry);
@@ -344,7 +377,11 @@ function buildPseudoSetup(): PseudoSetup {
 			const kind = spec[k];
 			if (kind === "string") {
 				fArgs[k] = String(v);
-				if (variants && isEnumSelectorArg(messageId, k) && variants.includes(String(v))) {
+				if (
+					variants &&
+					isEnumSelectorArg(messageId, k) &&
+					variants.includes(String(v))
+				) {
 					selectorName = k;
 					selectorValue = String(v);
 				}
@@ -365,7 +402,9 @@ function buildPseudoSetup(): PseudoSetup {
 			if (selectorName !== null && selectorValue !== null) {
 				targetKey = `m${encodeHex(messageId)}_v${encodeHex(selectorValue)}`;
 			} else {
-				targetKey = `m${encodeHex(messageId)}_v${encodeHex(variants[0] ?? "")}`;
+				throw new Error(
+					`unmapped enum selector for ${messageId}: args=${JSON.stringify(args)} valid=${variants.join(",")}`,
+				);
 			}
 		}
 		if (!targetKey) throw new Error(`missing targetKey for ${messageId}`);
@@ -375,7 +414,9 @@ function buildPseudoSetup(): PseudoSetup {
 		const errors: Error[] = [];
 		const out = bundle.formatPattern(msg.value, fArgs, errors);
 		if (errors.length > 0) {
-			throw new Error(`pseudo format error on ${messageId}: ${errors.join(", ")}`);
+			throw new Error(
+				`pseudo format error on ${messageId}: ${errors.join(", ")}`,
+			);
 		}
 		return out;
 	};
@@ -383,6 +424,7 @@ function buildPseudoSetup(): PseudoSetup {
 	return {
 		runtime: { packaged: ALL_TEN, render: renderPseudo },
 		protectedLiterals,
+		verifyProtectedLiterals,
 		enumVariants,
 		diagRegexes,
 		aboutLines,
@@ -411,7 +453,7 @@ function diagPatternToRegex(value: unknown): RegExp {
 }
 
 function stripBracketed(text: string): string {
-	return text.replace(/⟦[^⟦⟧]*⟧/g, "");
+	return text.replace(/⟦[^⟦⟧]*⟧/g, " ");
 }
 
 function checkBalancedBrackets(text: string): string | null {
@@ -430,7 +472,8 @@ function checkBalancedBrackets(text: string): string | null {
 
 function patternHasStaticLetters(value: unknown): boolean {
 	if (typeof value === "string") return /[A-Za-z]/.test(value);
-	if (Array.isArray(value)) return value.some((e) => patternHasStaticLetters(e));
+	if (Array.isArray(value))
+		return value.some((e) => patternHasStaticLetters(e));
 	if (value && typeof value === "object") {
 		const rec = value as Record<string, unknown>;
 		if (rec.type === "select" && Array.isArray(rec.variants)) {
@@ -490,7 +533,11 @@ function runCatalogSelfTest(setup: PseudoSetup): {
 				const stringTokens: { name: string; token: string }[] = [];
 				for (const [argName, kind] of Object.entries(spec)) {
 					if (kind === "string") {
-						if (variant !== null && variants?.includes(variant) && isEnumSelectorArg(id, argName)) {
+						if (
+							variant !== null &&
+							variants?.includes(variant) &&
+							isEnumSelectorArg(id, argName)
+						) {
 							pairs.push([argName, variant]);
 						} else {
 							const token = `ARGTOK_${argName.toUpperCase()}_END`;
@@ -508,7 +555,9 @@ function runCatalogSelfTest(setup: PseudoSetup): {
 				});
 				const bracketErr = checkBalancedBrackets(rendered);
 				if (bracketErr) {
-					throw new Error(`self-test bracket error in ${id}: ${bracketErr} -> ${rendered}`);
+					throw new Error(
+						`self-test bracket error in ${id}: ${bracketErr} -> ${rendered}`,
+					);
 				}
 				const key =
 					variant !== null
@@ -519,12 +568,17 @@ function runCatalogSelfTest(setup: PseudoSetup): {
 
 				if (!isLockedId(id) && patternHasStaticLetters(rawEntry.value)) {
 					if (!rendered.includes("⟦")) {
-						throw new Error(`self-test missing pseudo brackets in ${id}: ${rendered}`);
+						throw new Error(
+							`self-test missing pseudo brackets in ${id}: ${rendered}`,
+						);
 					}
 				}
 				const stripped = stripBracketed(rendered);
 				for (const { name, token } of stringTokens) {
-					if (patternReferencesVar(rawEntry.value, name) && !stripped.includes(token)) {
+					if (
+						patternReferencesVar(rawEntry.value, name) &&
+						!stripped.includes(token)
+					) {
 						throw new Error(
 							`self-test: bracket swallowed arg ${name} in ${id}: rendered=${rendered}`,
 						);
@@ -558,25 +612,77 @@ function runCatalogSelfTest(setup: PseudoSetup): {
 		{ useIsolating: false },
 	);
 	if (rowEmpty === rowHas || !stripBracketed(rowHas).includes("SYNTH_VER")) {
-		throw new Error("self-test: enum branch parity failed for trust.home.registerrow");
+		throw new Error(
+			"self-test: enum branch parity failed for trust.home.registerrow",
+		);
 	}
-	const leadV1 = setup.runtime.render("de", "trust.home.verifylead", [["lead", "v1"]], {
-		useIsolating: false,
-	});
-	const leadV2 = setup.runtime.render("de", "trust.home.verifylead", [["lead", "v2"]], {
-		useIsolating: false,
-	});
+	const leadV1 = setup.runtime.render(
+		"de",
+		"trust.home.verifylead",
+		[["lead", "v1"]],
+		{
+			useIsolating: false,
+		},
+	);
+	const leadV2 = setup.runtime.render(
+		"de",
+		"trust.home.verifylead",
+		[["lead", "v2"]],
+		{
+			useIsolating: false,
+		},
+	);
 	if (leadV1 === leadV2) {
 		throw new Error("self-test: enum branch failed for trust.home.verifylead");
 	}
-	const keyV1 = setup.runtime.render("de", "trust.keys.linklabel", [["label", "v1"]], {
-		useIsolating: false,
-	});
-	const keyV2 = setup.runtime.render("de", "trust.keys.linklabel", [["label", "v2"]], {
-		useIsolating: false,
-	});
+	const keyV1 = setup.runtime.render(
+		"de",
+		"trust.keys.linklabel",
+		[["label", "v1"]],
+		{
+			useIsolating: false,
+		},
+	);
+	const keyV2 = setup.runtime.render(
+		"de",
+		"trust.keys.linklabel",
+		[["label", "v2"]],
+		{
+			useIsolating: false,
+		},
+	);
 	if (keyV1 === keyV2) {
 		throw new Error("self-test: enum branch failed for trust.keys.linklabel");
+	}
+	const advNone = setup.runtime.render(
+		"de",
+		"trust.verify.advisoriesbody",
+		[
+			["kind", "none"],
+			["body", ""],
+		],
+		{
+			useIsolating: false,
+		},
+	);
+	const advList = setup.runtime.render(
+		"de",
+		"trust.verify.advisoriesbody",
+		[
+			["kind", "list"],
+			["body", "SYNTH_ADV_BODY"],
+		],
+		{
+			useIsolating: false,
+		},
+	);
+	if (
+		advNone === advList ||
+		!stripBracketed(advList).includes("SYNTH_ADV_BODY")
+	) {
+		throw new Error(
+			"self-test: enum branch failed for trust.verify.advisoriesbody",
+		);
 	}
 
 	// Ensure protected literal "sha256" stays untransformed and outside brackets.
@@ -592,7 +698,9 @@ function runCatalogSelfTest(setup: PseudoSetup): {
 		{ useIsolating: false },
 	);
 	if (!stripBracketed(v2Summary).includes("sha256")) {
-		throw new Error(`self-test: protected literal sha256 mutated or bracketed: ${v2Summary}`);
+		throw new Error(
+			`self-test: protected literal sha256 mutated or bracketed: ${v2Summary}`,
+		);
 	}
 
 	return { messagesChecked, variantChecks };
@@ -614,7 +722,13 @@ function decodeHtmlEntities(s: string): string {
 }
 
 interface ExtractedSlot {
-	source: "text" | "title" | "placeholder" | "aria-label" | "attr-title" | "alt";
+	source:
+		| "text"
+		| "title"
+		| "placeholder"
+		| "aria-label"
+		| "attr-title"
+		| "alt";
 	value: string;
 	inLangPicker: boolean;
 }
@@ -679,12 +793,22 @@ function extractVisibleSlots(html: string): ExtractedSlot[] {
 	return slots;
 }
 
+function scrubToken(s: string, tok: string): string {
+	if (!s.includes(tok)) return s;
+	if (/^[A-Za-z0-9_-]+$/.test(tok)) {
+		return s.replace(new RegExp(`\\b${escapeRegExp(tok)}\\b`, "g"), " ");
+	}
+	return s.replaceAll(tok, " ");
+}
+
 function scrubAllowed(
 	raw: string,
 	slot: ExtractedSlot,
 	setup: PseudoSetup,
 	scenarioAllowed: readonly string[],
 	isAboutRoute: boolean,
+	isVerifyRoute: boolean,
+	isVersionRoute: boolean,
 ): string {
 	let s = raw;
 	// Remove bracketed pseudo-locale text nodes first.
@@ -716,34 +840,35 @@ function scrubAllowed(
 		if (re.test(s.trim())) {
 			return "";
 		}
-		const source = re.source.replace(/^\^/, "").replace(/\$$/, "");
-		if (source.length >= 12) {
-			const embedded = new RegExp(source, "g");
-			s = s.replace(embedded, " ");
-		}
 	}
 	// Full URLs, witness lines, digests, keyids, and ISO timestamps run before
 	// hostname literals so URLs are never split in half. Scenario literals run
 	// before protected literals so full synthetic fixture claims match whole
 	// instead of losing "sha256" in the middle.
 	s = s
-		.replace(/solpbc-tuf-root keyids?[^\n]*/g, " ")
+		.replace(/solpbc-tuf-root keyids?:?\s+[0-9a-f,\s]+/gi, " ")
 		.replace(/solpbc-tuf-root v\d+\s+sha256:\s+[0-9a-f]{64}/g, " ")
 		.replace(/https?:\/\/[^\s<>"')]+/g, " ")
 		.replace(/\b[0-9a-f]{64}\b/g, " ")
 		.replace(/\b[0-9A-F]{16}\b/g, " ")
 		.replace(/\b\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?Z\b/g, " ");
 	// Scenario-scoped distinctive fixture tokens (longest first).
-	const sortedScenario = [...scenarioAllowed].sort((a, b) => b.length - a.length);
+	const sortedScenario = [...scenarioAllowed].sort(
+		(a, b) => b.length - a.length,
+	);
 	for (const tok of sortedScenario) {
 		if (s.includes(tok)) s = s.replaceAll(tok, " ");
 	}
 	// Exact Fluent StringLiteral protected tokens, longest first so phrases match whole.
-	const sortedProtected = [...setup.protectedLiterals].sort(
-		(a, b) => b.length - a.length,
-	);
-	for (const tok of sortedProtected) {
-		if (s.includes(tok)) s = s.replaceAll(tok, " ");
+	const activeProtected = [
+		...setup.protectedLiterals,
+		...(isVerifyRoute ? setup.verifyProtectedLiterals : []),
+	].sort((a, b) => b.length - a.length);
+	for (const tok of activeProtected) {
+		s = scrubToken(s, tok);
+	}
+	if (isVersionRoute) {
+		s = s.replace(/\bseq\b/g, " ");
 	}
 	// Remaining machine formats: target paths run before product IDs so
 	// software/solstone-journal/2.0.1 is matched whole.
@@ -758,7 +883,7 @@ function scrubAllowed(
 			" ",
 		)
 		.replace(/\bsolpbc-transparency-1\.pub\b/g, " ")
-		.replace(/\b[0-9a-f]{7}\b/g, " ")
+		.replace(/\b(?=[0-9a-f]*[0-9])[0-9a-f]{7}\b/g, " ")
 		.replace(/\bv\d+(?:\.\d+)*\b/g, " ")
 		.replace(/\b\d+(?:\.\d+)*\b/g, " ");
 	// Strip pure punctuation, whitespace, symbols, and digits.
@@ -793,9 +918,72 @@ async function buildScenarios(): Promise<Scenario[]> {
 	});
 	if (!v1Empty.ok) throw new Error("failed to build empty v1 model");
 
+	// Valid tip with fresh pointer (exercises trust.product.versionsummaryfresh).
+	const validFreshFetcher = new FakeFetcher();
+	validFreshFetcher.setText(
+		`releases/keys/${TEST_KEY_FILENAME}`,
+		kp.pubKeyText,
+	);
+	await seedProductChain(validFreshFetcher, kp, "linux", "solstone-linux", {
+		versions: ["0.0.1"],
+		pointerValidUntil: "2099-01-01T00:00:00Z",
+	});
+	const v1ValidFresh = await buildPortalModel(validFreshFetcher, NOW_V1, {
+		journal: [],
+		linux: ["0.0.1"],
+	});
+	if (!v1ValidFresh.ok) throw new Error("failed to build valid-fresh model");
+
+	// Unavailable verification on v1 tip (exercises summarytipunavailable & versionsummaryunavailable).
+	const v1UnavailableTip: PortalModelResult = {
+		ok: true,
+		model: {
+			...v1ValidFresh.model,
+			subjects: v1ValidFresh.model.subjects.map((sub) =>
+				sub.product === "linux" && "timeline" in sub
+					? {
+							...sub,
+							timeline: sub.timeline.map((item) =>
+								item.kind === "entry"
+									? {
+											...item,
+											axes: {
+												...item.axes,
+												verification: {
+													state: "unavailable",
+													reason:
+														"could not run the verifier: SYNTH_UNAVAIL_REASON",
+													checkedAt: "2026-06-01T00:00:00Z",
+													provenance: {
+														kind: "verifier",
+														checkedAt: "2026-06-01T00:00:00Z",
+													},
+												},
+											},
+										}
+									: item,
+							),
+						}
+					: sub,
+			),
+		},
+	};
+
+	// Timeline with only a construction failure (exercises summaryfailed & summaryv1failed).
+	const onlyFailFetcher = new FakeFetcher();
+	onlyFailFetcher.setText(`releases/keys/${TEST_KEY_FILENAME}`, kp.pubKeyText);
+	const v1OnlyFail = await buildPortalModel(onlyFailFetcher, NOW_V1, {
+		journal: [],
+		linux: ["0.0.2"],
+	});
+	if (!v1OnlyFail.ok) throw new Error("failed to build only-fail model");
+
 	// Invalid tip with fresh pointer.
 	const invalidTipFetcher = new FakeFetcher();
-	invalidTipFetcher.setText(`releases/keys/${TEST_KEY_FILENAME}`, kp.pubKeyText);
+	invalidTipFetcher.setText(
+		`releases/keys/${TEST_KEY_FILENAME}`,
+		kp.pubKeyText,
+	);
 	await seedProductChain(invalidTipFetcher, kp, "linux", "solstone-linux", {
 		versions: ["0.0.1"],
 		pointerValidUntil: "2099-01-01T00:00:00Z",
@@ -851,8 +1039,7 @@ async function buildScenarios(): Promise<Scenario[]> {
 				status: "retired",
 				fingerprint: {
 					status: "unavailable",
-					reason:
-						"could not parse minisign key id from the public-key file",
+					reason: "could not parse minisign key id from the public-key file",
 					provenance: { kind: "verifier", checkedAt: "2026-06-01T00:00:00Z" },
 				},
 			})),
@@ -1063,7 +1250,23 @@ async function buildScenarios(): Promise<Scenario[]> {
 		],
 	};
 
+	// v2 failed journal release (no valid v2 record; exercises summarynovalidv2 + home/software failed v2).
+	const fixFailedJournal = await buildFixture({
+		buildAt: BUILD_AT,
+		releases: [
+			{ product: "solstone-journal", version: "2.0.1", signer: "unknown" },
+		],
+	});
+	const v2FailedJournal = await buildV2Model({
+		...V2_BASE,
+		rootBytes: fixFailedJournal.rootBytes,
+		now: NOW_V2,
+		fetcher: fixtureFetcher(fixFailedJournal.files),
+		migrationFetcher: fixtureMigrationFetcher(fixFailedJournal.legacyObjects),
+	});
+
 	const baseAllowed = [
+		"SYNTH_UNAVAIL_REASON",
 		"trust.solstone.app",
 		"transparency.solstone.app",
 		"solpbc.org",
@@ -1105,7 +1308,15 @@ async function buildScenarios(): Promise<Scenario[]> {
 
 	// Collect dynamic fixture key/public key text snippets for /keys/ pages.
 	const keyTextFirstLine = (v1.model.keys[0]?.publicKeyText ?? "").split("\n");
-	const keyAllowed = [...baseAllowed, ...keyTextFirstLine.map((l) => l.trim()).filter(Boolean)];
+	const keyFingerprint =
+		v1.model.keys[0]?.fingerprint.status === "known"
+			? [v1.model.keys[0].fingerprint.value]
+			: [];
+	const keyAllowed = [
+		...baseAllowed,
+		...keyFingerprint,
+		...keyTextFirstLine.map((l) => l.trim()).filter(Boolean),
+	];
 	const v1RecordNames = [
 		...v1.model.subjects.flatMap((s) =>
 			"timeline" in s
@@ -1123,13 +1334,26 @@ async function buildScenarios(): Promise<Scenario[]> {
 	];
 	const allAllowed = [...new Set([...keyAllowed, ...v1RecordNames])];
 
-	const validRecord = v2Full.state === "verified"
-		? v2Full.software.find(
-				(s) => s.kind === "release" && s.slug === "journal" && s.version === "2.0.1",
-			)
-		: undefined;
+	const validRecord =
+		v2Full.state === "verified"
+			? v2Full.software.find(
+					(s) =>
+						s.kind === "release" &&
+						s.slug === "journal" &&
+						s.version === "2.0.1",
+				)
+			: undefined;
 	if (!validRecord || validRecord.kind !== "release") {
 		throw new Error("expected synthetic valid journal 2.0.1 record");
+	}
+	const unmappedRecord =
+		v2Full.state === "verified"
+			? v2Full.software.find(
+					(s) => s.kind === "release" && s.slug === undefined,
+				)
+			: undefined;
+	if (!unmappedRecord || unmappedRecord.kind !== "release") {
+		throw new Error("expected synthetic unmapped release record");
 	}
 
 	return [
@@ -1180,6 +1404,72 @@ async function buildScenarios(): Promise<Scenario[]> {
 			allowed: allAllowed,
 		},
 		{
+			name: "v1-tip-valid-fresh",
+			routes: ["/software/linux/", "/software/linux/0.0.1/"],
+			expectedStatuses: {},
+			result: v1ValidFresh,
+			v2: ABSENT_NO_PIN,
+			allowed: allAllowed,
+		},
+		{
+			name: "v1-tip-unavailable",
+			routes: ["/", "/software/", "/software/linux/", "/software/linux/0.0.1/"],
+			expectedStatuses: {},
+			result: v1UnavailableTip,
+			v2: ABSENT_NO_PIN,
+			allowed: allAllowed,
+		},
+		{
+			name: "v1-only-failure",
+			routes: ["/", "/software/", "/software/linux/"],
+			expectedStatuses: {},
+			result: v1OnlyFail,
+			v2: ABSENT_NO_PIN,
+			allowed: allAllowed,
+		},
+		{
+			name: "v1-only-failure-with-v2",
+			routes: ["/", "/software/", "/software/linux/"],
+			expectedStatuses: {},
+			result: v1OnlyFail,
+			v2: v2StateA,
+			allowed: allAllowed,
+		},
+		{
+			name: "v1-empty-with-v2-unverified",
+			routes: ["/", "/software/", "/software/journal/"],
+			expectedStatuses: {},
+			result: v1Empty,
+			v2: v2Expired,
+			allowed: allAllowed,
+		},
+		{
+			name: "v1-empty-with-v2-failed-journal",
+			routes: [
+				"/",
+				"/software/",
+				"/software/journal/",
+				"/software/journal/2.0.1/",
+			],
+			expectedStatuses: {},
+			result: v1Empty,
+			v2: v2FailedJournal,
+			allowed: allAllowed,
+		},
+		{
+			name: "v1-tip-valid-with-v2-failed-journal",
+			routes: [
+				"/",
+				"/software/",
+				"/software/journal/",
+				"/software/journal/2.0.1/",
+			],
+			expectedStatuses: {},
+			result: v1,
+			v2: v2FailedJournal,
+			allowed: allAllowed,
+		},
+		{
 			name: "v1-tip-invalid-and-fresh",
 			routes: ["/", "/software/", "/software/linux/", "/software/linux/0.0.1/"],
 			expectedStatuses: {},
@@ -1197,7 +1487,13 @@ async function buildScenarios(): Promise<Scenario[]> {
 		},
 		{
 			name: "v1-construction-failure-and-links",
-			routes: ["/software/linux/", "/software/linux/0.0.1/", "/software/linux/0.0.2/"],
+			routes: [
+				"/",
+				"/software/",
+				"/software/linux/",
+				"/software/linux/0.0.1/",
+				"/software/linux/0.0.2/",
+			],
 			expectedStatuses: {},
 			result: v1Mixed,
 			v2: ABSENT_NO_PIN,
@@ -1222,7 +1518,11 @@ async function buildScenarios(): Promise<Scenario[]> {
 		{
 			name: "v1-collision-500",
 			routes: ["/", "/software/journal/0.0.1/", "/de/"],
-			expectedStatuses: { "/": 500, "/software/journal/0.0.1/": 500, "/de/": 500 },
+			expectedStatuses: {
+				"/": 500,
+				"/software/journal/0.0.1/": 500,
+				"/de/": 500,
+			},
 			result: v1Collision,
 			v2: ABSENT_NO_PIN,
 			// Raw route-slug collision fields come from the synthetic journal product id.
@@ -1230,7 +1530,15 @@ async function buildScenarios(): Promise<Scenario[]> {
 		},
 		{
 			name: "v2-state-a-partial",
-			routes: ["/", "/software/", "/software/journal/", "/software/windows/", "/verify/", "/keys/", "/about/"],
+			routes: [
+				"/",
+				"/software/",
+				"/software/journal/",
+				"/software/windows/",
+				"/verify/",
+				"/keys/",
+				"/about/",
+			],
 			expectedStatuses: {},
 			result: v1,
 			v2: v2StateA,
@@ -1275,21 +1583,51 @@ async function buildScenarios(): Promise<Scenario[]> {
 		},
 		{
 			name: "v2-record-with-unverified-register",
-			routes: ["/software/journal/2.0.1/"],
+			routes: [
+				"/software/journal/2.0.1/",
+				"/software/synth-unlisted-app/0.1.0/",
+				"/software/journal/2.0.1/absent",
+			],
 			expectedStatuses: {},
 			result: v1,
 			v2: v2Expired,
 			allowed: allAllowed,
-			customRender: () => ({
-				status: 200,
-				body: renderV2Version(v1.model, v2Expired, validRecord, {
-					barePath: "/software/journal/2.0.1/",
-					canonicalPath: "/software/journal/2.0.1/",
-					explicit: false,
-					indexable: true,
-					linkPrefix: "",
-				}),
-			}),
+			customRender: (route) => {
+				if (route === "/software/synth-unlisted-app/0.1.0/") {
+					return {
+						status: 200,
+						body: renderV2Version(v1.model, v2Expired, unmappedRecord, {
+							barePath: route,
+							canonicalPath: route,
+							explicit: false,
+							indexable: true,
+							linkPrefix: "",
+						}),
+					};
+				}
+				if (route === "/software/journal/2.0.1/absent") {
+					return {
+						status: 200,
+						body: renderV2Version(v1.model, ABSENT_NO_PIN, validRecord, {
+							barePath: "/software/journal/2.0.1/",
+							canonicalPath: "/software/journal/2.0.1/",
+							explicit: false,
+							indexable: true,
+							linkPrefix: "",
+						}),
+					};
+				}
+				return {
+					status: 200,
+					body: renderV2Version(v1.model, v2Expired, validRecord, {
+						barePath: route,
+						canonicalPath: route,
+						explicit: false,
+						indexable: true,
+						linkPrefix: "",
+					}),
+				};
+			},
 		},
 		{
 			name: "v2-expired",
@@ -1318,7 +1656,13 @@ async function buildScenarios(): Promise<Scenario[]> {
 		},
 		{
 			name: "v2-app-mixed-failures",
-			routes: ["/", "/software/", "/software/windows/"],
+			routes: [
+				"/",
+				"/software/",
+				"/software/windows/",
+				"/software/windows/2.0.0/",
+				"/software/windows/2.0.1/",
+			],
 			expectedStatuses: {},
 			result: v1,
 			v2: v2MixedAppFailures,
@@ -1377,13 +1721,24 @@ for (const scenario of scenarios) {
 		routeCount += 1;
 
 		if (args.dumpHtml) {
-			const safeRoute = route === "/" ? "index" : route.replace(/^\/|\/$/g, "").replace(/\//g, "__");
-			const outFile = join(args.dumpHtml, `${scenario.name}--${safeRoute}.html`);
+			const safeRoute =
+				route === "/"
+					? "index"
+					: route.replace(/^\/|\/$/g, "").replace(/\//g, "__");
+			const outFile = join(
+				args.dumpHtml,
+				`${scenario.name}--${safeRoute}.html`,
+			);
 			mkdirSync(dirname(outFile), { recursive: true });
 			writeFileSync(outFile, res.body);
 		}
 
 		const isAboutRoute = route === "/about/" || route.endsWith("/about/");
+		const isVerifyRoute = route === "/verify/" || route.endsWith("/verify/");
+		const isVersionRoute =
+			/^\/(?:[a-z]{2}(?:-[A-Za-z0-9]+)?\/)?software\/[^/]+\/[^/]+\/?$/.test(
+				route,
+			);
 		const slots = extractVisibleSlots(res.body);
 		for (const slot of slots) {
 			const bracketErr = checkBalancedBrackets(slot.value);
@@ -1404,6 +1759,8 @@ for (const scenario of scenarios) {
 				setup,
 				scenario.allowed,
 				isAboutRoute,
+				isVerifyRoute,
+				isVersionRoute,
 			);
 			if (leftover.length > 0) {
 				findings.push({
@@ -1422,6 +1779,9 @@ for (const scenario of scenarios) {
 const afterHash = digestDir(GENERATED_DIR);
 if (beforeHash !== afterHash) {
 	throw new Error("i18n/generated/ changed during pseudo-locale run");
+}
+if (scenarios.length < 22) {
+	throw new Error(`expected at least 22 scenarios, got ${scenarios.length}`);
 }
 
 const summary = {

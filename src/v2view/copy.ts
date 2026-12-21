@@ -71,6 +71,10 @@ export const PRODUCT_RECORD_FAILED = msg(
 	"trust.copy.therecordforversiondidnotverifyreasonsonoth",
 );
 
+export const PRODUCT_RECORD_UNAVAILABLE = msg(
+	"trust.product.recordunavailable",
+);
+
 export const VERSION_PLAIN_SUMMARY_V2 = msg(
 	"trust.copy.thisisthev2releaserecordofproductversionsig",
 );

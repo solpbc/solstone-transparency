@@ -4095,7 +4095,7 @@
     },
     {
       "id": "trust.copy.thisisthesignedrecordofproductversionpublish1",
-      "source": "9cba44060469126a1bf70480b456de2e5a4ba49e52d10e46caa9b59953df41db",
+      "source": "e7d33319738c6a52a85047191fed264488b4b6c6f67eba30d566163202726ac7",
       "contract": "cc2036b976aba06e24bdf2c9e8155b572cded4bc9a8a1eda9907f9ee365b61dc",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": [
@@ -4157,7 +4157,7 @@
     },
     {
       "id": "trust.copy.thisisthesignedrecordofproductversionpublish2",
-      "source": "c068bc38346a397d0317feafe2b5eb8629c323b77543ec4acc729ed5ead092cc",
+      "source": "cc5120a2bd9a149fbb1d027e4efb52cd560a3ad626a366eebb85a993c3bcfa8c",
       "contract": "cc2036b976aba06e24bdf2c9e8155b572cded4bc9a8a1eda9907f9ee365b61dc",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": [
@@ -7939,7 +7939,7 @@
     },
     {
       "id": "trust.home.registerrow",
-      "source": "32747e2d43b1ef2ad28a06659bb69397dd7d96306c9739076592c5e1f73b789e",
+      "source": "cb21e52da27d631c9490be89abc04ddf4f991af75a725bc5ae8f858c6216b48c",
       "contract": "187d03d830139f7502f8e5855d77bd65123129e72a83af0ee5dd5997dbe60ac5",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": [
@@ -16956,6 +16956,13 @@
       ]
     },
     {
+      "id": "trust.product.recordunavailable",
+      "source": "267546567029dc007701d66a829f40b5b8a3ad206980511a775af87763b66b04",
+      "contract": "ba39ed5c80790e965b3a15e38556cb27503dadc30b84e54a4e6c8d3e0ceadd00",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
       "id": "trust.product.summaryempty",
       "source": "a39b4fb04ce07b7f4cfb1e157a1a70d4b10f6bfb379e9dadab70cb29f280dd51",
       "contract": "090b76f1caae9d89615e4193cf33cc1c93e359d5c57c2bd78695924f543dfc96",
@@ -20885,7 +20892,7 @@
     },
     {
       "id": "trust.vocab.thisisthesignedrecordofproductversionpublish2",
-      "source": "e6691e77661e9b4ecfcfbfdf9c3184bbf3c43de4c22666832258724b7a6ab1fb",
+      "source": "22278e3a17f758a9007418928a03234d77228afd0e78b933087741a56cdedeaf",
       "contract": "9d1b929757de7d7725800adbc53e7d4b5f2eb7d8a71ce6fc3597141f47cbae45",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": [

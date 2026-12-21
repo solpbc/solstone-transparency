@@ -140,9 +140,9 @@ m74727573742e636f70792e746865763272656769737465726469646e6f747665726966797768656
 
 m74727573742e636f70792e7468697366696c656465736372696265737468657631636861696e696e7468657631636861696e736f77 = este archivo describe la cadena v1, con las palabras de la propia cadena v1, y se muestra exactamente como se publicó.
 
-m74727573742e636f70792e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736831 = este es el registro firmado de { $product } { $version }, publicado el { $published_utc }. sol pbc lo firmó como válido hasta { $valid_until }; esa ventana ya venció, y la cadena v1 a la que pertenece este registro está cerrada, así que ningún registro v1 posterior la renueva. el registro y su firma siguen exactamente como se publicaron y se pueden verificar hoy.
+m74727573742e636f70792e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736831 = this is the signed record of { $product } { $version }, published { $published_utc }. the product's separately signed freshness pointer was valid through { $valid_until }; that window has since passed, and the v1 chain this record belongs to is closed, so no newer v1 pointer renews it. the record and its signature remain exactly as published and remain verifiable today.
 
-m74727573742e636f70792e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = este es el registro firmado de { $product } { $version }, publicado el { $published_utc }. sol pbc lo firmó como válido hasta { $valid_until }; esa ventana ya venció, lo que refleja nuestra pausa de publicación, no un problema del registro en sí. el registro y su firma siguen exactamente como se publicaron y se pueden verificar hoy.
+m74727573742e636f70792e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = this is the signed record of { $product } { $version }, published { $published_utc }. the product's separately signed freshness pointer was valid through { $valid_until }; that window has since passed, which reflects our publication pause, not a problem with the record itself. the record and its signature remain exactly as published and remain verifiable today.
 
 m74727573742e636f70792e746869736973746865763272656c656173657265636f72646f6670726f6475637476657273696f6e736967 = este es el registro v2 de la versión { $product } { $version }, firmado el { $issued_at }. indica los bytes finales exactos que sol pbc registró para esa versión: la url, la longitud y { "sha256" } de cada archivo. la vigencia declarada del índice llega hasta { $asserted_until }.
 
@@ -270,9 +270,9 @@ m74727573742e65766964656e63652e6c696e6b636f756e74 = { $i18nCategory ->
    *[other] { NUMBER($count, useGrouping: 0) } exact links below
 }
 
-m74727573742e686f6d652e7265676973746572726f77_v656d707479 = publicación en pausa · no hay registros en este índice
+m74727573742e686f6d652e7265676973746572726f77_v656d707479 = publication paused · no records in this register
 
-m74727573742e686f6d652e7265676973746572726f77_v6861737265636f7264 = publicación en pausa · última publicación registrada { $version } (firmada el { $date })
+m74727573742e686f6d652e7265676973746572726f77_v6861737265636f7264 = publication paused · latest recorded release { $version } (published { $date })
 
 m74727573742e686f6d652e7665726966796c656164_v7631 = cómo verificar un registro por tu cuenta
 
@@ -581,6 +581,8 @@ m74727573742e7069636b65722e63757272656e74 = idioma: { $language }
 
 m74727573742e7069636b65722e6c6162656c = idioma
 
+m74727573742e70726f647563742e7265636f7264756e617661696c61626c65 = the record for { $version } could not be checked ({ $reason }), so nothing it claims is shown here.
+
 m74727573742e70726f647563742e73756d6d617279656d707479 = this register holds no signed records for { $product }.
 
 m74727573742e70726f647563742e73756d6d6172796661696c6564 = no record for { $product } could be constructed from this register.
@@ -742,7 +744,7 @@ m74727573742e766f6361622e7468657769746e6573736c6f676c696e6573666f7274686973726f6
 
 m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736831 = este es el registro firmado de { $product } { $version }, publicado el { $published_utc }. no es la última entrada de la cadena v1, así que no lleva una ventana de vigencia propia; solo la lleva la última entrada de la cadena. su firma permanece exactamente como se publicó y es verificable hoy.
 
-m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = este es el registro firmado de { $product } { $version }, publicado el { $published_utc }. las entradas reemplazadas, como esta, no tienen un plazo de vigencia propio. solo la última entrada de la cadena tiene una declaración de vigencia con su propia firma. la firma de esta entrada sigue tal como se publicó y se puede verificar de forma independiente.
+m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = this is the signed record of { $product } { $version }, published { $published_utc }. superseded entries like this one are not assigned their own freshness window; only the current tip of the chain carries a separately signed freshness assertion. this entry's own signature remains exactly as published and is independently verifiable today.
 
 m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736833 = este es el registro firmado de { $product } { $version }, publicado el { $published_utc }. es la última entrada de la cadena, pero no se pudo revisar su puntero de vigencia, que tiene su propia firma ({ $reason }). eso solo describe esta revisión. la firma de la entrada sigue tal como se publicó y se puede verificar de forma independiente.
 

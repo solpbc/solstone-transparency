@@ -1843,6 +1843,14 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "trust.product.recordunavailable": {
+    resourceKey: "m74727573742e70726f647563742e7265636f7264756e617661696c61626c65",
+    formatIntent: "text",
+    arguments: [
+      { name: "version", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+      { name: "reason", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
   "trust.product.summaryempty": {
     resourceKey: "m74727573742e70726f647563742e73756d6d617279656d707479",
     formatIntent: "text",

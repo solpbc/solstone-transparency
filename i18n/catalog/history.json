@@ -4508,6 +4508,33 @@
       "selector": null
     },
     {
+      "id": "trust.product.recordunavailable",
+      "resource": "m74727573742e70726f647563742e7265636f7264756e617661696c61626c65",
+      "namespace": "trust.product",
+      "owner": "transparency",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "version",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        },
+        {
+          "name": "reason",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
       "id": "trust.product.summaryempty",
       "resource": "m74727573742e70726f647563742e73756d6d617279656d707479",
       "namespace": "trust.product",

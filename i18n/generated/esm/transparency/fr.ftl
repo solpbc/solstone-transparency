@@ -140,9 +140,9 @@ m74727573742e636f70792e746865763272656769737465726469646e6f747665726966797768656
 
 m74727573742e636f70792e7468697366696c656465736372696265737468657631636861696e696e7468657631636861696e736f77 = ce fichier décrit la chaîne v1 dans ses propres termes et s’affiche exactement tel qu’il a été publié.
 
-m74727573742e636f70792e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736831 = voici la fiche signée pour { $product } { $version }, publiée le { $published_utc }. sol pbc l’a signée avec une validité jusqu’au { $valid_until }. ce délai a expiré et la chaîne v1 à laquelle appartient la fiche est close, donc aucune fiche v1 ultérieure ne la renouvelle. la fiche et sa signature restent telles que publiées et sont toujours vérifiables.
+m74727573742e636f70792e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736831 = this is the signed record of { $product } { $version }, published { $published_utc }. the product's separately signed freshness pointer was valid through { $valid_until }; that window has since passed, and the v1 chain this record belongs to is closed, so no newer v1 pointer renews it. the record and its signature remain exactly as published and remain verifiable today.
 
-m74727573742e636f70792e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = voici la fiche signée pour { $product } { $version }, publiée le { $published_utc }. sol pbc l’a signée avec une validité jusqu’au { $valid_until }. ce délai a expiré en raison de la suspension des publications. cela n’indique aucun problème avec la fiche elle-même. la fiche et sa signature restent telles que publiées et sont toujours vérifiables.
+m74727573742e636f70792e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = this is the signed record of { $product } { $version }, published { $published_utc }. the product's separately signed freshness pointer was valid through { $valid_until }; that window has since passed, which reflects our publication pause, not a problem with the record itself. the record and its signature remain exactly as published and remain verifiable today.
 
 m74727573742e636f70792e746869736973746865763272656c656173657265636f72646f6670726f6475637476657273696f6e736967 = voici la fiche de publication v2 pour { $product } { $version }, signée le { $issued_at }. elle identifie exactement les octets définitifs consignés par sol pbc pour cette version : l’URL, la taille et le { "sha256" } de chaque fichier. le registre est déclaré à jour jusqu’au { $asserted_until }.
 
@@ -270,9 +270,9 @@ m74727573742e65766964656e63652e6c696e6b636f756e74 = { $i18nCategory ->
    *[other] { NUMBER($count, useGrouping: 0) } exact links below
 }
 
-m74727573742e686f6d652e7265676973746572726f77_v656d707479 = publication suspendue · aucune fiche dans ce registre
+m74727573742e686f6d652e7265676973746572726f77_v656d707479 = publication paused · no records in this register
 
-m74727573742e686f6d652e7265676973746572726f77_v6861737265636f7264 = publication suspendue · dernière version consignée { $version } (signature du { $date })
+m74727573742e686f6d652e7265676973746572726f77_v6861737265636f7264 = publication paused · latest recorded release { $version } (published { $date })
 
 m74727573742e686f6d652e7665726966796c656164_v7631 = comment vérifier une fiche toi-même
 
@@ -581,6 +581,8 @@ m74727573742e7069636b65722e63757272656e74 = langue : { $language }
 
 m74727573742e7069636b65722e6c6162656c = langue
 
+m74727573742e70726f647563742e7265636f7264756e617661696c61626c65 = the record for { $version } could not be checked ({ $reason }), so nothing it claims is shown here.
+
 m74727573742e70726f647563742e73756d6d617279656d707479 = this register holds no signed records for { $product }.
 
 m74727573742e70726f647563742e73756d6d6172796661696c6564 = no record for { $product } could be constructed from this register.
@@ -742,7 +744,7 @@ m74727573742e766f6361622e7468657769746e6573736c6f676c696e6573666f7274686973726f6
 
 m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736831 = voici la fiche signée pour { $product } { $version }, publiée le { $published_utc }. comme elle n’est pas la dernière entrée de la chaîne v1, elle n’a pas de période d’actualité qui lui soit propre. seule la dernière entrée en a une. sa signature reste identique à celle publiée et peut être vérifiée aujourd’hui.
 
-m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = voici la fiche signée pour { $product } { $version }, publiée le { $published_utc }. les entrées dépassées comme celle-ci n’ont pas de période d’actualité qui leur soit propre. seule la dernière entrée de la chaîne porte une déclaration d’actualité signée séparément. la signature propre à cette entrée reste identique à celle publiée et peut être vérifiée indépendamment aujourd’hui.
+m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = this is the signed record of { $product } { $version }, published { $published_utc }. superseded entries like this one are not assigned their own freshness window; only the current tip of the chain carries a separately signed freshness assertion. this entry's own signature remains exactly as published and is independently verifiable today.
 
 m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736833 = voici la fiche signée pour { $product } { $version }, publiée le { $published_utc }. c’est la dernière entrée de la chaîne, mais son pointeur d’actualité, signé séparément, n’a pas pu être vérifié ({ $reason }). cela porte sur cette vérification, pas sur la signature propre à l’entrée. cette signature reste identique à celle publiée et peut être vérifiée indépendamment aujourd’hui.
 

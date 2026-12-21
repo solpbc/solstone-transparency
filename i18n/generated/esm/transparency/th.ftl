@@ -138,9 +138,9 @@ m74727573742e636f70792e746865763272656769737465726469646e6f747665726966797768656
 
 m74727573742e636f70792e7468697366696c656465736372696265737468657631636861696e696e7468657631636861696e736f77 = ไฟล์นี้อธิบายสายโซ่ v1 ด้วยข้อความจากสายโซ่นั้น และแสดงตรงตามที่เผยแพร่
 
-m74727573742e636f70792e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736831 = นี่คือรายการที่ลงลายเซ็นของ { $product } { $version } เผยแพร่เมื่อ { $published_utc } sol pbc ลงลายเซ็นรับรองถึง { $valid_until } ช่วงเวลานั้นสิ้นสุดแล้ว และสายโซ่ v1 ที่รายการนี้อยู่ก็ปิดแล้ว จึงไม่มีรายการ v1 หลังจากนี้มาต่ออายุ รายการกับลายเซ็นยังคงตรงตามที่เผยแพร่และตรวจสอบได้ในวันนี้
+m74727573742e636f70792e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736831 = this is the signed record of { $product } { $version }, published { $published_utc }. the product's separately signed freshness pointer was valid through { $valid_until }; that window has since passed, and the v1 chain this record belongs to is closed, so no newer v1 pointer renews it. the record and its signature remain exactly as published and remain verifiable today.
 
-m74727573742e636f70792e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = นี่คือรายการที่ลงลายเซ็นของ { $product } { $version } เผยแพร่เมื่อ { $published_utc } sol pbc ลงลายเซ็นรับรองถึง { $valid_until } ช่วงเวลานั้นสิ้นสุดแล้วเพราะเราพักการเผยแพร่ รายการเองไม่ได้มีปัญหา รายการกับลายเซ็นยังคงตรงตามที่เผยแพร่และตรวจสอบได้ในวันนี้
+m74727573742e636f70792e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = this is the signed record of { $product } { $version }, published { $published_utc }. the product's separately signed freshness pointer was valid through { $valid_until }; that window has since passed, which reflects our publication pause, not a problem with the record itself. the record and its signature remain exactly as published and remain verifiable today.
 
 m74727573742e636f70792e746869736973746865763272656c656173657265636f72646f6670726f6475637476657273696f6e736967 = นี่คือรายการข้อมูลการเผยแพร่ v2 ของ { $product } { $version } ลงลายเซ็นเมื่อ { $issued_at } ระบุไบต์ฉบับสุดท้ายที่ sol pbc บันทึกเป็นรุ่นนี้ โดยระบุ url ความยาว และ { "sha256" } ของแต่ละไฟล์ การยืนยันว่าทะเบียนเป็นปัจจุบันมีผลถึง { $asserted_until }
 
@@ -268,9 +268,9 @@ m74727573742e65766964656e63652e6c696e6b636f756e74 = { $i18nCategory ->
    *[other] { NUMBER($count, useGrouping: 0) } exact links below
 }
 
-m74727573742e686f6d652e7265676973746572726f77_v656d707479 = พักการเผยแพร่ · ไม่มีรายการในทะเบียนนี้
+m74727573742e686f6d652e7265676973746572726f77_v656d707479 = publication paused · no records in this register
 
-m74727573742e686f6d652e7265676973746572726f77_v6861737265636f7264 = พักการเผยแพร่ · รุ่นล่าสุดในทะเบียน { $version } (ลงลายเซ็นเมื่อ { $date })
+m74727573742e686f6d652e7265676973746572726f77_v6861737265636f7264 = publication paused · latest recorded release { $version } (published { $date })
 
 m74727573742e686f6d652e7665726966796c656164_v7631 = วิธีตรวจสอบรายการด้วยตัวเอง
 
@@ -577,6 +577,8 @@ m74727573742e7069636b65722e63757272656e74 = ภาษา: { $language }
 
 m74727573742e7069636b65722e6c6162656c = ภาษา
 
+m74727573742e70726f647563742e7265636f7264756e617661696c61626c65 = the record for { $version } could not be checked ({ $reason }), so nothing it claims is shown here.
+
 m74727573742e70726f647563742e73756d6d617279656d707479 = this register holds no signed records for { $product }.
 
 m74727573742e70726f647563742e73756d6d6172796661696c6564 = no record for { $product } could be constructed from this register.
@@ -734,7 +736,7 @@ m74727573742e766f6361622e7468657769746e6573736c6f676c696e6573666f7274686973726f6
 
 m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736831 = นี่คือรายการที่ลงลายเซ็นของ { $product } { $version } เผยแพร่เมื่อ { $published_utc } รายการนี้ไม่ได้อยู่ท้ายสายโซ่ v1 จึงไม่มีช่วงยืนยันความเป็นปัจจุบันของตัวเอง ช่วงนั้นมีเฉพาะรายการสุดท้าย ลายเซ็นยังตรงตามที่เผยแพร่และตรวจสอบได้ในวันนี้
 
-m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = นี่คือรายการที่ลงลายเซ็นของ { $product } { $version } เผยแพร่เมื่อ { $published_utc } รายการที่มีรายการใหม่มาแทนแล้วจะไม่มีช่วงยืนยันความเป็นปัจจุบันของตัวเอง มีเฉพาะรายการล่าสุดของสายโซ่ที่มีคำยืนยันความเป็นปัจจุบันพร้อมลายเซ็นแยก ลายเซ็นของรายการนี้ยังตรงตามที่เผยแพร่และตรวจสอบแยกได้ในวันนี้
+m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = this is the signed record of { $product } { $version }, published { $published_utc }. superseded entries like this one are not assigned their own freshness window; only the current tip of the chain carries a separately signed freshness assertion. this entry's own signature remains exactly as published and is independently verifiable today.
 
 m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736833 = นี่คือรายการที่ลงลายเซ็นของ { $product } { $version } เผยแพร่เมื่อ { $published_utc } รายการนี้อยู่ท้ายสายโซ่ในปัจจุบัน แต่ตรวจสอบตัวชี้ความเป็นปัจจุบันที่ลงลายเซ็นแยกไม่ได้ ({ $reason }) ข้อความนี้บอกผลของการตรวจครั้งนี้เท่านั้น ลายเซ็นของรายการยังตรงตามที่เผยแพร่และตรวจสอบแยกได้ในวันนี้
 

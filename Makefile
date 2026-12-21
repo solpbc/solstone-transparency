@@ -15,10 +15,10 @@ typecheck:
 	bun run tsc --noEmit
 
 lint:
-	bun run biome check src/ bin/ i18n/lookup.ts i18n/catalog-table.ts
+	bun run biome check src/ bin/ i18n/lookup.ts i18n/catalog-table.ts scripts/pseudo-locale.ts
 
 format:
-	bun run biome format --write src/ bin/
+	bun run biome format --write src/ bin/ scripts/pseudo-locale.ts
 
 # Pre-interpolation en-XA pseudo-locale sweep across happy and fail-closed states.
 pseudo-locale:

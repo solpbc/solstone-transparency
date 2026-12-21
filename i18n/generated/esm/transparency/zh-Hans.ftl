@@ -138,9 +138,9 @@ m74727573742e636f70792e746865763272656769737465726469646e6f747665726966797768656
 
 m74727573742e636f70792e7468697366696c656465736372696265737468657631636861696e696e7468657631636861696e736f77 = 此文件用 v1 链自己的措辞描述这条 v1 链，并按公布时的原样显示。
 
-m74727573742e636f70792e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736831 = 这是 { $product } { $version } 的已签名记录，公布于 { $published_utc }。sol pbc 签名确认其有效期截至 { $valid_until }。该期限已过，而此记录所在的 v1 链已经关闭，因此不会有后续 v1 记录续期。记录和签名均保持公布时的原样，今天仍可验证。
+m74727573742e636f70792e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736831 = this is the signed record of { $product } { $version }, published { $published_utc }. the product's separately signed freshness pointer was valid through { $valid_until }; that window has since passed, and the v1 chain this record belongs to is closed, so no newer v1 pointer renews it. the record and its signature remain exactly as published and remain verifiable today.
 
-m74727573742e636f70792e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = 这是 { $product } { $version } 的已签名记录，公布于 { $published_utc }。sol pbc 签名确认其有效期截至 { $valid_until }。该期限已过，原因是我们暂停了公布，并非记录本身有问题。记录和签名均保持公布时的原样，今天仍可验证。
+m74727573742e636f70792e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = this is the signed record of { $product } { $version }, published { $published_utc }. the product's separately signed freshness pointer was valid through { $valid_until }; that window has since passed, which reflects our publication pause, not a problem with the record itself. the record and its signature remain exactly as published and remain verifiable today.
 
 m74727573742e636f70792e746869736973746865763272656c656173657265636f72646f6670726f6475637476657273696f6e736967 = 这是 { $product } { $version } 的 v2 发布记录，签名于 { $issued_at }。记录明确列出了 sol pbc 登记为此次发布的最终字节，包括每个文件的 url、长度和 { "sha256" }。登记册声明有效至 { $asserted_until }。
 
@@ -268,9 +268,9 @@ m74727573742e65766964656e63652e6c696e6b636f756e74 = { $i18nCategory ->
    *[other] { NUMBER($count, useGrouping: 0) } exact links below
 }
 
-m74727573742e686f6d652e7265676973746572726f77_v656d707479 = 公布已暂停 · 此登记册中无记录
+m74727573742e686f6d652e7265676973746572726f77_v656d707479 = publication paused · no records in this register
 
-m74727573742e686f6d652e7265676973746572726f77_v6861737265636f7264 = 公布已暂停 · 最近记录的发布 { $version }（签名于 { $date }）
+m74727573742e686f6d652e7265676973746572726f77_v6861737265636f7264 = publication paused · latest recorded release { $version } (published { $date })
 
 m74727573742e686f6d652e7665726966796c656164_v7631 = 如何自行验证一条记录
 
@@ -577,6 +577,8 @@ m74727573742e7069636b65722e63757272656e74 = 语言：{ $language }
 
 m74727573742e7069636b65722e6c6162656c = 语言
 
+m74727573742e70726f647563742e7265636f7264756e617661696c61626c65 = the record for { $version } could not be checked ({ $reason }), so nothing it claims is shown here.
+
 m74727573742e70726f647563742e73756d6d617279656d707479 = this register holds no signed records for { $product }.
 
 m74727573742e70726f647563742e73756d6d6172796661696c6564 = no record for { $product } could be constructed from this register.
@@ -734,7 +736,7 @@ m74727573742e766f6361622e7468657769746e6573736c6f676c696e6573666f7274686973726f6
 
 m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736831 = 这是 { $product } { $version } 的已签名记录，公布于 { $published_utc }。这不是 v1 链的末条记录，因此没有单独的时效期限。只有链上的末条记录才有。记录的签名保持公布时的原样，今天仍可验证。
 
-m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = 这是 { $product } { $version } 的已签名记录，公布于 { $published_utc }。这类已被后续记录取代的条目没有各自的时效期限。只有链上最新一条记录附有单独签名的时效声明。此条目的签名保持公布时的原样，今天仍可独立验证。
+m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = this is the signed record of { $product } { $version }, published { $published_utc }. superseded entries like this one are not assigned their own freshness window; only the current tip of the chain carries a separately signed freshness assertion. this entry's own signature remains exactly as published and is independently verifiable today.
 
 m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736833 = 这是 { $product } { $version } 的已签名记录，公布于 { $published_utc }。这是链上最新一条记录，但未能检查单独签名的时效指针（{ $reason }）。这只说明此次检查的结果。条目本身的签名仍保持公布时的原样，今天可以独立验证。
 

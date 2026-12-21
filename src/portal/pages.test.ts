@@ -132,7 +132,9 @@ describe("AC-4 journal and linux axes stay separate", () => {
 		).body;
 		expect(vPage).toContain("expired");
 		expect(vPage).toContain("verified");
-		expect(vPage).toContain("signed it as valid through");
+		expect(vPage).toContain(
+			"separately signed freshness pointer was valid through",
+		);
 		if (jTip.axes.freshness.provenance.kind === "signed") {
 			expect(journalPage).toContain(
 				`href="${jTip.axes.freshness.provenance.sourceUrl}"`,
@@ -155,10 +157,8 @@ describe("version summary must not fabricate valid_until", () => {
 		expect(body).toContain("superseded entries");
 		expect(body).toContain("not assigned their own freshness window");
 		expect(body).toContain(nonTip.publishedUtc);
-		expect(body).not.toContain("signed it as valid through");
-		expect(body).not.toContain(
-			`signed it as valid through ${nonTip.publishedUtc}`,
-		);
+		expect(body).not.toContain("freshness pointer was valid through");
+		expect(body).not.toContain(`valid through ${nonTip.publishedUtc}`);
 	});
 
 	test("a tip whose pointer is unavailable uses the unavailable sentence and the real reason", async () => {
@@ -193,10 +193,8 @@ describe("version summary must not fabricate valid_until", () => {
 		);
 		expect(body).toContain(tip.axes.freshness.reason);
 		expect(body).toContain(tip.publishedUtc);
-		expect(body).not.toContain("signed it as valid through");
-		expect(body).not.toContain(
-			`signed it as valid through ${tip.publishedUtc}`,
-		);
+		expect(body).not.toContain("freshness pointer was valid through");
+		expect(body).not.toContain(`valid through ${tip.publishedUtc}`);
 	});
 });
 
@@ -302,7 +300,11 @@ describe("AC-9 invalid evidence with a fresh pointer", () => {
 		expect(body).toContain(kindSigned());
 		expect(body).toContain("paused");
 		expect(body).toContain("raw evidence");
+		expect(body).not.toContain("what this proves");
 		expect(body).not.toContain("trust score");
+		const productBody = handle("/software/linux/", result).body;
+		expect(productBody).toContain("did not verify");
+		expect(productBody).not.toContain("what this proves");
 	});
 });
 

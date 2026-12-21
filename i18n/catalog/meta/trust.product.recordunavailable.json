@@ -1,0 +1,25 @@
+{
+  "description": "Copy on trust.solstone.app (trust.product.recordunavailable).",
+  "context": "Notice on a v2 product timeline or v2 version page when a release record could not be checked (verification state unavailable).",
+  "surfaces": [
+    "trust.solstone.app"
+  ],
+  "bundles": [
+    "transparency"
+  ],
+  "arguments": [
+    {
+      "name": "version",
+      "type": "string"
+    },
+    {
+      "name": "reason",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 140,
+  "source_revision": "267546567029dc007701d66a829f40b5b8a3ad206980511a775af87763b66b04",
+  "risk": "routine",
+  "auto_merge": true
+}

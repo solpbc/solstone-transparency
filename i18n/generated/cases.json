@@ -2276,7 +2276,7 @@
         "version": "sample"
       },
       "locale": "de",
-      "logical_expected": "das ist der signierte Datensatz von ⁨sample⁩ ⁨sample⁩, veröffentlicht ⁨sample⁩. sol pbc hat ihn als gültig bis ⁨sample⁩ signiert; dieses Fenster ist seitdem abgelaufen, und die v1-Kette, zu der dieser Datensatz gehört, ist geschlossen, also erneuert ihn kein späterer v1-Datensatz. der Datensatz und seine Signatur bleiben genau so wie veröffentlicht und lassen sich heute noch überprüfen.",
+      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, and the v1 chain this record belongs to is closed, so no newer v1 pointer renews it. the record and its signature remain exactly as published and remain verifiable today.",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish1",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"de\", \"trust.copy.thisisthesignedrecordofproductversionpublish1\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -2332,7 +2332,7 @@
         "version": "sample"
       },
       "locale": "de",
-      "logical_expected": "das ist der signierte Datensatz von ⁨sample⁩ ⁨sample⁩, veröffentlicht ⁨sample⁩. sol pbc hat ihn als gültig bis ⁨sample⁩ signiert; dieses Fenster ist seitdem abgelaufen, was unsere Veröffentlichungspause widerspiegelt, nicht ein Problem des Datensatzes selbst. der Datensatz und seine Signatur bleiben genau so wie veröffentlicht und lassen sich heute noch überprüfen.",
+      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, which reflects our publication pause, not a problem with the record itself. the record and its signature remain exactly as published and remain verifiable today.",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"de\", \"trust.copy.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -4494,7 +4494,7 @@
         "version": "sample"
       },
       "locale": "de",
-      "logical_expected": "Veröffentlichung pausiert · keine Datensätze in diesem Register",
+      "logical_expected": "publication paused · no records in this register",
       "message_id": "trust.home.registerrow",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"de\", \"trust.home.registerrow\", [[\"date\", \"sample\"], [\"state\", \"empty\"], [\"version\", \"sample\"]])",
@@ -9187,6 +9187,50 @@
       "call_contract": {
         "arguments": [
           {
+            "name": "version",
+            "type": "string",
+            "value": "sample"
+          },
+          {
+            "name": "reason",
+            "type": "string",
+            "value": "sample"
+          }
+        ],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.product.recordunavailable\u0004m74727573742e70726f647563742e7265636f7264756e617661696c61626c65",
+        "gettext_plural_key": "m74727573742e70726f647563742e7265636f7264756e617661696c61626c65_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "de",
+        "message_id": "trust.product.recordunavailable",
+        "resource_key": "m74727573742e70726f647563742e7265636f7264756e617661696c61626c65",
+        "signed_quantity": null
+      },
+      "cardinal": "en",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {
+        "reason": "sample",
+        "version": "sample"
+      },
+      "locale": "de",
+      "logical_expected": "the record for ⁨sample⁩ could not be checked (⁨sample⁩), so nothing it claims is shown here.",
+      "message_id": "trust.product.recordunavailable",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"de\", \"trust.product.recordunavailable\", [[\"reason\", \"sample\"], [\"version\", \"sample\"]])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e70726f647563742e7265636f7264756e617661696c61626c65",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [
+          {
             "name": "product",
             "type": "string",
             "value": "sample"
@@ -11836,7 +11880,7 @@
         "version": "sample"
       },
       "locale": "de",
-      "logical_expected": "das ist der signierte Datensatz von ⁨sample⁩ ⁨sample⁩, veröffentlicht ⁨sample⁩. abgelöste Einträge wie dieser bekommen kein eigenes Frischefenster — nur die aktuelle Spitze der Kette trägt eine getrennt signierte Frischezusicherung. die eigene Signatur dieses Eintrags bleibt genau so wie veröffentlicht und lässt sich heute unabhängig überprüfen.",
+      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. superseded entries like this one are not assigned their own freshness window; only the current tip of the chain carries a separately signed freshness assertion. this entry's own signature remains exactly as published and is independently verifiable today.",
       "message_id": "trust.vocab.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"de\", \"trust.vocab.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"version\", \"sample\"]])",
@@ -14566,7 +14610,7 @@
         "version": "sample"
       },
       "locale": "en-US",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. sol pbc signed it as valid through ⁨sample⁩; that window has since passed, and the v1 chain this record belongs to is closed, so no later v1 record renews it. the record and its signature remain exactly as published and remain verifiable today.",
+      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, and the v1 chain this record belongs to is closed, so no newer v1 pointer renews it. the record and its signature remain exactly as published and remain verifiable today.",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish1",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"en-US\", \"trust.copy.thisisthesignedrecordofproductversionpublish1\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -14622,7 +14666,7 @@
         "version": "sample"
       },
       "locale": "en-US",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. sol pbc signed it as valid through ⁨sample⁩; that window has since passed, which reflects our publication pause, not a problem with the record itself. the record and its signature remain exactly as published and remain verifiable today.",
+      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, which reflects our publication pause, not a problem with the record itself. the record and its signature remain exactly as published and remain verifiable today.",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"en-US\", \"trust.copy.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -21477,6 +21521,50 @@
       "call_contract": {
         "arguments": [
           {
+            "name": "version",
+            "type": "string",
+            "value": "sample"
+          },
+          {
+            "name": "reason",
+            "type": "string",
+            "value": "sample"
+          }
+        ],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.product.recordunavailable\u0004m74727573742e70726f647563742e7265636f7264756e617661696c61626c65",
+        "gettext_plural_key": "m74727573742e70726f647563742e7265636f7264756e617661696c61626c65_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "en-US",
+        "message_id": "trust.product.recordunavailable",
+        "resource_key": "m74727573742e70726f647563742e7265636f7264756e617661696c61626c65",
+        "signed_quantity": null
+      },
+      "cardinal": "en",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {
+        "reason": "sample",
+        "version": "sample"
+      },
+      "locale": "en-US",
+      "logical_expected": "the record for ⁨sample⁩ could not be checked (⁨sample⁩), so nothing it claims is shown here.",
+      "message_id": "trust.product.recordunavailable",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"en-US\", \"trust.product.recordunavailable\", [[\"reason\", \"sample\"], [\"version\", \"sample\"]])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e70726f647563742e7265636f7264756e617661696c61626c65",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [
+          {
             "name": "product",
             "type": "string",
             "value": "sample"
@@ -24126,7 +24214,7 @@
         "version": "sample"
       },
       "locale": "en-US",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. superseded entries like this one are not assigned their own freshness window — only the current tip of the chain carries a separately signed freshness assertion. this entry's own signature remains exactly as published and is independently verifiable today.",
+      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. superseded entries like this one are not assigned their own freshness window; only the current tip of the chain carries a separately signed freshness assertion. this entry's own signature remains exactly as published and is independently verifiable today.",
       "message_id": "trust.vocab.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"en-US\", \"trust.vocab.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"version\", \"sample\"]])",
@@ -26856,7 +26944,7 @@
         "version": "sample"
       },
       "locale": "es-419",
-      "logical_expected": "este es el registro firmado de ⁨sample⁩ ⁨sample⁩, publicado el ⁨sample⁩. sol pbc lo firmó como válido hasta ⁨sample⁩; esa ventana ya venció, y la cadena v1 a la que pertenece este registro está cerrada, así que ningún registro v1 posterior la renueva. el registro y su firma siguen exactamente como se publicaron y se pueden verificar hoy.",
+      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, and the v1 chain this record belongs to is closed, so no newer v1 pointer renews it. the record and its signature remain exactly as published and remain verifiable today.",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish1",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"es-419\", \"trust.copy.thisisthesignedrecordofproductversionpublish1\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -26912,7 +27000,7 @@
         "version": "sample"
       },
       "locale": "es-419",
-      "logical_expected": "este es el registro firmado de ⁨sample⁩ ⁨sample⁩, publicado el ⁨sample⁩. sol pbc lo firmó como válido hasta ⁨sample⁩; esa ventana ya venció, lo que refleja nuestra pausa de publicación, no un problema del registro en sí. el registro y su firma siguen exactamente como se publicaron y se pueden verificar hoy.",
+      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, which reflects our publication pause, not a problem with the record itself. the record and its signature remain exactly as published and remain verifiable today.",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"es-419\", \"trust.copy.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -29074,7 +29162,7 @@
         "version": "sample"
       },
       "locale": "es-419",
-      "logical_expected": "publicación en pausa · no hay registros en este índice",
+      "logical_expected": "publication paused · no records in this register",
       "message_id": "trust.home.registerrow",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"es-419\", \"trust.home.registerrow\", [[\"date\", \"sample\"], [\"state\", \"empty\"], [\"version\", \"sample\"]])",
@@ -33767,6 +33855,50 @@
       "call_contract": {
         "arguments": [
           {
+            "name": "version",
+            "type": "string",
+            "value": "sample"
+          },
+          {
+            "name": "reason",
+            "type": "string",
+            "value": "sample"
+          }
+        ],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.product.recordunavailable\u0004m74727573742e70726f647563742e7265636f7264756e617661696c61626c65",
+        "gettext_plural_key": "m74727573742e70726f647563742e7265636f7264756e617661696c61626c65_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "es-419",
+        "message_id": "trust.product.recordunavailable",
+        "resource_key": "m74727573742e70726f647563742e7265636f7264756e617661696c61626c65",
+        "signed_quantity": null
+      },
+      "cardinal": "one-many",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {
+        "reason": "sample",
+        "version": "sample"
+      },
+      "locale": "es-419",
+      "logical_expected": "the record for ⁨sample⁩ could not be checked (⁨sample⁩), so nothing it claims is shown here.",
+      "message_id": "trust.product.recordunavailable",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"es-419\", \"trust.product.recordunavailable\", [[\"reason\", \"sample\"], [\"version\", \"sample\"]])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e70726f647563742e7265636f7264756e617661696c61626c65",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [
+          {
             "name": "product",
             "type": "string",
             "value": "sample"
@@ -36416,7 +36548,7 @@
         "version": "sample"
       },
       "locale": "es-419",
-      "logical_expected": "este es el registro firmado de ⁨sample⁩ ⁨sample⁩, publicado el ⁨sample⁩. las entradas reemplazadas, como esta, no tienen un plazo de vigencia propio. solo la última entrada de la cadena tiene una declaración de vigencia con su propia firma. la firma de esta entrada sigue tal como se publicó y se puede verificar de forma independiente.",
+      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. superseded entries like this one are not assigned their own freshness window; only the current tip of the chain carries a separately signed freshness assertion. this entry's own signature remains exactly as published and is independently verifiable today.",
       "message_id": "trust.vocab.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"es-419\", \"trust.vocab.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"version\", \"sample\"]])",
@@ -39146,7 +39278,7 @@
         "version": "sample"
       },
       "locale": "fr",
-      "logical_expected": "voici la fiche signée pour ⁨sample⁩ ⁨sample⁩, publiée le ⁨sample⁩. sol pbc l’a signée avec une validité jusqu’au ⁨sample⁩. ce délai a expiré et la chaîne v1 à laquelle appartient la fiche est close, donc aucune fiche v1 ultérieure ne la renouvelle. la fiche et sa signature restent telles que publiées et sont toujours vérifiables.",
+      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, and the v1 chain this record belongs to is closed, so no newer v1 pointer renews it. the record and its signature remain exactly as published and remain verifiable today.",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish1",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"fr\", \"trust.copy.thisisthesignedrecordofproductversionpublish1\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -39202,7 +39334,7 @@
         "version": "sample"
       },
       "locale": "fr",
-      "logical_expected": "voici la fiche signée pour ⁨sample⁩ ⁨sample⁩, publiée le ⁨sample⁩. sol pbc l’a signée avec une validité jusqu’au ⁨sample⁩. ce délai a expiré en raison de la suspension des publications. cela n’indique aucun problème avec la fiche elle-même. la fiche et sa signature restent telles que publiées et sont toujours vérifiables.",
+      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, which reflects our publication pause, not a problem with the record itself. the record and its signature remain exactly as published and remain verifiable today.",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"fr\", \"trust.copy.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -41364,7 +41496,7 @@
         "version": "sample"
       },
       "locale": "fr",
-      "logical_expected": "publication suspendue · aucune fiche dans ce registre",
+      "logical_expected": "publication paused · no records in this register",
       "message_id": "trust.home.registerrow",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"fr\", \"trust.home.registerrow\", [[\"date\", \"sample\"], [\"state\", \"empty\"], [\"version\", \"sample\"]])",
@@ -46057,6 +46189,50 @@
       "call_contract": {
         "arguments": [
           {
+            "name": "version",
+            "type": "string",
+            "value": "sample"
+          },
+          {
+            "name": "reason",
+            "type": "string",
+            "value": "sample"
+          }
+        ],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.product.recordunavailable\u0004m74727573742e70726f647563742e7265636f7264756e617661696c61626c65",
+        "gettext_plural_key": "m74727573742e70726f647563742e7265636f7264756e617661696c61626c65_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "fr",
+        "message_id": "trust.product.recordunavailable",
+        "resource_key": "m74727573742e70726f647563742e7265636f7264756e617661696c61626c65",
+        "signed_quantity": null
+      },
+      "cardinal": "one-zero-many",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {
+        "reason": "sample",
+        "version": "sample"
+      },
+      "locale": "fr",
+      "logical_expected": "the record for ⁨sample⁩ could not be checked (⁨sample⁩), so nothing it claims is shown here.",
+      "message_id": "trust.product.recordunavailable",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"fr\", \"trust.product.recordunavailable\", [[\"reason\", \"sample\"], [\"version\", \"sample\"]])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e70726f647563742e7265636f7264756e617661696c61626c65",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [
+          {
             "name": "product",
             "type": "string",
             "value": "sample"
@@ -48706,7 +48882,7 @@
         "version": "sample"
       },
       "locale": "fr",
-      "logical_expected": "voici la fiche signée pour ⁨sample⁩ ⁨sample⁩, publiée le ⁨sample⁩. les entrées dépassées comme celle-ci n’ont pas de période d’actualité qui leur soit propre. seule la dernière entrée de la chaîne porte une déclaration d’actualité signée séparément. la signature propre à cette entrée reste identique à celle publiée et peut être vérifiée indépendamment aujourd’hui.",
+      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. superseded entries like this one are not assigned their own freshness window; only the current tip of the chain carries a separately signed freshness assertion. this entry's own signature remains exactly as published and is independently verifiable today.",
       "message_id": "trust.vocab.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"fr\", \"trust.vocab.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"version\", \"sample\"]])",
@@ -51436,7 +51612,7 @@
         "version": "sample"
       },
       "locale": "hi",
-      "logical_expected": "यह ⁨sample⁩ ⁨sample⁩ का हस्ताक्षरित रिकॉर्ड है। इसे ⁨sample⁩ को प्रकाशित किया गया। sol pbc ने हस्ताक्षर करके इसे ⁨sample⁩ तक वैध बताया था। वह अवधि बीत चुकी है और इस रिकॉर्ड की v1 शृंखला बंद है, इसलिए बाद का कोई v1 रिकॉर्ड इसकी वैधता नहीं बढ़ाता। रिकॉर्ड और हस्ताक्षर ठीक उसी रूप में हैं जिस रूप में वे प्रकाशित हुए थे, और आज भी सत्यापित किए जा सकते हैं।",
+      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, and the v1 chain this record belongs to is closed, so no newer v1 pointer renews it. the record and its signature remain exactly as published and remain verifiable today.",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish1",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"hi\", \"trust.copy.thisisthesignedrecordofproductversionpublish1\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -51492,7 +51668,7 @@
         "version": "sample"
       },
       "locale": "hi",
-      "logical_expected": "यह ⁨sample⁩ ⁨sample⁩ का हस्ताक्षरित रिकॉर्ड है। इसे ⁨sample⁩ को प्रकाशित किया गया। sol pbc ने हस्ताक्षर करके इसे ⁨sample⁩ तक वैध बताया था। वह अवधि बीत चुकी है। इसकी वजह प्रकाशन का रुकना है। रिकॉर्ड में कोई समस्या नहीं है। रिकॉर्ड और हस्ताक्षर ठीक उसी रूप में हैं जिस रूप में वे प्रकाशित हुए थे, और आज भी सत्यापित किए जा सकते हैं।",
+      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, which reflects our publication pause, not a problem with the record itself. the record and its signature remain exactly as published and remain verifiable today.",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"hi\", \"trust.copy.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -53654,7 +53830,7 @@
         "version": "sample"
       },
       "locale": "hi",
-      "logical_expected": "प्रकाशन रुका है · इस रजिस्टर में कोई रिकॉर्ड नहीं है",
+      "logical_expected": "publication paused · no records in this register",
       "message_id": "trust.home.registerrow",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"hi\", \"trust.home.registerrow\", [[\"date\", \"sample\"], [\"state\", \"empty\"], [\"version\", \"sample\"]])",
@@ -58347,6 +58523,50 @@
       "call_contract": {
         "arguments": [
           {
+            "name": "version",
+            "type": "string",
+            "value": "sample"
+          },
+          {
+            "name": "reason",
+            "type": "string",
+            "value": "sample"
+          }
+        ],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.product.recordunavailable\u0004m74727573742e70726f647563742e7265636f7264756e617661696c61626c65",
+        "gettext_plural_key": "m74727573742e70726f647563742e7265636f7264756e617661696c61626c65_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "hi",
+        "message_id": "trust.product.recordunavailable",
+        "resource_key": "m74727573742e70726f647563742e7265636f7264756e617661696c61626c65",
+        "signed_quantity": null
+      },
+      "cardinal": "one-zero",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {
+        "reason": "sample",
+        "version": "sample"
+      },
+      "locale": "hi",
+      "logical_expected": "the record for ⁨sample⁩ could not be checked (⁨sample⁩), so nothing it claims is shown here.",
+      "message_id": "trust.product.recordunavailable",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"hi\", \"trust.product.recordunavailable\", [[\"reason\", \"sample\"], [\"version\", \"sample\"]])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e70726f647563742e7265636f7264756e617661696c61626c65",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [
+          {
             "name": "product",
             "type": "string",
             "value": "sample"
@@ -60996,7 +61216,7 @@
         "version": "sample"
       },
       "locale": "hi",
-      "logical_expected": "यह ⁨sample⁩ ⁨sample⁩ का हस्ताक्षरित रिकॉर्ड है। इसे ⁨sample⁩ को प्रकाशित किया गया। इस तरह की पुरानी प्रविष्टियों की अपनी ताज़गी अवधि तय नहीं होती। सिर्फ़ शृंखला की मौजूदा आखिरी प्रविष्टि के ताज़ा होने का दावा अलग से हस्ताक्षरित है। इस प्रविष्टि का अपना हस्ताक्षर जस का तस है और आज भी स्वतंत्र रूप से सत्यापित किया जा सकता है।",
+      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. superseded entries like this one are not assigned their own freshness window; only the current tip of the chain carries a separately signed freshness assertion. this entry's own signature remains exactly as published and is independently verifiable today.",
       "message_id": "trust.vocab.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"hi\", \"trust.vocab.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"version\", \"sample\"]])",
@@ -63726,7 +63946,7 @@
         "version": "sample"
       },
       "locale": "it",
-      "logical_expected": "questo è il registro firmato di ⁨sample⁩ ⁨sample⁩, pubblicato ⁨sample⁩. sol pbc l'ha firmato come valido fino a ⁨sample⁩; quella finestra è scaduta da allora, e la catena v1 a cui questo registro appartiene è chiusa, quindi nessun registro v1 successivo lo rinnova. il registro e la sua firma restano esattamente come pubblicati e restano verificabili oggi.",
+      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, and the v1 chain this record belongs to is closed, so no newer v1 pointer renews it. the record and its signature remain exactly as published and remain verifiable today.",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish1",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"it\", \"trust.copy.thisisthesignedrecordofproductversionpublish1\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -63782,7 +64002,7 @@
         "version": "sample"
       },
       "locale": "it",
-      "logical_expected": "questo è il registro firmato di ⁨sample⁩ ⁨sample⁩, pubblicato ⁨sample⁩. sol pbc l'ha firmato come valido fino a ⁨sample⁩; quella finestra è scaduta da allora, il che riflette la nostra pausa della pubblicazione, non un problema del registro stesso. il registro e la sua firma restano esattamente come pubblicati e restano verificabili oggi.",
+      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, which reflects our publication pause, not a problem with the record itself. the record and its signature remain exactly as published and remain verifiable today.",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"it\", \"trust.copy.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -65944,7 +66164,7 @@
         "version": "sample"
       },
       "locale": "it",
-      "logical_expected": "pubblicazione in pausa · nessun registro in questo albo",
+      "logical_expected": "publication paused · no records in this register",
       "message_id": "trust.home.registerrow",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"it\", \"trust.home.registerrow\", [[\"date\", \"sample\"], [\"state\", \"empty\"], [\"version\", \"sample\"]])",
@@ -70637,6 +70857,50 @@
       "call_contract": {
         "arguments": [
           {
+            "name": "version",
+            "type": "string",
+            "value": "sample"
+          },
+          {
+            "name": "reason",
+            "type": "string",
+            "value": "sample"
+          }
+        ],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.product.recordunavailable\u0004m74727573742e70726f647563742e7265636f7264756e617661696c61626c65",
+        "gettext_plural_key": "m74727573742e70726f647563742e7265636f7264756e617661696c61626c65_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "it",
+        "message_id": "trust.product.recordunavailable",
+        "resource_key": "m74727573742e70726f647563742e7265636f7264756e617661696c61626c65",
+        "signed_quantity": null
+      },
+      "cardinal": "one-many",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {
+        "reason": "sample",
+        "version": "sample"
+      },
+      "locale": "it",
+      "logical_expected": "the record for ⁨sample⁩ could not be checked (⁨sample⁩), so nothing it claims is shown here.",
+      "message_id": "trust.product.recordunavailable",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"it\", \"trust.product.recordunavailable\", [[\"reason\", \"sample\"], [\"version\", \"sample\"]])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e70726f647563742e7265636f7264756e617661696c61626c65",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [
+          {
             "name": "product",
             "type": "string",
             "value": "sample"
@@ -73286,7 +73550,7 @@
         "version": "sample"
       },
       "locale": "it",
-      "logical_expected": "questo è il registro firmato di ⁨sample⁩ ⁨sample⁩, pubblicato il ⁨sample⁩. le voci superate, come questa, non hanno un periodo di validità proprio. solo l'ultima voce della catena ha una dichiarazione di attualità firmata separatamente. la firma di questa voce è rimasta com'è stata pubblicata e si può verificare ancora oggi in modo indipendente.",
+      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. superseded entries like this one are not assigned their own freshness window; only the current tip of the chain carries a separately signed freshness assertion. this entry's own signature remains exactly as published and is independently verifiable today.",
       "message_id": "trust.vocab.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"it\", \"trust.vocab.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"version\", \"sample\"]])",
@@ -76016,7 +76280,7 @@
         "version": "sample"
       },
       "locale": "my",
-      "logical_expected": "⁨sample⁩ တွင် ထုတ်ပြန်ခဲ့သည့် ⁨sample⁩ ⁨sample⁩ ၏ လက်မှတ်ထိုးမှတ်တမ်း ဖြစ်သည်။ ⁨sample⁩ အထိ အကျုံးဝင်သည်ဟု sol pbc က လက်မှတ်ထိုးထားသည်။ ထိုကာလက ကျော်လွန်ပြီး မှတ်တမ်းပါဝင်သည့် v1 ကွင်းဆက်ကိုလည်း ပိတ်ထားသဖြင့် နောက်ထပ် v1 မှတ်တမ်းနှင့် သက်တမ်းမတိုးတော့ပါ။ မှတ်တမ်းနှင့် လက်မှတ်က ထုတ်ပြန်ခဲ့သည့်အတိုင်း ရှိနေပြီး ယနေ့လည်း စစ်ဆေးအတည်ပြုနိုင်သည်။",
+      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, and the v1 chain this record belongs to is closed, so no newer v1 pointer renews it. the record and its signature remain exactly as published and remain verifiable today.",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish1",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"my\", \"trust.copy.thisisthesignedrecordofproductversionpublish1\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -76072,7 +76336,7 @@
         "version": "sample"
       },
       "locale": "my",
-      "logical_expected": "⁨sample⁩ တွင် ထုတ်ပြန်ခဲ့သည့် ⁨sample⁩ ⁨sample⁩ ၏ လက်မှတ်ထိုးမှတ်တမ်း ဖြစ်သည်။ ⁨sample⁩ အထိ အကျုံးဝင်သည်ဟု sol pbc က လက်မှတ်ထိုးထားသည်။ ထိုကာလက ကျော်လွန်ပြီးပြီ။ ထုတ်ပြန်မှု ခဏရပ်ထားခြင်းကြောင့် ဖြစ်ပြီး မှတ်တမ်းကိုယ်တိုင်တွင် ပြဿနာရှိသောကြောင့် မဟုတ်ပါ။ မှတ်တမ်းနှင့် လက်မှတ်က ထုတ်ပြန်ခဲ့သည့်အတိုင်း ရှိနေပြီး ယနေ့လည်း စစ်ဆေးအတည်ပြုနိုင်သည်။",
+      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, which reflects our publication pause, not a problem with the record itself. the record and its signature remain exactly as published and remain verifiable today.",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"my\", \"trust.copy.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -78234,7 +78498,7 @@
         "version": "sample"
       },
       "locale": "my",
-      "logical_expected": "ထုတ်ပြန်မှု ရပ်ထားသည် · ဤစာရင်းတွင် မှတ်တမ်းမရှိ",
+      "logical_expected": "publication paused · no records in this register",
       "message_id": "trust.home.registerrow",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"my\", \"trust.home.registerrow\", [[\"date\", \"sample\"], [\"state\", \"empty\"], [\"version\", \"sample\"]])",
@@ -82927,6 +83191,50 @@
       "call_contract": {
         "arguments": [
           {
+            "name": "version",
+            "type": "string",
+            "value": "sample"
+          },
+          {
+            "name": "reason",
+            "type": "string",
+            "value": "sample"
+          }
+        ],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.product.recordunavailable\u0004m74727573742e70726f647563742e7265636f7264756e617661696c61626c65",
+        "gettext_plural_key": "m74727573742e70726f647563742e7265636f7264756e617661696c61626c65_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "my",
+        "message_id": "trust.product.recordunavailable",
+        "resource_key": "m74727573742e70726f647563742e7265636f7264756e617661696c61626c65",
+        "signed_quantity": null
+      },
+      "cardinal": "other",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {
+        "reason": "sample",
+        "version": "sample"
+      },
+      "locale": "my",
+      "logical_expected": "the record for ⁨sample⁩ could not be checked (⁨sample⁩), so nothing it claims is shown here.",
+      "message_id": "trust.product.recordunavailable",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"my\", \"trust.product.recordunavailable\", [[\"reason\", \"sample\"], [\"version\", \"sample\"]])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e70726f647563742e7265636f7264756e617661696c61626c65",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [
+          {
             "name": "product",
             "type": "string",
             "value": "sample"
@@ -85576,7 +85884,7 @@
         "version": "sample"
       },
       "locale": "my",
-      "logical_expected": "⁨sample⁩ တွင် ထုတ်ပြန်ခဲ့သည့် ⁨sample⁩ ⁨sample⁩ ၏ လက်မှတ်ထိုးမှတ်တမ်း ဖြစ်သည်။ အသစ်တစ်ခုနှင့် အစားထိုးခံထားရသည့် ဤကဲ့သို့ ထည့်သွင်းချက်များတွင် သီးခြား လတ်ဆတ်မှုကာလ မသတ်မှတ်ပါ။ ကွင်းဆက်၏ လက်ရှိအဆုံးတွင်သာ သီးခြား လက်မှတ်ထိုးထားသည့် လတ်ဆတ်မှု အတည်ပြုချက် ပါသည်။ ဤထည့်သွင်းချက်၏ လက်မှတ်သည် ထုတ်ပြန်ခဲ့သည့်အတိုင်း ရှိနေပြီး ယနေ့တိုင် သီးခြား စစ်ဆေးအတည်ပြုနိုင်သည်။",
+      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. superseded entries like this one are not assigned their own freshness window; only the current tip of the chain carries a separately signed freshness assertion. this entry's own signature remains exactly as published and is independently verifiable today.",
       "message_id": "trust.vocab.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"my\", \"trust.vocab.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"version\", \"sample\"]])",
@@ -88306,7 +88614,7 @@
         "version": "sample"
       },
       "locale": "te",
-      "logical_expected": "ఇది ⁨sample⁩ ⁨sample⁩ సంతకం చేసిన నమోదు. ప్రచురణ: ⁨sample⁩. ⁨sample⁩ వరకు చెల్లుతుందని sol pbc సంతకం చేసింది. ఆ గడువు ముగిసింది. ఈ నమోదు ఉన్న v1 గొలుసు ముగిసింది కాబట్టి దాని గడువును పొడిగించే తదుపరి v1 నమోదు లేదు. నమోదు, సంతకం ప్రచురించినట్లే ఉన్నాయి. ఇప్పటికీ ధృవీకరించవచ్చు.",
+      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, and the v1 chain this record belongs to is closed, so no newer v1 pointer renews it. the record and its signature remain exactly as published and remain verifiable today.",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish1",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"te\", \"trust.copy.thisisthesignedrecordofproductversionpublish1\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -88362,7 +88670,7 @@
         "version": "sample"
       },
       "locale": "te",
-      "logical_expected": "ఇది ⁨sample⁩ ⁨sample⁩ సంతకం చేసిన నమోదు, ప్రచురణ ⁨sample⁩. ⁨sample⁩ వరకు చెల్లుతుందని sol pbc సంతకం చేసింది; ఆ కాలం ఇప్పుడు దాటిపోయింది, అది మా ప్రచురణ ఆపును చూపిస్తుంది, నమోదులో సమస్య కాదు. నమోదు మరియు దాని సంతకం ప్రచురించినట్లే ఉన్నాయి, ఈ రోజూ ధృవీకరించగలం.",
+      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, which reflects our publication pause, not a problem with the record itself. the record and its signature remain exactly as published and remain verifiable today.",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"te\", \"trust.copy.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -90524,7 +90832,7 @@
         "version": "sample"
       },
       "locale": "te",
-      "logical_expected": "ప్రచురణ నిలిపివేయబడింది · ఈ రిజిస్టర్‌లో నమోదులు లేవు",
+      "logical_expected": "publication paused · no records in this register",
       "message_id": "trust.home.registerrow",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"te\", \"trust.home.registerrow\", [[\"date\", \"sample\"], [\"state\", \"empty\"], [\"version\", \"sample\"]])",
@@ -95217,6 +95525,50 @@
       "call_contract": {
         "arguments": [
           {
+            "name": "version",
+            "type": "string",
+            "value": "sample"
+          },
+          {
+            "name": "reason",
+            "type": "string",
+            "value": "sample"
+          }
+        ],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.product.recordunavailable\u0004m74727573742e70726f647563742e7265636f7264756e617661696c61626c65",
+        "gettext_plural_key": "m74727573742e70726f647563742e7265636f7264756e617661696c61626c65_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "te",
+        "message_id": "trust.product.recordunavailable",
+        "resource_key": "m74727573742e70726f647563742e7265636f7264756e617661696c61626c65",
+        "signed_quantity": null
+      },
+      "cardinal": "en",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {
+        "reason": "sample",
+        "version": "sample"
+      },
+      "locale": "te",
+      "logical_expected": "the record for ⁨sample⁩ could not be checked (⁨sample⁩), so nothing it claims is shown here.",
+      "message_id": "trust.product.recordunavailable",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"te\", \"trust.product.recordunavailable\", [[\"reason\", \"sample\"], [\"version\", \"sample\"]])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e70726f647563742e7265636f7264756e617661696c61626c65",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [
+          {
             "name": "product",
             "type": "string",
             "value": "sample"
@@ -97866,7 +98218,7 @@
         "version": "sample"
       },
       "locale": "te",
-      "logical_expected": "ఇది ⁨sample⁩ ⁨sample⁩ సంతకం చేసిన నమోదు. ప్రచురణ: ⁨sample⁩. తర్వాతి ఎంట్రీలు వచ్చినప్పుడు ఇలాంటి ఎంట్రీలకు సొంత తాజాదన గడువు ఉండదు. గొలుసులోని తాజా ఎంట్రీకే విడిగా సంతకం చేసిన తాజాదన ప్రకటన ఉంటుంది. ఈ ఎంట్రీ సంతకం ప్రచురించినట్లే ఉంది. ఇప్పటికీ స్వతంత్రంగా ధృవీకరించవచ్చు.",
+      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. superseded entries like this one are not assigned their own freshness window; only the current tip of the chain carries a separately signed freshness assertion. this entry's own signature remains exactly as published and is independently verifiable today.",
       "message_id": "trust.vocab.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"te\", \"trust.vocab.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"version\", \"sample\"]])",
@@ -100596,7 +100948,7 @@
         "version": "sample"
       },
       "locale": "th",
-      "logical_expected": "นี่คือรายการที่ลงลายเซ็นของ ⁨sample⁩ ⁨sample⁩ เผยแพร่เมื่อ ⁨sample⁩ sol pbc ลงลายเซ็นรับรองถึง ⁨sample⁩ ช่วงเวลานั้นสิ้นสุดแล้ว และสายโซ่ v1 ที่รายการนี้อยู่ก็ปิดแล้ว จึงไม่มีรายการ v1 หลังจากนี้มาต่ออายุ รายการกับลายเซ็นยังคงตรงตามที่เผยแพร่และตรวจสอบได้ในวันนี้",
+      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, and the v1 chain this record belongs to is closed, so no newer v1 pointer renews it. the record and its signature remain exactly as published and remain verifiable today.",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish1",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"th\", \"trust.copy.thisisthesignedrecordofproductversionpublish1\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -100652,7 +101004,7 @@
         "version": "sample"
       },
       "locale": "th",
-      "logical_expected": "นี่คือรายการที่ลงลายเซ็นของ ⁨sample⁩ ⁨sample⁩ เผยแพร่เมื่อ ⁨sample⁩ sol pbc ลงลายเซ็นรับรองถึง ⁨sample⁩ ช่วงเวลานั้นสิ้นสุดแล้วเพราะเราพักการเผยแพร่ รายการเองไม่ได้มีปัญหา รายการกับลายเซ็นยังคงตรงตามที่เผยแพร่และตรวจสอบได้ในวันนี้",
+      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, which reflects our publication pause, not a problem with the record itself. the record and its signature remain exactly as published and remain verifiable today.",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"th\", \"trust.copy.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -102814,7 +103166,7 @@
         "version": "sample"
       },
       "locale": "th",
-      "logical_expected": "พักการเผยแพร่ · ไม่มีรายการในทะเบียนนี้",
+      "logical_expected": "publication paused · no records in this register",
       "message_id": "trust.home.registerrow",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"th\", \"trust.home.registerrow\", [[\"date\", \"sample\"], [\"state\", \"empty\"], [\"version\", \"sample\"]])",
@@ -107507,6 +107859,50 @@
       "call_contract": {
         "arguments": [
           {
+            "name": "version",
+            "type": "string",
+            "value": "sample"
+          },
+          {
+            "name": "reason",
+            "type": "string",
+            "value": "sample"
+          }
+        ],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.product.recordunavailable\u0004m74727573742e70726f647563742e7265636f7264756e617661696c61626c65",
+        "gettext_plural_key": "m74727573742e70726f647563742e7265636f7264756e617661696c61626c65_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "th",
+        "message_id": "trust.product.recordunavailable",
+        "resource_key": "m74727573742e70726f647563742e7265636f7264756e617661696c61626c65",
+        "signed_quantity": null
+      },
+      "cardinal": "other",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {
+        "reason": "sample",
+        "version": "sample"
+      },
+      "locale": "th",
+      "logical_expected": "the record for ⁨sample⁩ could not be checked (⁨sample⁩), so nothing it claims is shown here.",
+      "message_id": "trust.product.recordunavailable",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"th\", \"trust.product.recordunavailable\", [[\"reason\", \"sample\"], [\"version\", \"sample\"]])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e70726f647563742e7265636f7264756e617661696c61626c65",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [
+          {
             "name": "product",
             "type": "string",
             "value": "sample"
@@ -110156,7 +110552,7 @@
         "version": "sample"
       },
       "locale": "th",
-      "logical_expected": "นี่คือรายการที่ลงลายเซ็นของ ⁨sample⁩ ⁨sample⁩ เผยแพร่เมื่อ ⁨sample⁩ รายการที่มีรายการใหม่มาแทนแล้วจะไม่มีช่วงยืนยันความเป็นปัจจุบันของตัวเอง มีเฉพาะรายการล่าสุดของสายโซ่ที่มีคำยืนยันความเป็นปัจจุบันพร้อมลายเซ็นแยก ลายเซ็นของรายการนี้ยังตรงตามที่เผยแพร่และตรวจสอบแยกได้ในวันนี้",
+      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. superseded entries like this one are not assigned their own freshness window; only the current tip of the chain carries a separately signed freshness assertion. this entry's own signature remains exactly as published and is independently verifiable today.",
       "message_id": "trust.vocab.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"th\", \"trust.vocab.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"version\", \"sample\"]])",
@@ -112886,7 +113282,7 @@
         "version": "sample"
       },
       "locale": "zh-Hans",
-      "logical_expected": "这是 ⁨sample⁩ ⁨sample⁩ 的已签名记录，公布于 ⁨sample⁩。sol pbc 签名确认其有效期截至 ⁨sample⁩。该期限已过，而此记录所在的 v1 链已经关闭，因此不会有后续 v1 记录续期。记录和签名均保持公布时的原样，今天仍可验证。",
+      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, and the v1 chain this record belongs to is closed, so no newer v1 pointer renews it. the record and its signature remain exactly as published and remain verifiable today.",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish1",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"zh-Hans\", \"trust.copy.thisisthesignedrecordofproductversionpublish1\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -112942,7 +113338,7 @@
         "version": "sample"
       },
       "locale": "zh-Hans",
-      "logical_expected": "这是 ⁨sample⁩ ⁨sample⁩ 的已签名记录，公布于 ⁨sample⁩。sol pbc 签名确认其有效期截至 ⁨sample⁩。该期限已过，原因是我们暂停了公布，并非记录本身有问题。记录和签名均保持公布时的原样，今天仍可验证。",
+      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, which reflects our publication pause, not a problem with the record itself. the record and its signature remain exactly as published and remain verifiable today.",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"zh-Hans\", \"trust.copy.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -115104,7 +115500,7 @@
         "version": "sample"
       },
       "locale": "zh-Hans",
-      "logical_expected": "公布已暂停 · 此登记册中无记录",
+      "logical_expected": "publication paused · no records in this register",
       "message_id": "trust.home.registerrow",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"zh-Hans\", \"trust.home.registerrow\", [[\"date\", \"sample\"], [\"state\", \"empty\"], [\"version\", \"sample\"]])",
@@ -119797,6 +120193,50 @@
       "call_contract": {
         "arguments": [
           {
+            "name": "version",
+            "type": "string",
+            "value": "sample"
+          },
+          {
+            "name": "reason",
+            "type": "string",
+            "value": "sample"
+          }
+        ],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.product.recordunavailable\u0004m74727573742e70726f647563742e7265636f7264756e617661696c61626c65",
+        "gettext_plural_key": "m74727573742e70726f647563742e7265636f7264756e617661696c61626c65_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "zh-Hans",
+        "message_id": "trust.product.recordunavailable",
+        "resource_key": "m74727573742e70726f647563742e7265636f7264756e617661696c61626c65",
+        "signed_quantity": null
+      },
+      "cardinal": "other",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {
+        "reason": "sample",
+        "version": "sample"
+      },
+      "locale": "zh-Hans",
+      "logical_expected": "the record for ⁨sample⁩ could not be checked (⁨sample⁩), so nothing it claims is shown here.",
+      "message_id": "trust.product.recordunavailable",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"zh-Hans\", \"trust.product.recordunavailable\", [[\"reason\", \"sample\"], [\"version\", \"sample\"]])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e70726f647563742e7265636f7264756e617661696c61626c65",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [
+          {
             "name": "product",
             "type": "string",
             "value": "sample"
@@ -122446,7 +122886,7 @@
         "version": "sample"
       },
       "locale": "zh-Hans",
-      "logical_expected": "这是 ⁨sample⁩ ⁨sample⁩ 的已签名记录，公布于 ⁨sample⁩。这类已被后续记录取代的条目没有各自的时效期限。只有链上最新一条记录附有单独签名的时效声明。此条目的签名保持公布时的原样，今天仍可独立验证。",
+      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. superseded entries like this one are not assigned their own freshness window; only the current tip of the chain carries a separately signed freshness assertion. this entry's own signature remains exactly as published and is independently verifiable today.",
       "message_id": "trust.vocab.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"zh-Hans\", \"trust.vocab.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"version\", \"sample\"]])",

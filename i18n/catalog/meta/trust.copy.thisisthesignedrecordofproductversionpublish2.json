@@ -27,7 +27,7 @@
   ],
   "format_intent": "text",
   "max_length": 276,
-  "source_revision": "c068bc38346a397d0317feafe2b5eb8629c323b77543ec4acc729ed5ead092cc",
+  "source_revision": "cc5120a2bd9a149fbb1d027e4efb52cd560a3ad626a366eebb85a993c3bcfa8c",
   "risk": "routine",
   "auto_merge": true
 }

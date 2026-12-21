@@ -85,6 +85,7 @@ import {
 	PRODUCT_PLAIN_SUMMARY_A,
 	PRODUCT_PLAIN_SUMMARY_B,
 	PRODUCT_RECORD_FAILED,
+	PRODUCT_RECORD_UNAVAILABLE,
 	SOFTWARE_UNMAPPED_PRODUCTS,
 	V2_EXPIRED,
 	V2_UNVERIFIED,
@@ -307,7 +308,10 @@ function shell(args: {
 						if (last) {
 							return `<li><span aria-current="page">${trustedText(c.label)}</span></li>`;
 						}
-						const target = href(c.href ?? "/");
+						if (c.href === undefined) {
+							return `<li><span>${trustedText(c.label)}</span></li>`;
+						}
+						const target = href(c.href);
 						return `<li><a href="${escapeHtml(target)}">${trustedText(c.label)}</a></li>`;
 					})
 					.join("")}</ol></nav>`
@@ -388,7 +392,7 @@ function appRecordStatus(v2: V2Model, slug: ProductSlug): AppRecordStatus {
 		return {
 			kind: "register",
 			tone: "neutral",
-			label: t("trust.vocab.notattempted"),
+			label: t("trust.page.norecordsinthisregister"),
 		};
 	}
 	if (v2.state === "unverified") {
@@ -473,9 +477,9 @@ function publicationOverride(
 	if (v2.state === "absent") return undefined;
 	if (v2.state === "unverified") {
 		return {
-			kind: "declaration",
+			kind: "verifier",
 			label: stateV2NotChecked(),
-			tone: "neutral",
+			tone: "warn",
 			basis: unverifiedReason(v2),
 		};
 	}
@@ -984,10 +988,15 @@ function v2RecordsSection(
 			);
 			continue;
 		}
-		const failed = substituteCopy(PRODUCT_RECORD_FAILED, {
-			version: entry.version,
-			reason: readerReason(entry.verification.reasonCode),
-		});
+		const failed = substituteCopy(
+			entry.verification.state === "invalid"
+				? PRODUCT_RECORD_FAILED
+				: PRODUCT_RECORD_UNAVAILABLE,
+			{
+				version: entry.version,
+				reason: readerReason(entry.verification.reasonCode),
+			},
+		);
 		items.push(
 			`<li><span class="v">${untrustedText(entry.version)}</span> · ${kindTag("verifier")} ${stateSpan(verificationTone(entry.verification.state), trustedText(entry.verification.state === "invalid" ? stateDidNotVerify() : stateCouldNotBeChecked()))}<div class="gap-note">${failed} <a href="${escapeHtml(href)}">${trustedText(t("trust.page.record"))}</a></div></li>`,
 		);
@@ -1102,6 +1111,18 @@ export function renderHome(
 				latest: `${kindTag("verifier")} ${stateSpan("warn", trustedText(stateCouldNotBeChecked()))}`,
 			};
 		}
+		const v2Entries = v2EntriesFor(v2, slug);
+		const v2HasFailedRelease = v2Entries.some(
+			(entry) =>
+				entry.kind === "release" && entry.verification.state !== "valid",
+		);
+		if (v2.state === "verified" && v2HasFailedRelease) {
+			const status = appRecordStatus(v2, slug);
+			return {
+				publication: `${kindTag(status.kind)} ${stateSpan(status.tone, trustedText(status.label))}`,
+				latest: trustedText(status.label),
+			};
+		}
 		if (tip === undefined) {
 			const hasFailure =
 				timeline?.some(
@@ -1113,6 +1134,13 @@ export function renderHome(
 					latest: trustedText(stateCouldNotBeChecked()),
 				};
 			}
+			if (v2.state === "verified" && v2Entries.length > 0) {
+				const status = appRecordStatus(v2, slug);
+				return {
+					publication: `${kindTag(status.kind)} ${stateSpan(status.tone, trustedText(status.label))}`,
+					latest: trustedText(status.label),
+				};
+			}
 			return {
 				publication: `${kindTag("register")} ${stateSpan("neutral", trustedText(t("trust.page.norecordsinthisregister")))}`,
 				latest: trustedText(t("trust.page.norecordsinthisregister")),
@@ -1122,6 +1150,13 @@ export function renderHome(
 			return {
 				publication: publicationCell(slug),
 				latest: `${kindTag("verifier")} ${stateSpan(verificationTone(tip.axes.verification.state), trustedText(verificationStateLabel(tip.axes.verification.state)))}`,
+			};
+		}
+		if (v2.state === "verified" && v2Entries.length > 0) {
+			const status = appRecordStatus(v2, slug);
+			return {
+				publication: publicationCell(slug),
+				latest: `${kindTag(status.kind)} ${stateSpan(status.tone, trustedText(status.label))}`,
 			};
 		}
 		return {
@@ -1205,6 +1240,15 @@ export function renderSoftwareIndex(
 			const status = appRecordStatus(v2, slug);
 			return `${kindTag(status.kind)} ${stateSpan(status.tone, trustedText(status.label))}`;
 		}
+		const v2Entries = v2EntriesFor(v2, slug);
+		const v2HasFailedRelease = v2Entries.some(
+			(entry) =>
+				entry.kind === "release" && entry.verification.state !== "valid",
+		);
+		if (v2.state === "verified" && v2HasFailedRelease) {
+			const status = appRecordStatus(v2, slug);
+			return `${kindTag(status.kind)} ${stateSpan(status.tone, trustedText(status.label))}`;
+		}
 		if (tip !== undefined) {
 			if (tip.axes.verification.state !== "valid") {
 				return `${kindTag("verifier")} ${stateSpan(verificationTone(tip.axes.verification.state), trustedText(verificationStateLabel(tip.axes.verification.state)))}`;
@@ -1219,6 +1263,10 @@ export function renderSoftwareIndex(
 			false;
 		if (v2.state === "unverified" || hasFailure) {
 			return `${kindTag("verifier")} ${stateSpan("warn", trustedText(stateCouldNotBeChecked()))}`;
+		}
+		if (v2.state === "verified" && v2Entries.length > 0) {
+			const status = appRecordStatus(v2, slug);
+			return `${kindTag(status.kind)} ${stateSpan(status.tone, trustedText(status.label))}`;
 		}
 		return `${kindTag("register")} ${stateSpan("neutral", trustedText(t("trust.page.norecordsinthisregister")))}`;
 	};
@@ -1235,7 +1283,7 @@ export function renderSoftwareIndex(
 	const unmapped = (() => {
 		if (v2.state !== "verified" || v2.unmappedProducts.length === 0) return "";
 		const note = substituteCopy(SOFTWARE_UNMAPPED_PRODUCTS, {
-			products: v2.unmappedProducts.join(", "),
+			products: andList(v2.unmappedProducts),
 		});
 		const links = v2.software
 			.filter((s) => s.slug === undefined && s.kind === "release")
@@ -1387,13 +1435,17 @@ ${v2RecordsSection(v2, product, undefined, ctx.linkPrefix)}
 ${product === "linux" ? appPageCoverage(v2, "linux", ctx.linkPrefix) : ""}
 <p>${summaryForProduct(product, subject.timeline, v2)}</p>
 ${productAxes(model, v2, product, subject, ctx.linkPrefix)}
-${proveColumns(
-	trustedText(productDoesProve(product)),
-	trustedText(productDoesNotProve(product)),
-	latestV2(v2, product) === undefined
-		? undefined
-		: { does: headingV1Proves(), doesNot: headingV1DoesNotProve() },
-)}${v2RecordsSection(v2, product, tip?.version, ctx.linkPrefix)}
+${
+	entryCount(subject.timeline) > 0
+		? proveColumns(
+				trustedText(productDoesProve(product)),
+				trustedText(productDoesNotProve(product)),
+				latestV2(v2, product) === undefined
+					? undefined
+					: { does: headingV1Proves(), doesNot: headingV1DoesNotProve() },
+			)
+		: ""
+}${v2RecordsSection(v2, product, tip?.version, ctx.linkPrefix)}
 <h2>${trustedText(timelineHeading)}</h2>
 ${timelineHtml(product, subject.timeline, ctx.linkPrefix)}
 <h2>${trustedText(t("trust.page.thederivedchainledger"))}</h2>
@@ -1497,7 +1549,7 @@ export function renderVersion(
 <h1>${trustedText(display)} <span class="mono">${untrustedText(entry.version)}</span>${tag}</h1>
 <p>${summary}</p>
 ${axisBlock(entry.axes, { keysHref: href("/keys/") }, publicationOverride(v2, entry.product))}
-${proveColumns(trustedText(versionDoesProve()), trustedText(versionDoesNotProve()))}
+${entry.axes.verification.state === "valid" ? proveColumns(trustedText(versionDoesProve()), trustedText(versionDoesNotProve())) : ""}
 <h2>${trustedText(t("trust.page.rawevidence"))}</h2>
 ${evidenceTable(evidenceRows(model, entry))}
 ${tech}
@@ -1546,10 +1598,15 @@ export function renderV2Version(
 		const bodyHtml =
 			record.verification.state !== "valid"
 				? `<p>${kindTag("verifier")} ${stateSpan(record.verification.state === "invalid" ? "danger" : "warn", trustedText(record.verification.state === "invalid" ? stateDidNotVerify() : stateCouldNotBeChecked()))}</p>
-<p>${substituteCopy(PRODUCT_RECORD_FAILED, {
-						version: record.version,
-						reason: readerReason(record.verification.reasonCode),
-					})}</p>`
+<p>${substituteCopy(
+						record.verification.state === "invalid"
+							? PRODUCT_RECORD_FAILED
+							: PRODUCT_RECORD_UNAVAILABLE,
+						{
+							version: record.version,
+							reason: readerReason(record.verification.reasonCode),
+						},
+					)}</p>`
 				: v2.state === "unverified"
 					? unverifiedCallout(v2)
 					: `<p>${kindTag("verifier")} ${stateSpan("warn", trustedText(stateV2NotChecked()))}</p>`;
@@ -1818,9 +1875,11 @@ export function renderKeys(
 	];
 	if (!v2Known(v2)) {
 		const status =
-			key === undefined || key.status === "active"
-				? trustedText(t("trust.page.active"))
-				: trustedText(t("trust.page.retired"));
+			key === undefined
+				? trustedText(t("trust.page.unavailable"))
+				: key.status === "active"
+					? trustedText(t("trust.page.active"))
+					: trustedText(t("trust.page.retired"));
 		const main = `
 <h1>${trustedText(t("trust.vocab.thev1signingkey"))}</h1>
 ${declaration({ kind: "declaration", text: keysRoleStatement() })}

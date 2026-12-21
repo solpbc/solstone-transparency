@@ -764,4 +764,76 @@ test("renderV2Version with unverified register avoids contradictory failure copy
 	expect(page).toContain("state-warn");
 	expect(page).not.toContain("the register did not verify");
 	expect(page).not.toContain('href="/software/journal/"');
+	expect(page).toContain("<li><span>synth-unlisted-app</span></li>");
+	expect(page).not.toContain('<a href="/">synth-unlisted-app</a>');
+});
+
+test("journal with failed v2 release surfaces verifier failure on home and software index", async () => {
+	const model = await v2For([
+		{ product: "solstone-journal", version: "2.0.1", signer: "unknown" } as {
+			product: string;
+			version: string;
+		},
+	]);
+	const home = handle("/", v1, model).body;
+	const journalRow = home.match(
+		/<tr><td><a href="\/software\/journal\/">[\s\S]*?<\/tr>/,
+	)?.[0];
+	expect(journalRow).toBeDefined();
+	expect(journalRow).toContain("kind-verifier");
+	expect(journalRow).toContain("state-danger");
+	expect(journalRow).not.toContain("no v2 record in this register");
+	const software = handle("/software/", v1, model).body;
+	expect(software).toContain("kind-verifier");
+	expect(software).toContain("state-danger");
+	expect(software).not.toContain(
+		'<span class="mono">1.0.22</span> latest recorded',
+	);
+});
+
+test("v2 unverified publicationOverride uses verifier warning and v2 unavailable copy stays distinct from invalid", async () => {
+	const home = handle("/", v1, expired).body;
+	const journalRow = home.match(
+		/<tr><td><a href="\/software\/journal\/">[\s\S]*?<\/tr>/,
+	)?.[0];
+	expect(journalRow).toBeDefined();
+	expect(journalRow).toContain("kind-verifier");
+	expect(journalRow).toContain(
+		'<span class="state state-warn">v2 register not checked</span>',
+	);
+	expect(journalRow).not.toContain("kind-declaration");
+	const raw = await v2For([
+		{ product: "solstone-windows", version: "2.0.1", signer: "unknown" } as {
+			product: string;
+			version: string;
+		},
+	]);
+	if (raw.state !== "verified") throw new Error("expected verified");
+	const invalidRec = raw.software.find(
+		(s) => s.kind === "release" && s.slug === "windows",
+	);
+	if (!invalidRec || invalidRec.kind !== "release") {
+		throw new Error("expected windows record");
+	}
+	const unavailModel: V2Model = {
+		...raw,
+		software: [
+			{
+				...invalidRec,
+				version: "2.0.0",
+				verification: {
+					state: "unavailable",
+					reason: "unavailable: synthetic",
+					reasonCode: "unavailable",
+					checkedAt: "2026-09-08T12:00:00Z",
+					provenance: { kind: "verifier", checkedAt: "2026-09-08T12:00:00Z" },
+				},
+			},
+		],
+	};
+	const verPage = handle("/software/windows/2.0.0/", v1, unavailModel).body;
+	expect(verPage).toContain("could not be checked");
+	expect(verPage).not.toContain("did not verify");
+	const absentSoftware = handle("/software/", v1, ABSENT_NO_PIN).body;
+	expect(absentSoftware).not.toContain("not attempted");
 });

@@ -142,9 +142,9 @@ trust.copy.theselinesarepublishedatmorethanonelocation = these lines are publish
 
 trust.copy.thisfiledescribesthev1chaininthev1chainsow = this file describes the v1 chain, in the v1 chain's own words, and is shown exactly as published.
 
-trust.copy.thisisthesignedrecordofproductversionpublish1 = this is the signed record of { $product } { $version }, published { $published_utc }. sol pbc signed it as valid through { $valid_until }; that window has since passed, and the v1 chain this record belongs to is closed, so no later v1 record renews it. the record and its signature remain exactly as published and remain verifiable today.
+trust.copy.thisisthesignedrecordofproductversionpublish1 = this is the signed record of { $product } { $version }, published { $published_utc }. the product's separately signed freshness pointer was valid through { $valid_until }; that window has since passed, and the v1 chain this record belongs to is closed, so no newer v1 pointer renews it. the record and its signature remain exactly as published and remain verifiable today.
 
-trust.copy.thisisthesignedrecordofproductversionpublish2 = this is the signed record of { $product } { $version }, published { $published_utc }. sol pbc signed it as valid through { $valid_until }; that window has since passed, which reflects our publication pause, not a problem with the record itself. the record and its signature remain exactly as published and remain verifiable today.
+trust.copy.thisisthesignedrecordofproductversionpublish2 = this is the signed record of { $product } { $version }, published { $published_utc }. the product's separately signed freshness pointer was valid through { $valid_until }; that window has since passed, which reflects our publication pause, not a problem with the record itself. the record and its signature remain exactly as published and remain verifiable today.
 
 trust.copy.thisisthev2releaserecordofproductversionsig = this is the v2 release record of { $product } { $version }, signed { $issued_at }. it names the exact final bytes sol pbc recorded as this release: each file's url, length, and { $tok }. the register's freshness is asserted until { $asserted_until }.
 
@@ -276,7 +276,7 @@ trust.evidence.linkcount = { $count ->
 
 trust.home.registerrow = { $state ->
     *[empty] publication paused · no records in this register
-     [hasrecord] publication paused · latest recorded release { $version } (signed { $date })
+     [hasrecord] publication paused · latest recorded release { $version } (published { $date })
 }
 
 
@@ -591,6 +591,8 @@ trust.picker.current = language: { $language }
 
 trust.picker.label = language
 
+trust.product.recordunavailable = the record for { $version } could not be checked ({ $reason }), so nothing it claims is shown here.
+
 trust.product.summaryempty = this register holds no signed records for { $product }.
 
 trust.product.summaryfailed = no record for { $product } could be constructed from this register.
@@ -747,7 +749,7 @@ trust.vocab.thewitnessloglinesforthisroot = the witness log lines for this root
 
 trust.vocab.thisisthesignedrecordofproductversionpublish1 = this is the signed record of { $product } { $version }, published { $published_utc }. it is not the last entry in the v1 chain, so it carries no freshness window of its own; only the chain's last entry does. its signature remains exactly as published and is verifiable today.
 
-trust.vocab.thisisthesignedrecordofproductversionpublish2 = this is the signed record of { $product } { $version }, published { $published_utc }. superseded entries like this one are not assigned their own freshness window — only the current tip of the chain carries a separately signed freshness assertion. this entry's own signature remains exactly as published and is independently verifiable today.
+trust.vocab.thisisthesignedrecordofproductversionpublish2 = this is the signed record of { $product } { $version }, published { $published_utc }. superseded entries like this one are not assigned their own freshness window; only the current tip of the chain carries a separately signed freshness assertion. this entry's own signature remains exactly as published and is independently verifiable today.
 
 trust.vocab.thisisthesignedrecordofproductversionpublish3 = this is the signed record of { $product } { $version }, published { $published_utc }. this is the current tip of the chain, but its separately signed freshness pointer could not be checked ({ $reason }); that is a statement about this check, not about the entry's own signature, which remains exactly as published and independently verifiable today.
 
