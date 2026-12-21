@@ -1,8 +1,9 @@
 # sol pbc's public crawler stance.
 # this is sol pbc's public trust/evidence portal. it exists to be found,
 # cited, and understood -- an owner should be able to check our claims, not
-# take our word for them. Article 8 protects Customer Data, not this site's
-# public register, which we want propagated.
+# take our word for them. Article 8 of sol pbc's articles of incorporation
+# protects Customer Data, not this site's public register, which we want
+# propagated.
 # all crawler categories are allowed, by intent:
 #   - Search (Googlebot, Bingbot, Claude-SearchBot, ...): Google Search
 #     eligibility is the prerequisite for AI Overviews and AI Mode:
