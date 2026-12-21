@@ -127,15 +127,13 @@ m74727573742e636f70792e7468657631636861696e6f6670726f64756374636c6f7365646174766
 m74727573742e636f70792e7468657631636861696e7265636f726465646e6f72656c656173656f66736f6c73746f6e65666f7277696e = la chaîne v1 n’a consigné aucune version de solstone pour windows. elle est close et n’en consignera donc jamais. toute fiche de solstone pour windows apparaîtra sous la racine v2 et sera indiquée sur cette page.
 
 m74727573742e636f70792e746865763172656c656173657265636f726473636f756e746f626a65637473617265626f756e64696e746f = { $i18nCategory ->
-    [one] les fiches de publication v1 ({ NUMBER($count, useGrouping: 0) } objet) sont rattachées à la racine v2 par des manifestes signés. toutes ont passé la vérification à la génération de cette page.
-    [many] les fiches de publication v1 ({ NUMBER($count, useGrouping: 0) } d’objets) sont rattachées à la racine v2 par des manifestes signés. toutes ont passé la vérification à la génération de cette page.
-   *[other] les fiches de publication v1 ({ NUMBER($count, useGrouping: 0) } objets) sont rattachées à la racine v2 par des manifestes signés. toutes ont passé la vérification à la génération de cette page.
+    [one] the v1 release records ({ NUMBER($count, useGrouping: 0) } object) are bound into the v2 root by signed manifests, and every one of them checked out when this page was built.
+   *[other] the v1 release records ({ NUMBER($count, useGrouping: 0) } objects) are bound into the v2 root by signed manifests, and every one of them checked out when this page was built.
 }
 
 m74727573742e636f70792e746865763172656c656173657265636f7264736f6670726f6475637473636f756e746f626a65637473617265 = { $i18nCategory ->
-    [one] les fiches de publication v1 pour { $products } ({ NUMBER($count, useGrouping: 0) } objet) sont rattachées à la racine v2 par des manifestes signés qui ont passé la vérification à la génération de cette page. les autres fiches v1 restent à rattacher.
-    [many] les fiches de publication v1 pour { $products } ({ NUMBER($count, useGrouping: 0) } d’objets) sont rattachées à la racine v2 par des manifestes signés qui ont passé la vérification à la génération de cette page. les autres fiches v1 restent à rattacher.
-   *[other] les fiches de publication v1 pour { $products } ({ NUMBER($count, useGrouping: 0) } objets) sont rattachées à la racine v2 par des manifestes signés qui ont passé la vérification à la génération de cette page. les autres fiches v1 restent à rattacher.
+    [one] the v1 release records of { $products } ({ NUMBER($count, useGrouping: 0) } object) are bound into the v2 root by signed manifests that checked out when this page was built; the rest of the v1 release records are not yet bound.
+   *[other] the v1 release records of { $products } ({ NUMBER($count, useGrouping: 0) } objects) are bound into the v2 root by signed manifests that checked out when this page was built; the rest of the v1 release records are not yet bound.
 }
 
 m74727573742e636f70792e746865763272656769737465726469646e6f747665726966797768656e74686973706167657761736275 = le registre v2 n’a pas passé la vérification à la génération de cette page ({ $reason }). aucun élément de ce registre ne s’affiche ici. cela décrit le résultat de la vérification et ne dit rien d’une fiche particulière.
@@ -163,9 +161,8 @@ m74727573742e636f70792e746869737265676973746572686f6c647361763272656c65617365726
 m74727573742e636f70792e746869737265676973746572686f6c647361763272656c656173657265636f72646f6670726f647563747632 = ce registre contient une fiche de publication v2 pour { $product } { $version }, signée le { $issued_at }. l’historique v1 de { $product } reste ci-dessous, intact et toujours vérifiable avec la clé v1.
 
 m74727573742e636f70792e746869737265676973746572686f6c6473636f756e747369676e65647265636f7264666f72736f6c73746f6e65 = { $i18nCategory ->
-    [one] ce registre contient { NUMBER($count, useGrouping: 0) } fiche signée de solstone pour linux, version { $version }, signée le { $date }.
-    [many] ce registre contient { NUMBER($count, useGrouping: 0) } de fiches signées de solstone pour linux, version { $version }, signées le { $date }.
-   *[other] ce registre contient { NUMBER($count, useGrouping: 0) } fiches signées de solstone pour linux, version { $version }, signées le { $date }.
+    [one] this register holds { NUMBER($count, useGrouping: 0) } signed record for solstone's linux release, version { $version }, published { $date }.
+   *[other] this register holds { NUMBER($count, useGrouping: 0) } signed records for solstone's linux releases, most recently version { $version }, published { $date }.
 }
 
 m74727573742e636f70792e746869737265676973746572686f6c64736e6f7369676e65647265636f726473666f72736f6c73746f6e6573 = ce registre ne contient aucune fiche signée pour la version windows de solstone.
@@ -269,9 +266,8 @@ m74727573742e646961672e74727573746564636f6d6d656e7469736e6f74617631656e747279636
 m74727573742e646961672e76657273696f6e6d69736d61746368636f6d6d656e74636f6d6d656e74626f6479626f6479 = version mismatch: comment={ $comment } body={ $body }
 
 m74727573742e65766964656e63652e6c696e6b636f756e74 = { $i18nCategory ->
-    [one] { NUMBER($count, useGrouping: 0) } lien exact ci-dessous
-    [many] { NUMBER($count, useGrouping: 0) } de liens exacts ci-dessous
-   *[other] { NUMBER($count, useGrouping: 0) } liens exacts ci-dessous
+    [one] { NUMBER($count, useGrouping: 0) } exact link below
+   *[other] { NUMBER($count, useGrouping: 0) } exact links below
 }
 
 m74727573742e686f6d652e7265676973746572726f77_v656d707479 = publication suspendue · aucune fiche dans ce registre
@@ -338,6 +334,8 @@ m74727573742e706167652e636f756c646e6f7472756e6578697432 = exécution impossible,
 
 m74727573742e706167652e6375726c6f7266657463686661696c73 = curl ou fetch échoue
 
+m74727573742e706167652e6465677261646564 = degraded
+
 m74727573742e706167652e65643235353139 = ed25519
 
 m74727573742e706167652e656e747279736861323536 = sha256 de l’entrée
@@ -389,6 +387,10 @@ m74727573742e706167652e6d697373696e677375626a656374 = sujet manquant
 m74727573742e706167652e6d757461626c656c6174657374706f696e746572 = pointeur modifiable vers la dernière version
 
 m74727573742e706167652e6e616d6573616e64 = { $items }
+
+m74727573742e706167652e6e616d65736974656d = { $head }, { $tail }
+
+m74727573742e706167652e6e616d657370616972 = { $first } and { $last }
 
 m74727573742e706167652e6e617469766570726f6f667265636569707473 = justificatifs de vérification native
 
@@ -450,6 +452,8 @@ m74727573742e706167652e72656c656173656d616e696665737473 = manifestes de publicat
 
 m74727573742e706167652e72656c656173657265636f7264 = fiche de publication
 
+m74727573742e706167652e72657469726564 = retired
+
 m74727573742e706167652e726f6f7466696c65736861323536 = sha256 du fichier de racine
 
 m74727573742e706167652e726f6f746b6579696473 = identifiants des clés de la racine
@@ -461,9 +465,8 @@ m74727573742e706167652e73657173657167656e65736973 = { "seq" } { NUMBER($seq, use
 m74727573742e706167652e73657173657170726576696f757376657273696f6e = { "seq" } { NUMBER($seq, useGrouping: 0) } précédente { $version }
 
 m74727573742e706167652e7368613235366469676573746c656e6774686279746573 = { $i18nCategory ->
-    [one] { "sha256" } { $digest } · { NUMBER($length, useGrouping: 0) } octet
-    [many] { "sha256" } { $digest } · { NUMBER($length, useGrouping: 0) } d’octets
-   *[other] { "sha256" } { $digest } · { NUMBER($length, useGrouping: 0) } octets
+    [one] { "sha256" } { $digest } · { NUMBER($length, useGrouping: 0) } byte
+   *[other] { "sha256" } { $digest } · { NUMBER($length, useGrouping: 0) } bytes
 }
 
 m74727573742e706167652e7369676e61747572656661696c73746f766572696679 = la signature ne passe pas la vérification
@@ -578,11 +581,32 @@ m74727573742e7069636b65722e63757272656e74 = langue : { $language }
 
 m74727573742e7069636b65722e6c6162656c = langue
 
+m74727573742e70726f647563742e73756d6d617279656d707479 = this register holds no signed records for { $product }.
+
+m74727573742e70726f647563742e73756d6d6172796661696c6564 = no record for { $product } could be constructed from this register.
+
 m74727573742e70726f647563742e73756d6d6172796a6f75726e616c636f756e74 = { $i18nCategory ->
-    [one] ce registre contient { NUMBER($count, useGrouping: 0) } fiche signée de publication du journal de solstone. la plus récente porte sur la version { $version } et a été signée le { $date }.
-    [many] ce registre contient { NUMBER($count, useGrouping: 0) } de fiches signées de publication du journal de solstone. la plus récente porte sur la version { $version } et a été signée le { $date }.
-   *[other] ce registre contient { NUMBER($count, useGrouping: 0) } fiches signées de publication du journal de solstone. la plus récente porte sur la version { $version } et a été signée le { $date }.
+    [one] this register holds { NUMBER($count, useGrouping: 0) } signed record for solstone's journal release, version { $version }, published { $date }.
+   *[other] this register holds { NUMBER($count, useGrouping: 0) } signed records for solstone's journal releases, most recently version { $version }, published { $date }.
 }
+
+m74727573742e70726f647563742e73756d6d6172796e6f76317632756e636865636b6564 = no v1 record is listed for { $product }; the v2 register could not be checked.
+
+m74727573742e70726f647563742e73756d6d6172796e6f76616c69647632 = no v1 record is listed for { $product }; see the v2 entries below.
+
+m74727573742e70726f647563742e73756d6d6172797469706661696c6564 = the latest record for { $product } could not be constructed from this register.
+
+m74727573742e70726f647563742e73756d6d617279746970696e76616c6964 = the record for { $product } ({ $version }) did not verify when this page was built. see verification below for the reason.
+
+m74727573742e70726f647563742e73756d6d617279746970756e617661696c61626c65 = the record for { $product } ({ $version }) could not be checked when this page was built. see verification below for the reason.
+
+m74727573742e70726f647563742e73756d6d61727976316661696c6564 = a v1 record for { $product } could not be constructed from this register.
+
+m74727573742e70726f647563742e76657273696f6e73756d6d6172796672657368 = this is the signed record of { $product } { $version }, published { $published_utc }. the product's separately signed freshness pointer is valid through { $valid_until }. the record and its signature verified when this page was built.
+
+m74727573742e70726f647563742e76657273696f6e73756d6d617279696e76616c6964 = this entry for { $product } { $version } did not verify when this page was built. see verification below for the reason.
+
+m74727573742e70726f647563742e76657273696f6e73756d6d617279756e617661696c61626c65 = this entry for { $product } { $version } could not be checked when this page was built. see verification below for the reason.
 
 m74727573742e736f6674776172652e6a6f75726e616c706c6174666f726d73 = la dernière fiche du journal, { $version }, désigne des fichiers pour { $platforms }.
 
@@ -671,6 +695,8 @@ m74727573742e766f6361622e7075626c69636174696f6e = publication
 m74727573742e766f6361622e72656275696c64 = reconstituer
 
 m74727573742e766f6361622e7265676973746572 = ▤ registre
+
+m74727573742e766f6361622e72656c6561736574696d656c696e65 = release timeline
 
 m74727573742e766f6361622e73617665746865726177726f6f7466696c656c696e6b65646f6e6b6579736173747566726f6f746a73 = enregistre à l’identique le fichier de racine brut indiqué sur /keys/ sous le nom tuf-root.json. cette copie est ta racine épinglée. avant de l’utiliser, compare-la au registre des témoins : repère la ligne sha256 qui indique la valeur signed.version de ta copie et compare son empreinte au sha256 des octets de ta copie. compare les identifiants de clé que ta copie indique pour le rôle racine à la ligne d’identifiants de clé la plus proche au-dessus. vérifie enfin qu’aucune ligne ne porte de version supérieure : le registre conserve la ligne de chaque version antérieure, mais la copie épinglée n’en contient qu’une. lance ensuite la commande :
 

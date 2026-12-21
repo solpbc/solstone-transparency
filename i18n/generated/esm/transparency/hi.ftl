@@ -126,13 +126,13 @@ m74727573742e636f70792e7468657631636861696e6f6670726f64756374636c6f7365646174766
 m74727573742e636f70792e7468657631636861696e7265636f726465646e6f72656c656173656f66736f6c73746f6e65666f7277696e = v1 शृंखला में Windows के लिए solstone की कोई रिलीज़ दर्ज नहीं हुई। शृंखला बंद है, इसलिए उसमें आगे भी उसका कोई रिकॉर्ड नहीं आएगा। Windows के लिए solstone का कोई भी रिकॉर्ड v2 रूट के तहत आएगा और इस पेज पर दिखेगा।
 
 m74727573742e636f70792e746865763172656c656173657265636f726473636f756e746f626a65637473617265626f756e64696e746f = { $i18nCategory ->
-    [one] हस्ताक्षरित मैनिफ़ेस्ट v1 रिलीज़ रिकॉर्ड ({ NUMBER($count, useGrouping: 0) } ऑब्जेक्ट) को v2 रूट से जोड़ते हैं। इस पेज को बनाते समय उन सभी की जाँच सही रही।
-   *[other] हस्ताक्षरित मैनिफ़ेस्ट v1 रिलीज़ रिकॉर्ड ({ NUMBER($count, useGrouping: 0) } ऑब्जेक्ट) को v2 रूट से जोड़ते हैं। इस पेज को बनाते समय उन सभी की जाँच सही रही।
+    [one] the v1 release records ({ NUMBER($count, useGrouping: 0) } object) are bound into the v2 root by signed manifests, and every one of them checked out when this page was built.
+   *[other] the v1 release records ({ NUMBER($count, useGrouping: 0) } objects) are bound into the v2 root by signed manifests, and every one of them checked out when this page was built.
 }
 
 m74727573742e636f70792e746865763172656c656173657265636f7264736f6670726f6475637473636f756e746f626a65637473617265 = { $i18nCategory ->
-    [one] { $products } के v1 रिलीज़ रिकॉर्ड ({ NUMBER($count, useGrouping: 0) } ऑब्जेक्ट) हस्ताक्षरित मैनिफ़ेस्ट के ज़रिए v2 रूट से जुड़े हैं। इस पेज को बनाते समय उन मैनिफ़ेस्ट की जाँच सही रही। बाकी v1 रिलीज़ रिकॉर्ड अभी नहीं जुड़े हैं।
-   *[other] { $products } के v1 रिलीज़ रिकॉर्ड ({ NUMBER($count, useGrouping: 0) } ऑब्जेक्ट) हस्ताक्षरित मैनिफ़ेस्ट के ज़रिए v2 रूट से जुड़े हैं। इस पेज को बनाते समय उन मैनिफ़ेस्ट की जाँच सही रही। बाकी v1 रिलीज़ रिकॉर्ड अभी नहीं जुड़े हैं।
+    [one] the v1 release records of { $products } ({ NUMBER($count, useGrouping: 0) } object) are bound into the v2 root by signed manifests that checked out when this page was built; the rest of the v1 release records are not yet bound.
+   *[other] the v1 release records of { $products } ({ NUMBER($count, useGrouping: 0) } objects) are bound into the v2 root by signed manifests that checked out when this page was built; the rest of the v1 release records are not yet bound.
 }
 
 m74727573742e636f70792e746865763272656769737465726469646e6f747665726966797768656e74686973706167657761736275 = इस पेज को बनाते समय v2 रजिस्टर सत्यापित नहीं हुआ ({ $reason }), इसलिए उसमें से कुछ भी यहाँ नहीं दिखाया गया है। यह इस जाँच के बारे में है। किसी रिकॉर्ड पर इससे कोई फ़ैसला नहीं होता।
@@ -160,8 +160,8 @@ m74727573742e636f70792e746869737265676973746572686f6c647361763272656c65617365726
 m74727573742e636f70792e746869737265676973746572686f6c647361763272656c656173657265636f72646f6670726f647563747632 = इस रजिस्टर में { $product } { $version } का v2 रिलीज़ रिकॉर्ड है। इस पर { $issued_at } को हस्ताक्षर हुए। { $product } का v1 इतिहास नीचे जस का तस है और इसे अब भी v1 कुंजी से सत्यापित किया जा सकता है।
 
 m74727573742e636f70792e746869737265676973746572686f6c6473636f756e747369676e65647265636f7264666f72736f6c73746f6e65 = { $i18nCategory ->
-    [one] इस रजिस्टर में Linux के लिए solstone की रिलीज़ { $version } के हस्ताक्षरित रिकॉर्ड की संख्या { NUMBER($count, useGrouping: 0) } है। हस्ताक्षर की तारीख { $date } है।
-   *[other] इस रजिस्टर में Linux के लिए solstone की रिलीज़ { $version } के हस्ताक्षरित रिकॉर्ड की संख्या { NUMBER($count, useGrouping: 0) } है। हस्ताक्षर की तारीख { $date } है।
+    [one] this register holds { NUMBER($count, useGrouping: 0) } signed record for solstone's linux release, version { $version }, published { $date }.
+   *[other] this register holds { NUMBER($count, useGrouping: 0) } signed records for solstone's linux releases, most recently version { $version }, published { $date }.
 }
 
 m74727573742e636f70792e746869737265676973746572686f6c64736e6f7369676e65647265636f726473666f72736f6c73746f6e6573 = इस रजिस्टर में Windows के लिए solstone की रिलीज़ के हस्ताक्षरित रिकॉर्ड नहीं हैं।
@@ -265,8 +265,8 @@ m74727573742e646961672e74727573746564636f6d6d656e7469736e6f74617631656e747279636
 m74727573742e646961672e76657273696f6e6d69736d61746368636f6d6d656e74636f6d6d656e74626f6479626f6479 = version mismatch: comment={ $comment } body={ $body }
 
 m74727573742e65766964656e63652e6c696e6b636f756e74 = { $i18nCategory ->
-    [one] नीचे { NUMBER($count, useGrouping: 0) } सटीक लिंक
-   *[other] नीचे { NUMBER($count, useGrouping: 0) } सटीक लिंक
+    [one] { NUMBER($count, useGrouping: 0) } exact link below
+   *[other] { NUMBER($count, useGrouping: 0) } exact links below
 }
 
 m74727573742e686f6d652e7265676973746572726f77_v656d707479 = प्रकाशन रुका है · इस रजिस्टर में कोई रिकॉर्ड नहीं है
@@ -332,6 +332,8 @@ m74727573742e706167652e636f756c646e6f7472756e6578697432 = चल नहीं �
 
 m74727573742e706167652e6375726c6f7266657463686661696c73 = curl या fetch विफल
 
+m74727573742e706167652e6465677261646564 = degraded
+
 m74727573742e706167652e65643235353139 = ed25519
 
 m74727573742e706167652e656e747279736861323536 = प्रविष्टि का sha256
@@ -383,6 +385,10 @@ m74727573742e706167652e6d697373696e677375626a656374 = विषय मौजू�
 m74727573742e706167652e6d757461626c656c6174657374706f696e746572 = बदला जा सकने वाला नवीनतम पॉइंटर
 
 m74727573742e706167652e6e616d6573616e64 = { $items }
+
+m74727573742e706167652e6e616d65736974656d = { $head }, { $tail }
+
+m74727573742e706167652e6e616d657370616972 = { $first } and { $last }
 
 m74727573742e706167652e6e617469766570726f6f667265636569707473 = मूल जाँच की पुष्टियाँ
 
@@ -444,6 +450,8 @@ m74727573742e706167652e72656c656173656d616e696665737473 = रिलीज़ क
 
 m74727573742e706167652e72656c656173657265636f7264 = रिलीज़ रिकॉर्ड
 
+m74727573742e706167652e72657469726564 = retired
+
 m74727573742e706167652e726f6f7466696c65736861323536 = रूट फ़ाइल का sha256
 
 m74727573742e706167652e726f6f746b6579696473 = रूट की कुंजी ID
@@ -455,8 +463,8 @@ m74727573742e706167652e73657173657167656e65736973 = { "seq" } { NUMBER($seq, use
 m74727573742e706167652e73657173657170726576696f757376657273696f6e = { "seq" } { NUMBER($seq, useGrouping: 0) } · पिछला { $version }
 
 m74727573742e706167652e7368613235366469676573746c656e6774686279746573 = { $i18nCategory ->
-    [one] { "sha256" } { $digest } · { NUMBER($length, useGrouping: 0) } बाइट
-   *[other] { "sha256" } { $digest } · { NUMBER($length, useGrouping: 0) } बाइट
+    [one] { "sha256" } { $digest } · { NUMBER($length, useGrouping: 0) } byte
+   *[other] { "sha256" } { $digest } · { NUMBER($length, useGrouping: 0) } bytes
 }
 
 m74727573742e706167652e7369676e61747572656661696c73746f766572696679 = हस्ताक्षर सत्यापित नहीं होता
@@ -571,10 +579,32 @@ m74727573742e7069636b65722e63757272656e74 = भाषा: { $language }
 
 m74727573742e7069636b65722e6c6162656c = भाषा
 
+m74727573742e70726f647563742e73756d6d617279656d707479 = this register holds no signed records for { $product }.
+
+m74727573742e70726f647563742e73756d6d6172796661696c6564 = no record for { $product } could be constructed from this register.
+
 m74727573742e70726f647563742e73756d6d6172796a6f75726e616c636f756e74 = { $i18nCategory ->
-    [one] इस रजिस्टर में solstone के जर्नल की रिलीज़ के हस्ताक्षरित रिकॉर्ड की संख्या { NUMBER($count, useGrouping: 0) } है। सबसे नए रिकॉर्ड का वर्शन { $version } है। उस पर { $date } को हस्ताक्षर हुए।
-   *[other] इस रजिस्टर में solstone के जर्नल की रिलीज़ के हस्ताक्षरित रिकॉर्ड की संख्या { NUMBER($count, useGrouping: 0) } है। सबसे नए रिकॉर्ड का वर्शन { $version } है। उस पर { $date } को हस्ताक्षर हुए।
+    [one] this register holds { NUMBER($count, useGrouping: 0) } signed record for solstone's journal release, version { $version }, published { $date }.
+   *[other] this register holds { NUMBER($count, useGrouping: 0) } signed records for solstone's journal releases, most recently version { $version }, published { $date }.
 }
+
+m74727573742e70726f647563742e73756d6d6172796e6f76317632756e636865636b6564 = no v1 record is listed for { $product }; the v2 register could not be checked.
+
+m74727573742e70726f647563742e73756d6d6172796e6f76616c69647632 = no v1 record is listed for { $product }; see the v2 entries below.
+
+m74727573742e70726f647563742e73756d6d6172797469706661696c6564 = the latest record for { $product } could not be constructed from this register.
+
+m74727573742e70726f647563742e73756d6d617279746970696e76616c6964 = the record for { $product } ({ $version }) did not verify when this page was built. see verification below for the reason.
+
+m74727573742e70726f647563742e73756d6d617279746970756e617661696c61626c65 = the record for { $product } ({ $version }) could not be checked when this page was built. see verification below for the reason.
+
+m74727573742e70726f647563742e73756d6d61727976316661696c6564 = a v1 record for { $product } could not be constructed from this register.
+
+m74727573742e70726f647563742e76657273696f6e73756d6d6172796672657368 = this is the signed record of { $product } { $version }, published { $published_utc }. the product's separately signed freshness pointer is valid through { $valid_until }. the record and its signature verified when this page was built.
+
+m74727573742e70726f647563742e76657273696f6e73756d6d617279696e76616c6964 = this entry for { $product } { $version } did not verify when this page was built. see verification below for the reason.
+
+m74727573742e70726f647563742e76657273696f6e73756d6d617279756e617661696c61626c65 = this entry for { $product } { $version } could not be checked when this page was built. see verification below for the reason.
 
 m74727573742e736f6674776172652e6a6f75726e616c706c6174666f726d73 = जर्नल का सबसे नया रिकॉर्ड { $version } है। उसमें { $platforms } के लिए फ़ाइलें दर्ज हैं।
 
@@ -661,6 +691,8 @@ m74727573742e766f6361622e7075626c69636174696f6e = प्रकाशन
 m74727573742e766f6361622e72656275696c64 = फिर से बनाएँ
 
 m74727573742e766f6361622e7265676973746572 = ▤ रजिस्टर
+
+m74727573742e766f6361622e72656c6561736574696d656c696e65 = release timeline
 
 m74727573742e766f6361622e73617665746865726177726f6f7466696c656c696e6b65646f6e6b6579736173747566726f6f746a73 = /keys/ पर लिंक की गई मूल रूट फ़ाइल को tuf-root.json नाम से सहेजें। हर बाइट जस का तस रखें। यही कॉपी आपका पिन है। इस्तेमाल से पहले इसे गवाह लॉग से मिलाएँ। अपनी कॉपी के signed.version वाली sha256 पंक्ति खोजें और उसका डाइजेस्ट अपनी कॉपी के बाइट के sha256 से मिलाएँ। कॉपी में root भूमिका के लिए दी कुंजी ID का मिलान उसके ठीक ऊपर की सबसे नज़दीकी कुंजी ID पंक्ति से करें। फिर पक्का करें कि उससे ऊँचे वर्शन की कोई पंक्ति नहीं है। लॉग हर पुराने वर्शन की पंक्ति रखता है, जबकि पिन में सिर्फ़ एक वर्शन है। फिर चलाएँ:
 

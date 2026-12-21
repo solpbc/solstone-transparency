@@ -628,3 +628,87 @@ describe("state color classes follow the binding table", () => {
 		expect(software).toContain('class="state state-neutral"');
 	});
 });
+
+describe("state-truth checks for empty, invalid, and retired states", () => {
+	test("empty v1 timelines render no unfilled brace tokens and mark neutral register cards", async () => {
+		const fetcher = new FakeFetcher();
+		fetcher.setText(`releases/keys/${TEST_KEY_FILENAME}`, kp.pubKeyText);
+		const emptyResult = await buildPortalModel(fetcher, NOW, {
+			journal: [],
+			linux: [],
+		});
+		expect(emptyResult.ok).toBe(true);
+		if (!emptyResult.ok) return;
+		const journalPage = handle("/software/journal/", emptyResult).body;
+		const linuxPage = handle("/software/linux/", emptyResult).body;
+		for (const body of [journalPage, linuxPage]) {
+			expect(body).not.toContain("{count}");
+			expect(body).not.toContain("{version}");
+			expect(body).not.toContain("{date}");
+		}
+		const software = handle("/software/", emptyResult).body;
+		expect(software).toContain('class="state state-neutral"');
+	});
+
+	test("invalid v1 tip renders verifier failure on home, software card, and timeline", async () => {
+		const fetcher = new FakeFetcher();
+		fetcher.setText(`releases/keys/${TEST_KEY_FILENAME}`, kp.pubKeyText);
+		await seedProductChain(fetcher, kp, "linux", "solstone-linux", {
+			versions: ["0.0.1"],
+			pointerValidUntil: "2099-01-01T00:00:00Z",
+		});
+		fetcher.setText(
+			"releases/solstone-linux/v/0.0.1/ledger-entry.json.minisig",
+			"untrusted comment: corrupted\nAAAAnotarealsignature",
+		);
+		const invalidResult = await buildPortalModel(fetcher, NOW, {
+			journal: [],
+			linux: ["0.0.1"],
+		});
+		expect(invalidResult.ok).toBe(true);
+		if (!invalidResult.ok) return;
+		for (const path of ["/", "/software/", "/software/linux/"]) {
+			const body = handle(path, invalidResult).body;
+			expect(body).toContain("kind-verifier");
+			expect(body).toContain("state-danger");
+			expect(body).not.toContain(
+				'✓ signed</span> <span class="mono">0.0.1</span>',
+			);
+		}
+		expect(handle("/software/linux/", invalidResult).body).not.toContain(
+			"signed record",
+		);
+		const versionBody = handle("/software/linux/0.0.1/", invalidResult).body;
+		expect(versionBody).not.toContain("that window has since passed");
+		expect(versionBody).not.toContain("remain verifiable today");
+	});
+
+	test("construction failure beside an earlier v1 entry says latest record failed, not no record", async () => {
+		const fetcher = new FakeFetcher();
+		fetcher.setText(`releases/keys/${TEST_KEY_FILENAME}`, kp.pubKeyText);
+		await seedProductChain(fetcher, kp, "linux", "solstone-linux", {
+			versions: ["0.0.1"],
+		});
+		const mixedResult = await buildPortalModel(fetcher, NOW, {
+			journal: [],
+			linux: ["0.0.1", "0.0.2"],
+		});
+		expect(mixedResult.ok).toBe(true);
+		if (!mixedResult.ok) return;
+		const body = handle("/software/linux/", mixedResult).body;
+		expect(body).not.toContain("no record for");
+		expect(body).toContain("the latest record for");
+	});
+
+	test("retired v1 key renders cataloged status label", () => {
+		const retiredResult: PortalModelResult = {
+			ok: true,
+			model: {
+				...defaultModel,
+				keys: defaultModel.keys.map((k) => ({ ...k, status: "retired" })),
+			},
+		};
+		const keys = handle("/keys/", retiredResult).body;
+		expect(keys).toContain("<td>retired</td>");
+	});
+});

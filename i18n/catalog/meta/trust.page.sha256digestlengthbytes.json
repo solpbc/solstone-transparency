@@ -1,6 +1,6 @@
 {
   "description": "Copy on trust.solstone.app (trust.page.sha256-digest-length-bytes).",
-  "context": "found in the portal renderer. cardinal select. both branches render the sentence the code renders for every count. a rewrite that changed the noun for [one] was not applied.",
+  "context": "Singular and plural forms match byte length.",
   "surfaces": [
     "trust.solstone.app"
   ],
@@ -22,7 +22,7 @@
   ],
   "format_intent": "cardinal",
   "max_length": 18,
-  "source_revision": "941147c546a26d9cac825d761bfc6f18b70d576378d5e8d84c010308b2c33515",
+  "source_revision": "22746657067136c9696778c8d57c159a17d75d9b3670f1341a571ffe13ee52b8",
   "risk": "routine",
   "auto_merge": true,
   "protected_slots": [

@@ -125,11 +125,13 @@ m74727573742e636f70792e7468657631636861696e6f6670726f64756374636c6f7365646174766
 m74727573742e636f70792e7468657631636861696e7265636f726465646e6f72656c656173656f66736f6c73746f6e65666f7277696e = สายโซ่ v1 ไม่มีรายการของ solstone สำหรับ windows และปิดแล้ว จึงจะไม่มีวันลงรายการนี้ หากมีรายการของ solstone สำหรับ windows จะอยู่ใต้ราก v2 และแสดงที่หน้านี้
 
 m74727573742e636f70792e746865763172656c656173657265636f726473636f756e746f626a65637473617265626f756e64696e746f = { $i18nCategory ->
-   *[other] รายการข้อมูลการเผยแพร่ v1 ({ NUMBER($count, useGrouping: 0) } ออบเจ็กต์) ผูกกับราก v2 ด้วยแมนิเฟสต์ที่ลงลายเซ็น และทุกฉบับผ่านการตรวจสอบตอนสร้างหน้านี้
+    [one] the v1 release records ({ NUMBER($count, useGrouping: 0) } object) are bound into the v2 root by signed manifests, and every one of them checked out when this page was built.
+   *[other] the v1 release records ({ NUMBER($count, useGrouping: 0) } objects) are bound into the v2 root by signed manifests, and every one of them checked out when this page was built.
 }
 
 m74727573742e636f70792e746865763172656c656173657265636f7264736f6670726f6475637473636f756e746f626a65637473617265 = { $i18nCategory ->
-   *[other] รายการข้อมูลการเผยแพร่ v1 ของ { $products } ({ NUMBER($count, useGrouping: 0) } ออบเจ็กต์) ผูกกับราก v2 ด้วยแมนิเฟสต์ที่ลงลายเซ็นและผ่านการตรวจสอบตอนสร้างหน้านี้ รายการ v1 ที่เหลือยังไม่ได้ผูก
+    [one] the v1 release records of { $products } ({ NUMBER($count, useGrouping: 0) } object) are bound into the v2 root by signed manifests that checked out when this page was built; the rest of the v1 release records are not yet bound.
+   *[other] the v1 release records of { $products } ({ NUMBER($count, useGrouping: 0) } objects) are bound into the v2 root by signed manifests that checked out when this page was built; the rest of the v1 release records are not yet bound.
 }
 
 m74727573742e636f70792e746865763272656769737465726469646e6f747665726966797768656e74686973706167657761736275 = ตรวจสอบทะเบียน v2 ไม่ผ่านตอนสร้างหน้านี้ ({ $reason }) จึงไม่แสดงข้อมูลจากทะเบียนนั้น ข้อความนี้บอกผลการตรวจครั้งนี้เท่านั้น โดยไม่ได้ตัดสินรายการใด
@@ -157,7 +159,8 @@ m74727573742e636f70792e746869737265676973746572686f6c647361763272656c65617365726
 m74727573742e636f70792e746869737265676973746572686f6c647361763272656c656173657265636f72646f6670726f647563747632 = ทะเบียนนี้มีรายการข้อมูลการเผยแพร่ v2 ของ { $product } { $version } ลงลายเซ็นเมื่อ { $issued_at } ประวัติ v1 ของ { $product } ยังอยู่ด้านล่างตามเดิม และตรวจสอบได้ด้วยคีย์ v1
 
 m74727573742e636f70792e746869737265676973746572686f6c6473636f756e747369676e65647265636f7264666f72736f6c73746f6e65 = { $i18nCategory ->
-   *[other] ทะเบียนนี้มีรายการที่ลงลายเซ็น { NUMBER($count, useGrouping: 0) } รายการสำหรับ solstone บน linux เวอร์ชัน { $version } ลงลายเซ็นเมื่อ { $date }
+    [one] this register holds { NUMBER($count, useGrouping: 0) } signed record for solstone's linux release, version { $version }, published { $date }.
+   *[other] this register holds { NUMBER($count, useGrouping: 0) } signed records for solstone's linux releases, most recently version { $version }, published { $date }.
 }
 
 m74727573742e636f70792e746869737265676973746572686f6c64736e6f7369676e65647265636f726473666f72736f6c73746f6e6573 = ทะเบียนนี้ไม่มีรายการที่ลงลายเซ็นสำหรับการเผยแพร่ solstone บน windows
@@ -261,7 +264,8 @@ m74727573742e646961672e74727573746564636f6d6d656e7469736e6f74617631656e747279636
 m74727573742e646961672e76657273696f6e6d69736d61746368636f6d6d656e74636f6d6d656e74626f6479626f6479 = version mismatch: comment={ $comment } body={ $body }
 
 m74727573742e65766964656e63652e6c696e6b636f756e74 = { $i18nCategory ->
-   *[other] ลิงก์ตรงด้านล่าง { NUMBER($count, useGrouping: 0) } ลิงก์
+    [one] { NUMBER($count, useGrouping: 0) } exact link below
+   *[other] { NUMBER($count, useGrouping: 0) } exact links below
 }
 
 m74727573742e686f6d652e7265676973746572726f77_v656d707479 = พักการเผยแพร่ · ไม่มีรายการในทะเบียนนี้
@@ -326,6 +330,8 @@ m74727573742e706167652e636f756c646e6f7472756e6578697432 = เรียกใช�
 
 m74727573742e706167652e6375726c6f7266657463686661696c73 = curl หรือ fetch ล้มเหลว
 
+m74727573742e706167652e6465677261646564 = degraded
+
 m74727573742e706167652e65643235353139 = ed25519
 
 m74727573742e706167652e656e747279736861323536 = sha256 ของรายการ
@@ -377,6 +383,10 @@ m74727573742e706167652e6d697373696e677375626a656374 = ไม่ระบุเ�
 m74727573742e706167652e6d757461626c656c6174657374706f696e746572 = ตัวชี้รุ่นล่าสุดที่แก้ไขได้
 
 m74727573742e706167652e6e616d6573616e64 = { $items }
+
+m74727573742e706167652e6e616d65736974656d = { $head }, { $tail }
+
+m74727573742e706167652e6e616d657370616972 = { $first } and { $last }
 
 m74727573742e706167652e6e617469766570726f6f667265636569707473 = หลักฐานการทดสอบแบบเนทีฟ
 
@@ -438,6 +448,8 @@ m74727573742e706167652e72656c656173656d616e696665737473 = แมนิเฟส�
 
 m74727573742e706167652e72656c656173657265636f7264 = รายการข้อมูลการเผยแพร่
 
+m74727573742e706167652e72657469726564 = retired
+
 m74727573742e706167652e726f6f7466696c65736861323536 = sha256 ของไฟล์ราก
 
 m74727573742e706167652e726f6f746b6579696473 = รหัสคีย์ของราก
@@ -449,7 +461,8 @@ m74727573742e706167652e73657173657167656e65736973 = { "seq" } { NUMBER($seq, use
 m74727573742e706167652e73657173657170726576696f757376657273696f6e = { "seq" } { NUMBER($seq, useGrouping: 0) } ก่อนหน้า { $version }
 
 m74727573742e706167652e7368613235366469676573746c656e6774686279746573 = { $i18nCategory ->
-   *[other] { "sha256" } { $digest } · { NUMBER($length, useGrouping: 0) } ไบต์
+    [one] { "sha256" } { $digest } · { NUMBER($length, useGrouping: 0) } byte
+   *[other] { "sha256" } { $digest } · { NUMBER($length, useGrouping: 0) } bytes
 }
 
 m74727573742e706167652e7369676e61747572656661696c73746f766572696679 = ตรวจลายเซ็นไม่ผ่าน
@@ -564,9 +577,32 @@ m74727573742e7069636b65722e63757272656e74 = ภาษา: { $language }
 
 m74727573742e7069636b65722e6c6162656c = ภาษา
 
+m74727573742e70726f647563742e73756d6d617279656d707479 = this register holds no signed records for { $product }.
+
+m74727573742e70726f647563742e73756d6d6172796661696c6564 = no record for { $product } could be constructed from this register.
+
 m74727573742e70726f647563742e73756d6d6172796a6f75726e616c636f756e74 = { $i18nCategory ->
-   *[other] ทะเบียนนี้มีรายการที่ลงลายเซ็น { NUMBER($count, useGrouping: 0) } รายการสำหรับการเผยแพร่ journal ของ solstone รุ่นล่าสุดในทะเบียนคือ { $version } ลงลายเซ็นเมื่อ { $date }
+    [one] this register holds { NUMBER($count, useGrouping: 0) } signed record for solstone's journal release, version { $version }, published { $date }.
+   *[other] this register holds { NUMBER($count, useGrouping: 0) } signed records for solstone's journal releases, most recently version { $version }, published { $date }.
 }
+
+m74727573742e70726f647563742e73756d6d6172796e6f76317632756e636865636b6564 = no v1 record is listed for { $product }; the v2 register could not be checked.
+
+m74727573742e70726f647563742e73756d6d6172796e6f76616c69647632 = no v1 record is listed for { $product }; see the v2 entries below.
+
+m74727573742e70726f647563742e73756d6d6172797469706661696c6564 = the latest record for { $product } could not be constructed from this register.
+
+m74727573742e70726f647563742e73756d6d617279746970696e76616c6964 = the record for { $product } ({ $version }) did not verify when this page was built. see verification below for the reason.
+
+m74727573742e70726f647563742e73756d6d617279746970756e617661696c61626c65 = the record for { $product } ({ $version }) could not be checked when this page was built. see verification below for the reason.
+
+m74727573742e70726f647563742e73756d6d61727976316661696c6564 = a v1 record for { $product } could not be constructed from this register.
+
+m74727573742e70726f647563742e76657273696f6e73756d6d6172796672657368 = this is the signed record of { $product } { $version }, published { $published_utc }. the product's separately signed freshness pointer is valid through { $valid_until }. the record and its signature verified when this page was built.
+
+m74727573742e70726f647563742e76657273696f6e73756d6d617279696e76616c6964 = this entry for { $product } { $version } did not verify when this page was built. see verification below for the reason.
+
+m74727573742e70726f647563742e76657273696f6e73756d6d617279756e617661696c61626c65 = this entry for { $product } { $version } could not be checked when this page was built. see verification below for the reason.
 
 m74727573742e736f6674776172652e6a6f75726e616c706c6174666f726d73 = รายการล่าสุดของ journal คือ { $version } ระบุไฟล์สำหรับ { $platforms }
 
@@ -651,6 +687,8 @@ m74727573742e766f6361622e7075626c69636174696f6e = การเผยแพร่
 m74727573742e766f6361622e72656275696c64 = สร้างใหม่
 
 m74727573742e766f6361622e7265676973746572 = ▤ ทะเบียน
+
+m74727573742e766f6361622e72656c6561736574696d656c696e65 = release timeline
 
 m74727573742e766f6361622e73617665746865726177726f6f7466696c656c696e6b65646f6e6b6579736173747566726f6f746a73 = บันทึกไฟล์รากดิบที่ลิงก์จาก /keys/ เป็น tuf-root.json โดยคงทุกไบต์ไว้ ใช้สำเนานี้เป็นรากที่ตรึงไว้ ก่อนใช้ ให้เทียบกับบันทึกระบบของพยาน ค้นหาบรรทัด sha256 ที่ระบุ signed.version ของสำเนา แล้วเทียบค่าแฮชกับ sha256 ที่คำนวณจากไบต์ในสำเนา เทียบรหัสคีย์ที่สำเนาระบุสำหรับบทบาทรากกับบรรทัดรหัสคีย์ที่อยู่เหนือบรรทัดนั้นและใกล้ที่สุด จากนั้นตรวจว่าไม่มีบรรทัดที่ระบุเวอร์ชันสูงกว่า เพราะบันทึกระบบเก็บทุกบรรทัดของเวอร์ชันก่อนหน้า แต่รากที่ตรึงไว้มีเพียงเวอร์ชันเดียว แล้วรันคำสั่งนี้:
 

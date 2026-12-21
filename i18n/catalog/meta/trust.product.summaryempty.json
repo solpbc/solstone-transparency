@@ -1,0 +1,21 @@
+{
+  "description": "Copy on trust.solstone.app (trust.product.summaryempty).",
+  "context": "Plain summary on a product page when the product timeline contains no records and no construction failures.",
+  "surfaces": [
+    "trust.solstone.app"
+  ],
+  "bundles": [
+    "transparency"
+  ],
+  "arguments": [
+    {
+      "name": "product",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 60,
+  "source_revision": "a39b4fb04ce07b7f4cfb1e157a1a70d4b10f6bfb379e9dadab70cb29f280dd51",
+  "risk": "routine",
+  "auto_merge": true
+}

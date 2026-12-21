@@ -1,0 +1,21 @@
+{
+  "description": "Copy on trust.solstone.app (trust.product.summaryfailed).",
+  "context": "Plain summary on a product page when no v2 root is present, no v1 entry was constructed, and the timeline contains a construction failure.",
+  "surfaces": [
+    "trust.solstone.app"
+  ],
+  "bundles": [
+    "transparency"
+  ],
+  "arguments": [
+    {
+      "name": "product",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 80,
+  "source_revision": "76fe74310382d423b59c891e912701e63c3500cf21d910ad28a76f6a97fd1b36",
+  "risk": "routine",
+  "auto_merge": true
+}

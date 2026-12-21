@@ -42,7 +42,6 @@ import {
 	productDoesNotProve,
 	productDoesProve,
 	productPlainSummary,
-	productPlainSummaryUnfilled,
 	softwareCoverageCaveat,
 	softwareIndexLead,
 	verifyMethodIntro,
@@ -283,6 +282,14 @@ function verificationTone(
 	return "warn";
 }
 
+function verificationStateLabel(
+	state: "valid" | "invalid" | "unavailable",
+): string {
+	if (state === "valid") return t("trust.page.valid");
+	if (state === "invalid") return stateDidNotVerify();
+	return stateCouldNotBeChecked();
+}
+
 function shell(args: {
 	title: string;
 	current: NavCurrent;
@@ -370,18 +377,53 @@ function v2EntriesFor(v2: V2Model, slug: ProductSlug): V2SoftwareEntry[] {
 	return v2.software.filter((s) => s.slug === slug);
 }
 
-function appRecordState(v2: V2Model, slug: ProductSlug): string {
-	if (v2.state === "absent") return t("trust.vocab.notattempted");
-	if (v2.state === "unverified") return stateCouldNotBeChecked();
+interface AppRecordStatus {
+	readonly kind: "register" | "verifier";
+	readonly tone: StateTone;
+	readonly label: string;
+}
+
+function appRecordStatus(v2: V2Model, slug: ProductSlug): AppRecordStatus {
+	if (v2.state === "absent") {
+		return {
+			kind: "register",
+			tone: "neutral",
+			label: t("trust.vocab.notattempted"),
+		};
+	}
+	if (v2.state === "unverified") {
+		return {
+			kind: "verifier",
+			tone: "warn",
+			label: stateCouldNotBeChecked(),
+		};
+	}
 	const entries = v2EntriesFor(v2, slug);
-	const record = entries.find((entry) => entry.kind === "release");
-	if (record?.kind === "release")
-		return record.verification.state === "invalid"
-			? stateDidNotVerify()
-			: stateCouldNotBeChecked();
-	return entries.length > 0
-		? t("trust.page.expectedrecordmissing")
-		: t("trust.page.norecordsinthisregister");
+	const releases = entries.filter(
+		(entry): entry is V2ReleaseRecord => entry.kind === "release",
+	);
+	if (releases.some((r) => r.verification.state === "invalid")) {
+		return {
+			kind: "verifier",
+			tone: "danger",
+			label: stateDidNotVerify(),
+		};
+	}
+	if (releases.some((r) => r.verification.state === "unavailable")) {
+		return {
+			kind: "verifier",
+			tone: "warn",
+			label: stateCouldNotBeChecked(),
+		};
+	}
+	return {
+		kind: "register",
+		tone: "neutral",
+		label:
+			entries.length > 0
+				? t("trust.page.expectedrecordmissing")
+				: t("trust.page.norecordsinthisregister"),
+	};
 }
 
 function latestV2(v2: V2Model, slug: ProductSlug): V2ReleaseRecord | undefined {
@@ -482,14 +524,16 @@ function boundProducts(v2: V2VerifiedModel): string {
 }
 
 function andList(words: readonly string[]): string {
-	const items =
-		words.length <= 1
-			? (words[0] ?? "")
-			: `${words.slice(0, -1).join(", ")} and ${words[words.length - 1]}`;
-	// The catalog message is the list itself. The word "and" stays in the
-	// joined argument, which is how this line was written.
-	if (items.length === 0) return "";
-	return t("trust.page.namesand", { items });
+	const [first, ...rest] = words;
+	if (first === undefined) return "";
+	if (rest.length === 0) return first;
+	const last = rest[rest.length - 1];
+	if (last === undefined) return first;
+	let head = first;
+	for (const item of rest.slice(0, -1)) {
+		head = t("trust.page.namesitem", { head, tail: item });
+	}
+	return t("trust.page.namespair", { first: head, last });
 }
 
 /** File-name platform tokens in reading order, with their catalog message ids. */
@@ -608,7 +652,9 @@ function tipEntry(timeline: TimelineEntry[]): EntryRecord | undefined {
 }
 
 function entryCount(timeline: TimelineEntry[]): number {
-	return timeline.filter((t) => t.kind === "entry").length;
+	return timeline.filter(
+		(t) => t.kind === "entry" && t.axes.verification.state === "valid",
+	).length;
 }
 
 function failureReason(f: ModelConstructionFailure): string {
@@ -803,6 +849,20 @@ function summaryForProduct(
 			issued_at: latest.issuedAt,
 		});
 	}
+	if (tip && tip.axes.verification.state === "invalid") {
+		return htmlCatalog(
+			"trust.product.summarytipinvalid",
+			{ product: productDisplay(product), version: tip.version },
+			["product", "version"],
+		);
+	}
+	if (tip && tip.axes.verification.state === "unavailable") {
+		return htmlCatalog(
+			"trust.product.summarytipunavailable",
+			{ product: productDisplay(product), version: tip.version },
+			["product", "version"],
+		);
+	}
 	if (v2Known(v2) && tip) {
 		return substituteCopy(PRODUCT_PLAIN_SUMMARY_A, {
 			product: productDisplay(product),
@@ -810,7 +870,39 @@ function summaryForProduct(
 		});
 	}
 	if (!tip) {
-		return trustedText(productPlainSummaryUnfilled(product));
+		const productName = productDisplay(product);
+		const hasFailure = timeline.some(
+			(item) => item.kind !== "gap" && item.kind !== "entry",
+		);
+		const hasEntry = timeline.some((item) => item.kind === "entry");
+		if (hasFailure) {
+			if (v2.state !== "absent") {
+				return trustedText(
+					t("trust.product.summaryv1failed", { product: productName }),
+				);
+			}
+			return trustedText(
+				t(
+					hasEntry
+						? "trust.product.summarytipfailed"
+						: "trust.product.summaryfailed",
+					{ product: productName },
+				),
+			);
+		}
+		if (v2.state === "unverified") {
+			return trustedText(
+				t("trust.product.summarynov1v2unchecked", { product: productName }),
+			);
+		}
+		if (v2.state === "verified" && v2EntriesFor(v2, product).length > 0) {
+			return trustedText(
+				t("trust.product.summarynovalidv2", { product: productName }),
+			);
+		}
+		return trustedText(
+			t("trust.product.summaryempty", { product: productName }),
+		);
 	}
 	return substituteCopy(productPlainSummary(product), {
 		count,
@@ -835,7 +927,7 @@ function timelineHtml(
 					item.axes.freshness.state === "expired"
 						? ` ${stateSpan("neutral", trustedText(t("trust.vocab.expired")))}`
 						: "";
-				return `<li><span class="v">${untrustedText(item.version)}</span> · ${untrustedText(item.publishedUtc)} · ${kindTag(item.axes.verification.provenance.kind)} ${stateSpan(verificationTone(item.axes.verification.state), trustedText(t("trust.page.state", { state: item.axes.verification.state })))}${fresh} · <a href="${escapeHtml(href)}">${trustedText(t("trust.page.record"))}</a></li>`;
+				return `<li><span class="v">${untrustedText(item.version)}</span> · ${untrustedText(item.publishedUtc)} · ${kindTag(item.axes.verification.provenance.kind)} ${stateSpan(verificationTone(item.axes.verification.state), trustedText(verificationStateLabel(item.axes.verification.state)))}${fresh} · <a href="${escapeHtml(href)}">${trustedText(t("trust.page.record"))}</a></li>`;
 			}
 			const href = portalHref(versionPath(product, item.version), linkPrefix);
 			return `<li><span class="v">${untrustedText(item.version)}</span> · ${trustedText(t("trust.page.nopublishdate"))} · ${kindTag("verifier")} ${stateSpan("danger", untrustedText(failureReason(item)))} · <a href="${escapeHtml(href)}">${trustedText(t("trust.page.record"))}</a></li>`;
@@ -956,6 +1048,7 @@ export function renderHome(
 	const rowFor = (
 		slug: ProductSlug,
 		tip: EntryRecord | undefined,
+		timeline?: TimelineEntry[],
 	): { publication: string; latest: string } => {
 		const latest = latestV2(v2, slug);
 		if (latest !== undefined) {
@@ -973,32 +1066,62 @@ export function renderHome(
 					publication: `${kindTag("register")} ${stateSpan("neutral", trustedText(t("trust.page.norecordsinthisregister")))}`,
 					latest: trustedText(homeRegisterSummaryRow(false)),
 				};
+			const status = appRecordStatus(v2, slug);
 			return {
-				publication: `${kindTag("register")} ${stateSpan("neutral", trustedText(appRecordState(v2, slug)))}`,
-				latest: trustedText(appRecordState(v2, slug)),
+				publication: `${kindTag(status.kind)} ${stateSpan(status.tone, trustedText(status.label))}`,
+				latest: trustedText(status.label),
 			};
 		}
 		if (v2.state === "absent") {
+			if (tip !== undefined) {
+				return {
+					publication: publicationCell(slug),
+					latest:
+						tip.axes.verification.state !== "valid"
+							? `${kindTag("verifier")} ${stateSpan(verificationTone(tip.axes.verification.state), trustedText(verificationStateLabel(tip.axes.verification.state)))}`
+							: substituteCopy(homeRegisterSummaryRow(true), {
+									version: tip.version,
+									date: tip.publishedUtc,
+								}),
+				};
+			}
+			const hasFailure =
+				timeline?.some(
+					(item) => item.kind !== "gap" && item.kind !== "entry",
+				) ?? false;
 			return {
 				publication: publicationCell(slug),
-				latest: tip
-					? substituteCopy(homeRegisterSummaryRow(true), {
-							version: tip.version,
-							date: tip.publishedUtc,
-						})
+				latest: hasFailure
+					? `${kindTag("verifier")} ${stateSpan("warn", trustedText(stateCouldNotBeChecked()))}`
 					: trustedText(homeRegisterSummaryRow(false)),
 			};
 		}
 		if (v2.state === "unverified" && tip === undefined) {
 			return {
 				publication: publicationCell(slug),
-				latest: trustedText(stateCouldNotBeChecked()),
+				latest: `${kindTag("verifier")} ${stateSpan("warn", trustedText(stateCouldNotBeChecked()))}`,
 			};
 		}
 		if (tip === undefined) {
+			const hasFailure =
+				timeline?.some(
+					(item) => item.kind !== "gap" && item.kind !== "entry",
+				) ?? false;
+			if (hasFailure) {
+				return {
+					publication: `${kindTag("verifier")} ${stateSpan("warn", trustedText(stateCouldNotBeChecked()))}`,
+					latest: trustedText(stateCouldNotBeChecked()),
+				};
+			}
 			return {
 				publication: `${kindTag("register")} ${stateSpan("neutral", trustedText(t("trust.page.norecordsinthisregister")))}`,
 				latest: trustedText(t("trust.page.norecordsinthisregister")),
+			};
+		}
+		if (tip.axes.verification.state !== "valid") {
+			return {
+				publication: publicationCell(slug),
+				latest: `${kindTag("verifier")} ${stateSpan(verificationTone(tip.axes.verification.state), trustedText(verificationStateLabel(tip.axes.verification.state)))}`,
 			};
 		}
 		return {
@@ -1011,8 +1134,8 @@ export function renderHome(
 			),
 		};
 	};
-	const j = rowFor("journal", jTip);
-	const l = rowFor("linux", lTip);
+	const j = rowFor("journal", jTip, journal.timeline);
+	const l = rowFor("linux", lTip, linux.timeline);
 	const w = rowFor("windows", undefined);
 	const extraRows = (["macos"] as const)
 		.map((slug) => {
@@ -1069,16 +1192,35 @@ export function renderSoftwareIndex(
 	const linux = historySubject(model, "linux");
 	const jTip = tipEntry(journal.timeline);
 	const lTip = tipEntry(linux.timeline);
-	const card = (slug: ProductSlug, tip: EntryRecord | undefined): string => {
+	const card = (
+		slug: ProductSlug,
+		tip: EntryRecord | undefined,
+		timeline?: TimelineEntry[],
+	): string => {
 		const latest = latestV2(v2, slug);
 		if (latest !== undefined)
 			return `${kindTag("signed")} <span class="mono">${untrustedText(latest.version)}</span> ${trustedText(t("trust.page.latestrecorded"))}`;
 
-		if (slug === "windows" || slug === "macos" || slug === "tmux")
-			return `${kindTag("register")} ${stateSpan("neutral", trustedText(appRecordState(v2, slug)))}`;
-		return tip
-			? `${kindTag("signed")} <span class="mono">${untrustedText(tip.version)}</span> ${trustedText(t("trust.page.latestrecorded"))}`
-			: kindTag("register");
+		if (slug === "windows" || slug === "macos" || slug === "tmux") {
+			const status = appRecordStatus(v2, slug);
+			return `${kindTag(status.kind)} ${stateSpan(status.tone, trustedText(status.label))}`;
+		}
+		if (tip !== undefined) {
+			if (tip.axes.verification.state !== "valid") {
+				return `${kindTag("verifier")} ${stateSpan(verificationTone(tip.axes.verification.state), trustedText(verificationStateLabel(tip.axes.verification.state)))}`;
+			}
+			if (v2.state === "unverified") {
+				return `${kindTag("verifier")} ${stateSpan("warn", substituteCopy(HOME_REGISTER_SUMMARY_ROW_V1_CLOSED_UNCHECKED, { version: tip.version }))}`;
+			}
+			return `${kindTag("signed")} <span class="mono">${untrustedText(tip.version)}</span> ${trustedText(t("trust.page.latestrecorded"))}`;
+		}
+		const hasFailure =
+			timeline?.some((item) => item.kind !== "gap" && item.kind !== "entry") ??
+			false;
+		if (v2.state === "unverified" || hasFailure) {
+			return `${kindTag("verifier")} ${stateSpan("warn", trustedText(stateCouldNotBeChecked()))}`;
+		}
+		return `${kindTag("register")} ${stateSpan("neutral", trustedText(t("trust.page.norecordsinthisregister")))}`;
 	};
 	const coverage = declaration({
 		kind: "declaration",
@@ -1112,8 +1254,8 @@ ${coverage}${unmapped}
 <h2>${trustedText(t("trust.page.products"))}</h2>
 ${appRowsCoverage(v2)}
 <div class="card-grid">
-<div class="card"><a class="card-link" href="${escapeHtml(href("/software/journal/"))}"><h3>${trustedText(productDisplay("journal"))}</h3><p>${card("journal", jTip)}</p></a></div>
-<div class="card"><a class="card-link" href="${escapeHtml(href("/software/linux/"))}"><h3>${trustedText(productDisplay("linux"))}</h3><p>${card("linux", lTip)}</p></a></div>
+<div class="card"><a class="card-link" href="${escapeHtml(href("/software/journal/"))}"><h3>${trustedText(productDisplay("journal"))}</h3><p>${card("journal", jTip, journal.timeline)}</p></a></div>
+<div class="card"><a class="card-link" href="${escapeHtml(href("/software/linux/"))}"><h3>${trustedText(productDisplay("linux"))}</h3><p>${card("linux", lTip, linux.timeline)}</p></a></div>
 <div class="card"><a class="card-link" href="${escapeHtml(href("/software/windows/"))}"><h3>${trustedText(productDisplay("windows"))}</h3><p>${card("windows", undefined)}</p></a></div>
 ${(["macos"] as const).map((slug) => `<div class="card"><a class="card-link" href="${escapeHtml(href(`/software/${slug}/`))}"><h3>${trustedText(productDisplay(slug))}</h3><p>${card(slug, undefined)}</p></a></div>`).join("")}
 </div>`;
@@ -1219,7 +1361,7 @@ ${v2RecordsSection(v2, product, undefined, ctx.linkPrefix)}
 		const main = `
 <h1>${trustedText(display)}</h1>
 ${appPageCoverage(v2, product, ctx.linkPrefix)}
-${entries.length === 0 ? declaration({ kind: "register", text: product === "windows" ? (v2.state === "absent" ? windowsAbsenceExplainer() : windowsAbsenceExplainerStateA()) : appRecordState(v2, product), tone: "neutral" }) : ""}
+${entries.length === 0 ? declaration({ kind: "register", text: product === "windows" ? (v2.state === "absent" ? windowsAbsenceExplainer() : windowsAbsenceExplainerStateA()) : appRecordStatus(v2, product).label, tone: "neutral" }) : ""}
 ${entries.length === 0 && (product === "windows" || v2.state === "verified") ? `<p>${trustedText(windowsOneFact())}</p>` : ""}
 ${v2RecordsSection(v2, product, undefined, ctx.linkPrefix)}
 <p><a href="${escapeHtml(href("/software/"))}">${trustedText(t("trust.page.backtothesoftwareregister"))}</a></p>`;
@@ -1239,7 +1381,7 @@ ${v2RecordsSection(v2, product, undefined, ctx.linkPrefix)}
 			: trustedText(t("trust.page.unavailable"));
 	const timelineHeading = v2Known(v2)
 		? headingV1TimelineClosed()
-		: "release timeline";
+		: t("trust.vocab.releasetimeline");
 	const main = `
 <h1>${trustedText(display)}</h1>
 ${product === "linux" ? appPageCoverage(v2, "linux", ctx.linkPrefix) : ""}
@@ -1271,16 +1413,35 @@ function versionSummary(
 	display: string,
 	v2: V2Model,
 ): string {
-	if (
-		entry.axes.freshness.state === "fresh" ||
-		entry.axes.freshness.state === "expired"
-	) {
-		// The closed-chain sentence says the window "has since passed", so it is
-		// used only when it has; a still-fresh v1 tip keeps the Wave 1 sentence.
+	if (entry.axes.verification.state === "invalid") {
+		return htmlCatalog(
+			"trust.product.versionsummaryinvalid",
+			{ product: display, version: entry.version },
+			["product", "version"],
+		);
+	}
+	if (entry.axes.verification.state === "unavailable") {
+		return htmlCatalog(
+			"trust.product.versionsummaryunavailable",
+			{ product: display, version: entry.version },
+			["product", "version"],
+		);
+	}
+	if (entry.axes.freshness.state === "fresh") {
+		return htmlCatalog(
+			"trust.product.versionsummaryfresh",
+			{
+				product: display,
+				version: entry.version,
+				published_utc: entry.publishedUtc,
+				valid_until: entry.axes.freshness.validUntil,
+			},
+			["product", "version", "published_utc", "valid_until"],
+		);
+	}
+	if (entry.axes.freshness.state === "expired") {
 		return substituteCopy(
-			v2Known(v2) && entry.axes.freshness.state === "expired"
-				? VERSION_PLAIN_SUMMARY_V1_CLOSED
-				: VERSION_PLAIN_SUMMARY,
+			v2Known(v2) ? VERSION_PLAIN_SUMMARY_V1_CLOSED : VERSION_PLAIN_SUMMARY,
 			{
 				product: display,
 				version: entry.version,
@@ -1367,11 +1528,13 @@ export function renderV2Version(
 ): string {
 	const href = (p: string) => portalHref(p, ctx.linkPrefix);
 	const display = displayFor(record);
-	const slug = record.slug ?? "journal";
+	const hasProductPage = record.slug !== undefined;
 	const crumbs = [
 		{ href: "/", label: t("trust.page.home") },
 		{ href: "/software/", label: t("trust.page.software") },
-		{ href: `/software/${slug}/`, label: display },
+		...(hasProductPage
+			? [{ href: `/software/${record.slug}/`, label: display }]
+			: [{ label: display }]),
 		{ label: record.version },
 	];
 	const title = t("trust.page.productversiontrustsolstoneapp", {
@@ -1380,20 +1543,24 @@ export function renderV2Version(
 	});
 	const heading = `<h1>${trustedText(display)} <span class="mono">${untrustedText(record.version)}</span> <span class="chain-tag">${trustedText(v2RecordTag())}</span></h1>`;
 	if (record.verification.state !== "valid" || v2.state !== "verified") {
-		const reason =
-			record.verification.state === "valid"
-				? "the register did not verify"
-				: readerReason(record.verification.reasonCode);
-		const failed = substituteCopy(PRODUCT_RECORD_FAILED, {
-			version: record.version,
-			reason,
-		});
+		const bodyHtml =
+			record.verification.state !== "valid"
+				? `<p>${kindTag("verifier")} ${stateSpan(record.verification.state === "invalid" ? "danger" : "warn", trustedText(record.verification.state === "invalid" ? stateDidNotVerify() : stateCouldNotBeChecked()))}</p>
+<p>${substituteCopy(PRODUCT_RECORD_FAILED, {
+						version: record.version,
+						reason: readerReason(record.verification.reasonCode),
+					})}</p>`
+				: v2.state === "unverified"
+					? unverifiedCallout(v2)
+					: `<p>${kindTag("verifier")} ${stateSpan("warn", trustedText(stateV2NotChecked()))}</p>`;
+		const backlink = hasProductPage
+			? `<p><a href="${escapeHtml(href(`/software/${record.slug}/`))}">${trustedText(t("trust.chrome.backto", { product: display }))}</a></p>`
+			: `<p><a href="${escapeHtml(href("/software/"))}">${trustedText(t("trust.page.backtothesoftwareregister"))}</a></p>`;
 		const main = `
 ${heading}
-<p>${kindTag("verifier")} ${stateSpan(record.verification.state === "invalid" ? "danger" : "warn", trustedText(record.verification.state === "invalid" ? stateDidNotVerify() : stateCouldNotBeChecked()))}</p>
-<p>${failed}</p>
+${bodyHtml}
 <div class="table-scroll"><table class="evidence-table"><tbody><tr><td>${trustedText(t("trust.page.releaserecord"))}</td><td>${rawLinkCell(record.recordLink)}</td></tr></tbody></table></div>
-<p><a href="${escapeHtml(href(`/software/${slug}/`))}">${trustedText(t("trust.chrome.backto", { product: display }))}</a></p>`;
+${backlink}`;
 		return shell({
 			title,
 			current: "software",
@@ -1653,7 +1820,7 @@ export function renderKeys(
 		const status =
 			key === undefined || key.status === "active"
 				? trustedText(t("trust.page.active"))
-				: trustedText(key.status);
+				: trustedText(t("trust.page.retired"));
 		const main = `
 <h1>${trustedText(t("trust.vocab.thev1signingkey"))}</h1>
 ${declaration({ kind: "declaration", text: keysRoleStatement() })}
@@ -1785,8 +1952,8 @@ export function renderNotFound(
 	});
 }
 
-function degradedLine(marker: "degraded", reason: string): string {
-	return `<span class="marker">${trustedText(marker)}</span> ${untrustedText(reason)}`;
+function degradedLine(reason: string): string {
+	return `<span class="marker">${trustedText(t("trust.page.degraded"))}</span> ${untrustedText(reason)}`;
 }
 
 export function renderDegraded(
@@ -1795,7 +1962,7 @@ export function renderDegraded(
 ): string {
 	const main = `
 <h1>${trustedText(t("trust.page.thisportalcannotpresenttheregisterrightnow"))}</h1>
-<p>${degradedLine(degraded.marker, degraded.reason)}</p>
+<p>${degradedLine(degraded.reason)}</p>
 <p>${trustedText(t("trust.page.thisisnotastatementaboutanyrecordtherawevi"))}</p>`;
 	return shell({
 		title: t("trust.page.unavailabletrustsolstoneapp"),

@@ -126,13 +126,13 @@ m74727573742e636f70792e7468657631636861696e6f6670726f64756374636c6f7365646174766
 m74727573742e636f70792e7468657631636861696e7265636f726465646e6f72656c656173656f66736f6c73746f6e65666f7277696e = die v1-Kette hat keine Veröffentlichung von solstone für Windows aufgezeichnet und ist geschlossen, also wird sie nie eine aufzeichnen. ein Datensatz von solstone für Windows erscheint unter der v2-Signierwurzel, und diese Seite zeigt ihn dann.
 
 m74727573742e636f70792e746865763172656c656173657265636f726473636f756e746f626a65637473617265626f756e64696e746f = { $i18nCategory ->
-    [one] die v1-Veröffentlichungsdatensätze ({ NUMBER($count, useGrouping: 0) } Objekt) sind durch signierte Manifeste in die v2-Signierwurzel gebunden, und jedes davon stimmte, als diese Seite erzeugt wurde.
-   *[other] die v1-Veröffentlichungsdatensätze ({ NUMBER($count, useGrouping: 0) } Objekte) sind durch signierte Manifeste in die v2-Signierwurzel gebunden, und jedes davon stimmte, als diese Seite erzeugt wurde.
+    [one] the v1 release records ({ NUMBER($count, useGrouping: 0) } object) are bound into the v2 root by signed manifests, and every one of them checked out when this page was built.
+   *[other] the v1 release records ({ NUMBER($count, useGrouping: 0) } objects) are bound into the v2 root by signed manifests, and every one of them checked out when this page was built.
 }
 
 m74727573742e636f70792e746865763172656c656173657265636f7264736f6670726f6475637473636f756e746f626a65637473617265 = { $i18nCategory ->
-    [one] die v1-Veröffentlichungsdatensätze von { $products } ({ NUMBER($count, useGrouping: 0) } Objekt) sind durch signierte Manifeste in die v2-Signierwurzel gebunden, die stimmten, als diese Seite erzeugt wurde; die übrigen v1-Veröffentlichungsdatensätze sind noch nicht gebunden.
-   *[other] die v1-Veröffentlichungsdatensätze von { $products } ({ NUMBER($count, useGrouping: 0) } Objekte) sind durch signierte Manifeste in die v2-Signierwurzel gebunden, die stimmten, als diese Seite erzeugt wurde; die übrigen v1-Veröffentlichungsdatensätze sind noch nicht gebunden.
+    [one] the v1 release records of { $products } ({ NUMBER($count, useGrouping: 0) } object) are bound into the v2 root by signed manifests that checked out when this page was built; the rest of the v1 release records are not yet bound.
+   *[other] the v1 release records of { $products } ({ NUMBER($count, useGrouping: 0) } objects) are bound into the v2 root by signed manifests that checked out when this page was built; the rest of the v1 release records are not yet bound.
 }
 
 m74727573742e636f70792e746865763272656769737465726469646e6f747665726966797768656e74686973706167657761736275 = das v2-Register hat die Überprüfung beim Erzeugen dieser Seite nicht bestanden ({ $reason }). deshalb wird hier nichts daraus angezeigt. das betrifft diese Überprüfung und sagt nichts über einen einzelnen Datensatz aus.
@@ -160,8 +160,8 @@ m74727573742e636f70792e746869737265676973746572686f6c647361763272656c65617365726
 m74727573742e636f70792e746869737265676973746572686f6c647361763272656c656173657265636f72646f6670726f647563747632 = dieses Register enthält einen v2-Veröffentlichungsdatensatz von { $product } { $version }, signiert { $issued_at }. der v1-Verlauf von { $product } bleibt unten, unverändert und mit dem v1-Schlüssel weiter überprüfbar.
 
 m74727573742e636f70792e746869737265676973746572686f6c6473636f756e747369676e65647265636f7264666f72736f6c73746f6e65 = { $i18nCategory ->
-    [one] dieses Register enthält { NUMBER($count, useGrouping: 0) } signierten Datensatz für die Linux-Veröffentlichung von solstone, Version { $version }, signiert { $date }.
-   *[other] dieses Register enthält { NUMBER($count, useGrouping: 0) } signierte Datensätze für die Linux-Veröffentlichung von solstone, Version { $version }, signiert { $date }.
+    [one] this register holds { NUMBER($count, useGrouping: 0) } signed record for solstone's linux release, version { $version }, published { $date }.
+   *[other] this register holds { NUMBER($count, useGrouping: 0) } signed records for solstone's linux releases, most recently version { $version }, published { $date }.
 }
 
 m74727573742e636f70792e746869737265676973746572686f6c64736e6f7369676e65647265636f726473666f72736f6c73746f6e6573 = dieses Register enthält keine signierten Datensätze für die Windows-Veröffentlichung von solstone.
@@ -265,8 +265,8 @@ m74727573742e646961672e74727573746564636f6d6d656e7469736e6f74617631656e747279636
 m74727573742e646961672e76657273696f6e6d69736d61746368636f6d6d656e74636f6d6d656e74626f6479626f6479 = version mismatch: comment={ $comment } body={ $body }
 
 m74727573742e65766964656e63652e6c696e6b636f756e74 = { $i18nCategory ->
-    [one] { NUMBER($count, useGrouping: 0) } genauer Link unten
-   *[other] { NUMBER($count, useGrouping: 0) } genaue Links unten
+    [one] { NUMBER($count, useGrouping: 0) } exact link below
+   *[other] { NUMBER($count, useGrouping: 0) } exact links below
 }
 
 m74727573742e686f6d652e7265676973746572726f77_v656d707479 = Veröffentlichung pausiert · keine Datensätze in diesem Register
@@ -332,6 +332,8 @@ m74727573742e706167652e636f756c646e6f7472756e6578697432 = konnte nicht ausgefüh
 
 m74727573742e706167652e6375726c6f7266657463686661696c73 = curl oder fetch schlägt fehl
 
+m74727573742e706167652e6465677261646564 = degraded
+
 m74727573742e706167652e65643235353139 = ed25519
 
 m74727573742e706167652e656e747279736861323536 = sha256 des Eintrags
@@ -383,6 +385,10 @@ m74727573742e706167652e6d697373696e677375626a656374 = fehlender Gegenstand
 m74727573742e706167652e6d757461626c656c6174657374706f696e746572 = veränderlicher Zeiger auf das Neueste
 
 m74727573742e706167652e6e616d6573616e64 = { $items }
+
+m74727573742e706167652e6e616d65736974656d = { $head }, { $tail }
+
+m74727573742e706167652e6e616d657370616972 = { $first } and { $last }
 
 m74727573742e706167652e6e617469766570726f6f667265636569707473 = native Prüfbelege
 
@@ -444,6 +450,8 @@ m74727573742e706167652e72656c656173656d616e696665737473 = Release-Manifeste
 
 m74727573742e706167652e72656c656173657265636f7264 = Veröffentlichungsdatensatz
 
+m74727573742e706167652e72657469726564 = retired
+
 m74727573742e706167652e726f6f7466696c65736861323536 = sha256 der Root-Datei
 
 m74727573742e706167652e726f6f746b6579696473 = Root-Schlüssel-IDs
@@ -455,8 +463,8 @@ m74727573742e706167652e73657173657167656e65736973 = { "seq" } { NUMBER($seq, use
 m74727573742e706167652e73657173657170726576696f757376657273696f6e = { "seq" } { NUMBER($seq, useGrouping: 0) } vorherige { $version }
 
 m74727573742e706167652e7368613235366469676573746c656e6774686279746573 = { $i18nCategory ->
-    [one] { "sha256" } { $digest } · { NUMBER($length, useGrouping: 0) } Byte
-   *[other] { "sha256" } { $digest } · { NUMBER($length, useGrouping: 0) } Bytes
+    [one] { "sha256" } { $digest } · { NUMBER($length, useGrouping: 0) } byte
+   *[other] { "sha256" } { $digest } · { NUMBER($length, useGrouping: 0) } bytes
 }
 
 m74727573742e706167652e7369676e61747572656661696c73746f766572696679 = Signatur lässt sich nicht überprüfen
@@ -571,10 +579,32 @@ m74727573742e7069636b65722e63757272656e74 = Sprache: { $language }
 
 m74727573742e7069636b65722e6c6162656c = Sprache
 
+m74727573742e70726f647563742e73756d6d617279656d707479 = this register holds no signed records for { $product }.
+
+m74727573742e70726f647563742e73756d6d6172796661696c6564 = no record for { $product } could be constructed from this register.
+
 m74727573742e70726f647563742e73756d6d6172796a6f75726e616c636f756e74 = { $i18nCategory ->
-    [one] dieses Register enthält { NUMBER($count, useGrouping: 0) } signierten Datensatz für die Journal-Veröffentlichung von solstone, zuletzt Version { $version }, signiert { $date }.
-   *[other] dieses Register enthält { NUMBER($count, useGrouping: 0) } signierte Datensätze für die Journal-Veröffentlichung von solstone, zuletzt Version { $version }, signiert { $date }.
+    [one] this register holds { NUMBER($count, useGrouping: 0) } signed record for solstone's journal release, version { $version }, published { $date }.
+   *[other] this register holds { NUMBER($count, useGrouping: 0) } signed records for solstone's journal releases, most recently version { $version }, published { $date }.
 }
+
+m74727573742e70726f647563742e73756d6d6172796e6f76317632756e636865636b6564 = no v1 record is listed for { $product }; the v2 register could not be checked.
+
+m74727573742e70726f647563742e73756d6d6172796e6f76616c69647632 = no v1 record is listed for { $product }; see the v2 entries below.
+
+m74727573742e70726f647563742e73756d6d6172797469706661696c6564 = the latest record for { $product } could not be constructed from this register.
+
+m74727573742e70726f647563742e73756d6d617279746970696e76616c6964 = the record for { $product } ({ $version }) did not verify when this page was built. see verification below for the reason.
+
+m74727573742e70726f647563742e73756d6d617279746970756e617661696c61626c65 = the record for { $product } ({ $version }) could not be checked when this page was built. see verification below for the reason.
+
+m74727573742e70726f647563742e73756d6d61727976316661696c6564 = a v1 record for { $product } could not be constructed from this register.
+
+m74727573742e70726f647563742e76657273696f6e73756d6d6172796672657368 = this is the signed record of { $product } { $version }, published { $published_utc }. the product's separately signed freshness pointer is valid through { $valid_until }. the record and its signature verified when this page was built.
+
+m74727573742e70726f647563742e76657273696f6e73756d6d617279696e76616c6964 = this entry for { $product } { $version } did not verify when this page was built. see verification below for the reason.
+
+m74727573742e70726f647563742e76657273696f6e73756d6d617279756e617661696c61626c65 = this entry for { $product } { $version } could not be checked when this page was built. see verification below for the reason.
 
 m74727573742e736f6674776172652e6a6f75726e616c706c6174666f726d73 = der neueste Datensatz des Journals, { $version }, nennt Dateien für { $platforms }.
 
@@ -661,6 +691,8 @@ m74727573742e766f6361622e7075626c69636174696f6e = Veröffentlichung
 m74727573742e766f6361622e72656275696c64 = Neuaufbau
 
 m74727573742e766f6361622e7265676973746572 = ▤ Register
+
+m74727573742e766f6361622e72656c6561736574696d656c696e65 = release timeline
 
 m74727573742e766f6361622e73617665746865726177726f6f7466696c656c696e6b65646f6e6b6579736173747566726f6f746a73 = speichere die rohe Root-Datei, die unter /keys/ verlinkt ist, Byte für Byte als tuf-root.json; diese gespeicherte Kopie ist dein Pin. bevor du sie benutzt, prüfe sie am Zeugenprotokoll: suche die sha256-Zeile, die die signed.version deiner Kopie nennt, und vergleiche ihren Digest mit dem sha256 der Bytes deiner Kopie; vergleiche die Schlüssel-IDs, die deine Kopie für ihre Root-Rolle aufführt, mit der nächsten Schlüssel-ID-Zeile darüber; bestätige dann, dass keine höhere Versionszeile erscheint, weil das Protokoll die Zeile jeder früheren Version aufbewahrt, während der Pin nur eine enthält. dann ausführen:
 

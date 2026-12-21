@@ -1,6 +1,6 @@
 {
   "description": "Copy on trust.solstone.app (trust.copy.the-v1-release-records-of-products-count-objects-are).",
-  "context": "profile gap: s050. kept as today's English. found in the approved copy module. cardinal select. both branches render the sentence the code renders for every count. a rewrite that changed the noun for [one] was not applied.",
+  "context": "Singular and plural forms match count for bound v1 release record(s) of named products.",
   "surfaces": [
     "trust.solstone.app"
   ],
@@ -22,7 +22,7 @@
   ],
   "format_intent": "cardinal",
   "max_length": 183,
-  "source_revision": "a4f979ef57cf077c861dc5644eeaae7d963fd6801c5c8fdabb74bdd2d133099e",
+  "source_revision": "3638e74806bf206701df3d5d6afc9732682fa19a2d7cc33cbaa0cf44556b64f0",
   "risk": "routine",
   "auto_merge": true,
   "selector": {

@@ -1,0 +1,16 @@
+{
+  "description": "Copy on trust.solstone.app (trust.page.retired).",
+  "context": "Key status label on /keys/ when a v1 signing key is marked retired.",
+  "surfaces": [
+    "trust.solstone.app"
+  ],
+  "bundles": [
+    "transparency"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 7,
+  "source_revision": "16452be039f680f2c405534c01ee15226c270e30497bf4297e1b767d1a7eca5c",
+  "risk": "routine",
+  "auto_merge": true
+}

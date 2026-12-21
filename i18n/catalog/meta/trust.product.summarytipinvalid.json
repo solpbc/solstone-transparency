@@ -1,0 +1,25 @@
+{
+  "description": "Copy on trust.solstone.app (trust.product.summarytipinvalid).",
+  "context": "Plain summary on a product page when the tip entry failed verification (state invalid).",
+  "surfaces": [
+    "trust.solstone.app"
+  ],
+  "bundles": [
+    "transparency"
+  ],
+  "arguments": [
+    {
+      "name": "product",
+      "type": "string"
+    },
+    {
+      "name": "version",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 135,
+  "source_revision": "4701563db29956057d6eeb4694a016956c1a16c5b1378ea3e2902d188f608ad5",
+  "risk": "routine",
+  "auto_merge": true
+}

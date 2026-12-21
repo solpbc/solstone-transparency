@@ -1,0 +1,25 @@
+{
+  "description": "Copy on trust.solstone.app (trust.page.namesitem).",
+  "context": "Joins preceding items in a plain-text list before the final pair (for example, 'mac, windows' before ' and linux').",
+  "surfaces": [
+    "trust.solstone.app"
+  ],
+  "bundles": [
+    "transparency"
+  ],
+  "arguments": [
+    {
+      "name": "head",
+      "type": "string"
+    },
+    {
+      "name": "tail",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 16,
+  "source_revision": "839df82bbb1661a90f68709a82326f59d6889b57c222ea9b2db2bb726877dd1b",
+  "risk": "routine",
+  "auto_merge": true
+}

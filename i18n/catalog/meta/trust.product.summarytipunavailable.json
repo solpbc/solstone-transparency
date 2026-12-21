@@ -1,0 +1,25 @@
+{
+  "description": "Copy on trust.solstone.app (trust.product.summarytipunavailable).",
+  "context": "Plain summary on a product page when the tip entry could not be checked (state unavailable).",
+  "surfaces": [
+    "trust.solstone.app"
+  ],
+  "bundles": [
+    "transparency"
+  ],
+  "arguments": [
+    {
+      "name": "product",
+      "type": "string"
+    },
+    {
+      "name": "version",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 145,
+  "source_revision": "83db58c1776849244620c5c45d5f18ec71caa535b7a20d8424d6d845183bc51b",
+  "risk": "routine",
+  "auto_merge": true
+}

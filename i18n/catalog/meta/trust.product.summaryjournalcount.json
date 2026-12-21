@@ -1,6 +1,6 @@
 {
   "description": "Copy on trust.solstone.app (trust.product.summary-journal-count).",
-  "context": "found in the approved copy module. cardinal select. both branches render the sentence the code renders for every count. a rewrite that changed the noun for [one] was not applied.",
+  "context": "Singular and plural forms match count for solstone's journal release. Date is published_utc.",
   "surfaces": [
     "trust.solstone.app"
   ],
@@ -25,8 +25,8 @@
     }
   ],
   "format_intent": "cardinal",
-  "max_length": 103,
-  "source_revision": "6567f4e0cad3b3d28869eeb6d6df82ec43389cc265e8ad21ceffb67df8c1d4a2",
+  "max_length": 110,
+  "source_revision": "b8866b97976d52313c82eb566706a007bee8eb5a8d5221d9c8d10414567ab44b",
   "risk": "routine",
   "auto_merge": true,
   "selector": {

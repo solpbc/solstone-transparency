@@ -58,6 +58,7 @@ import {
 	handle,
 	renderAll,
 } from "./handle";
+import { renderV2Version } from "./pages";
 import {
 	kindDeclaration,
 	kindSigned,
@@ -698,4 +699,69 @@ test("solstone for tmux is retired from the listings and its records stay reacha
 	}
 	expect(handle("/software/tmux/", v1, model).status).toBe(200);
 	expect(handle("/software/tmux/2.0.0/", v1, model).status).toBe(200);
+});
+
+test("app rollup uses worst-signal-wins and verifier provenance on home and software index", async () => {
+	const raw = await v2For([
+		{ product: "solstone-windows", version: "2.0.1", signer: "unknown" },
+	]);
+	if (raw.state !== "verified") throw new Error("expected verified");
+	const winInvalid = raw.software.find(
+		(s) => s.kind === "release" && s.slug === "windows",
+	);
+	if (!winInvalid || winInvalid.kind !== "release") {
+		throw new Error("expected windows invalid record");
+	}
+	const mixed: V2Model = {
+		...raw,
+		software: [
+			{
+				...winInvalid,
+				version: "2.0.0",
+				verification: {
+					state: "unavailable",
+					reason: "unavailable: synthetic",
+					reasonCode: "unavailable",
+					checkedAt: "2026-09-08T12:00:00Z",
+					provenance: { kind: "verifier", checkedAt: "2026-09-08T12:00:00Z" },
+				},
+			},
+			winInvalid,
+		],
+	};
+	for (const path of ["/", "/software/"]) {
+		const body = handle(path, v1, mixed).body;
+		expect(body).toContain("kind-verifier");
+		expect(body).toContain("state-danger");
+	}
+});
+
+test("unverified v2 register marks software cards with verifier warning rather than signed", () => {
+	const body = handle("/software/", v1, expired).body;
+	expect(body).toContain("kind-verifier");
+	expect(body).toContain("state-warn");
+	expect(body).toContain("v2 register not checked");
+});
+
+test("renderV2Version with unverified register avoids contradictory failure copy and unmapped slug skips journal link", async () => {
+	const model = await v2For([
+		{ product: "synth-unlisted-app", version: "0.1.0" },
+	]);
+	if (model.state !== "verified") throw new Error("expected verified");
+	const record = model.software.find((s) => s.kind === "release");
+	if (!record || record.kind !== "release") {
+		throw new Error("expected unmapped release");
+	}
+	if (!v1.ok) throw new Error("expected v1");
+	const page = renderV2Version(v1.model, expired, record, {
+		barePath: "/software/synth-unlisted-app/0.1.0/",
+		canonicalPath: "/software/synth-unlisted-app/0.1.0/",
+		explicit: false,
+		indexable: true,
+		linkPrefix: "",
+	});
+	expect(page).toContain("kind-verifier");
+	expect(page).toContain("state-warn");
+	expect(page).not.toContain("the register did not verify");
+	expect(page).not.toContain('href="/software/journal/"');
 });

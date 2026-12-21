@@ -1,0 +1,21 @@
+{
+  "description": "Copy on trust.solstone.app (trust.product.summarynovalidv2).",
+  "context": "Plain summary on a product page when no v1 entry exists and v2 entries appear below without a valid release.",
+  "surfaces": [
+    "trust.solstone.app"
+  ],
+  "bundles": [
+    "transparency"
+  ],
+  "arguments": [
+    {
+      "name": "product",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 75,
+  "source_revision": "81b6ba6c53f0d39b453cb6fc6fb1869c7faaebe2248e7a412635a6ecfa70dd77",
+  "risk": "routine",
+  "auto_merge": true
+}

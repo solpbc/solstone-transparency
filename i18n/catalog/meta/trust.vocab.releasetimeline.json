@@ -1,0 +1,16 @@
+{
+  "description": "Copy on trust.solstone.app (trust.vocab.releasetimeline).",
+  "context": "Heading for a product's release timeline when no v2 root is present.",
+  "surfaces": [
+    "trust.solstone.app"
+  ],
+  "bundles": [
+    "transparency"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 16,
+  "source_revision": "80b0e2c27d5b99377652cfb030cc7d59782774e7ddfb835f32d65ef53bf577a9",
+  "risk": "routine",
+  "auto_merge": true
+}

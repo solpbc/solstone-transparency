@@ -1,0 +1,21 @@
+{
+  "description": "Copy on trust.solstone.app (trust.product.summaryv1failed).",
+  "context": "Plain summary on a product page when a v2 root is known, no v1 tip entry was constructed, and the v1 timeline contains a construction failure.",
+  "surfaces": [
+    "trust.solstone.app"
+  ],
+  "bundles": [
+    "transparency"
+  ],
+  "arguments": [
+    {
+      "name": "product",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 90,
+  "source_revision": "a05d9fc720282edef3c85a40415f5dc21222ad37b78d9429c25a355ef2c87b86",
+  "risk": "routine",
+  "auto_merge": true
+}

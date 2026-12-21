@@ -1,0 +1,33 @@
+{
+  "description": "Copy on trust.solstone.app (trust.product.versionsummaryfresh).",
+  "context": "Plain summary on a verified v1 tip version page when the product's separately signed freshness pointer has not expired.",
+  "surfaces": [
+    "trust.solstone.app"
+  ],
+  "bundles": [
+    "transparency"
+  ],
+  "arguments": [
+    {
+      "name": "product",
+      "type": "string"
+    },
+    {
+      "name": "version",
+      "type": "string"
+    },
+    {
+      "name": "published_utc",
+      "type": "string"
+    },
+    {
+      "name": "valid_until",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 220,
+  "source_revision": "3e5bc51255ecfa20b6932a1ca51c3acf5c248292435c6ea0e8e82ed5e12c283d",
+  "risk": "routine",
+  "auto_merge": true
+}

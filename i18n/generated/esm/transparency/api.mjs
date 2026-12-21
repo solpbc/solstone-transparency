@@ -1083,6 +1083,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "trust.page.degraded": {
+    resourceKey: "m74727573742e706167652e6465677261646564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "trust.page.ed25519": {
     resourceKey: "m74727573742e706167652e65643235353139",
     formatIntent: "text",
@@ -1240,6 +1246,22 @@ const MESSAGES = {
     formatIntent: "text",
     arguments: [
       { name: "items", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "trust.page.namesitem": {
+    resourceKey: "m74727573742e706167652e6e616d65736974656d",
+    formatIntent: "text",
+    arguments: [
+      { name: "head", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+      { name: "tail", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "trust.page.namespair": {
+    resourceKey: "m74727573742e706167652e6e616d657370616972",
+    formatIntent: "text",
+    arguments: [
+      { name: "first", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+      { name: "last", type: "string", min: null, max: null, numericStyle: "ungrouped" },
     ],
   },
   "trust.page.nativeproofreceipts": {
@@ -1422,6 +1444,12 @@ const MESSAGES = {
   },
   "trust.page.releaserecord": {
     resourceKey: "m74727573742e706167652e72656c656173657265636f7264",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "trust.page.retired": {
+    resourceKey: "m74727573742e706167652e72657469726564",
     formatIntent: "text",
     arguments: [
     ],
@@ -1815,6 +1843,20 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "trust.product.summaryempty": {
+    resourceKey: "m74727573742e70726f647563742e73756d6d617279656d707479",
+    formatIntent: "text",
+    arguments: [
+      { name: "product", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "trust.product.summaryfailed": {
+    resourceKey: "m74727573742e70726f647563742e73756d6d6172796661696c6564",
+    formatIntent: "text",
+    arguments: [
+      { name: "product", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
   "trust.product.summaryjournalcount": {
     resourceKey: "m74727573742e70726f647563742e73756d6d6172796a6f75726e616c636f756e74",
     formatIntent: "cardinal",
@@ -1822,6 +1864,76 @@ const MESSAGES = {
     arguments: [
       { name: "count", type: "cardinal", min: 0, max: 2147483647, numericStyle: "ungrouped" },
       { name: "date", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+      { name: "version", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "trust.product.summarynov1v2unchecked": {
+    resourceKey: "m74727573742e70726f647563742e73756d6d6172796e6f76317632756e636865636b6564",
+    formatIntent: "text",
+    arguments: [
+      { name: "product", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "trust.product.summarynovalidv2": {
+    resourceKey: "m74727573742e70726f647563742e73756d6d6172796e6f76616c69647632",
+    formatIntent: "text",
+    arguments: [
+      { name: "product", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "trust.product.summarytipfailed": {
+    resourceKey: "m74727573742e70726f647563742e73756d6d6172797469706661696c6564",
+    formatIntent: "text",
+    arguments: [
+      { name: "product", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "trust.product.summarytipinvalid": {
+    resourceKey: "m74727573742e70726f647563742e73756d6d617279746970696e76616c6964",
+    formatIntent: "text",
+    arguments: [
+      { name: "product", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+      { name: "version", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "trust.product.summarytipunavailable": {
+    resourceKey: "m74727573742e70726f647563742e73756d6d617279746970756e617661696c61626c65",
+    formatIntent: "text",
+    arguments: [
+      { name: "product", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+      { name: "version", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "trust.product.summaryv1failed": {
+    resourceKey: "m74727573742e70726f647563742e73756d6d61727976316661696c6564",
+    formatIntent: "text",
+    arguments: [
+      { name: "product", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "trust.product.versionsummaryfresh": {
+    resourceKey: "m74727573742e70726f647563742e76657273696f6e73756d6d6172796672657368",
+    formatIntent: "text",
+    arguments: [
+      { name: "product", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+      { name: "version", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+      { name: "published_utc", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+      { name: "valid_until", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "trust.product.versionsummaryinvalid": {
+    resourceKey: "m74727573742e70726f647563742e76657273696f6e73756d6d617279696e76616c6964",
+    formatIntent: "text",
+    arguments: [
+      { name: "product", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+      { name: "version", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "trust.product.versionsummaryunavailable": {
+    resourceKey: "m74727573742e70726f647563742e76657273696f6e73756d6d617279756e617661696c61626c65",
+    formatIntent: "text",
+    arguments: [
+      { name: "product", type: "string", min: null, max: null, numericStyle: "ungrouped" },
       { name: "version", type: "string", min: null, max: null, numericStyle: "ungrouped" },
     ],
   },
@@ -2087,6 +2199,12 @@ const MESSAGES = {
   },
   "trust.vocab.register": {
     resourceKey: "m74727573742e766f6361622e7265676973746572",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "trust.vocab.releasetimeline": {
+    resourceKey: "m74727573742e766f6361622e72656c6561736574696d656c696e65",
     formatIntent: "text",
     arguments: [
     ],

@@ -63,19 +63,6 @@ export function productPlainSummary(
 	return t("trust.copy.thisregisterholdsnosignedrecordsforsolstones");
 }
 
-/**
- * The sentence an empty journal or linux timeline used to show, with the
- * `{count}` tokens still unfilled. Filling them would change that page.
- */
-export function productPlainSummaryUnfilled(
-	product: Exclude<LegacyProductSlug, "windows">,
-): string {
-	if (product === "journal") {
-		return "this register holds {count} signed records for solstone's journal release, most recently version {version}, signed {date}.";
-	}
-	return "this register holds {count} signed record for solstone's linux release, version {version}, signed {date}.";
-}
-
 export function productDoesProve(product: LegacyProductSlug): string {
 	if (product === "journal")
 		return t("trust.copy.thatsolpbcsignedarecordnamingtheseexactarti");

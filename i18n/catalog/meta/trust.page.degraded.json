@@ -1,0 +1,16 @@
+{
+  "description": "Copy on trust.solstone.app (trust.page.degraded).",
+  "context": "Status marker shown beside the reason on the degraded (503/unavailable) portal page.",
+  "surfaces": [
+    "trust.solstone.app"
+  ],
+  "bundles": [
+    "transparency"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 8,
+  "source_revision": "3e13f5307299260acead1b74eb21610c9d11a2dcf46a951179d7e06ba8db6dba",
+  "risk": "routine",
+  "auto_merge": true
+}

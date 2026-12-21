@@ -1,6 +1,6 @@
 {
   "description": "Copy on trust.solstone.app (trust.copy.this-register-holds-count-signed-record-for-solstone).",
-  "context": "found in the approved copy module. cardinal select. both branches render the sentence the code renders for every count. a rewrite that changed the noun for [one] was not applied.",
+  "context": "Singular and plural forms match count for solstone's linux release. Date is published_utc.",
   "surfaces": [
     "trust.solstone.app"
   ],
@@ -25,8 +25,8 @@
     }
   ],
   "format_intent": "cardinal",
-  "max_length": 86,
-  "source_revision": "4a8771eb07abdbb35c60185ad3a590ceb02a3403482b5249f13367e66b439418",
+  "max_length": 110,
+  "source_revision": "52ea629bb1a81614084fdb7af2b6a79274ed2d8ca93011d4a9186a081546fdd2",
   "risk": "routine",
   "auto_merge": true,
   "selector": {

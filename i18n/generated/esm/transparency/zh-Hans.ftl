@@ -125,11 +125,13 @@ m74727573742e636f70792e7468657631636861696e6f6670726f64756374636c6f7365646174766
 m74727573742e636f70792e7468657631636861696e7265636f726465646e6f72656c656173656f66736f6c73746f6e65666f7277696e = v1 链没有记录用于 windows 的 solstone 的发布，并且已经关闭，所以以后也不会记录。用于 windows 的 solstone 若有记录，会出现在 v2 根之下，此页面会显示它。
 
 m74727573742e636f70792e746865763172656c656173657265636f726473636f756e746f626a65637473617265626f756e64696e746f = { $i18nCategory ->
-   *[other] v1 发布记录（{ NUMBER($count, useGrouping: 0) } 个对象）由已签名的清单绑定进 v2 根，并且在构建此页面时每一条都验证通过。
+    [one] the v1 release records ({ NUMBER($count, useGrouping: 0) } object) are bound into the v2 root by signed manifests, and every one of them checked out when this page was built.
+   *[other] the v1 release records ({ NUMBER($count, useGrouping: 0) } objects) are bound into the v2 root by signed manifests, and every one of them checked out when this page was built.
 }
 
 m74727573742e636f70792e746865763172656c656173657265636f7264736f6670726f6475637473636f756e746f626a65637473617265 = { $i18nCategory ->
-   *[other] { $products } 的 v1 发布记录（{ NUMBER($count, useGrouping: 0) } 个对象）由已签名的清单绑定进 v2 根，这些清单在构建此页面时验证通过。其余的 v1 发布记录尚未绑定。
+    [one] the v1 release records of { $products } ({ NUMBER($count, useGrouping: 0) } object) are bound into the v2 root by signed manifests that checked out when this page was built; the rest of the v1 release records are not yet bound.
+   *[other] the v1 release records of { $products } ({ NUMBER($count, useGrouping: 0) } objects) are bound into the v2 root by signed manifests that checked out when this page was built; the rest of the v1 release records are not yet bound.
 }
 
 m74727573742e636f70792e746865763272656769737465726469646e6f747665726966797768656e74686973706167657761736275 = 构建此页面时 v2 登记册没有验证通过（{ $reason }），所以这里不显示来自它的任何内容。这说的是这次检查，不是任何一条记录。
@@ -157,7 +159,8 @@ m74727573742e636f70792e746869737265676973746572686f6c647361763272656c65617365726
 m74727573742e636f70792e746869737265676973746572686f6c647361763272656c656173657265636f72646f6670726f647563747632 = 此登记册保有一条 { $product } { $version } 的 v2 发布记录，签名于 { $issued_at }。{ $product } 的 v1 历史留在下面，保持不变，仍然可以用 v1 密钥验证。
 
 m74727573742e636f70792e746869737265676973746572686f6c6473636f756e747369676e65647265636f7264666f72736f6c73746f6e65 = { $i18nCategory ->
-   *[other] 此登记册保有 { NUMBER($count, useGrouping: 0) } 条 solstone 的 linux 发布的已签名记录，版本 { $version }，签名于 { $date }。
+    [one] this register holds { NUMBER($count, useGrouping: 0) } signed record for solstone's linux release, version { $version }, published { $date }.
+   *[other] this register holds { NUMBER($count, useGrouping: 0) } signed records for solstone's linux releases, most recently version { $version }, published { $date }.
 }
 
 m74727573742e636f70792e746869737265676973746572686f6c64736e6f7369676e65647265636f726473666f72736f6c73746f6e6573 = 此登记册没有 solstone 的 windows 发布的已签名记录。
@@ -261,7 +264,8 @@ m74727573742e646961672e74727573746564636f6d6d656e7469736e6f74617631656e747279636
 m74727573742e646961672e76657273696f6e6d69736d61746368636f6d6d656e74636f6d6d656e74626f6479626f6479 = version mismatch: comment={ $comment } body={ $body }
 
 m74727573742e65766964656e63652e6c696e6b636f756e74 = { $i18nCategory ->
-   *[other] 下方 { NUMBER($count, useGrouping: 0) } 条确切链接
+    [one] { NUMBER($count, useGrouping: 0) } exact link below
+   *[other] { NUMBER($count, useGrouping: 0) } exact links below
 }
 
 m74727573742e686f6d652e7265676973746572726f77_v656d707479 = 公布已暂停 · 此登记册中无记录
@@ -326,6 +330,8 @@ m74727573742e706167652e636f756c646e6f7472756e6578697432 = 无法运行，退出�
 
 m74727573742e706167652e6375726c6f7266657463686661696c73 = curl 或 fetch 失败
 
+m74727573742e706167652e6465677261646564 = degraded
+
 m74727573742e706167652e65643235353139 = ed25519
 
 m74727573742e706167652e656e747279736861323536 = 条目 sha256
@@ -377,6 +383,10 @@ m74727573742e706167652e6d697373696e677375626a656374 = 缺少主题
 m74727573742e706167652e6d757461626c656c6174657374706f696e746572 = 可变的最新指针
 
 m74727573742e706167652e6e616d6573616e64 = { $items }
+
+m74727573742e706167652e6e616d65736974656d = { $head }, { $tail }
+
+m74727573742e706167652e6e616d657370616972 = { $first } and { $last }
 
 m74727573742e706167652e6e617469766570726f6f667265636569707473 = 原生证明回执
 
@@ -438,6 +448,8 @@ m74727573742e706167652e72656c656173656d616e696665737473 = 发布清单
 
 m74727573742e706167652e72656c656173657265636f7264 = 发布记录
 
+m74727573742e706167652e72657469726564 = retired
+
 m74727573742e706167652e726f6f7466696c65736861323536 = 根文件 sha256
 
 m74727573742e706167652e726f6f746b6579696473 = 根密钥 id
@@ -449,7 +461,8 @@ m74727573742e706167652e73657173657167656e65736973 = { "seq" } { NUMBER($seq, use
 m74727573742e706167652e73657173657170726576696f757376657273696f6e = { "seq" } { NUMBER($seq, useGrouping: 0) } 上一条 { $version }
 
 m74727573742e706167652e7368613235366469676573746c656e6774686279746573 = { $i18nCategory ->
-   *[other] { "sha256" } { $digest } · { NUMBER($length, useGrouping: 0) } 字节
+    [one] { "sha256" } { $digest } · { NUMBER($length, useGrouping: 0) } byte
+   *[other] { "sha256" } { $digest } · { NUMBER($length, useGrouping: 0) } bytes
 }
 
 m74727573742e706167652e7369676e61747572656661696c73746f766572696679 = 签名验证失败
@@ -564,9 +577,32 @@ m74727573742e7069636b65722e63757272656e74 = 语言：{ $language }
 
 m74727573742e7069636b65722e6c6162656c = 语言
 
+m74727573742e70726f647563742e73756d6d617279656d707479 = this register holds no signed records for { $product }.
+
+m74727573742e70726f647563742e73756d6d6172796661696c6564 = no record for { $product } could be constructed from this register.
+
 m74727573742e70726f647563742e73756d6d6172796a6f75726e616c636f756e74 = { $i18nCategory ->
-   *[other] 此登记册保有 { NUMBER($count, useGrouping: 0) } 条 solstone 的 journal 发布的已签名记录，最近的版本是 { $version }，签名于 { $date }。
+    [one] this register holds { NUMBER($count, useGrouping: 0) } signed record for solstone's journal release, version { $version }, published { $date }.
+   *[other] this register holds { NUMBER($count, useGrouping: 0) } signed records for solstone's journal releases, most recently version { $version }, published { $date }.
 }
+
+m74727573742e70726f647563742e73756d6d6172796e6f76317632756e636865636b6564 = no v1 record is listed for { $product }; the v2 register could not be checked.
+
+m74727573742e70726f647563742e73756d6d6172796e6f76616c69647632 = no v1 record is listed for { $product }; see the v2 entries below.
+
+m74727573742e70726f647563742e73756d6d6172797469706661696c6564 = the latest record for { $product } could not be constructed from this register.
+
+m74727573742e70726f647563742e73756d6d617279746970696e76616c6964 = the record for { $product } ({ $version }) did not verify when this page was built. see verification below for the reason.
+
+m74727573742e70726f647563742e73756d6d617279746970756e617661696c61626c65 = the record for { $product } ({ $version }) could not be checked when this page was built. see verification below for the reason.
+
+m74727573742e70726f647563742e73756d6d61727976316661696c6564 = a v1 record for { $product } could not be constructed from this register.
+
+m74727573742e70726f647563742e76657273696f6e73756d6d6172796672657368 = this is the signed record of { $product } { $version }, published { $published_utc }. the product's separately signed freshness pointer is valid through { $valid_until }. the record and its signature verified when this page was built.
+
+m74727573742e70726f647563742e76657273696f6e73756d6d617279696e76616c6964 = this entry for { $product } { $version } did not verify when this page was built. see verification below for the reason.
+
+m74727573742e70726f647563742e76657273696f6e73756d6d617279756e617661696c61626c65 = this entry for { $product } { $version } could not be checked when this page was built. see verification below for the reason.
 
 m74727573742e736f6674776172652e6a6f75726e616c706c6174666f726d73 = journal 的最新记录 { $version } 列出了 { $platforms } 的文件。
 
@@ -651,6 +687,8 @@ m74727573742e766f6361622e7075626c69636174696f6e = 公布
 m74727573742e766f6361622e72656275696c64 = 重建
 
 m74727573742e766f6361622e7265676973746572 = ▤ 登记册
+
+m74727573742e766f6361622e72656c6561736574696d656c696e65 = release timeline
 
 m74727573742e766f6361622e73617665746865726177726f6f7466696c656c696e6b65646f6e6b6579736173747566726f6f746a73 = 把 /keys/ 上链接的原始根文件按字节原样存成 tuf-root.json。这份存下的副本就是你的固定点。使用前先对照见证日志：找到写着你这份副本的 signed.version 的那一行 sha256，把它的摘要和你这份副本字节的 sha256 比对；把你这份副本为根角色列出的密钥 id，和那一行上方最近的密钥 id 行比对；再确认没有出现更高的版本行，因为日志保留每一个更早版本的行，而固定点只留一份。然后运行：
 

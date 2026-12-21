@@ -1,0 +1,25 @@
+{
+  "description": "Copy on trust.solstone.app (trust.page.namespair).",
+  "context": "Joins the final two items in a plain-text list (for example, 'mac and windows' or 'mac, windows and linux').",
+  "surfaces": [
+    "trust.solstone.app"
+  ],
+  "bundles": [
+    "transparency"
+  ],
+  "arguments": [
+    {
+      "name": "first",
+      "type": "string"
+    },
+    {
+      "name": "last",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 16,
+  "source_revision": "6b065a1af32006eeeaa13a02750383b2ec63a26fbcd25f8240ec6665ea6f8159",
+  "risk": "routine",
+  "auto_merge": true
+}

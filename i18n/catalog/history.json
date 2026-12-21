@@ -2771,6 +2771,18 @@
       "selector": null
     },
     {
+      "id": "trust.page.degraded",
+      "resource": "m74727573742e706167652e6465677261646564",
+      "namespace": "trust.page",
+      "owner": "transparency",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
       "id": "trust.page.degradedreason",
       "resource": "m74727573742e706167652e6465677261646564726561736f6e",
       "namespace": "trust.page",
@@ -3116,6 +3128,60 @@
       "arguments": [
         {
           "name": "items",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "trust.page.namesitem",
+      "resource": "m74727573742e706167652e6e616d65736974656d",
+      "namespace": "trust.page",
+      "owner": "transparency",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "head",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        },
+        {
+          "name": "tail",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "trust.page.namespair",
+      "resource": "m74727573742e706167652e6e616d657370616972",
+      "namespace": "trust.page",
+      "owner": "transparency",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "first",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        },
+        {
+          "name": "last",
           "type": "string",
           "numeric_style": null,
           "min": null,
@@ -3531,6 +3597,18 @@
     {
       "id": "trust.page.releaserecord",
       "resource": "m74727573742e706167652e72656c656173657265636f7264",
+      "namespace": "trust.page",
+      "owner": "transparency",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "trust.page.retired",
+      "resource": "m74727573742e706167652e72657469726564",
       "namespace": "trust.page",
       "owner": "transparency",
       "tombstone": false,
@@ -4430,6 +4508,46 @@
       "selector": null
     },
     {
+      "id": "trust.product.summaryempty",
+      "resource": "m74727573742e70726f647563742e73756d6d617279656d707479",
+      "namespace": "trust.product",
+      "owner": "transparency",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "product",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "trust.product.summaryfailed",
+      "resource": "m74727573742e70726f647563742e73756d6d6172796661696c6564",
+      "namespace": "trust.product",
+      "owner": "transparency",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "product",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
       "id": "trust.product.summaryjournalcount",
       "resource": "m74727573742e70726f647563742e73756d6d6172796a6f75726e616c636f756e74",
       "namespace": "trust.product",
@@ -4467,6 +4585,235 @@
         "enum_values": [],
         "enum_default": null
       }
+    },
+    {
+      "id": "trust.product.summarynov1v2unchecked",
+      "resource": "m74727573742e70726f647563742e73756d6d6172796e6f76317632756e636865636b6564",
+      "namespace": "trust.product",
+      "owner": "transparency",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "product",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "trust.product.summarynovalidv2",
+      "resource": "m74727573742e70726f647563742e73756d6d6172796e6f76616c69647632",
+      "namespace": "trust.product",
+      "owner": "transparency",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "product",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "trust.product.summarytipfailed",
+      "resource": "m74727573742e70726f647563742e73756d6d6172797469706661696c6564",
+      "namespace": "trust.product",
+      "owner": "transparency",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "product",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "trust.product.summarytipinvalid",
+      "resource": "m74727573742e70726f647563742e73756d6d617279746970696e76616c6964",
+      "namespace": "trust.product",
+      "owner": "transparency",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "product",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        },
+        {
+          "name": "version",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "trust.product.summarytipunavailable",
+      "resource": "m74727573742e70726f647563742e73756d6d617279746970756e617661696c61626c65",
+      "namespace": "trust.product",
+      "owner": "transparency",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "product",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        },
+        {
+          "name": "version",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "trust.product.summaryv1failed",
+      "resource": "m74727573742e70726f647563742e73756d6d61727976316661696c6564",
+      "namespace": "trust.product",
+      "owner": "transparency",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "product",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "trust.product.versionsummaryfresh",
+      "resource": "m74727573742e70726f647563742e76657273696f6e73756d6d6172796672657368",
+      "namespace": "trust.product",
+      "owner": "transparency",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "product",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        },
+        {
+          "name": "version",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        },
+        {
+          "name": "published_utc",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        },
+        {
+          "name": "valid_until",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "trust.product.versionsummaryinvalid",
+      "resource": "m74727573742e70726f647563742e76657273696f6e73756d6d617279696e76616c6964",
+      "namespace": "trust.product",
+      "owner": "transparency",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "product",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        },
+        {
+          "name": "version",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "trust.product.versionsummaryunavailable",
+      "resource": "m74727573742e70726f647563742e76657273696f6e73756d6d617279756e617661696c61626c65",
+      "namespace": "trust.product",
+      "owner": "transparency",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "product",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        },
+        {
+          "name": "version",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
     },
     {
       "id": "trust.software.journalplatforms",
@@ -5202,6 +5549,18 @@
     {
       "id": "trust.vocab.register",
       "resource": "m74727573742e766f6361622e7265676973746572",
+      "namespace": "trust.vocab",
+      "owner": "transparency",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "trust.vocab.releasetimeline",
+      "resource": "m74727573742e766f6361622e72656c6561736574696d656c696e65",
       "namespace": "trust.vocab",
       "owner": "transparency",
       "tombstone": false,

@@ -1,0 +1,21 @@
+{
+  "description": "Copy on trust.solstone.app (trust.product.summarynov1v2unchecked).",
+  "context": "Plain summary on a product page when no v1 entry exists and the v2 register could not be checked.",
+  "surfaces": [
+    "trust.solstone.app"
+  ],
+  "bundles": [
+    "transparency"
+  ],
+  "arguments": [
+    {
+      "name": "product",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 90,
+  "source_revision": "bd41e194b6ecfa4155dd39ef22bd2b5293c1426ef606a992a057453c3a2fce81",
+  "risk": "routine",
+  "auto_merge": true
+}

@@ -1,0 +1,25 @@
+{
+  "description": "Copy on trust.solstone.app (trust.product.versionsummaryunavailable).",
+  "context": "Plain summary on a v1 version page when verification could not be completed (state unavailable).",
+  "surfaces": [
+    "trust.solstone.app"
+  ],
+  "bundles": [
+    "transparency"
+  ],
+  "arguments": [
+    {
+      "name": "product",
+      "type": "string"
+    },
+    {
+      "name": "version",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 140,
+  "source_revision": "0ba1aebcdd7c1496f2f3a69a4f2feb3f912b56dc5870d6194159921bac9dd912",
+  "risk": "routine",
+  "auto_merge": true
+}

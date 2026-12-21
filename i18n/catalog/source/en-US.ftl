@@ -117,13 +117,13 @@ trust.copy.thev1chainofproductclosedatversionitishist = the v1 chain of { $produ
 trust.copy.thev1chainrecordednoreleaseofsolstoneforwin = the v1 chain recorded no release of solstone for windows and is closed, so it never will record one. any record of solstone for windows will appear under the v2 root and this page will show it.
 
 trust.copy.thev1releaserecordscountobjectsareboundinto = { $count ->
-     [one] the v1 release records ({ $count } objects) are bound into the v2 root by signed manifests, and every one of them checked out when this page was built.
+     [one] the v1 release records ({ $count } object) are bound into the v2 root by signed manifests, and every one of them checked out when this page was built.
     *[other] the v1 release records ({ $count } objects) are bound into the v2 root by signed manifests, and every one of them checked out when this page was built.
 }
 
 
 trust.copy.thev1releaserecordsofproductscountobjectsare = { $count ->
-     [one] the v1 release records of { $products } ({ $count } objects) are bound into the v2 root by signed manifests that checked out when this page was built; the rest of the v1 release records are not yet bound.
+     [one] the v1 release records of { $products } ({ $count } object) are bound into the v2 root by signed manifests that checked out when this page was built; the rest of the v1 release records are not yet bound.
     *[other] the v1 release records of { $products } ({ $count } objects) are bound into the v2 root by signed manifests that checked out when this page was built; the rest of the v1 release records are not yet bound.
 }
 
@@ -163,8 +163,8 @@ trust.copy.thisregisterholdsav2releaserecordofproductv1 = this register holds a 
 trust.copy.thisregisterholdsav2releaserecordofproductv2 = this register holds a v2 release record of { $product } { $version }, signed { $issued_at }. the v1 history of { $product } stays below, unchanged and still verifiable with the v1 key.
 
 trust.copy.thisregisterholdscountsignedrecordforsolstone = { $count ->
-     [one] this register holds { $count } signed record for solstone's linux release, version { $version }, signed { $date }.
-    *[other] this register holds { $count } signed record for solstone's linux release, version { $version }, signed { $date }.
+     [one] this register holds { $count } signed record for solstone's linux release, version { $version }, published { $date }.
+    *[other] this register holds { $count } signed records for solstone's linux releases, most recently version { $version }, published { $date }.
 }
 
 
@@ -269,7 +269,7 @@ trust.diag.trustedcommentisnotav1entrycommentcomment = trusted comment is not a 
 trust.diag.versionmismatchcommentcommentbodybody = version mismatch: comment={ $comment } body={ $body }
 
 trust.evidence.linkcount = { $count ->
-     [one] { $count } exact links below
+     [one] { $count } exact link below
     *[other] { $count } exact links below
 }
 
@@ -343,6 +343,8 @@ trust.page.couldnotrunexit2 = could not run, exit 2
 
 trust.page.curlorfetchfails = curl or fetch fails
 
+trust.page.degraded = degraded
+
 trust.page.ed25519 = ed25519
 
 trust.page.entrysha256 = entry sha256
@@ -394,6 +396,10 @@ trust.page.missingsubject = missing subject
 trust.page.mutablelatestpointer = mutable latest pointer
 
 trust.page.namesand = { $items }
+
+trust.page.namesitem = { $head }, { $tail }
+
+trust.page.namespair = { $first } and { $last }
 
 trust.page.nativeproofreceipts = native proof receipts
 
@@ -455,6 +461,8 @@ trust.page.releasemanifests = release manifests
 
 trust.page.releaserecord = release record
 
+trust.page.retired = retired
+
 trust.page.rootfilesha256 = root file sha256
 
 trust.page.rootkeyids = root key ids
@@ -466,7 +474,7 @@ trust.page.seqseqgenesis = { $tok } { $seq } genesis
 trust.page.seqseqpreviousversion = { $tok } { $seq } previous { $version }
 
 trust.page.sha256digestlengthbytes = { $length ->
-     [one] { $tok } { $digest } · { $length } bytes
+     [one] { $tok } { $digest } · { $length } byte
     *[other] { $tok } { $digest } · { $length } bytes
 }
 
@@ -583,11 +591,33 @@ trust.picker.current = language: { $language }
 
 trust.picker.label = language
 
+trust.product.summaryempty = this register holds no signed records for { $product }.
+
+trust.product.summaryfailed = no record for { $product } could be constructed from this register.
+
+trust.product.summarynov1v2unchecked = no v1 record is listed for { $product }; the v2 register could not be checked.
+
+trust.product.summarynovalidv2 = no v1 record is listed for { $product }; see the v2 entries below.
+
 trust.product.summaryjournalcount = { $count ->
-     [one] this register holds { $count } signed records for solstone's journal release, most recently version { $version }, signed { $date }.
-    *[other] this register holds { $count } signed records for solstone's journal release, most recently version { $version }, signed { $date }.
+     [one] this register holds { $count } signed record for solstone's journal release, version { $version }, published { $date }.
+    *[other] this register holds { $count } signed records for solstone's journal releases, most recently version { $version }, published { $date }.
 }
 
+
+trust.product.summarytipfailed = the latest record for { $product } could not be constructed from this register.
+
+trust.product.summarytipinvalid = the record for { $product } ({ $version }) did not verify when this page was built. see verification below for the reason.
+
+trust.product.summarytipunavailable = the record for { $product } ({ $version }) could not be checked when this page was built. see verification below for the reason.
+
+trust.product.summaryv1failed = a v1 record for { $product } could not be constructed from this register.
+
+trust.product.versionsummaryfresh = this is the signed record of { $product } { $version }, published { $published_utc }. the product's separately signed freshness pointer is valid through { $valid_until }. the record and its signature verified when this page was built.
+
+trust.product.versionsummaryinvalid = this entry for { $product } { $version } did not verify when this page was built. see verification below for the reason.
+
+trust.product.versionsummaryunavailable = this entry for { $product } { $version } could not be checked when this page was built. see verification below for the reason.
 
 trust.software.journalplatforms = the journal's newest record, { $version }, names files for { $platforms }.
 
@@ -670,6 +700,8 @@ trust.vocab.publication = publication
 trust.vocab.rebuild = rebuild
 
 trust.vocab.register = ▤ register
+
+trust.vocab.releasetimeline = release timeline
 
 trust.vocab.savetherawrootfilelinkedonkeysastufrootjs = save the raw root file linked on /keys/ as tuf-root.json, byte for byte; that saved copy is your pin. before you use it, check it against the witness log: find the sha256 line naming your copy's signed.version and match its digest against the sha256 of your copy's bytes; match the key ids your copy lists for its root role against the nearest key id line above that; then confirm no higher version line appears, because the log keeps every earlier version's line while the pin holds only one. then run:
 

@@ -1,0 +1,25 @@
+{
+  "description": "Copy on trust.solstone.app (trust.product.versionsummaryinvalid).",
+  "context": "Plain summary on a v1 version page when verification failed (state invalid).",
+  "surfaces": [
+    "trust.solstone.app"
+  ],
+  "bundles": [
+    "transparency"
+  ],
+  "arguments": [
+    {
+      "name": "product",
+      "type": "string"
+    },
+    {
+      "name": "version",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 130,
+  "source_revision": "3cae89b3faf140337490ee373297bc175eb153eac8b51b9e68ce0e9f3f629844",
+  "risk": "routine",
+  "auto_merge": true
+}
