@@ -183,6 +183,52 @@ describe("buildPortalModel — full pipeline over a fake, in-memory evidence hos
 		expect(tip.axes.freshness.provenance.kind).toBe("verifier");
 	});
 
+	test("another product's genuinely signed pointer never makes this product's tip fresh", async () => {
+		const kp = await generateThrowawayKeypair();
+		const fetcher = new FakeFetcher();
+		fetcher.setText(`releases/keys/${TEST_KEY_FILENAME}`, kp.pubKeyText);
+		const validUntil = "2026-12-31T00:00:00Z";
+		await seedProductChain(fetcher, kp, "journal", "solstone-journal", {
+			pointerValidUntil: validUntil,
+		});
+		await seedProductChain(fetcher, kp, "linux", "solstone-linux", {
+			pointerValidUntil: validUntil,
+		});
+		const now = new Date("2026-06-01T00:00:00Z");
+		const linuxAxes = async () => {
+			const result = await buildPortalModel(fetcher, now);
+			if (!result.ok) throw new Error("expected a model");
+			const linux = result.model.subjects.find((s) => s.product === "linux");
+			if (!linux || !("timeline" in linux))
+				throw new Error("expected linux timeline");
+			const tip = linux.timeline.find((t) => t.kind === "entry" && t.isTip);
+			if (!tip || tip.kind !== "entry") throw new Error("expected a tip entry");
+			return {
+				freshness: tip.axes.freshness.state,
+				verification: tip.axes.verification.state,
+			};
+		};
+		expect(await linuxAxes()).toEqual({
+			freshness: "fresh",
+			verification: "valid",
+		});
+
+		const journalPointer = "releases/solstone-journal/latest.json";
+		const linuxPointer = "releases/solstone-linux/latest.json";
+		fetcher.setBytes(
+			linuxPointer,
+			(await fetcher.getBytes(journalPointer)).body,
+		);
+		fetcher.setText(
+			`${linuxPointer}.minisig`,
+			(await fetcher.getText(`${journalPointer}.minisig`)).body,
+		);
+		expect(await linuxAxes()).toEqual({
+			freshness: "unavailable",
+			verification: "valid",
+		});
+	});
+
 	test("a non-JSON entry body degrades that record to malformed instead of throwing and failing the whole build", async () => {
 		const kp = await generateThrowawayKeypair();
 		const fetcher = new FakeFetcher();

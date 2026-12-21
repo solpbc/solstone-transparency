@@ -17,6 +17,7 @@ import {
 	parseTrustedComment,
 	sha256Hex,
 	trustedCommentMatchesEntry,
+	trustedCommentMatchesPointer,
 } from "./canonical";
 import { verifyMinisig } from "./minisign";
 
@@ -283,6 +284,13 @@ export interface PointerVerificationInput {
 	pointerBytes: Uint8Array;
 	pointerSigText: string;
 	pubKeyText: string;
+	/** The tip entry this pointer must name. The key signs every product's pointer, so a genuine signature alone does not say which chain, or how much of it, the pointer covers. */
+	expectedTip: {
+		product: string;
+		version: string;
+		seq: number;
+		entrySha256: string;
+	};
 	checkedAt: string;
 }
 
@@ -310,6 +318,10 @@ export async function verifyPointer(
 		};
 	}
 	if (
+		raw === null ||
+		typeof raw !== "object" ||
+		raw.product === undefined ||
+		raw.version === undefined ||
 		raw.tip_sha256 === undefined ||
 		raw.chain_length === undefined ||
 		raw.signed_at === undefined ||
@@ -350,6 +362,39 @@ export async function verifyPointer(
 			}),
 		};
 	}
+	if (sigResult.trustedComment === undefined) {
+		return {
+			state: "invalid",
+			reason: t("trust.diag.signatureverifiedbutnotrustedcommentwasreturn"),
+		};
+	}
+	const parsed = parseTrustedComment(sigResult.trustedComment);
+	const commentBinding =
+		parsed !== null && parsed.recordKind === "latest"
+			? trustedCommentMatchesPointer(parsed.fields, {
+					product: raw.product,
+					chainLength: raw.chain_length,
+					tipSha256: raw.tip_sha256,
+					validUntil: raw.valid_until,
+				})
+			: { ok: false as const, detail: sigResult.trustedComment };
+	if (!commentBinding.ok) {
+		return {
+			state: "invalid",
+			reason: t("trust.diag.trustedcommentbindingfaileddetail", {
+				detail: commentBinding.detail,
+			}),
+		};
+	}
+	const tipMismatch = pointerTipMismatch(raw, input.expectedTip);
+	if (tipMismatch !== null) {
+		return {
+			state: "invalid",
+			reason: t("trust.diag.pointerdoesnotmatchtipdetail", {
+				detail: tipMismatch,
+			}),
+		};
+	}
 	return {
 		state: "valid",
 		tipSha256: raw.tip_sha256,
@@ -357,6 +402,23 @@ export async function verifyPointer(
 		signedAt: raw.signed_at,
 		validUntil: raw.valid_until,
 	};
+}
+
+/** The first field where a pointer names something other than the tip entry it was published beside, or null when it names that tip. */
+function pointerTipMismatch(
+	raw: LatestPointerV1Raw,
+	tip: PointerVerificationInput["expectedTip"],
+): string | null {
+	const pairs: [string, unknown, unknown][] = [
+		["product", raw.product, tip.product],
+		["version", raw.version, tip.version],
+		["chain_length", raw.chain_length, tip.seq],
+		["tip_sha256", raw.tip_sha256, tip.entrySha256],
+	];
+	for (const [field, pointer, entry] of pairs) {
+		if (pointer !== entry) return `${field}: ${pointer} != ${entry}`;
+	}
+	return null;
 }
 
 /** Freshness is judged independently of signature validity — an expired pointer is never re-labeled invalid. */

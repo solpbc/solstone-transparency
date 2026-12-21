@@ -136,6 +136,29 @@ export function trustedCommentMatchesEntry(
 	return { ok: true };
 }
 
+/** Binds a parsed `latest` trusted comment against the pointer body it accompanies. */
+export function trustedCommentMatchesPointer(
+	fields: TrustedCommentFields,
+	body: {
+		product: string;
+		chainLength: number;
+		tipSha256: string;
+		validUntil: string;
+	},
+): { ok: true } | { ok: false; detail: string } {
+	const pairs: [string, string][] = [
+		["product", body.product],
+		["chain_length", String(body.chainLength)],
+		["tip", body.tipSha256],
+		["valid_until", body.validUntil],
+	];
+	for (const [field, value] of pairs) {
+		if (fields[field] !== value)
+			return { ok: false, detail: `${field}: ${fields[field]} != ${value}` };
+	}
+	return { ok: true };
+}
+
 /** `published_utc` / `signed_at` / `valid_until` must be exactly `YYYY-MM-DDTHH:MM:SSZ` — no offset form, no fractional seconds. */
 export function isCanonicalTimestamp(s: string): boolean {
 	return /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/.test(s);

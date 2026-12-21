@@ -1962,6 +1962,26 @@
       "selector": null
     },
     {
+      "id": "trust.diag.pointerdoesnotmatchtipdetail",
+      "resource": "m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c",
+      "namespace": "trust.diag",
+      "owner": "transparency",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "detail",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
       "id": "trust.diag.pointerismissingarequiredfield",
       "resource": "m74727573742e646961672e706f696e74657269736d697373696e676172657175697265646669656c64",
       "namespace": "trust.diag",

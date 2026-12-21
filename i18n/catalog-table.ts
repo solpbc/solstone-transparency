@@ -112,6 +112,7 @@ export const MESSAGE_IDS = [
 	"trust.diag.pathcontainsanencodedseparatorordotsegmentam",
 	"trust.diag.pathmustnameonefiledirectlyunderprefix",
 	"trust.diag.pointerbodyisnotvalidjson",
+	"trust.diag.pointerdoesnotmatchtipdetail",
 	"trust.diag.pointerismissingarequiredfield",
 	"trust.diag.prevmismatchcommentcommentbodybody",
 	"trust.diag.prevsha256mustbeexactly64lowercasehexcharact",
@@ -563,6 +564,7 @@ export const ARG_TYPES: Record<MessageId, Readonly<Record<string, ArgKind>>> = {
 	"trust.diag.pathcontainsanencodedseparatorordotsegmentam": {},
 	"trust.diag.pathmustnameonefiledirectlyunderprefix": { prefix: "string" },
 	"trust.diag.pointerbodyisnotvalidjson": {},
+	"trust.diag.pointerdoesnotmatchtipdetail": { detail: "string" },
 	"trust.diag.pointerismissingarequiredfield": {},
 	"trust.diag.prevmismatchcommentcommentbodybody": {
 		body: "string",

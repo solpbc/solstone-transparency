@@ -32,6 +32,10 @@ function trustedEntryComment(fields: {
 	return `solpbc-transparency-v1 entry product=${fields.product ?? "example-product"} seq=${fields.seq} version=${fields.version} sha256=${fields.sha256} prev=${fields.prev}`;
 }
 
+function tipFor(entrySha256: string) {
+	return { product: "example-product", version: "0.0.1", seq: 1, entrySha256 };
+}
+
 describe.each([
 	["seq", "seq must be a positive integer, got undefined"],
 	[
@@ -258,6 +262,7 @@ describe("verifyEntry — the six named negative controls", () => {
 			pointerBytes,
 			pointerSigText: sig,
 			pubKeyText: kp.pubKeyText,
+			expectedTip: tipFor(tipSha256),
 			checkedAt: "2026-06-01T00:00:00Z",
 		});
 		expect(outcome.state).toBe("valid"); // the signature itself is genuinely valid
@@ -284,6 +289,7 @@ describe("verifyPointer — positive freshness path", () => {
 			pointerBytes,
 			pointerSigText: sig,
 			pubKeyText: kp.pubKeyText,
+			expectedTip: tipFor(tipSha256),
 			checkedAt: "2026-06-01T00:00:00Z",
 		});
 		expect(outcome.state).toBe("valid");
@@ -292,6 +298,100 @@ describe("verifyPointer — positive freshness path", () => {
 				computeFreshness(outcome.validUntil, new Date("2026-06-01T00:00:00Z")),
 			).toBe("fresh");
 		}
+	});
+});
+
+describe("verifyPointer — binding to the tip entry", () => {
+	const tip = tipFor("ab".repeat(32));
+
+	/** A genuinely signed pointer, with fields of the body, the trusted comment, or both replaced. */
+	async function check(
+		body: Record<string, unknown>,
+		comment: Record<string, string> = {},
+		commentText?: string,
+	) {
+		const kp = await generateThrowawayKeypair();
+		const pointer = { ...fixtureFreshPointer(tip.entrySha256), ...body };
+		const c = {
+			product: String(pointer.product),
+			chain_length: String(pointer.chain_length),
+			tip: String(pointer.tip_sha256),
+			valid_until: String(pointer.valid_until),
+			...comment,
+		};
+		const pointerBytes = canonicalize(pointer);
+		const pointerSigText = await kp.sign(
+			pointerBytes,
+			commentText ??
+				`solpbc-transparency-v1 latest product=${c.product} chain_length=${c.chain_length} tip=${c.tip} valid_until=${c.valid_until}`,
+		);
+		return verifyPointer({
+			pointerBytes,
+			pointerSigText,
+			pubKeyText: kp.pubKeyText,
+			expectedTip: tip,
+			checkedAt: "2026-06-01T00:00:00Z",
+		});
+	}
+
+	test.each([
+		["another product", { product: "other-product" }, "product"],
+		["another version", { version: "0.0.2" }, "version"],
+		["another chain length", { chain_length: 2 }, "chain_length"],
+		["another tip", { tip_sha256: "cd".repeat(32) }, "tip_sha256"],
+	])("a signed pointer naming %s is invalid", async (_name, body, field) => {
+		const outcome = await check(body);
+		expect(outcome.state).toBe("invalid");
+		if (outcome.state === "invalid")
+			expect(outcome.reason).toContain(
+				`the pointer does not name this release: ${field}: `,
+			);
+	});
+
+	test.each([
+		["product", { product: "other-product" }],
+		["chain_length", { chain_length: "2" }],
+		["tip", { tip: "cd".repeat(32) }],
+		["valid_until", { valid_until: "2100-01-01T00:00:00Z" }],
+	])(
+		"a trusted comment whose %s disagrees with the body is invalid",
+		async (field, comment) => {
+			const outcome = await check({}, comment);
+			expect(outcome.state).toBe("invalid");
+			if (outcome.state === "invalid")
+				expect(outcome.reason).toContain(
+					`trusted-comment binding failed: ${field}: `,
+				);
+		},
+	);
+
+	test("a comment signed for another kind of record is invalid", async () => {
+		const outcome = await check(
+			{},
+			{},
+			`solpbc-transparency-v1 entry product=example-product chain_length=1 tip=${tip.entrySha256} valid_until=2099-01-01T00:00:00Z`,
+		);
+		expect(outcome.state).toBe("invalid");
+		if (outcome.state !== "invalid") throw new Error("expected invalid");
+		expect(outcome.reason).toContain("trusted-comment binding failed");
+	});
+
+	test("a pointer body that is JSON but not an object is malformed, not a crash", async () => {
+		for (const body of ["null", "1", '"latest"']) {
+			const outcome = await verifyPointer({
+				pointerBytes: new TextEncoder().encode(body),
+				pointerSigText: "",
+				pubKeyText: "",
+				expectedTip: tip,
+				checkedAt: "2026-06-01T00:00:00Z",
+			});
+			expect(outcome.state).toBe("malformed");
+		}
+	});
+
+	test("a pointer with no product or version is malformed", async () => {
+		expect((await check({ product: undefined })).state).toBe("malformed");
+		expect((await check({ version: undefined })).state).toBe("malformed");
 	});
 });
 

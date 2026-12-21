@@ -230,6 +230,8 @@ trust.diag.pathmustnameonefiledirectlyunderprefix = path must name one file dire
 
 trust.diag.pointerbodyisnotvalidjson = pointer body is not valid JSON
 
+trust.diag.pointerdoesnotmatchtipdetail = the pointer does not name this release: { $detail }
+
 trust.diag.pointerismissingarequiredfield = pointer is missing a required field
 
 trust.diag.prevmismatchcommentcommentbodybody = prev mismatch: comment={ $comment } body={ $body }

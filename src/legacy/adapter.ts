@@ -272,6 +272,12 @@ async function buildEntryRecord(
 				pointerBytes: ptrBody.body,
 				pointerSigText: ptrSig.body,
 				pubKeyText,
+				expectedTip: {
+					product: fullProduct,
+					version,
+					seq: fields.seq,
+					entrySha256,
+				},
 				checkedAt,
 			});
 			if (ptrOutcome.state === "valid") {

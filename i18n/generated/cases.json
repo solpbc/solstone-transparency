@@ -3729,6 +3729,44 @@
     {
       "bundle": "transparency",
       "call_contract": {
+        "arguments": [
+          {
+            "name": "detail",
+            "type": "string",
+            "value": "sample"
+          }
+        ],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.diag.pointerdoesnotmatchtipdetail\u0004m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c",
+        "gettext_plural_key": "m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "de",
+        "message_id": "trust.diag.pointerdoesnotmatchtipdetail",
+        "resource_key": "m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c",
+        "signed_quantity": null
+      },
+      "cardinal": "en",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {
+        "detail": "sample"
+      },
+      "locale": "de",
+      "logical_expected": "the pointer does not name this release: ⁨sample⁩",
+      "message_id": "trust.diag.pointerdoesnotmatchtipdetail",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"de\", \"trust.diag.pointerdoesnotmatchtipdetail\", [[\"detail\", \"sample\"]])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
         "arguments": [],
         "bundle": "transparency",
         "entry": "render(locale, dotted_id, named_args)",
@@ -16058,6 +16096,44 @@
       "own_reader_call": "render(\"en-US\", \"trust.diag.pointerbodyisnotvalidjson\", [])",
       "platform_reader": "pending",
       "resource_key": "m74727573742e646961672e706f696e746572626f647969736e6f7476616c69646a736f6e",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [
+          {
+            "name": "detail",
+            "type": "string",
+            "value": "sample"
+          }
+        ],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.diag.pointerdoesnotmatchtipdetail\u0004m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c",
+        "gettext_plural_key": "m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "en-US",
+        "message_id": "trust.diag.pointerdoesnotmatchtipdetail",
+        "resource_key": "m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c",
+        "signed_quantity": null
+      },
+      "cardinal": "en",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {
+        "detail": "sample"
+      },
+      "locale": "en-US",
+      "logical_expected": "the pointer does not name this release: ⁨sample⁩",
+      "message_id": "trust.diag.pointerdoesnotmatchtipdetail",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"en-US\", \"trust.diag.pointerdoesnotmatchtipdetail\", [[\"detail\", \"sample\"]])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c",
       "target": "esm"
     },
     {
@@ -28397,6 +28473,44 @@
     {
       "bundle": "transparency",
       "call_contract": {
+        "arguments": [
+          {
+            "name": "detail",
+            "type": "string",
+            "value": "sample"
+          }
+        ],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.diag.pointerdoesnotmatchtipdetail\u0004m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c",
+        "gettext_plural_key": "m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "es-419",
+        "message_id": "trust.diag.pointerdoesnotmatchtipdetail",
+        "resource_key": "m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c",
+        "signed_quantity": null
+      },
+      "cardinal": "one-many",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {
+        "detail": "sample"
+      },
+      "locale": "es-419",
+      "logical_expected": "the pointer does not name this release: ⁨sample⁩",
+      "message_id": "trust.diag.pointerdoesnotmatchtipdetail",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"es-419\", \"trust.diag.pointerdoesnotmatchtipdetail\", [[\"detail\", \"sample\"]])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
         "arguments": [],
         "bundle": "transparency",
         "entry": "render(locale, dotted_id, named_args)",
@@ -40726,6 +40840,44 @@
       "own_reader_call": "render(\"fr\", \"trust.diag.pointerbodyisnotvalidjson\", [])",
       "platform_reader": "pending",
       "resource_key": "m74727573742e646961672e706f696e746572626f647969736e6f7476616c69646a736f6e",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [
+          {
+            "name": "detail",
+            "type": "string",
+            "value": "sample"
+          }
+        ],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.diag.pointerdoesnotmatchtipdetail\u0004m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c",
+        "gettext_plural_key": "m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "fr",
+        "message_id": "trust.diag.pointerdoesnotmatchtipdetail",
+        "resource_key": "m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c",
+        "signed_quantity": null
+      },
+      "cardinal": "one-zero-many",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {
+        "detail": "sample"
+      },
+      "locale": "fr",
+      "logical_expected": "the pointer does not name this release: ⁨sample⁩",
+      "message_id": "trust.diag.pointerdoesnotmatchtipdetail",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"fr\", \"trust.diag.pointerdoesnotmatchtipdetail\", [[\"detail\", \"sample\"]])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c",
       "target": "esm"
     },
     {
@@ -53065,6 +53217,44 @@
     {
       "bundle": "transparency",
       "call_contract": {
+        "arguments": [
+          {
+            "name": "detail",
+            "type": "string",
+            "value": "sample"
+          }
+        ],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.diag.pointerdoesnotmatchtipdetail\u0004m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c",
+        "gettext_plural_key": "m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "hi",
+        "message_id": "trust.diag.pointerdoesnotmatchtipdetail",
+        "resource_key": "m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c",
+        "signed_quantity": null
+      },
+      "cardinal": "one-zero",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {
+        "detail": "sample"
+      },
+      "locale": "hi",
+      "logical_expected": "the pointer does not name this release: ⁨sample⁩",
+      "message_id": "trust.diag.pointerdoesnotmatchtipdetail",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"hi\", \"trust.diag.pointerdoesnotmatchtipdetail\", [[\"detail\", \"sample\"]])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
         "arguments": [],
         "bundle": "transparency",
         "entry": "render(locale, dotted_id, named_args)",
@@ -65394,6 +65584,44 @@
       "own_reader_call": "render(\"it\", \"trust.diag.pointerbodyisnotvalidjson\", [])",
       "platform_reader": "pending",
       "resource_key": "m74727573742e646961672e706f696e746572626f647969736e6f7476616c69646a736f6e",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [
+          {
+            "name": "detail",
+            "type": "string",
+            "value": "sample"
+          }
+        ],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.diag.pointerdoesnotmatchtipdetail\u0004m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c",
+        "gettext_plural_key": "m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "it",
+        "message_id": "trust.diag.pointerdoesnotmatchtipdetail",
+        "resource_key": "m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c",
+        "signed_quantity": null
+      },
+      "cardinal": "one-many",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {
+        "detail": "sample"
+      },
+      "locale": "it",
+      "logical_expected": "the pointer does not name this release: ⁨sample⁩",
+      "message_id": "trust.diag.pointerdoesnotmatchtipdetail",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"it\", \"trust.diag.pointerdoesnotmatchtipdetail\", [[\"detail\", \"sample\"]])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c",
       "target": "esm"
     },
     {
@@ -77733,6 +77961,44 @@
     {
       "bundle": "transparency",
       "call_contract": {
+        "arguments": [
+          {
+            "name": "detail",
+            "type": "string",
+            "value": "sample"
+          }
+        ],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.diag.pointerdoesnotmatchtipdetail\u0004m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c",
+        "gettext_plural_key": "m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "my",
+        "message_id": "trust.diag.pointerdoesnotmatchtipdetail",
+        "resource_key": "m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c",
+        "signed_quantity": null
+      },
+      "cardinal": "other",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {
+        "detail": "sample"
+      },
+      "locale": "my",
+      "logical_expected": "the pointer does not name this release: ⁨sample⁩",
+      "message_id": "trust.diag.pointerdoesnotmatchtipdetail",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"my\", \"trust.diag.pointerdoesnotmatchtipdetail\", [[\"detail\", \"sample\"]])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
         "arguments": [],
         "bundle": "transparency",
         "entry": "render(locale, dotted_id, named_args)",
@@ -90062,6 +90328,44 @@
       "own_reader_call": "render(\"te\", \"trust.diag.pointerbodyisnotvalidjson\", [])",
       "platform_reader": "pending",
       "resource_key": "m74727573742e646961672e706f696e746572626f647969736e6f7476616c69646a736f6e",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [
+          {
+            "name": "detail",
+            "type": "string",
+            "value": "sample"
+          }
+        ],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.diag.pointerdoesnotmatchtipdetail\u0004m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c",
+        "gettext_plural_key": "m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "te",
+        "message_id": "trust.diag.pointerdoesnotmatchtipdetail",
+        "resource_key": "m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c",
+        "signed_quantity": null
+      },
+      "cardinal": "en",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {
+        "detail": "sample"
+      },
+      "locale": "te",
+      "logical_expected": "the pointer does not name this release: ⁨sample⁩",
+      "message_id": "trust.diag.pointerdoesnotmatchtipdetail",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"te\", \"trust.diag.pointerdoesnotmatchtipdetail\", [[\"detail\", \"sample\"]])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c",
       "target": "esm"
     },
     {
@@ -102401,6 +102705,44 @@
     {
       "bundle": "transparency",
       "call_contract": {
+        "arguments": [
+          {
+            "name": "detail",
+            "type": "string",
+            "value": "sample"
+          }
+        ],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.diag.pointerdoesnotmatchtipdetail\u0004m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c",
+        "gettext_plural_key": "m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "th",
+        "message_id": "trust.diag.pointerdoesnotmatchtipdetail",
+        "resource_key": "m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c",
+        "signed_quantity": null
+      },
+      "cardinal": "other",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {
+        "detail": "sample"
+      },
+      "locale": "th",
+      "logical_expected": "the pointer does not name this release: ⁨sample⁩",
+      "message_id": "trust.diag.pointerdoesnotmatchtipdetail",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"th\", \"trust.diag.pointerdoesnotmatchtipdetail\", [[\"detail\", \"sample\"]])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
         "arguments": [],
         "bundle": "transparency",
         "entry": "render(locale, dotted_id, named_args)",
@@ -114730,6 +115072,44 @@
       "own_reader_call": "render(\"zh-Hans\", \"trust.diag.pointerbodyisnotvalidjson\", [])",
       "platform_reader": "pending",
       "resource_key": "m74727573742e646961672e706f696e746572626f647969736e6f7476616c69646a736f6e",
+      "target": "esm"
+    },
+    {
+      "bundle": "transparency",
+      "call_contract": {
+        "arguments": [
+          {
+            "name": "detail",
+            "type": "string",
+            "value": "sample"
+          }
+        ],
+        "bundle": "transparency",
+        "entry": "render(locale, dotted_id, named_args)",
+        "enum_argument": null,
+        "format_passes": 1,
+        "gettext_lookup_key": "trust.diag.pointerdoesnotmatchtipdetail\u0004m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c",
+        "gettext_plural_key": "m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c_plural",
+        "gettext_unsigned_quantity": null,
+        "locale": "zh-Hans",
+        "message_id": "trust.diag.pointerdoesnotmatchtipdetail",
+        "resource_key": "m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c",
+        "signed_quantity": null
+      },
+      "cardinal": "other",
+      "expectation_kind": "native-reader-required",
+      "expected": null,
+      "folder": null,
+      "inputs": {
+        "detail": "sample"
+      },
+      "locale": "zh-Hans",
+      "logical_expected": "the pointer does not name this release: ⁨sample⁩",
+      "message_id": "trust.diag.pointerdoesnotmatchtipdetail",
+      "own_reader": "fluent-js",
+      "own_reader_call": "render(\"zh-Hans\", \"trust.diag.pointerdoesnotmatchtipdetail\", [[\"detail\", \"sample\"]])",
+      "platform_reader": "pending",
+      "resource_key": "m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c",
       "target": "esm"
     },
     {

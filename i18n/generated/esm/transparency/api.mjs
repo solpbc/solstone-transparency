@@ -749,6 +749,13 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "trust.diag.pointerdoesnotmatchtipdetail": {
+    resourceKey: "m74727573742e646961672e706f696e746572646f65736e6f746d6174636874697064657461696c",
+    formatIntent: "text",
+    arguments: [
+      { name: "detail", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
   "trust.diag.pointerismissingarequiredfield": {
     resourceKey: "m74727573742e646961672e706f696e74657269736d697373696e676172657175697265646669656c64",
     formatIntent: "text",

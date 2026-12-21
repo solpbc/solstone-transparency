@@ -1,0 +1,21 @@
+{
+  "description": "Copy on trust.solstone.app (trust.diag.pointer-does-not-match-tip-detail).",
+  "context": "found as a check sentence stored on the model and rendered on the page, after \"the signed freshness pointer did not verify:\". english-as-logic.",
+  "surfaces": [
+    "trust.solstone.app"
+  ],
+  "bundles": [
+    "transparency"
+  ],
+  "arguments": [
+    {
+      "name": "detail",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 60,
+  "source_revision": "b5336188e886b5cbf57cab6b75d2af5e460c85221d8a9c643b51dc9ca534b927",
+  "risk": "routine",
+  "auto_merge": true
+}
