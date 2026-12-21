@@ -459,7 +459,7 @@ trust.page.releasemanifests = manifest delle versioni
 
 trust.page.releaserecord = registro di versione
 
-trust.page.retired = ritirata
+trust.page.retired = ritirato
 
 trust.page.rootfilesha256 = sha256 del file della radice
 

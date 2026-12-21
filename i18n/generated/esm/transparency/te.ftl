@@ -126,22 +126,22 @@ m74727573742e636f70792e7468657631636861696e6f6670726f64756374636c6f7365646174766
 m74727573742e636f70792e7468657631636861696e7265636f726465646e6f72656c656173656f66736f6c73746f6e65666f7277696e = v1 గొలుసు windows కోసం solstone రిలీజ్‌ను నమోదు చేయలేదు, అది ముగిసింది, కాబట్టి ఎప్పటికీ నమోదు చేయదు. windows కోసం solstone నమోదు ఏదైనా v2 రూట్ కింద కనిపిస్తుంది, ఈ పేజీ దాన్ని చూపిస్తుంది.
 
 m74727573742e636f70792e746865763172656c656173657265636f726473636f756e746f626a65637473617265626f756e64696e746f = { $i18nCategory ->
-    [one] the v1 release records ({ NUMBER($count, useGrouping: 0) } object) are bound into the v2 root by signed manifests, and every one of them checked out when this page was built.
-   *[other] the v1 release records ({ NUMBER($count, useGrouping: 0) } objects) are bound into the v2 root by signed manifests, and every one of them checked out when this page was built.
+    [one] v1 రిలీజ్ నమోదులు ({ NUMBER($count, useGrouping: 0) } ఆబ్జెక్ట్) సంతకం చేసిన మానిఫెస్ట్‌ల ద్వారా v2 రూట్‌లోకి బంధించబడ్డాయి, ఈ పేజీని బిల్డ్ చేసినప్పుడు వాటిలో ప్రతిదీ సరిపడింది.
+   *[other] v1 రిలీజ్ నమోదులు ({ NUMBER($count, useGrouping: 0) } ఆబ్జెక్ట్‌లు) సంతకం చేసిన మానిఫెస్ట్‌ల ద్వారా v2 రూట్‌లోకి బంధించబడ్డాయి, ఈ పేజీని బిల్డ్ చేసినప్పుడు వాటిలో ప్రతిదీ సరిపడింది.
 }
 
 m74727573742e636f70792e746865763172656c656173657265636f7264736f6670726f6475637473636f756e746f626a65637473617265 = { $i18nCategory ->
-    [one] the v1 release records of { $products } ({ NUMBER($count, useGrouping: 0) } object) are bound into the v2 root by signed manifests that checked out when this page was built; the rest of the v1 release records are not yet bound.
-   *[other] the v1 release records of { $products } ({ NUMBER($count, useGrouping: 0) } objects) are bound into the v2 root by signed manifests that checked out when this page was built; the rest of the v1 release records are not yet bound.
+    [one] { $products } యొక్క v1 రిలీజ్ నమోదులు ({ NUMBER($count, useGrouping: 0) } ఆబ్జెక్ట్) సంతకం చేసిన మానిఫెస్ట్‌ల ద్వారా v2 రూట్‌లోకి బంధించబడ్డాయి, ఆ మానిఫెస్ట్‌లు ఈ పేజీని బిల్డ్ చేసినప్పుడు సరిపడ్డాయి; మిగిలిన v1 రిలీజ్ నమోదులు ఇంకా బంధించబడలేదు.
+   *[other] { $products } యొక్క v1 రిలీజ్ నమోదులు ({ NUMBER($count, useGrouping: 0) } ఆబ్జెక్ట్‌లు) సంతకం చేసిన మానిఫెస్ట్‌ల ద్వారా v2 రూట్‌లోకి బంధించబడ్డాయి, ఆ మానిఫెస్ట్‌లు ఈ పేజీని బిల్డ్ చేసినప్పుడు సరిపడ్డాయి; మిగిలిన v1 రిలీజ్ నమోదులు ఇంకా బంధించబడలేదు.
 }
 
 m74727573742e636f70792e746865763272656769737465726469646e6f747665726966797768656e74686973706167657761736275 = ఈ పేజీని బిల్డ్ చేసినప్పుడు v2 రిజిస్టర్‌ను ధృవీకరించలేకపోయారు ({ $reason }). అందుకే దానిలోనిది ఏదీ ఇక్కడ చూపించలేదు. ఇది ఆ సరిచూపు గురించిన మాట మాత్రమే. ఏ నమోదు గురించీ కాదు.
 
 m74727573742e636f70792e7468697366696c656465736372696265737468657631636861696e696e7468657631636861696e736f77 = ఈ ఫైల్ v1 గొలుసును, v1 గొలుసు సొంత మాటల్లో, ప్రచురించినట్లే చూపిస్తుంది.
 
-m74727573742e636f70792e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736831 = this is the signed record of { $product } { $version }, published { $published_utc }. the product's separately signed freshness pointer was valid through { $valid_until }; that window has since passed, and the v1 chain this record belongs to is closed, so no newer v1 pointer renews it. the record and its signature remain exactly as published and remain verifiable today.
+m74727573742e636f70792e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736831 = ఇది { $product } { $version } సంతకం చేసిన నమోదు. ప్రచురణ: { $published_utc }. ఉత్పత్తికి విడిగా సంతకం చేసిన తాజాదన పాయింటర్ { $valid_until } వరకు చెల్లుబాటు అయ్యేది. ఆ గడువు ముగిసింది. ఈ నమోదు ఉన్న v1 గొలుసు ముగిసింది కాబట్టి దాని గడువును పొడిగించే కొత్త v1 పాయింటర్ ఏదీ లేదు. నమోదు, సంతకం ప్రచురించినట్లే ఉన్నాయి. ఇప్పటికీ ధృవీకరించవచ్చు.
 
-m74727573742e636f70792e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = this is the signed record of { $product } { $version }, published { $published_utc }. the product's separately signed freshness pointer was valid through { $valid_until }; that window has since passed, which reflects our publication pause, not a problem with the record itself. the record and its signature remain exactly as published and remain verifiable today.
+m74727573742e636f70792e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = ఇది { $product } { $version } సంతకం చేసిన నమోదు, ప్రచురణ { $published_utc }. ఉత్పత్తికి విడిగా సంతకం చేసిన తాజాదన పాయింటర్ { $valid_until } వరకు చెల్లుబాటు అయ్యేది; ఆ కాలం ఇప్పుడు దాటిపోయింది, అది మా ప్రచురణ ఆపును చూపిస్తుంది, నమోదులో సమస్య కాదు. నమోదు మరియు దాని సంతకం ప్రచురించినట్లే ఉన్నాయి, ఈ రోజూ ధృవీకరించగలం.
 
 m74727573742e636f70792e746869736973746865763272656c656173657265636f72646f6670726f6475637476657273696f6e736967 = ఇది { $product } { $version } v2 రిలీజ్ నమోదు. సంతకం: { $issued_at }. ఈ రిలీజ్‌కు sol pbc నమోదు చేసిన ఖచ్చితమైన చివరి బైట్లను ఇది చూపిస్తుంది. ప్రతి ఫైల్‌కు url, పొడవు, { "sha256" } ఉంటాయి. రిజిస్టర్ { $asserted_until } వరకు తాజాగా ఉంటుందని ప్రకటించారు.
 
@@ -160,8 +160,8 @@ m74727573742e636f70792e746869737265676973746572686f6c647361763272656c65617365726
 m74727573742e636f70792e746869737265676973746572686f6c647361763272656c656173657265636f72646f6670726f647563747632 = ఈ రిజిస్టర్‌లో { $product } { $version } v2 రిలీజ్ నమోదు ఉంది. సంతకం: { $issued_at }. { $product } v1 చరిత్ర కింద యథాతథంగా ఉంది. దాన్ని ఇప్పటికీ v1 కీతో ధృవీకరించవచ్చు.
 
 m74727573742e636f70792e746869737265676973746572686f6c6473636f756e747369676e65647265636f7264666f72736f6c73746f6e65 = { $i18nCategory ->
-    [one] this register holds { NUMBER($count, useGrouping: 0) } signed record for solstone's linux release, version { $version }, published { $date }.
-   *[other] this register holds { NUMBER($count, useGrouping: 0) } signed records for solstone's linux releases, most recently version { $version }, published { $date }.
+    [one] ఈ రిజిస్టర్‌లో linux కోసం solstone రిలీజ్‌కు { NUMBER($count, useGrouping: 0) } సంతకం చేసిన నమోదు ఉంది, వెర్షన్ { $version }, ప్రచురణ { $date }.
+   *[other] ఈ రిజిస్టర్‌లో linux కోసం solstone రిలీజ్‌లకు { NUMBER($count, useGrouping: 0) } సంతకం చేసిన నమోదులు ఉన్నాయి, తాజాది వెర్షన్ { $version }, ప్రచురణ { $date }.
 }
 
 m74727573742e636f70792e746869737265676973746572686f6c64736e6f7369676e65647265636f726473666f72736f6c73746f6e6573 = ఈ రిజిస్టర్ solstone యొక్క windows రిలీజ్‌కు సంతకం చేసిన నమోదులను ఏవీ ఉంచదు.
@@ -265,13 +265,13 @@ m74727573742e646961672e74727573746564636f6d6d656e7469736e6f74617631656e747279636
 m74727573742e646961672e76657273696f6e6d69736d61746368636f6d6d656e74636f6d6d656e74626f6479626f6479 = version mismatch: comment={ $comment } body={ $body }
 
 m74727573742e65766964656e63652e6c696e6b636f756e74 = { $i18nCategory ->
-    [one] { NUMBER($count, useGrouping: 0) } exact link below
-   *[other] { NUMBER($count, useGrouping: 0) } exact links below
+    [one] కింద { NUMBER($count, useGrouping: 0) } ఖచ్చితమైన లింక్
+   *[other] కింద { NUMBER($count, useGrouping: 0) } ఖచ్చితమైన లింక్‌లు
 }
 
-m74727573742e686f6d652e7265676973746572726f77_v656d707479 = publication paused · no records in this register
+m74727573742e686f6d652e7265676973746572726f77_v656d707479 = ప్రచురణ నిలిపివేయబడింది · ఈ రిజిస్టర్‌లో నమోదులు లేవు
 
-m74727573742e686f6d652e7265676973746572726f77_v6861737265636f7264 = publication paused · latest recorded release { $version } (published { $date })
+m74727573742e686f6d652e7265676973746572726f77_v6861737265636f7264 = ప్రచురణ నిలిపివేయబడింది · చివరిగా నమోదు అయిన రిలీజ్ { $version } (ప్రచురణ { $date })
 
 m74727573742e686f6d652e7665726966796c656164_v7631 = నమోదును మీరే ఎలా ధృవీకరించాలి
 
@@ -332,7 +332,7 @@ m74727573742e706167652e636f756c646e6f7472756e6578697432 = నడపడం సా
 
 m74727573742e706167652e6375726c6f7266657463686661696c73 = curl లేదా fetch విఫలమైంది
 
-m74727573742e706167652e6465677261646564 = degraded
+m74727573742e706167652e6465677261646564 = పరిమిత స్థితి
 
 m74727573742e706167652e65643235353139 = ed25519
 
@@ -388,7 +388,7 @@ m74727573742e706167652e6e616d6573616e64 = { $items }
 
 m74727573742e706167652e6e616d65736974656d = { $head }, { $tail }
 
-m74727573742e706167652e6e616d657370616972 = { $first } and { $last }
+m74727573742e706167652e6e616d657370616972 = { $first } మరియు { $last }
 
 m74727573742e706167652e6e617469766570726f6f667265636569707473 = స్థానిక రుజువు పత్రాలు
 
@@ -450,7 +450,7 @@ m74727573742e706167652e72656c656173656d616e696665737473 = రిలీజ్ మ
 
 m74727573742e706167652e72656c656173657265636f7264 = రిలీజ్ నమోదు
 
-m74727573742e706167652e72657469726564 = retired
+m74727573742e706167652e72657469726564 = విరమించింది
 
 m74727573742e706167652e726f6f7466696c65736861323536 = రూట్ ఫైల్ sha256
 
@@ -463,8 +463,8 @@ m74727573742e706167652e73657173657167656e65736973 = { "seq" } { NUMBER($seq, use
 m74727573742e706167652e73657173657170726576696f757376657273696f6e = { "seq" } { NUMBER($seq, useGrouping: 0) } మునుపటి { $version }
 
 m74727573742e706167652e7368613235366469676573746c656e6774686279746573 = { $i18nCategory ->
-    [one] { "sha256" } { $digest } · { NUMBER($length, useGrouping: 0) } byte
-   *[other] { "sha256" } { $digest } · { NUMBER($length, useGrouping: 0) } bytes
+    [one] { "sha256" } { $digest } · { NUMBER($length, useGrouping: 0) } బైట్
+   *[other] { "sha256" } { $digest } · { NUMBER($length, useGrouping: 0) } బైట్లు
 }
 
 m74727573742e706167652e7369676e61747572656661696c73746f766572696679 = సంతకం ధృవీకరణ విఫలమైంది
@@ -579,34 +579,34 @@ m74727573742e7069636b65722e63757272656e74 = భాష: { $language }
 
 m74727573742e7069636b65722e6c6162656c = భాష
 
-m74727573742e70726f647563742e7265636f7264756e617661696c61626c65 = the record for { $version } could not be checked ({ $reason }), so nothing it claims is shown here.
+m74727573742e70726f647563742e7265636f7264756e617661696c61626c65 = { $version } నమోదును సరిచూడలేకపోయారు ({ $reason }). అందుకే అది చేసే వాదనలు ఏవీ ఇక్కడ చూపించలేదు.
 
-m74727573742e70726f647563742e73756d6d617279656d707479 = this register holds no signed records for { $product }.
+m74727573742e70726f647563742e73756d6d617279656d707479 = ఈ రిజిస్టర్‌లో { $product } కోసం సంతకం చేసిన నమోదులు ఏవీ లేవు.
 
-m74727573742e70726f647563742e73756d6d6172796661696c6564 = no record for { $product } could be constructed from this register.
+m74727573742e70726f647563742e73756d6d6172796661696c6564 = ఈ రిజిస్టర్ నుండి { $product } కోసం ఏ నమోదునూ రూపొందించలేకపోయారు.
 
 m74727573742e70726f647563742e73756d6d6172796a6f75726e616c636f756e74 = { $i18nCategory ->
-    [one] this register holds { NUMBER($count, useGrouping: 0) } signed record for solstone's journal release, version { $version }, published { $date }.
-   *[other] this register holds { NUMBER($count, useGrouping: 0) } signed records for solstone's journal releases, most recently version { $version }, published { $date }.
+    [one] ఈ రిజిస్టర్‌లో solstone జర్నల్ రిలీజ్‌కు { NUMBER($count, useGrouping: 0) } సంతకం చేసిన నమోదు ఉంది, వెర్షన్ { $version }, ప్రచురణ { $date }.
+   *[other] ఈ రిజిస్టర్‌లో solstone జర్నల్ రిలీజ్‌లకు { NUMBER($count, useGrouping: 0) } సంతకం చేసిన నమోదులు ఉన్నాయి, తాజాది వెర్షన్ { $version }, ప్రచురణ { $date }.
 }
 
-m74727573742e70726f647563742e73756d6d6172796e6f76317632756e636865636b6564 = no v1 record is listed for { $product }; the v2 register could not be checked.
+m74727573742e70726f647563742e73756d6d6172796e6f76317632756e636865636b6564 = { $product } కోసం v1 నమోదు ఏదీ జాబితాలో లేదు; v2 రిజిస్టర్‌ను సరిచూడలేకపోయారు.
 
-m74727573742e70726f647563742e73756d6d6172796e6f76616c69647632 = no v1 record is listed for { $product }; see the v2 entries below.
+m74727573742e70726f647563742e73756d6d6172796e6f76616c69647632 = { $product } కోసం v1 నమోదు ఏదీ జాబితాలో లేదు; కింద ఉన్న v2 ఎంట్రీలను చూడండి.
 
-m74727573742e70726f647563742e73756d6d6172797469706661696c6564 = the latest record for { $product } could not be constructed from this register.
+m74727573742e70726f647563742e73756d6d6172797469706661696c6564 = ఈ రిజిస్టర్ నుండి { $product } తాజా నమోదును రూపొందించలేకపోయారు.
 
-m74727573742e70726f647563742e73756d6d617279746970696e76616c6964 = the record for { $product } ({ $version }) did not verify when this page was built. see verification below for the reason.
+m74727573742e70726f647563742e73756d6d617279746970696e76616c6964 = ఈ పేజీని బిల్డ్ చేసినప్పుడు { $product } ({ $version }) నమోదు ధృవీకరణ విఫలమైంది. కారణం కోసం కింద ఉన్న ధృవీకరణ విభాగాన్ని చూడండి.
 
-m74727573742e70726f647563742e73756d6d617279746970756e617661696c61626c65 = the record for { $product } ({ $version }) could not be checked when this page was built. see verification below for the reason.
+m74727573742e70726f647563742e73756d6d617279746970756e617661696c61626c65 = ఈ పేజీని బిల్డ్ చేసినప్పుడు { $product } ({ $version }) నమోదును సరిచూడలేకపోయారు. కారణం కోసం కింద ఉన్న ధృవీకరణ విభాగాన్ని చూడండి.
 
-m74727573742e70726f647563742e73756d6d61727976316661696c6564 = a v1 record for { $product } could not be constructed from this register.
+m74727573742e70726f647563742e73756d6d61727976316661696c6564 = ఈ రిజిస్టర్ నుండి { $product } కోసం ఒక v1 నమోదును రూపొందించలేకపోయారు.
 
-m74727573742e70726f647563742e76657273696f6e73756d6d6172796672657368 = this is the signed record of { $product } { $version }, published { $published_utc }. the product's separately signed freshness pointer is valid through { $valid_until }. the record and its signature verified when this page was built.
+m74727573742e70726f647563742e76657273696f6e73756d6d6172796672657368 = ఇది { $product } { $version } సంతకం చేసిన నమోదు. ప్రచురణ: { $published_utc }. ఉత్పత్తికి విడిగా సంతకం చేసిన తాజాదన పాయింటర్ { $valid_until } వరకు చెల్లుతుంది. ఈ పేజీని బిల్డ్ చేసినప్పుడు నమోదు మరియు దాని సంతకం ధృవీకరించబడ్డాయి.
 
-m74727573742e70726f647563742e76657273696f6e73756d6d617279696e76616c6964 = this entry for { $product } { $version } did not verify when this page was built. see verification below for the reason.
+m74727573742e70726f647563742e76657273696f6e73756d6d617279696e76616c6964 = ఈ పేజీని బిల్డ్ చేసినప్పుడు { $product } { $version } కోసం ఉన్న ఈ ఎంట్రీ ధృవీకరణ విఫలమైంది. కారణం కోసం కింద ఉన్న ధృవీకరణ విభాగాన్ని చూడండి.
 
-m74727573742e70726f647563742e76657273696f6e73756d6d617279756e617661696c61626c65 = this entry for { $product } { $version } could not be checked when this page was built. see verification below for the reason.
+m74727573742e70726f647563742e76657273696f6e73756d6d617279756e617661696c61626c65 = ఈ పేజీని బిల్డ్ చేసినప్పుడు { $product } { $version } కోసం ఉన్న ఈ ఎంట్రీని సరిచూడలేకపోయారు. కారణం కోసం కింద ఉన్న ధృవీకరణ విభాగాన్ని చూడండి.
 
 m74727573742e736f6674776172652e6a6f75726e616c706c6174666f726d73 = జర్నల్‌కు సంబంధించిన తాజా నమోదు { $version }. అందులో { $platforms } కోసం ఫైల్‌లు పేర్కొన్నారు.
 
@@ -694,7 +694,7 @@ m74727573742e766f6361622e72656275696c64 = పునర్నిర్మాణ�
 
 m74727573742e766f6361622e7265676973746572 = ▤ రిజిస్టర్
 
-m74727573742e766f6361622e72656c6561736574696d656c696e65 = release timeline
+m74727573742e766f6361622e72656c6561736574696d656c696e65 = రిలీజ్ కాలరేఖ
 
 m74727573742e766f6361622e73617665746865726177726f6f7466696c656c696e6b65646f6e6b6579736173747566726f6f746a73 = /keys/లో లింక్ చేసిన అసలు రూట్ ఫైల్‌ను ఒక్క బైట్ కూడా మార్చకుండా tuf-root.json పేరుతో సేవ్ చేయండి. ఈ కాపీయే మీ పిన్. వాడే ముందు విట్నెస్ లాగ్‌తో సరిచూడండి. మీ కాపీలోని signed.version ఉన్న sha256 పంక్తిని వెతకండి. ఆ పంక్తిలోని డైజెస్ట్‌ను మీ కాపీ బైట్ల sha256తో పోల్చండి. మీ కాపీలో root పాత్ర కోసం ఇచ్చిన కీ idలను దాని పైన అతి దగ్గరగా ఉన్న కీ id పంక్తితో పోల్చండి. అంతకంటే ఎక్కువ వెర్షన్ ఉన్న పంక్తి లేదని నిర్ధారించండి. లాగ్‌లో పాత వెర్షన్‌ల పంక్తులన్నీ ఉంటాయి. పిన్‌లో ఒకే వెర్షన్ ఉంటుంది. తర్వాత ఈ కమాండ్‌ను నడపండి:
 
@@ -740,7 +740,7 @@ m74727573742e766f6361622e7468657769746e6573736c6f676c696e6573666f7274686973726f6
 
 m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736831 = ఇది { $product } { $version } సంతకం చేసిన నమోదు. ప్రచురణ: { $published_utc }. ఇది v1 గొలుసులో చివరి ఎంట్రీ కాదు. కాబట్టి దీనికి సొంత తాజాదన గడువు లేదు. ఆ గడువు చివరి ఎంట్రీకి మాత్రమే ఉంటుంది. దీని సంతకం ప్రచురించినట్లే ఉంది. ఇప్పటికీ ధృవీకరించవచ్చు.
 
-m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = this is the signed record of { $product } { $version }, published { $published_utc }. superseded entries like this one are not assigned their own freshness window; only the current tip of the chain carries a separately signed freshness assertion. this entry's own signature remains exactly as published and is independently verifiable today.
+m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = ఇది { $product } { $version } సంతకం చేసిన నమోదు. ప్రచురణ: { $published_utc }. తర్వాతి ఎంట్రీలు వచ్చినప్పుడు ఇలాంటి ఎంట్రీలకు సొంత తాజాదన గడువు ఉండదు. గొలుసులోని తాజా ఎంట్రీకే విడిగా సంతకం చేసిన తాజాదన ప్రకటన ఉంటుంది. ఈ ఎంట్రీ సంతకం ప్రచురించినట్లే ఉంది. ఇప్పటికీ స్వతంత్రంగా ధృవీకరించవచ్చు.
 
 m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736833 = ఇది { $product } { $version } సంతకం చేసిన నమోదు. ప్రచురణ: { $published_utc }. ఇది గొలుసులో తాజా ఎంట్రీ. దీనికి విడిగా సంతకం చేసిన తాజాదన పాయింటర్‌ను సరిచూడలేకపోయారు ({ $reason }). ఇది ఆ సరిచూపు గురించే. ఎంట్రీ సంతకం ప్రచురించినట్లే ఉంది. ఇప్పటికీ స్వతంత్రంగా ధృవీకరించవచ్చు.
 

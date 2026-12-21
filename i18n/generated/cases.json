@@ -2108,7 +2108,7 @@
         "count": 0
       },
       "locale": "de",
-      "logical_expected": "the v1 release records (⁨0⁩ objects) are bound into the v2 root by signed manifests, and every one of them checked out when this page was built.",
+      "logical_expected": "die v1-Veröffentlichungsdatensätze (⁨0⁩ Objekte) sind durch signierte Manifeste in die v2-Signierwurzel gebunden, und jedes davon stimmte, als diese Seite erzeugt wurde.",
       "message_id": "trust.copy.thev1releaserecordscountobjectsareboundinto",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"de\", \"trust.copy.thev1releaserecordscountobjectsareboundinto\", [[\"count\", 0]])",
@@ -2152,7 +2152,7 @@
         "products": "sample"
       },
       "locale": "de",
-      "logical_expected": "the v1 release records of ⁨sample⁩ (⁨0⁩ objects) are bound into the v2 root by signed manifests that checked out when this page was built; the rest of the v1 release records are not yet bound.",
+      "logical_expected": "die v1-Veröffentlichungsdatensätze von ⁨sample⁩ (⁨0⁩ Objekte) sind durch signierte Manifeste, die stimmten, als diese Seite erzeugt wurde, in die v2-Signierwurzel gebunden; die übrigen v1-Veröffentlichungsdatensätze sind noch nicht gebunden.",
       "message_id": "trust.copy.thev1releaserecordsofproductscountobjectsare",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"de\", \"trust.copy.thev1releaserecordsofproductscountobjectsare\", [[\"count\", 0], [\"products\", \"sample\"]])",
@@ -2276,7 +2276,7 @@
         "version": "sample"
       },
       "locale": "de",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, and the v1 chain this record belongs to is closed, so no newer v1 pointer renews it. the record and its signature remain exactly as published and remain verifiable today.",
+      "logical_expected": "das ist der signierte Datensatz von ⁨sample⁩ ⁨sample⁩, veröffentlicht ⁨sample⁩. der getrennt signierte Frischezeiger des Produkts war gültig bis ⁨sample⁩; dieses Fenster ist seitdem abgelaufen, und die v1-Kette, zu der dieser Datensatz gehört, ist geschlossen, also erneuert ihn kein neuerer v1-Zeiger. der Datensatz und seine Signatur bleiben genau so wie veröffentlicht und lassen sich heute noch überprüfen.",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish1",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"de\", \"trust.copy.thisisthesignedrecordofproductversionpublish1\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -2332,7 +2332,7 @@
         "version": "sample"
       },
       "locale": "de",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, which reflects our publication pause, not a problem with the record itself. the record and its signature remain exactly as published and remain verifiable today.",
+      "logical_expected": "das ist der signierte Datensatz von ⁨sample⁩ ⁨sample⁩, veröffentlicht ⁨sample⁩. der getrennt signierte Frischezeiger des Produkts war gültig bis ⁨sample⁩; dieses Fenster ist seitdem abgelaufen, was unsere Veröffentlichungspause widerspiegelt, nicht ein Problem des Datensatzes selbst. der Datensatz und seine Signatur bleiben genau so wie veröffentlicht und lassen sich heute noch überprüfen.",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"de\", \"trust.copy.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -2704,7 +2704,7 @@
         "version": "sample"
       },
       "locale": "de",
-      "logical_expected": "this register holds ⁨0⁩ signed records for solstone's linux releases, most recently version ⁨sample⁩, published ⁨sample⁩.",
+      "logical_expected": "dieses Register enthält ⁨0⁩ signierte Datensätze für die Linux-Veröffentlichungen von solstone, zuletzt Version ⁨sample⁩, veröffentlicht ⁨sample⁩.",
       "message_id": "trust.copy.thisregisterholdscountsignedrecordforsolstone",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"de\", \"trust.copy.thisregisterholdscountsignedrecordforsolstone\", [[\"count\", 0], [\"date\", \"sample\"], [\"version\", \"sample\"]])",
@@ -4444,7 +4444,7 @@
         "count": 0
       },
       "locale": "de",
-      "logical_expected": "⁨0⁩ exact links below",
+      "logical_expected": "⁨0⁩ genaue Links unten",
       "message_id": "trust.evidence.linkcount",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"de\", \"trust.evidence.linkcount\", [[\"count\", 0]])",
@@ -4494,7 +4494,7 @@
         "version": "sample"
       },
       "locale": "de",
-      "logical_expected": "publication paused · no records in this register",
+      "logical_expected": "Veröffentlichung pausiert · keine Datensätze in diesem Register",
       "message_id": "trust.home.registerrow",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"de\", \"trust.home.registerrow\", [[\"date\", \"sample\"], [\"state\", \"empty\"], [\"version\", \"sample\"]])",
@@ -5348,7 +5348,7 @@
       "folder": null,
       "inputs": {},
       "locale": "de",
-      "logical_expected": "degraded",
+      "logical_expected": "eingeschränkt",
       "message_id": "trust.page.degraded",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"de\", \"trust.page.degraded\", [])",
@@ -6238,7 +6238,7 @@
         "last": "sample"
       },
       "locale": "de",
-      "logical_expected": "⁨sample⁩ and ⁨sample⁩",
+      "logical_expected": "⁨sample⁩ und ⁨sample⁩",
       "message_id": "trust.page.namespair",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"de\", \"trust.page.namespair\", [[\"first\", \"sample\"], [\"last\", \"sample\"]])",
@@ -7198,7 +7198,7 @@
       "folder": null,
       "inputs": {},
       "locale": "de",
-      "logical_expected": "retired",
+      "logical_expected": "stillgelegt",
       "message_id": "trust.page.retired",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"de\", \"trust.page.retired\", [])",
@@ -7414,7 +7414,7 @@
         "length": 0
       },
       "locale": "de",
-      "logical_expected": "sha256 ⁨sample⁩ · ⁨0⁩ bytes",
+      "logical_expected": "sha256 ⁨sample⁩ · ⁨0⁩ Bytes",
       "message_id": "trust.page.sha256digestlengthbytes",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"de\", \"trust.page.sha256digestlengthbytes\", [[\"digest\", \"sample\"], [\"length\", 0]])",
@@ -9218,7 +9218,7 @@
         "version": "sample"
       },
       "locale": "de",
-      "logical_expected": "the record for ⁨sample⁩ could not be checked (⁨sample⁩), so nothing it claims is shown here.",
+      "logical_expected": "der Datensatz für ⁨sample⁩ konnte nicht geprüft werden (⁨sample⁩), also wird hier nichts gezeigt, was er behauptet.",
       "message_id": "trust.product.recordunavailable",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"de\", \"trust.product.recordunavailable\", [[\"reason\", \"sample\"], [\"version\", \"sample\"]])",
@@ -9256,7 +9256,7 @@
         "product": "sample"
       },
       "locale": "de",
-      "logical_expected": "this register holds no signed records for ⁨sample⁩.",
+      "logical_expected": "dieses Register enthält keine signierten Datensätze für ⁨sample⁩.",
       "message_id": "trust.product.summaryempty",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"de\", \"trust.product.summaryempty\", [[\"product\", \"sample\"]])",
@@ -9294,7 +9294,7 @@
         "product": "sample"
       },
       "locale": "de",
-      "logical_expected": "no record for ⁨sample⁩ could be constructed from this register.",
+      "logical_expected": "aus diesem Register ließ sich kein Datensatz für ⁨sample⁩ aufbauen.",
       "message_id": "trust.product.summaryfailed",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"de\", \"trust.product.summaryfailed\", [[\"product\", \"sample\"]])",
@@ -9344,7 +9344,7 @@
         "version": "sample"
       },
       "locale": "de",
-      "logical_expected": "this register holds ⁨0⁩ signed records for solstone's journal releases, most recently version ⁨sample⁩, published ⁨sample⁩.",
+      "logical_expected": "dieses Register enthält ⁨0⁩ signierte Datensätze für die Journal-Veröffentlichungen von solstone, zuletzt Version ⁨sample⁩, veröffentlicht ⁨sample⁩.",
       "message_id": "trust.product.summaryjournalcount",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"de\", \"trust.product.summaryjournalcount\", [[\"count\", 0], [\"date\", \"sample\"], [\"version\", \"sample\"]])",
@@ -9382,7 +9382,7 @@
         "product": "sample"
       },
       "locale": "de",
-      "logical_expected": "no v1 record is listed for ⁨sample⁩; the v2 register could not be checked.",
+      "logical_expected": "für ⁨sample⁩ ist kein v1-Datensatz aufgeführt; das v2-Register konnte nicht geprüft werden.",
       "message_id": "trust.product.summarynov1v2unchecked",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"de\", \"trust.product.summarynov1v2unchecked\", [[\"product\", \"sample\"]])",
@@ -9420,7 +9420,7 @@
         "product": "sample"
       },
       "locale": "de",
-      "logical_expected": "no v1 record is listed for ⁨sample⁩; see the v2 entries below.",
+      "logical_expected": "für ⁨sample⁩ ist kein v1-Datensatz aufgeführt; siehe die v2-Einträge unten.",
       "message_id": "trust.product.summarynovalidv2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"de\", \"trust.product.summarynovalidv2\", [[\"product\", \"sample\"]])",
@@ -9458,7 +9458,7 @@
         "product": "sample"
       },
       "locale": "de",
-      "logical_expected": "the latest record for ⁨sample⁩ could not be constructed from this register.",
+      "logical_expected": "der neueste Datensatz für ⁨sample⁩ ließ sich aus diesem Register nicht aufbauen.",
       "message_id": "trust.product.summarytipfailed",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"de\", \"trust.product.summarytipfailed\", [[\"product\", \"sample\"]])",
@@ -9502,7 +9502,7 @@
         "version": "sample"
       },
       "locale": "de",
-      "logical_expected": "the record for ⁨sample⁩ (⁨sample⁩) did not verify when this page was built. see verification below for the reason.",
+      "logical_expected": "der Datensatz für ⁨sample⁩ (⁨sample⁩) hat die Überprüfung beim Erzeugen dieser Seite nicht bestanden. den Grund findest du unten unter Überprüfung.",
       "message_id": "trust.product.summarytipinvalid",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"de\", \"trust.product.summarytipinvalid\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -9546,7 +9546,7 @@
         "version": "sample"
       },
       "locale": "de",
-      "logical_expected": "the record for ⁨sample⁩ (⁨sample⁩) could not be checked when this page was built. see verification below for the reason.",
+      "logical_expected": "der Datensatz für ⁨sample⁩ (⁨sample⁩) konnte beim Erzeugen dieser Seite nicht geprüft werden. den Grund findest du unten unter Überprüfung.",
       "message_id": "trust.product.summarytipunavailable",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"de\", \"trust.product.summarytipunavailable\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -9584,7 +9584,7 @@
         "product": "sample"
       },
       "locale": "de",
-      "logical_expected": "a v1 record for ⁨sample⁩ could not be constructed from this register.",
+      "logical_expected": "aus diesem Register ließ sich kein v1-Datensatz für ⁨sample⁩ aufbauen.",
       "message_id": "trust.product.summaryv1failed",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"de\", \"trust.product.summaryv1failed\", [[\"product\", \"sample\"]])",
@@ -9640,7 +9640,7 @@
         "version": "sample"
       },
       "locale": "de",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer is valid through ⁨sample⁩. the record and its signature verified when this page was built.",
+      "logical_expected": "das ist der signierte Datensatz von ⁨sample⁩ ⁨sample⁩, veröffentlicht ⁨sample⁩. der getrennt signierte Frischezeiger des Produkts ist gültig bis ⁨sample⁩. der Datensatz und seine Signatur wurden beim Erzeugen dieser Seite erfolgreich überprüft.",
       "message_id": "trust.product.versionsummaryfresh",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"de\", \"trust.product.versionsummaryfresh\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -9684,7 +9684,7 @@
         "version": "sample"
       },
       "locale": "de",
-      "logical_expected": "this entry for ⁨sample⁩ ⁨sample⁩ did not verify when this page was built. see verification below for the reason.",
+      "logical_expected": "dieser Eintrag für ⁨sample⁩ ⁨sample⁩ hat die Überprüfung beim Erzeugen dieser Seite nicht bestanden. den Grund findest du unten unter Überprüfung.",
       "message_id": "trust.product.versionsummaryinvalid",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"de\", \"trust.product.versionsummaryinvalid\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -9728,7 +9728,7 @@
         "version": "sample"
       },
       "locale": "de",
-      "logical_expected": "this entry for ⁨sample⁩ ⁨sample⁩ could not be checked when this page was built. see verification below for the reason.",
+      "logical_expected": "dieser Eintrag für ⁨sample⁩ ⁨sample⁩ konnte beim Erzeugen dieser Seite nicht geprüft werden. den Grund findest du unten unter Überprüfung.",
       "message_id": "trust.product.versionsummaryunavailable",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"de\", \"trust.product.versionsummaryunavailable\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -11088,7 +11088,7 @@
       "folder": null,
       "inputs": {},
       "locale": "de",
-      "logical_expected": "release timeline",
+      "logical_expected": "Veröffentlichungszeitstrahl",
       "message_id": "trust.vocab.releasetimeline",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"de\", \"trust.vocab.releasetimeline\", [])",
@@ -11880,7 +11880,7 @@
         "version": "sample"
       },
       "locale": "de",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. superseded entries like this one are not assigned their own freshness window; only the current tip of the chain carries a separately signed freshness assertion. this entry's own signature remains exactly as published and is independently verifiable today.",
+      "logical_expected": "das ist der signierte Datensatz von ⁨sample⁩ ⁨sample⁩, veröffentlicht ⁨sample⁩. abgelöste Einträge wie dieser bekommen kein eigenes Frischefenster — nur die aktuelle Spitze der Kette trägt eine getrennt signierte Frischezusicherung. die eigene Signatur dieses Eintrags bleibt genau so wie veröffentlicht und lässt sich heute unabhängig überprüfen.",
       "message_id": "trust.vocab.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"de\", \"trust.vocab.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"version\", \"sample\"]])",
@@ -26776,7 +26776,7 @@
         "count": 0
       },
       "locale": "es-419",
-      "logical_expected": "the v1 release records (⁨0⁩ objects) are bound into the v2 root by signed manifests, and every one of them checked out when this page was built.",
+      "logical_expected": "los registros de publicación v1 (⁨0⁩ objetos) están ligados a la raíz v2 por manifiestos firmados, y cada uno pasó la revisión cuando se construyó esta página.",
       "message_id": "trust.copy.thev1releaserecordscountobjectsareboundinto",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"es-419\", \"trust.copy.thev1releaserecordscountobjectsareboundinto\", [[\"count\", 0]])",
@@ -26820,7 +26820,7 @@
         "products": "sample"
       },
       "locale": "es-419",
-      "logical_expected": "the v1 release records of ⁨sample⁩ (⁨0⁩ objects) are bound into the v2 root by signed manifests that checked out when this page was built; the rest of the v1 release records are not yet bound.",
+      "logical_expected": "los registros de publicación v1 de ⁨sample⁩ (⁨0⁩ objetos) están ligados a la raíz v2 por manifiestos firmados que pasaron la revisión cuando se construyó esta página; el resto de los registros de publicación v1 todavía no está ligado.",
       "message_id": "trust.copy.thev1releaserecordsofproductscountobjectsare",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"es-419\", \"trust.copy.thev1releaserecordsofproductscountobjectsare\", [[\"count\", 0], [\"products\", \"sample\"]])",
@@ -26944,7 +26944,7 @@
         "version": "sample"
       },
       "locale": "es-419",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, and the v1 chain this record belongs to is closed, so no newer v1 pointer renews it. the record and its signature remain exactly as published and remain verifiable today.",
+      "logical_expected": "este es el registro firmado de ⁨sample⁩ ⁨sample⁩, publicado el ⁨sample⁩. el puntero de vigencia del producto, firmado por separado, fue válido hasta el ⁨sample⁩; esa ventana ya venció, y la cadena v1 a la que pertenece este registro está cerrada, así que ningún puntero v1 más reciente lo renueva. el registro y su firma siguen exactamente como se publicaron y se pueden verificar hoy.",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish1",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"es-419\", \"trust.copy.thisisthesignedrecordofproductversionpublish1\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -27000,7 +27000,7 @@
         "version": "sample"
       },
       "locale": "es-419",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, which reflects our publication pause, not a problem with the record itself. the record and its signature remain exactly as published and remain verifiable today.",
+      "logical_expected": "este es el registro firmado de ⁨sample⁩ ⁨sample⁩, publicado el ⁨sample⁩. el puntero de vigencia del producto, firmado por separado, fue válido hasta el ⁨sample⁩; esa ventana ya venció, lo que refleja nuestra pausa de publicación, no un problema del registro en sí. el registro y su firma siguen exactamente como se publicaron y se pueden verificar hoy.",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"es-419\", \"trust.copy.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -27372,7 +27372,7 @@
         "version": "sample"
       },
       "locale": "es-419",
-      "logical_expected": "this register holds ⁨0⁩ signed records for solstone's linux releases, most recently version ⁨sample⁩, published ⁨sample⁩.",
+      "logical_expected": "este índice contiene ⁨0⁩ registros firmados de las publicaciones de solstone para linux, más recientemente la versión ⁨sample⁩, publicada el ⁨sample⁩.",
       "message_id": "trust.copy.thisregisterholdscountsignedrecordforsolstone",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"es-419\", \"trust.copy.thisregisterholdscountsignedrecordforsolstone\", [[\"count\", 0], [\"date\", \"sample\"], [\"version\", \"sample\"]])",
@@ -29112,7 +29112,7 @@
         "count": 0
       },
       "locale": "es-419",
-      "logical_expected": "⁨0⁩ exact links below",
+      "logical_expected": "⁨0⁩ enlaces exactos abajo",
       "message_id": "trust.evidence.linkcount",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"es-419\", \"trust.evidence.linkcount\", [[\"count\", 0]])",
@@ -29162,7 +29162,7 @@
         "version": "sample"
       },
       "locale": "es-419",
-      "logical_expected": "publication paused · no records in this register",
+      "logical_expected": "publicación en pausa · no hay registros en este índice",
       "message_id": "trust.home.registerrow",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"es-419\", \"trust.home.registerrow\", [[\"date\", \"sample\"], [\"state\", \"empty\"], [\"version\", \"sample\"]])",
@@ -30016,7 +30016,7 @@
       "folder": null,
       "inputs": {},
       "locale": "es-419",
-      "logical_expected": "degraded",
+      "logical_expected": "degradado",
       "message_id": "trust.page.degraded",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"es-419\", \"trust.page.degraded\", [])",
@@ -30906,7 +30906,7 @@
         "last": "sample"
       },
       "locale": "es-419",
-      "logical_expected": "⁨sample⁩ and ⁨sample⁩",
+      "logical_expected": "⁨sample⁩ y ⁨sample⁩",
       "message_id": "trust.page.namespair",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"es-419\", \"trust.page.namespair\", [[\"first\", \"sample\"], [\"last\", \"sample\"]])",
@@ -31866,7 +31866,7 @@
       "folder": null,
       "inputs": {},
       "locale": "es-419",
-      "logical_expected": "retired",
+      "logical_expected": "retirada",
       "message_id": "trust.page.retired",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"es-419\", \"trust.page.retired\", [])",
@@ -33886,7 +33886,7 @@
         "version": "sample"
       },
       "locale": "es-419",
-      "logical_expected": "the record for ⁨sample⁩ could not be checked (⁨sample⁩), so nothing it claims is shown here.",
+      "logical_expected": "no se pudo revisar el registro de ⁨sample⁩ (⁨sample⁩). por eso aquí no se muestra nada de lo que afirma.",
       "message_id": "trust.product.recordunavailable",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"es-419\", \"trust.product.recordunavailable\", [[\"reason\", \"sample\"], [\"version\", \"sample\"]])",
@@ -33924,7 +33924,7 @@
         "product": "sample"
       },
       "locale": "es-419",
-      "logical_expected": "this register holds no signed records for ⁨sample⁩.",
+      "logical_expected": "este índice no guarda registros firmados de ⁨sample⁩.",
       "message_id": "trust.product.summaryempty",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"es-419\", \"trust.product.summaryempty\", [[\"product\", \"sample\"]])",
@@ -33962,7 +33962,7 @@
         "product": "sample"
       },
       "locale": "es-419",
-      "logical_expected": "no record for ⁨sample⁩ could be constructed from this register.",
+      "logical_expected": "no se pudo construir ningún registro de ⁨sample⁩ a partir de este índice.",
       "message_id": "trust.product.summaryfailed",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"es-419\", \"trust.product.summaryfailed\", [[\"product\", \"sample\"]])",
@@ -34012,7 +34012,7 @@
         "version": "sample"
       },
       "locale": "es-419",
-      "logical_expected": "this register holds ⁨0⁩ signed records for solstone's journal releases, most recently version ⁨sample⁩, published ⁨sample⁩.",
+      "logical_expected": "este índice contiene ⁨0⁩ registros firmados de las publicaciones del diario de solstone. el más reciente corresponde a la versión ⁨sample⁩, publicada el ⁨sample⁩.",
       "message_id": "trust.product.summaryjournalcount",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"es-419\", \"trust.product.summaryjournalcount\", [[\"count\", 0], [\"date\", \"sample\"], [\"version\", \"sample\"]])",
@@ -34050,7 +34050,7 @@
         "product": "sample"
       },
       "locale": "es-419",
-      "logical_expected": "no v1 record is listed for ⁨sample⁩; the v2 register could not be checked.",
+      "logical_expected": "no hay ningún registro v1 listado para ⁨sample⁩; no se pudo revisar el índice v2.",
       "message_id": "trust.product.summarynov1v2unchecked",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"es-419\", \"trust.product.summarynov1v2unchecked\", [[\"product\", \"sample\"]])",
@@ -34088,7 +34088,7 @@
         "product": "sample"
       },
       "locale": "es-419",
-      "logical_expected": "no v1 record is listed for ⁨sample⁩; see the v2 entries below.",
+      "logical_expected": "no hay ningún registro v1 listado para ⁨sample⁩; consulta las entradas v2 abajo.",
       "message_id": "trust.product.summarynovalidv2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"es-419\", \"trust.product.summarynovalidv2\", [[\"product\", \"sample\"]])",
@@ -34126,7 +34126,7 @@
         "product": "sample"
       },
       "locale": "es-419",
-      "logical_expected": "the latest record for ⁨sample⁩ could not be constructed from this register.",
+      "logical_expected": "no se pudo construir el registro más reciente de ⁨sample⁩ a partir de este índice.",
       "message_id": "trust.product.summarytipfailed",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"es-419\", \"trust.product.summarytipfailed\", [[\"product\", \"sample\"]])",
@@ -34170,7 +34170,7 @@
         "version": "sample"
       },
       "locale": "es-419",
-      "logical_expected": "the record for ⁨sample⁩ (⁨sample⁩) did not verify when this page was built. see verification below for the reason.",
+      "logical_expected": "el registro de ⁨sample⁩ (⁨sample⁩) no pasó la verificación cuando se construyó esta página. mira el motivo abajo en verificación.",
       "message_id": "trust.product.summarytipinvalid",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"es-419\", \"trust.product.summarytipinvalid\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -34214,7 +34214,7 @@
         "version": "sample"
       },
       "locale": "es-419",
-      "logical_expected": "the record for ⁨sample⁩ (⁨sample⁩) could not be checked when this page was built. see verification below for the reason.",
+      "logical_expected": "no se pudo revisar el registro de ⁨sample⁩ (⁨sample⁩) cuando se construyó esta página. mira el motivo abajo en verificación.",
       "message_id": "trust.product.summarytipunavailable",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"es-419\", \"trust.product.summarytipunavailable\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -34252,7 +34252,7 @@
         "product": "sample"
       },
       "locale": "es-419",
-      "logical_expected": "a v1 record for ⁨sample⁩ could not be constructed from this register.",
+      "logical_expected": "no se pudo construir un registro v1 de ⁨sample⁩ a partir de este índice.",
       "message_id": "trust.product.summaryv1failed",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"es-419\", \"trust.product.summaryv1failed\", [[\"product\", \"sample\"]])",
@@ -34308,7 +34308,7 @@
         "version": "sample"
       },
       "locale": "es-419",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer is valid through ⁨sample⁩. the record and its signature verified when this page was built.",
+      "logical_expected": "este es el registro firmado de ⁨sample⁩ ⁨sample⁩, publicado el ⁨sample⁩. el puntero de vigencia del producto, firmado por separado, es válido hasta el ⁨sample⁩. el registro y su firma se verificaron cuando se construyó esta página.",
       "message_id": "trust.product.versionsummaryfresh",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"es-419\", \"trust.product.versionsummaryfresh\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -34352,7 +34352,7 @@
         "version": "sample"
       },
       "locale": "es-419",
-      "logical_expected": "this entry for ⁨sample⁩ ⁨sample⁩ did not verify when this page was built. see verification below for the reason.",
+      "logical_expected": "esta entrada de ⁨sample⁩ ⁨sample⁩ no pasó la verificación cuando se construyó esta página. mira el motivo abajo en verificación.",
       "message_id": "trust.product.versionsummaryinvalid",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"es-419\", \"trust.product.versionsummaryinvalid\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -34396,7 +34396,7 @@
         "version": "sample"
       },
       "locale": "es-419",
-      "logical_expected": "this entry for ⁨sample⁩ ⁨sample⁩ could not be checked when this page was built. see verification below for the reason.",
+      "logical_expected": "no se pudo revisar esta entrada de ⁨sample⁩ ⁨sample⁩ cuando se construyó esta página. mira el motivo abajo en verificación.",
       "message_id": "trust.product.versionsummaryunavailable",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"es-419\", \"trust.product.versionsummaryunavailable\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -35756,7 +35756,7 @@
       "folder": null,
       "inputs": {},
       "locale": "es-419",
-      "logical_expected": "release timeline",
+      "logical_expected": "línea de tiempo de publicaciones",
       "message_id": "trust.vocab.releasetimeline",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"es-419\", \"trust.vocab.releasetimeline\", [])",
@@ -36548,7 +36548,7 @@
         "version": "sample"
       },
       "locale": "es-419",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. superseded entries like this one are not assigned their own freshness window; only the current tip of the chain carries a separately signed freshness assertion. this entry's own signature remains exactly as published and is independently verifiable today.",
+      "logical_expected": "este es el registro firmado de ⁨sample⁩ ⁨sample⁩, publicado el ⁨sample⁩. las entradas reemplazadas, como esta, no tienen un plazo de vigencia propio. solo la última entrada de la cadena tiene una declaración de vigencia con su propia firma. la firma de esta entrada sigue tal como se publicó y hoy se puede verificar de forma independiente.",
       "message_id": "trust.vocab.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"es-419\", \"trust.vocab.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"version\", \"sample\"]])",
@@ -39110,7 +39110,7 @@
         "count": 0
       },
       "locale": "fr",
-      "logical_expected": "the v1 release records (⁨0⁩ object) are bound into the v2 root by signed manifests, and every one of them checked out when this page was built.",
+      "logical_expected": "les fiches de publication v1 (⁨0⁩ objet) sont rattachées à la racine v2 par des manifestes signés. toutes ont passé la vérification à la génération de cette page.",
       "message_id": "trust.copy.thev1releaserecordscountobjectsareboundinto",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"fr\", \"trust.copy.thev1releaserecordscountobjectsareboundinto\", [[\"count\", 0]])",
@@ -39154,7 +39154,7 @@
         "products": "sample"
       },
       "locale": "fr",
-      "logical_expected": "the v1 release records of ⁨sample⁩ (⁨0⁩ object) are bound into the v2 root by signed manifests that checked out when this page was built; the rest of the v1 release records are not yet bound.",
+      "logical_expected": "les fiches de publication v1 pour ⁨sample⁩ (⁨0⁩ objet) sont rattachées à la racine v2 par des manifestes signés qui ont passé la vérification à la génération de cette page. les autres fiches v1 restent à rattacher.",
       "message_id": "trust.copy.thev1releaserecordsofproductscountobjectsare",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"fr\", \"trust.copy.thev1releaserecordsofproductscountobjectsare\", [[\"count\", 0], [\"products\", \"sample\"]])",
@@ -39278,7 +39278,7 @@
         "version": "sample"
       },
       "locale": "fr",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, and the v1 chain this record belongs to is closed, so no newer v1 pointer renews it. the record and its signature remain exactly as published and remain verifiable today.",
+      "logical_expected": "voici la fiche signée pour ⁨sample⁩ ⁨sample⁩, publiée le ⁨sample⁩. le pointeur d’actualité du produit, signé séparément, était valide jusqu’au ⁨sample⁩. ce délai a expiré et la chaîne v1 à laquelle appartient la fiche est close, donc aucun pointeur v1 plus récent ne le renouvelle. la fiche et sa signature restent telles que publiées et sont toujours vérifiables.",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish1",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"fr\", \"trust.copy.thisisthesignedrecordofproductversionpublish1\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -39334,7 +39334,7 @@
         "version": "sample"
       },
       "locale": "fr",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, which reflects our publication pause, not a problem with the record itself. the record and its signature remain exactly as published and remain verifiable today.",
+      "logical_expected": "voici la fiche signée pour ⁨sample⁩ ⁨sample⁩, publiée le ⁨sample⁩. le pointeur d’actualité du produit, signé séparément, était valide jusqu’au ⁨sample⁩. ce délai a expiré en raison de la suspension des publications. cela n’indique aucun problème avec la fiche elle-même. la fiche et sa signature restent telles que publiées et sont toujours vérifiables.",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"fr\", \"trust.copy.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -39706,7 +39706,7 @@
         "version": "sample"
       },
       "locale": "fr",
-      "logical_expected": "this register holds ⁨0⁩ signed record for solstone's linux release, version ⁨sample⁩, published ⁨sample⁩.",
+      "logical_expected": "ce registre contient ⁨0⁩ fiche signée de la publication de solstone pour linux, version ⁨sample⁩, publiée le ⁨sample⁩.",
       "message_id": "trust.copy.thisregisterholdscountsignedrecordforsolstone",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"fr\", \"trust.copy.thisregisterholdscountsignedrecordforsolstone\", [[\"count\", 0], [\"date\", \"sample\"], [\"version\", \"sample\"]])",
@@ -41446,7 +41446,7 @@
         "count": 0
       },
       "locale": "fr",
-      "logical_expected": "⁨0⁩ exact link below",
+      "logical_expected": "⁨0⁩ lien exact ci-dessous",
       "message_id": "trust.evidence.linkcount",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"fr\", \"trust.evidence.linkcount\", [[\"count\", 0]])",
@@ -41496,7 +41496,7 @@
         "version": "sample"
       },
       "locale": "fr",
-      "logical_expected": "publication paused · no records in this register",
+      "logical_expected": "publication suspendue · aucune fiche dans ce registre",
       "message_id": "trust.home.registerrow",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"fr\", \"trust.home.registerrow\", [[\"date\", \"sample\"], [\"state\", \"empty\"], [\"version\", \"sample\"]])",
@@ -42350,7 +42350,7 @@
       "folder": null,
       "inputs": {},
       "locale": "fr",
-      "logical_expected": "degraded",
+      "logical_expected": "dégradé",
       "message_id": "trust.page.degraded",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"fr\", \"trust.page.degraded\", [])",
@@ -43240,7 +43240,7 @@
         "last": "sample"
       },
       "locale": "fr",
-      "logical_expected": "⁨sample⁩ and ⁨sample⁩",
+      "logical_expected": "⁨sample⁩ et ⁨sample⁩",
       "message_id": "trust.page.namespair",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"fr\", \"trust.page.namespair\", [[\"first\", \"sample\"], [\"last\", \"sample\"]])",
@@ -44200,7 +44200,7 @@
       "folder": null,
       "inputs": {},
       "locale": "fr",
-      "logical_expected": "retired",
+      "logical_expected": "retiré",
       "message_id": "trust.page.retired",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"fr\", \"trust.page.retired\", [])",
@@ -44416,7 +44416,7 @@
         "length": 0
       },
       "locale": "fr",
-      "logical_expected": "sha256 ⁨sample⁩ · ⁨0⁩ byte",
+      "logical_expected": "sha256 ⁨sample⁩ · ⁨0⁩ octet",
       "message_id": "trust.page.sha256digestlengthbytes",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"fr\", \"trust.page.sha256digestlengthbytes\", [[\"digest\", \"sample\"], [\"length\", 0]])",
@@ -46220,7 +46220,7 @@
         "version": "sample"
       },
       "locale": "fr",
-      "logical_expected": "the record for ⁨sample⁩ could not be checked (⁨sample⁩), so nothing it claims is shown here.",
+      "logical_expected": "la fiche de la version ⁨sample⁩ n’a pas pu être vérifiée (⁨sample⁩). aucune de ses affirmations n’est donc affichée ici.",
       "message_id": "trust.product.recordunavailable",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"fr\", \"trust.product.recordunavailable\", [[\"reason\", \"sample\"], [\"version\", \"sample\"]])",
@@ -46258,7 +46258,7 @@
         "product": "sample"
       },
       "locale": "fr",
-      "logical_expected": "this register holds no signed records for ⁨sample⁩.",
+      "logical_expected": "ce registre ne contient aucune fiche signée pour ⁨sample⁩.",
       "message_id": "trust.product.summaryempty",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"fr\", \"trust.product.summaryempty\", [[\"product\", \"sample\"]])",
@@ -46296,7 +46296,7 @@
         "product": "sample"
       },
       "locale": "fr",
-      "logical_expected": "no record for ⁨sample⁩ could be constructed from this register.",
+      "logical_expected": "aucune fiche pour ⁨sample⁩ n’a pu être construite à partir de ce registre.",
       "message_id": "trust.product.summaryfailed",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"fr\", \"trust.product.summaryfailed\", [[\"product\", \"sample\"]])",
@@ -46346,7 +46346,7 @@
         "version": "sample"
       },
       "locale": "fr",
-      "logical_expected": "this register holds ⁨0⁩ signed record for solstone's journal release, version ⁨sample⁩, published ⁨sample⁩.",
+      "logical_expected": "ce registre contient ⁨0⁩ fiche signée de la publication du journal de solstone, version ⁨sample⁩, publiée le ⁨sample⁩.",
       "message_id": "trust.product.summaryjournalcount",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"fr\", \"trust.product.summaryjournalcount\", [[\"count\", 0], [\"date\", \"sample\"], [\"version\", \"sample\"]])",
@@ -46384,7 +46384,7 @@
         "product": "sample"
       },
       "locale": "fr",
-      "logical_expected": "no v1 record is listed for ⁨sample⁩; the v2 register could not be checked.",
+      "logical_expected": "aucune fiche v1 n’est répertoriée pour ⁨sample⁩ ; le registre v2 n’a pas pu être vérifié.",
       "message_id": "trust.product.summarynov1v2unchecked",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"fr\", \"trust.product.summarynov1v2unchecked\", [[\"product\", \"sample\"]])",
@@ -46422,7 +46422,7 @@
         "product": "sample"
       },
       "locale": "fr",
-      "logical_expected": "no v1 record is listed for ⁨sample⁩; see the v2 entries below.",
+      "logical_expected": "aucune fiche v1 n’est répertoriée pour ⁨sample⁩ ; voir les entrées v2 ci-dessous.",
       "message_id": "trust.product.summarynovalidv2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"fr\", \"trust.product.summarynovalidv2\", [[\"product\", \"sample\"]])",
@@ -46460,7 +46460,7 @@
         "product": "sample"
       },
       "locale": "fr",
-      "logical_expected": "the latest record for ⁨sample⁩ could not be constructed from this register.",
+      "logical_expected": "la dernière fiche pour ⁨sample⁩ n’a pu être construite à partir de ce registre.",
       "message_id": "trust.product.summarytipfailed",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"fr\", \"trust.product.summarytipfailed\", [[\"product\", \"sample\"]])",
@@ -46504,7 +46504,7 @@
         "version": "sample"
       },
       "locale": "fr",
-      "logical_expected": "the record for ⁨sample⁩ (⁨sample⁩) did not verify when this page was built. see verification below for the reason.",
+      "logical_expected": "la fiche pour ⁨sample⁩ (⁨sample⁩) n’a pas passé la vérification à la génération de cette page. voir le motif ci-dessous dans vérification.",
       "message_id": "trust.product.summarytipinvalid",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"fr\", \"trust.product.summarytipinvalid\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -46548,7 +46548,7 @@
         "version": "sample"
       },
       "locale": "fr",
-      "logical_expected": "the record for ⁨sample⁩ (⁨sample⁩) could not be checked when this page was built. see verification below for the reason.",
+      "logical_expected": "la fiche pour ⁨sample⁩ (⁨sample⁩) n’a pas pu être vérifiée à la génération de cette page. voir le motif ci-dessous dans vérification.",
       "message_id": "trust.product.summarytipunavailable",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"fr\", \"trust.product.summarytipunavailable\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -46586,7 +46586,7 @@
         "product": "sample"
       },
       "locale": "fr",
-      "logical_expected": "a v1 record for ⁨sample⁩ could not be constructed from this register.",
+      "logical_expected": "une fiche v1 pour ⁨sample⁩ n’a pu être construite à partir de ce registre.",
       "message_id": "trust.product.summaryv1failed",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"fr\", \"trust.product.summaryv1failed\", [[\"product\", \"sample\"]])",
@@ -46642,7 +46642,7 @@
         "version": "sample"
       },
       "locale": "fr",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer is valid through ⁨sample⁩. the record and its signature verified when this page was built.",
+      "logical_expected": "voici la fiche signée pour ⁨sample⁩ ⁨sample⁩, publiée le ⁨sample⁩. le pointeur d’actualité du produit, signé séparément, est valide jusqu’au ⁨sample⁩. la fiche et sa signature ont été vérifiées à la génération de cette page.",
       "message_id": "trust.product.versionsummaryfresh",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"fr\", \"trust.product.versionsummaryfresh\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -46686,7 +46686,7 @@
         "version": "sample"
       },
       "locale": "fr",
-      "logical_expected": "this entry for ⁨sample⁩ ⁨sample⁩ did not verify when this page was built. see verification below for the reason.",
+      "logical_expected": "cette entrée pour ⁨sample⁩ ⁨sample⁩ n’a pas passé la vérification à la génération de cette page. voir le motif ci-dessous dans vérification.",
       "message_id": "trust.product.versionsummaryinvalid",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"fr\", \"trust.product.versionsummaryinvalid\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -46730,7 +46730,7 @@
         "version": "sample"
       },
       "locale": "fr",
-      "logical_expected": "this entry for ⁨sample⁩ ⁨sample⁩ could not be checked when this page was built. see verification below for the reason.",
+      "logical_expected": "cette entrée pour ⁨sample⁩ ⁨sample⁩ n’a pas pu être vérifiée à la génération de cette page. voir le motif ci-dessous dans vérification.",
       "message_id": "trust.product.versionsummaryunavailable",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"fr\", \"trust.product.versionsummaryunavailable\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -48090,7 +48090,7 @@
       "folder": null,
       "inputs": {},
       "locale": "fr",
-      "logical_expected": "release timeline",
+      "logical_expected": "chronologie des publications",
       "message_id": "trust.vocab.releasetimeline",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"fr\", \"trust.vocab.releasetimeline\", [])",
@@ -48882,7 +48882,7 @@
         "version": "sample"
       },
       "locale": "fr",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. superseded entries like this one are not assigned their own freshness window; only the current tip of the chain carries a separately signed freshness assertion. this entry's own signature remains exactly as published and is independently verifiable today.",
+      "logical_expected": "voici la fiche signée pour ⁨sample⁩ ⁨sample⁩, publiée le ⁨sample⁩. les entrées dépassées comme celle-ci n’ont pas de période d’actualité qui leur soit propre. seule la dernière entrée de la chaîne porte une déclaration d’actualité signée séparément. la signature propre à cette entrée reste identique à celle publiée et peut être vérifiée indépendamment aujourd’hui.",
       "message_id": "trust.vocab.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"fr\", \"trust.vocab.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"version\", \"sample\"]])",
@@ -51444,7 +51444,7 @@
         "count": 0
       },
       "locale": "hi",
-      "logical_expected": "the v1 release records (⁨0⁩ object) are bound into the v2 root by signed manifests, and every one of them checked out when this page was built.",
+      "logical_expected": "हस्ताक्षरित मैनिफ़ेस्ट v1 रिलीज़ रिकॉर्ड (⁨0⁩ ऑब्जेक्ट) को v2 रूट से जोड़ते हैं। इस पेज को बनाते समय उन सभी की जाँच सही रही।",
       "message_id": "trust.copy.thev1releaserecordscountobjectsareboundinto",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"hi\", \"trust.copy.thev1releaserecordscountobjectsareboundinto\", [[\"count\", 0]])",
@@ -51488,7 +51488,7 @@
         "products": "sample"
       },
       "locale": "hi",
-      "logical_expected": "the v1 release records of ⁨sample⁩ (⁨0⁩ object) are bound into the v2 root by signed manifests that checked out when this page was built; the rest of the v1 release records are not yet bound.",
+      "logical_expected": "⁨sample⁩ के v1 रिलीज़ रिकॉर्ड (⁨0⁩ ऑब्जेक्ट) हस्ताक्षरित मैनिफ़ेस्ट के ज़रिए v2 रूट से जुड़े हैं। इस पेज को बनाते समय उन मैनिफ़ेस्ट की जाँच सही रही। बाकी v1 रिलीज़ रिकॉर्ड अभी नहीं जुड़े हैं।",
       "message_id": "trust.copy.thev1releaserecordsofproductscountobjectsare",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"hi\", \"trust.copy.thev1releaserecordsofproductscountobjectsare\", [[\"count\", 0], [\"products\", \"sample\"]])",
@@ -51612,7 +51612,7 @@
         "version": "sample"
       },
       "locale": "hi",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, and the v1 chain this record belongs to is closed, so no newer v1 pointer renews it. the record and its signature remain exactly as published and remain verifiable today.",
+      "logical_expected": "यह ⁨sample⁩ ⁨sample⁩ का हस्ताक्षरित रिकॉर्ड है। इसे ⁨sample⁩ को प्रकाशित किया गया। उत्पाद के ताज़ा होने का दावा करने वाला अलग से हस्ताक्षरित पॉइंटर ⁨sample⁩ तक वैध था। वह अवधि बीत चुकी है और इस रिकॉर्ड की v1 शृंखला बंद है, इसलिए बाद का कोई नया v1 पॉइंटर इसकी वैधता नहीं बढ़ाता। रिकॉर्ड और हस्ताक्षर ठीक उसी रूप में हैं जिस रूप में वे प्रकाशित हुए थे, और आज भी सत्यापित किए जा सकते हैं।",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish1",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"hi\", \"trust.copy.thisisthesignedrecordofproductversionpublish1\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -51668,7 +51668,7 @@
         "version": "sample"
       },
       "locale": "hi",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, which reflects our publication pause, not a problem with the record itself. the record and its signature remain exactly as published and remain verifiable today.",
+      "logical_expected": "यह ⁨sample⁩ ⁨sample⁩ का हस्ताक्षरित रिकॉर्ड है। इसे ⁨sample⁩ को प्रकाशित किया गया। उत्पाद के ताज़ा होने का दावा करने वाला अलग से हस्ताक्षरित पॉइंटर ⁨sample⁩ तक वैध था। वह अवधि बीत चुकी है। इसकी वजह प्रकाशन का रुकना है। रिकॉर्ड में कोई समस्या नहीं है। रिकॉर्ड और हस्ताक्षर ठीक उसी रूप में हैं जिस रूप में वे प्रकाशित हुए थे, और आज भी सत्यापित किए जा सकते हैं।",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"hi\", \"trust.copy.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -52040,7 +52040,7 @@
         "version": "sample"
       },
       "locale": "hi",
-      "logical_expected": "this register holds ⁨0⁩ signed record for solstone's linux release, version ⁨sample⁩, published ⁨sample⁩.",
+      "logical_expected": "इस रजिस्टर में Linux के लिए solstone की रिलीज़ का ⁨0⁩ हस्ताक्षरित रिकॉर्ड है, संस्करण ⁨sample⁩, प्रकाशित ⁨sample⁩।",
       "message_id": "trust.copy.thisregisterholdscountsignedrecordforsolstone",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"hi\", \"trust.copy.thisregisterholdscountsignedrecordforsolstone\", [[\"count\", 0], [\"date\", \"sample\"], [\"version\", \"sample\"]])",
@@ -53780,7 +53780,7 @@
         "count": 0
       },
       "locale": "hi",
-      "logical_expected": "⁨0⁩ exact link below",
+      "logical_expected": "नीचे ⁨0⁩ सटीक लिंक",
       "message_id": "trust.evidence.linkcount",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"hi\", \"trust.evidence.linkcount\", [[\"count\", 0]])",
@@ -53830,7 +53830,7 @@
         "version": "sample"
       },
       "locale": "hi",
-      "logical_expected": "publication paused · no records in this register",
+      "logical_expected": "प्रकाशन रुका है · इस रजिस्टर में कोई रिकॉर्ड नहीं है",
       "message_id": "trust.home.registerrow",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"hi\", \"trust.home.registerrow\", [[\"date\", \"sample\"], [\"state\", \"empty\"], [\"version\", \"sample\"]])",
@@ -54684,7 +54684,7 @@
       "folder": null,
       "inputs": {},
       "locale": "hi",
-      "logical_expected": "degraded",
+      "logical_expected": "सीमित",
       "message_id": "trust.page.degraded",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"hi\", \"trust.page.degraded\", [])",
@@ -55574,7 +55574,7 @@
         "last": "sample"
       },
       "locale": "hi",
-      "logical_expected": "⁨sample⁩ and ⁨sample⁩",
+      "logical_expected": "⁨sample⁩ और ⁨sample⁩",
       "message_id": "trust.page.namespair",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"hi\", \"trust.page.namespair\", [[\"first\", \"sample\"], [\"last\", \"sample\"]])",
@@ -56534,7 +56534,7 @@
       "folder": null,
       "inputs": {},
       "locale": "hi",
-      "logical_expected": "retired",
+      "logical_expected": "निवृत्त",
       "message_id": "trust.page.retired",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"hi\", \"trust.page.retired\", [])",
@@ -56750,7 +56750,7 @@
         "length": 0
       },
       "locale": "hi",
-      "logical_expected": "sha256 ⁨sample⁩ · ⁨0⁩ byte",
+      "logical_expected": "sha256 ⁨sample⁩ · ⁨0⁩ बाइट",
       "message_id": "trust.page.sha256digestlengthbytes",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"hi\", \"trust.page.sha256digestlengthbytes\", [[\"digest\", \"sample\"], [\"length\", 0]])",
@@ -58554,7 +58554,7 @@
         "version": "sample"
       },
       "locale": "hi",
-      "logical_expected": "the record for ⁨sample⁩ could not be checked (⁨sample⁩), so nothing it claims is shown here.",
+      "logical_expected": "⁨sample⁩ के रिकॉर्ड की जाँच नहीं हो सकी (⁨sample⁩), इसलिए इसके दावे यहाँ नहीं दिखाए गए हैं।",
       "message_id": "trust.product.recordunavailable",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"hi\", \"trust.product.recordunavailable\", [[\"reason\", \"sample\"], [\"version\", \"sample\"]])",
@@ -58592,7 +58592,7 @@
         "product": "sample"
       },
       "locale": "hi",
-      "logical_expected": "this register holds no signed records for ⁨sample⁩.",
+      "logical_expected": "इस रजिस्टर में ⁨sample⁩ के हस्ताक्षरित रिकॉर्ड नहीं हैं।",
       "message_id": "trust.product.summaryempty",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"hi\", \"trust.product.summaryempty\", [[\"product\", \"sample\"]])",
@@ -58630,7 +58630,7 @@
         "product": "sample"
       },
       "locale": "hi",
-      "logical_expected": "no record for ⁨sample⁩ could be constructed from this register.",
+      "logical_expected": "इस रजिस्टर से ⁨sample⁩ का कोई रिकॉर्ड तैयार नहीं हो सका।",
       "message_id": "trust.product.summaryfailed",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"hi\", \"trust.product.summaryfailed\", [[\"product\", \"sample\"]])",
@@ -58680,7 +58680,7 @@
         "version": "sample"
       },
       "locale": "hi",
-      "logical_expected": "this register holds ⁨0⁩ signed record for solstone's journal release, version ⁨sample⁩, published ⁨sample⁩.",
+      "logical_expected": "इस रजिस्टर में solstone के जर्नल रिलीज़ का ⁨0⁩ हस्ताक्षरित रिकॉर्ड है, संस्करण ⁨sample⁩, प्रकाशित ⁨sample⁩।",
       "message_id": "trust.product.summaryjournalcount",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"hi\", \"trust.product.summaryjournalcount\", [[\"count\", 0], [\"date\", \"sample\"], [\"version\", \"sample\"]])",
@@ -58718,7 +58718,7 @@
         "product": "sample"
       },
       "locale": "hi",
-      "logical_expected": "no v1 record is listed for ⁨sample⁩; the v2 register could not be checked.",
+      "logical_expected": "⁨sample⁩ के लिए कोई v1 रिकॉर्ड सूचीबद्ध नहीं है; v2 रजिस्टर की जाँच नहीं हो सकी।",
       "message_id": "trust.product.summarynov1v2unchecked",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"hi\", \"trust.product.summarynov1v2unchecked\", [[\"product\", \"sample\"]])",
@@ -58756,7 +58756,7 @@
         "product": "sample"
       },
       "locale": "hi",
-      "logical_expected": "no v1 record is listed for ⁨sample⁩; see the v2 entries below.",
+      "logical_expected": "⁨sample⁩ के लिए कोई v1 रिकॉर्ड सूचीबद्ध नहीं है; नीचे दी गई v2 प्रविष्टियाँ देखें।",
       "message_id": "trust.product.summarynovalidv2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"hi\", \"trust.product.summarynovalidv2\", [[\"product\", \"sample\"]])",
@@ -58794,7 +58794,7 @@
         "product": "sample"
       },
       "locale": "hi",
-      "logical_expected": "the latest record for ⁨sample⁩ could not be constructed from this register.",
+      "logical_expected": "इस रजिस्टर से ⁨sample⁩ का सबसे नया रिकॉर्ड तैयार नहीं हो सका।",
       "message_id": "trust.product.summarytipfailed",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"hi\", \"trust.product.summarytipfailed\", [[\"product\", \"sample\"]])",
@@ -58838,7 +58838,7 @@
         "version": "sample"
       },
       "locale": "hi",
-      "logical_expected": "the record for ⁨sample⁩ (⁨sample⁩) did not verify when this page was built. see verification below for the reason.",
+      "logical_expected": "इस पेज को बनाते समय ⁨sample⁩ (⁨sample⁩) का रिकॉर्ड सत्यापित नहीं हुआ। वजह के लिए नीचे सत्यापन देखें।",
       "message_id": "trust.product.summarytipinvalid",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"hi\", \"trust.product.summarytipinvalid\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -58882,7 +58882,7 @@
         "version": "sample"
       },
       "locale": "hi",
-      "logical_expected": "the record for ⁨sample⁩ (⁨sample⁩) could not be checked when this page was built. see verification below for the reason.",
+      "logical_expected": "इस पेज को बनाते समय ⁨sample⁩ (⁨sample⁩) के रिकॉर्ड की जाँच नहीं हो सकी। वजह के लिए नीचे सत्यापन देखें।",
       "message_id": "trust.product.summarytipunavailable",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"hi\", \"trust.product.summarytipunavailable\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -58920,7 +58920,7 @@
         "product": "sample"
       },
       "locale": "hi",
-      "logical_expected": "a v1 record for ⁨sample⁩ could not be constructed from this register.",
+      "logical_expected": "इस रजिस्टर से ⁨sample⁩ का एक v1 रिकॉर्ड तैयार नहीं हो सका।",
       "message_id": "trust.product.summaryv1failed",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"hi\", \"trust.product.summaryv1failed\", [[\"product\", \"sample\"]])",
@@ -58976,7 +58976,7 @@
         "version": "sample"
       },
       "locale": "hi",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer is valid through ⁨sample⁩. the record and its signature verified when this page was built.",
+      "logical_expected": "यह ⁨sample⁩ ⁨sample⁩ का हस्ताक्षरित रिकॉर्ड है। इसे ⁨sample⁩ को प्रकाशित किया गया। उत्पाद के ताज़ा होने का दावा करने वाला अलग से हस्ताक्षरित पॉइंटर ⁨sample⁩ तक वैध है। इस पेज को बनाते समय रिकॉर्ड और उसके हस्ताक्षर सत्यापित हो गए थे।",
       "message_id": "trust.product.versionsummaryfresh",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"hi\", \"trust.product.versionsummaryfresh\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -59020,7 +59020,7 @@
         "version": "sample"
       },
       "locale": "hi",
-      "logical_expected": "this entry for ⁨sample⁩ ⁨sample⁩ did not verify when this page was built. see verification below for the reason.",
+      "logical_expected": "इस पेज को बनाते समय ⁨sample⁩ ⁨sample⁩ की यह प्रविष्टि सत्यापित नहीं हुई। वजह के लिए नीचे सत्यापन देखें।",
       "message_id": "trust.product.versionsummaryinvalid",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"hi\", \"trust.product.versionsummaryinvalid\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -59064,7 +59064,7 @@
         "version": "sample"
       },
       "locale": "hi",
-      "logical_expected": "this entry for ⁨sample⁩ ⁨sample⁩ could not be checked when this page was built. see verification below for the reason.",
+      "logical_expected": "इस पेज को बनाते समय ⁨sample⁩ ⁨sample⁩ की इस प्रविष्टि की जाँच नहीं हो सकी। वजह के लिए नीचे सत्यापन देखें।",
       "message_id": "trust.product.versionsummaryunavailable",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"hi\", \"trust.product.versionsummaryunavailable\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -60424,7 +60424,7 @@
       "folder": null,
       "inputs": {},
       "locale": "hi",
-      "logical_expected": "release timeline",
+      "logical_expected": "रिलीज़ का क्रम",
       "message_id": "trust.vocab.releasetimeline",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"hi\", \"trust.vocab.releasetimeline\", [])",
@@ -61216,7 +61216,7 @@
         "version": "sample"
       },
       "locale": "hi",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. superseded entries like this one are not assigned their own freshness window; only the current tip of the chain carries a separately signed freshness assertion. this entry's own signature remains exactly as published and is independently verifiable today.",
+      "logical_expected": "यह ⁨sample⁩ ⁨sample⁩ का हस्ताक्षरित रिकॉर्ड है। इसे ⁨sample⁩ को प्रकाशित किया गया। इस तरह की पुरानी प्रविष्टियों की अपनी ताज़गी अवधि तय नहीं होती। सिर्फ़ शृंखला की मौजूदा आखिरी प्रविष्टि के ताज़ा होने का दावा अलग से हस्ताक्षरित है। इस प्रविष्टि का अपना हस्ताक्षर जस का तस है और आज भी स्वतंत्र रूप से सत्यापित किया जा सकता है।",
       "message_id": "trust.vocab.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"hi\", \"trust.vocab.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"version\", \"sample\"]])",
@@ -63778,7 +63778,7 @@
         "count": 0
       },
       "locale": "it",
-      "logical_expected": "the v1 release records (⁨0⁩ objects) are bound into the v2 root by signed manifests, and every one of them checked out when this page was built.",
+      "logical_expected": "i registri di versione v1 (⁨0⁩ oggetti) sono vincolati nella radice v2 da manifest firmati, e ognuno di essi è risultato valido quando questa pagina è stata generata.",
       "message_id": "trust.copy.thev1releaserecordscountobjectsareboundinto",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"it\", \"trust.copy.thev1releaserecordscountobjectsareboundinto\", [[\"count\", 0]])",
@@ -63822,7 +63822,7 @@
         "products": "sample"
       },
       "locale": "it",
-      "logical_expected": "the v1 release records of ⁨sample⁩ (⁨0⁩ objects) are bound into the v2 root by signed manifests that checked out when this page was built; the rest of the v1 release records are not yet bound.",
+      "logical_expected": "i registri di versione v1 di ⁨sample⁩ (⁨0⁩ oggetti) sono vincolati nella radice v2 da manifest firmati che sono risultati validi quando questa pagina è stata generata; il resto dei registri di versione v1 non è ancora vincolato.",
       "message_id": "trust.copy.thev1releaserecordsofproductscountobjectsare",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"it\", \"trust.copy.thev1releaserecordsofproductscountobjectsare\", [[\"count\", 0], [\"products\", \"sample\"]])",
@@ -63946,7 +63946,7 @@
         "version": "sample"
       },
       "locale": "it",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, and the v1 chain this record belongs to is closed, so no newer v1 pointer renews it. the record and its signature remain exactly as published and remain verifiable today.",
+      "logical_expected": "questo è il registro firmato di ⁨sample⁩ ⁨sample⁩, pubblicato il ⁨sample⁩. il puntatore di attualità del prodotto, firmato separatamente, era valido fino al ⁨sample⁩; quella finestra è scaduta da allora, e la catena v1 a cui questo registro appartiene è chiusa, quindi nessun puntatore v1 più recente lo rinnova. il registro e la sua firma restano esattamente come pubblicati e restano verificabili oggi.",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish1",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"it\", \"trust.copy.thisisthesignedrecordofproductversionpublish1\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -64002,7 +64002,7 @@
         "version": "sample"
       },
       "locale": "it",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, which reflects our publication pause, not a problem with the record itself. the record and its signature remain exactly as published and remain verifiable today.",
+      "logical_expected": "questo è il registro firmato di ⁨sample⁩ ⁨sample⁩, pubblicato il ⁨sample⁩. il puntatore di attualità del prodotto, firmato separatamente, era valido fino al ⁨sample⁩; quella finestra è scaduta da allora, il che riflette la nostra pausa della pubblicazione, non un problema del registro stesso. il registro e la sua firma restano esattamente come pubblicati e restano verificabili oggi.",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"it\", \"trust.copy.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -64374,7 +64374,7 @@
         "version": "sample"
       },
       "locale": "it",
-      "logical_expected": "this register holds ⁨0⁩ signed records for solstone's linux releases, most recently version ⁨sample⁩, published ⁨sample⁩.",
+      "logical_expected": "questo albo contiene ⁨0⁩ registri firmati per le versioni linux di solstone, più recentemente la versione ⁨sample⁩, pubblicata il ⁨sample⁩.",
       "message_id": "trust.copy.thisregisterholdscountsignedrecordforsolstone",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"it\", \"trust.copy.thisregisterholdscountsignedrecordforsolstone\", [[\"count\", 0], [\"date\", \"sample\"], [\"version\", \"sample\"]])",
@@ -66114,7 +66114,7 @@
         "count": 0
       },
       "locale": "it",
-      "logical_expected": "⁨0⁩ exact links below",
+      "logical_expected": "⁨0⁩ link esatti sotto",
       "message_id": "trust.evidence.linkcount",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"it\", \"trust.evidence.linkcount\", [[\"count\", 0]])",
@@ -66164,7 +66164,7 @@
         "version": "sample"
       },
       "locale": "it",
-      "logical_expected": "publication paused · no records in this register",
+      "logical_expected": "pubblicazione in pausa · nessun registro in questo albo",
       "message_id": "trust.home.registerrow",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"it\", \"trust.home.registerrow\", [[\"date\", \"sample\"], [\"state\", \"empty\"], [\"version\", \"sample\"]])",
@@ -67018,7 +67018,7 @@
       "folder": null,
       "inputs": {},
       "locale": "it",
-      "logical_expected": "degraded",
+      "logical_expected": "degradato",
       "message_id": "trust.page.degraded",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"it\", \"trust.page.degraded\", [])",
@@ -67908,7 +67908,7 @@
         "last": "sample"
       },
       "locale": "it",
-      "logical_expected": "⁨sample⁩ and ⁨sample⁩",
+      "logical_expected": "⁨sample⁩ e ⁨sample⁩",
       "message_id": "trust.page.namespair",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"it\", \"trust.page.namespair\", [[\"first\", \"sample\"], [\"last\", \"sample\"]])",
@@ -68868,7 +68868,7 @@
       "folder": null,
       "inputs": {},
       "locale": "it",
-      "logical_expected": "retired",
+      "logical_expected": "ritirato",
       "message_id": "trust.page.retired",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"it\", \"trust.page.retired\", [])",
@@ -69084,7 +69084,7 @@
         "length": 0
       },
       "locale": "it",
-      "logical_expected": "sha256 ⁨sample⁩ · ⁨0⁩ bytes",
+      "logical_expected": "sha256 ⁨sample⁩ · ⁨0⁩ byte",
       "message_id": "trust.page.sha256digestlengthbytes",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"it\", \"trust.page.sha256digestlengthbytes\", [[\"digest\", \"sample\"], [\"length\", 0]])",
@@ -70888,7 +70888,7 @@
         "version": "sample"
       },
       "locale": "it",
-      "logical_expected": "the record for ⁨sample⁩ could not be checked (⁨sample⁩), so nothing it claims is shown here.",
+      "logical_expected": "non è stato possibile controllare il registro di ⁨sample⁩ (⁨sample⁩), quindi qui non è mostrato niente di ciò che afferma.",
       "message_id": "trust.product.recordunavailable",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"it\", \"trust.product.recordunavailable\", [[\"reason\", \"sample\"], [\"version\", \"sample\"]])",
@@ -70926,7 +70926,7 @@
         "product": "sample"
       },
       "locale": "it",
-      "logical_expected": "this register holds no signed records for ⁨sample⁩.",
+      "logical_expected": "questo albo non contiene registri firmati per ⁨sample⁩.",
       "message_id": "trust.product.summaryempty",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"it\", \"trust.product.summaryempty\", [[\"product\", \"sample\"]])",
@@ -70964,7 +70964,7 @@
         "product": "sample"
       },
       "locale": "it",
-      "logical_expected": "no record for ⁨sample⁩ could be constructed from this register.",
+      "logical_expected": "non è stato possibile costruire alcun registro per ⁨sample⁩ da questo albo.",
       "message_id": "trust.product.summaryfailed",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"it\", \"trust.product.summaryfailed\", [[\"product\", \"sample\"]])",
@@ -71014,7 +71014,7 @@
         "version": "sample"
       },
       "locale": "it",
-      "logical_expected": "this register holds ⁨0⁩ signed records for solstone's journal releases, most recently version ⁨sample⁩, published ⁨sample⁩.",
+      "logical_expected": "questo albo contiene ⁨0⁩ registri firmati per le versioni del diario di solstone, più recentemente la versione ⁨sample⁩, pubblicata il ⁨sample⁩.",
       "message_id": "trust.product.summaryjournalcount",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"it\", \"trust.product.summaryjournalcount\", [[\"count\", 0], [\"date\", \"sample\"], [\"version\", \"sample\"]])",
@@ -71052,7 +71052,7 @@
         "product": "sample"
       },
       "locale": "it",
-      "logical_expected": "no v1 record is listed for ⁨sample⁩; the v2 register could not be checked.",
+      "logical_expected": "non risulta alcun registro v1 per ⁨sample⁩; non è stato possibile controllare l'albo v2.",
       "message_id": "trust.product.summarynov1v2unchecked",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"it\", \"trust.product.summarynov1v2unchecked\", [[\"product\", \"sample\"]])",
@@ -71090,7 +71090,7 @@
         "product": "sample"
       },
       "locale": "it",
-      "logical_expected": "no v1 record is listed for ⁨sample⁩; see the v2 entries below.",
+      "logical_expected": "non risulta alcun registro v1 per ⁨sample⁩; vedi le voci v2 sotto.",
       "message_id": "trust.product.summarynovalidv2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"it\", \"trust.product.summarynovalidv2\", [[\"product\", \"sample\"]])",
@@ -71128,7 +71128,7 @@
         "product": "sample"
       },
       "locale": "it",
-      "logical_expected": "the latest record for ⁨sample⁩ could not be constructed from this register.",
+      "logical_expected": "non è stato possibile costruire il registro più recente per ⁨sample⁩ da questo albo.",
       "message_id": "trust.product.summarytipfailed",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"it\", \"trust.product.summarytipfailed\", [[\"product\", \"sample\"]])",
@@ -71172,7 +71172,7 @@
         "version": "sample"
       },
       "locale": "it",
-      "logical_expected": "the record for ⁨sample⁩ (⁨sample⁩) did not verify when this page was built. see verification below for the reason.",
+      "logical_expected": "il registro di ⁨sample⁩ (⁨sample⁩) non ha superato la verifica quando questa pagina è stata generata. vedi il motivo sotto in verifica.",
       "message_id": "trust.product.summarytipinvalid",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"it\", \"trust.product.summarytipinvalid\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -71216,7 +71216,7 @@
         "version": "sample"
       },
       "locale": "it",
-      "logical_expected": "the record for ⁨sample⁩ (⁨sample⁩) could not be checked when this page was built. see verification below for the reason.",
+      "logical_expected": "non è stato possibile controllare il registro di ⁨sample⁩ (⁨sample⁩) quando questa pagina è stata generata. vedi il motivo sotto in verifica.",
       "message_id": "trust.product.summarytipunavailable",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"it\", \"trust.product.summarytipunavailable\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -71254,7 +71254,7 @@
         "product": "sample"
       },
       "locale": "it",
-      "logical_expected": "a v1 record for ⁨sample⁩ could not be constructed from this register.",
+      "logical_expected": "non è stato possibile costruire un registro v1 per ⁨sample⁩ da questo albo.",
       "message_id": "trust.product.summaryv1failed",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"it\", \"trust.product.summaryv1failed\", [[\"product\", \"sample\"]])",
@@ -71310,7 +71310,7 @@
         "version": "sample"
       },
       "locale": "it",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer is valid through ⁨sample⁩. the record and its signature verified when this page was built.",
+      "logical_expected": "questo è il registro firmato di ⁨sample⁩ ⁨sample⁩, pubblicato il ⁨sample⁩. il puntatore di attualità del prodotto, firmato separatamente, è valido fino al ⁨sample⁩. il registro e la sua firma hanno superato la verifica quando questa pagina è stata generata.",
       "message_id": "trust.product.versionsummaryfresh",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"it\", \"trust.product.versionsummaryfresh\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -71354,7 +71354,7 @@
         "version": "sample"
       },
       "locale": "it",
-      "logical_expected": "this entry for ⁨sample⁩ ⁨sample⁩ did not verify when this page was built. see verification below for the reason.",
+      "logical_expected": "questa voce per ⁨sample⁩ ⁨sample⁩ non ha superato la verifica quando questa pagina è stata generata. vedi il motivo sotto in verifica.",
       "message_id": "trust.product.versionsummaryinvalid",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"it\", \"trust.product.versionsummaryinvalid\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -71398,7 +71398,7 @@
         "version": "sample"
       },
       "locale": "it",
-      "logical_expected": "this entry for ⁨sample⁩ ⁨sample⁩ could not be checked when this page was built. see verification below for the reason.",
+      "logical_expected": "non è stato possibile controllare questa voce per ⁨sample⁩ ⁨sample⁩ quando questa pagina è stata generata. vedi il motivo sotto in verifica.",
       "message_id": "trust.product.versionsummaryunavailable",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"it\", \"trust.product.versionsummaryunavailable\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -72758,7 +72758,7 @@
       "folder": null,
       "inputs": {},
       "locale": "it",
-      "logical_expected": "release timeline",
+      "logical_expected": "linea temporale delle versioni",
       "message_id": "trust.vocab.releasetimeline",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"it\", \"trust.vocab.releasetimeline\", [])",
@@ -73550,7 +73550,7 @@
         "version": "sample"
       },
       "locale": "it",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. superseded entries like this one are not assigned their own freshness window; only the current tip of the chain carries a separately signed freshness assertion. this entry's own signature remains exactly as published and is independently verifiable today.",
+      "logical_expected": "questo è il registro firmato di ⁨sample⁩ ⁨sample⁩, pubblicato il ⁨sample⁩. le voci superate, come questa, non hanno un periodo di validità proprio. solo l'ultima voce della catena ha una dichiarazione di attualità firmata separatamente. la firma di questa voce è rimasta com'è stata pubblicata e si può verificare ancora oggi in modo indipendente.",
       "message_id": "trust.vocab.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"it\", \"trust.vocab.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"version\", \"sample\"]])",
@@ -76112,7 +76112,7 @@
         "count": 0
       },
       "locale": "my",
-      "logical_expected": "the v1 release records (⁨0⁩ objects) are bound into the v2 root by signed manifests, and every one of them checked out when this page was built.",
+      "logical_expected": "လက်မှတ်ထိုးထားသည့် ဖိုင်စာရင်းများက v1 ထုတ်ဝေမှု မှတ်တမ်းများ (⁨0⁩ ခု) ကို v2 အခြေခံအထောက်အထားနှင့် တွဲချိတ်ပေးထားသည်။ ဤစာမျက်နှာ တည်ဆောက်ချိန်တွင် အားလုံး စစ်ဆေးအောင်မြင်ခဲ့သည်။",
       "message_id": "trust.copy.thev1releaserecordscountobjectsareboundinto",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"my\", \"trust.copy.thev1releaserecordscountobjectsareboundinto\", [[\"count\", 0]])",
@@ -76156,7 +76156,7 @@
         "products": "sample"
       },
       "locale": "my",
-      "logical_expected": "the v1 release records of ⁨sample⁩ (⁨0⁩ objects) are bound into the v2 root by signed manifests that checked out when this page was built; the rest of the v1 release records are not yet bound.",
+      "logical_expected": "ဤစာမျက်နှာ တည်ဆောက်ချိန်တွင် စစ်ဆေးအောင်မြင်ခဲ့သည့် လက်မှတ်ထိုး ဖိုင်စာရင်းများက ⁨sample⁩ ဆိုင်ရာ v1 ထုတ်ဝေမှု မှတ်တမ်းများ (⁨0⁩ ခု) ကို v2 အခြေခံအထောက်အထားနှင့် တွဲချိတ်ပေးထားသည်။ ကျန် v1 ထုတ်ဝေမှု မှတ်တမ်းများကို မတွဲချိတ်ရသေးပါ။",
       "message_id": "trust.copy.thev1releaserecordsofproductscountobjectsare",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"my\", \"trust.copy.thev1releaserecordsofproductscountobjectsare\", [[\"count\", 0], [\"products\", \"sample\"]])",
@@ -76280,7 +76280,7 @@
         "version": "sample"
       },
       "locale": "my",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, and the v1 chain this record belongs to is closed, so no newer v1 pointer renews it. the record and its signature remain exactly as published and remain verifiable today.",
+      "logical_expected": "⁨sample⁩ တွင် ထုတ်ပြန်ခဲ့သည့် ⁨sample⁩ ⁨sample⁩ ၏ လက်မှတ်ထိုးမှတ်တမ်း ဖြစ်သည်။ ထုတ်ကုန်၏ သီးခြား လက်မှတ်ထိုးထားသည့် လတ်ဆတ်မှု ညွှန်းချက်က ⁨sample⁩ အထိ အကျုံးဝင်ခဲ့သည်။ ထိုကာလက ကျော်လွန်ပြီး မှတ်တမ်းပါဝင်သည့် v1 ကွင်းဆက်ကိုလည်း ပိတ်ထားသဖြင့် ပိုမိုသစ်လွင်သည့် v1 ညွှန်းချက်နှင့် သက်တမ်းမတိုးတော့ပါ။ မှတ်တမ်းနှင့် လက်မှတ်က ထုတ်ပြန်ခဲ့သည့်အတိုင်း ရှိနေပြီး ယနေ့လည်း စစ်ဆေးအတည်ပြုနိုင်သည်။",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish1",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"my\", \"trust.copy.thisisthesignedrecordofproductversionpublish1\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -76336,7 +76336,7 @@
         "version": "sample"
       },
       "locale": "my",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, which reflects our publication pause, not a problem with the record itself. the record and its signature remain exactly as published and remain verifiable today.",
+      "logical_expected": "⁨sample⁩ တွင် ထုတ်ပြန်ခဲ့သည့် ⁨sample⁩ ⁨sample⁩ ၏ လက်မှတ်ထိုးမှတ်တမ်း ဖြစ်သည်။ ထုတ်ကုန်၏ သီးခြား လက်မှတ်ထိုးထားသည့် လတ်ဆတ်မှု ညွှန်းချက်က ⁨sample⁩ အထိ အကျုံးဝင်ခဲ့သည်။ ထိုကာလက ကျော်လွန်ပြီးပြီ။ ထုတ်ပြန်မှု ခဏရပ်ထားခြင်းကြောင့် ဖြစ်ပြီး မှတ်တမ်းကိုယ်တိုင်တွင် ပြဿနာရှိသောကြောင့် မဟုတ်ပါ။ မှတ်တမ်းနှင့် လက်မှတ်က ထုတ်ပြန်ခဲ့သည့်အတိုင်း ရှိနေပြီး ယနေ့လည်း စစ်ဆေးအတည်ပြုနိုင်သည်။",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"my\", \"trust.copy.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -76708,7 +76708,7 @@
         "version": "sample"
       },
       "locale": "my",
-      "logical_expected": "this register holds ⁨0⁩ signed records for solstone's linux releases, most recently version ⁨sample⁩, published ⁨sample⁩.",
+      "logical_expected": "ဤစာရင်းတွင် solstone ဆိုင်ရာ linux ထုတ်ဝေမှုများအတွက် လက်မှတ်ထိုးထားသည့် မှတ်တမ်း ⁨0⁩ ခု ရှိပြီး နောက်ဆုံးမှာ ဗားရှင်း ⁨sample⁩ (⁨sample⁩ တွင် ထုတ်ပြန်) ဖြစ်သည်။",
       "message_id": "trust.copy.thisregisterholdscountsignedrecordforsolstone",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"my\", \"trust.copy.thisregisterholdscountsignedrecordforsolstone\", [[\"count\", 0], [\"date\", \"sample\"], [\"version\", \"sample\"]])",
@@ -78448,7 +78448,7 @@
         "count": 0
       },
       "locale": "my",
-      "logical_expected": "⁨0⁩ exact links below",
+      "logical_expected": "အောက်တွင် အတိအကျ ညွှန်းထားသည့် လင့်ခ် ⁨0⁩ ခု",
       "message_id": "trust.evidence.linkcount",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"my\", \"trust.evidence.linkcount\", [[\"count\", 0]])",
@@ -78498,7 +78498,7 @@
         "version": "sample"
       },
       "locale": "my",
-      "logical_expected": "publication paused · no records in this register",
+      "logical_expected": "ထုတ်ပြန်မှု ရပ်ထားသည် · ဤစာရင်းတွင် မှတ်တမ်းမရှိ",
       "message_id": "trust.home.registerrow",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"my\", \"trust.home.registerrow\", [[\"date\", \"sample\"], [\"state\", \"empty\"], [\"version\", \"sample\"]])",
@@ -79352,7 +79352,7 @@
       "folder": null,
       "inputs": {},
       "locale": "my",
-      "logical_expected": "degraded",
+      "logical_expected": "ကန့်သတ်ထားသည်",
       "message_id": "trust.page.degraded",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"my\", \"trust.page.degraded\", [])",
@@ -80198,7 +80198,7 @@
         "tail": "sample"
       },
       "locale": "my",
-      "logical_expected": "⁨sample⁩, ⁨sample⁩",
+      "logical_expected": "⁨sample⁩၊ ⁨sample⁩",
       "message_id": "trust.page.namesitem",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"my\", \"trust.page.namesitem\", [[\"head\", \"sample\"], [\"tail\", \"sample\"]])",
@@ -80242,7 +80242,7 @@
         "last": "sample"
       },
       "locale": "my",
-      "logical_expected": "⁨sample⁩ and ⁨sample⁩",
+      "logical_expected": "⁨sample⁩ နှင့် ⁨sample⁩",
       "message_id": "trust.page.namespair",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"my\", \"trust.page.namespair\", [[\"first\", \"sample\"], [\"last\", \"sample\"]])",
@@ -81202,7 +81202,7 @@
       "folder": null,
       "inputs": {},
       "locale": "my",
-      "logical_expected": "retired",
+      "logical_expected": "ရပ်နားထားသည်",
       "message_id": "trust.page.retired",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"my\", \"trust.page.retired\", [])",
@@ -81418,7 +81418,7 @@
         "length": 0
       },
       "locale": "my",
-      "logical_expected": "sha256 ⁨sample⁩ · ⁨0⁩ bytes",
+      "logical_expected": "sha256 ⁨sample⁩ · ⁨0⁩ ဘိုက်",
       "message_id": "trust.page.sha256digestlengthbytes",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"my\", \"trust.page.sha256digestlengthbytes\", [[\"digest\", \"sample\"], [\"length\", 0]])",
@@ -83222,7 +83222,7 @@
         "version": "sample"
       },
       "locale": "my",
-      "logical_expected": "the record for ⁨sample⁩ could not be checked (⁨sample⁩), so nothing it claims is shown here.",
+      "logical_expected": "⁨sample⁩ အတွက် မှတ်တမ်းကို စစ်ဆေး၍ မရခဲ့ပါ (⁨sample⁩)။ ထို့ကြောင့် ၎င်းက ဖော်ပြထားသည်များကို ဤနေရာတွင် မပြပါ။",
       "message_id": "trust.product.recordunavailable",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"my\", \"trust.product.recordunavailable\", [[\"reason\", \"sample\"], [\"version\", \"sample\"]])",
@@ -83260,7 +83260,7 @@
         "product": "sample"
       },
       "locale": "my",
-      "logical_expected": "this register holds no signed records for ⁨sample⁩.",
+      "logical_expected": "ဤစာရင်းတွင် ⁨sample⁩ အတွက် လက်မှတ်ထိုးထားသည့် မှတ်တမ်း မရှိပါ။",
       "message_id": "trust.product.summaryempty",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"my\", \"trust.product.summaryempty\", [[\"product\", \"sample\"]])",
@@ -83298,7 +83298,7 @@
         "product": "sample"
       },
       "locale": "my",
-      "logical_expected": "no record for ⁨sample⁩ could be constructed from this register.",
+      "logical_expected": "ဤစာရင်းမှ ⁨sample⁩ အတွက် မှတ်တမ်း မတည်ဆောက်နိုင်ခဲ့ပါ။",
       "message_id": "trust.product.summaryfailed",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"my\", \"trust.product.summaryfailed\", [[\"product\", \"sample\"]])",
@@ -83348,7 +83348,7 @@
         "version": "sample"
       },
       "locale": "my",
-      "logical_expected": "this register holds ⁨0⁩ signed records for solstone's journal releases, most recently version ⁨sample⁩, published ⁨sample⁩.",
+      "logical_expected": "ဤစာရင်းတွင် solstone ဂျာနယ် ထုတ်ဝေမှုများအတွက် လက်မှတ်ထိုးထားသည့် မှတ်တမ်း ⁨0⁩ ခု ရှိပြီး နောက်ဆုံးမှာ ဗားရှင်း ⁨sample⁩ (⁨sample⁩ တွင် ထုတ်ပြန်) ဖြစ်သည်။",
       "message_id": "trust.product.summaryjournalcount",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"my\", \"trust.product.summaryjournalcount\", [[\"count\", 0], [\"date\", \"sample\"], [\"version\", \"sample\"]])",
@@ -83386,7 +83386,7 @@
         "product": "sample"
       },
       "locale": "my",
-      "logical_expected": "no v1 record is listed for ⁨sample⁩; the v2 register could not be checked.",
+      "logical_expected": "⁨sample⁩ အတွက် v1 မှတ်တမ်း မဖော်ပြထားပါ။ v2 မှတ်ပုံတင်စာရင်းကို စစ်ဆေး၍ မရခဲ့ပါ။",
       "message_id": "trust.product.summarynov1v2unchecked",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"my\", \"trust.product.summarynov1v2unchecked\", [[\"product\", \"sample\"]])",
@@ -83424,7 +83424,7 @@
         "product": "sample"
       },
       "locale": "my",
-      "logical_expected": "no v1 record is listed for ⁨sample⁩; see the v2 entries below.",
+      "logical_expected": "⁨sample⁩ အတွက် v1 မှတ်တမ်း မဖော်ပြထားပါ။ အောက်ပါ v2 ထည့်သွင်းချက်များကို ကြည့်ပါ။",
       "message_id": "trust.product.summarynovalidv2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"my\", \"trust.product.summarynovalidv2\", [[\"product\", \"sample\"]])",
@@ -83462,7 +83462,7 @@
         "product": "sample"
       },
       "locale": "my",
-      "logical_expected": "the latest record for ⁨sample⁩ could not be constructed from this register.",
+      "logical_expected": "ဤစာရင်းမှ ⁨sample⁩ အတွက် နောက်ဆုံးမှတ်တမ်းကို မတည်ဆောက်နိုင်ခဲ့ပါ။",
       "message_id": "trust.product.summarytipfailed",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"my\", \"trust.product.summarytipfailed\", [[\"product\", \"sample\"]])",
@@ -83506,7 +83506,7 @@
         "version": "sample"
       },
       "locale": "my",
-      "logical_expected": "the record for ⁨sample⁩ (⁨sample⁩) did not verify when this page was built. see verification below for the reason.",
+      "logical_expected": "ဤစာမျက်နှာ တည်ဆောက်ချိန်တွင် ⁨sample⁩ (⁨sample⁩) အတွက် မှတ်တမ်းသည် စစ်ဆေးအတည်ပြုမှု မအောင်မြင်ခဲ့ပါ။ အကြောင်းရင်းကို အောက်ပါ စစ်ဆေးအတည်ပြုမှုတွင် ကြည့်ပါ။",
       "message_id": "trust.product.summarytipinvalid",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"my\", \"trust.product.summarytipinvalid\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -83550,7 +83550,7 @@
         "version": "sample"
       },
       "locale": "my",
-      "logical_expected": "the record for ⁨sample⁩ (⁨sample⁩) could not be checked when this page was built. see verification below for the reason.",
+      "logical_expected": "ဤစာမျက်နှာ တည်ဆောက်ချိန်တွင် ⁨sample⁩ (⁨sample⁩) အတွက် မှတ်တမ်းကို စစ်ဆေး၍ မရခဲ့ပါ။ အကြောင်းရင်းကို အောက်ပါ စစ်ဆေးအတည်ပြုမှုတွင် ကြည့်ပါ။",
       "message_id": "trust.product.summarytipunavailable",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"my\", \"trust.product.summarytipunavailable\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -83588,7 +83588,7 @@
         "product": "sample"
       },
       "locale": "my",
-      "logical_expected": "a v1 record for ⁨sample⁩ could not be constructed from this register.",
+      "logical_expected": "ဤစာရင်းမှ ⁨sample⁩ အတွက် v1 မှတ်တမ်းတစ်ခု မတည်ဆောက်နိုင်ခဲ့ပါ။",
       "message_id": "trust.product.summaryv1failed",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"my\", \"trust.product.summaryv1failed\", [[\"product\", \"sample\"]])",
@@ -83644,7 +83644,7 @@
         "version": "sample"
       },
       "locale": "my",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer is valid through ⁨sample⁩. the record and its signature verified when this page was built.",
+      "logical_expected": "⁨sample⁩ တွင် ထုတ်ပြန်ခဲ့သည့် ⁨sample⁩ ⁨sample⁩ ၏ လက်မှတ်ထိုးမှတ်တမ်း ဖြစ်သည်။ ထုတ်ကုန်၏ သီးခြား လက်မှတ်ထိုးထားသည့် လတ်ဆတ်မှု ညွှန်းချက်က ⁨sample⁩ အထိ အကျုံးဝင်သည်။ ဤစာမျက်နှာ တည်ဆောက်ချိန်တွင် မှတ်တမ်းနှင့် ၎င်း၏ လက်မှတ်ကို စစ်ဆေးအတည်ပြုပြီး ဖြစ်သည်။",
       "message_id": "trust.product.versionsummaryfresh",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"my\", \"trust.product.versionsummaryfresh\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -83688,7 +83688,7 @@
         "version": "sample"
       },
       "locale": "my",
-      "logical_expected": "this entry for ⁨sample⁩ ⁨sample⁩ did not verify when this page was built. see verification below for the reason.",
+      "logical_expected": "ဤစာမျက်နှာ တည်ဆောက်ချိန်တွင် ⁨sample⁩ ⁨sample⁩ အတွက် ဤထည့်သွင်းချက်သည် စစ်ဆေးအတည်ပြုမှု မအောင်မြင်ခဲ့ပါ။ အကြောင်းရင်းကို အောက်ပါ စစ်ဆေးအတည်ပြုမှုတွင် ကြည့်ပါ။",
       "message_id": "trust.product.versionsummaryinvalid",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"my\", \"trust.product.versionsummaryinvalid\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -83732,7 +83732,7 @@
         "version": "sample"
       },
       "locale": "my",
-      "logical_expected": "this entry for ⁨sample⁩ ⁨sample⁩ could not be checked when this page was built. see verification below for the reason.",
+      "logical_expected": "ဤစာမျက်နှာ တည်ဆောက်ချိန်တွင် ⁨sample⁩ ⁨sample⁩ အတွက် ဤထည့်သွင်းချက်ကို စစ်ဆေး၍ မရခဲ့ပါ။ အကြောင်းရင်းကို အောက်ပါ စစ်ဆေးအတည်ပြုမှုတွင် ကြည့်ပါ။",
       "message_id": "trust.product.versionsummaryunavailable",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"my\", \"trust.product.versionsummaryunavailable\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -85092,7 +85092,7 @@
       "folder": null,
       "inputs": {},
       "locale": "my",
-      "logical_expected": "release timeline",
+      "logical_expected": "ထုတ်ဝေမှု အချိန်စဉ်",
       "message_id": "trust.vocab.releasetimeline",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"my\", \"trust.vocab.releasetimeline\", [])",
@@ -85884,7 +85884,7 @@
         "version": "sample"
       },
       "locale": "my",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. superseded entries like this one are not assigned their own freshness window; only the current tip of the chain carries a separately signed freshness assertion. this entry's own signature remains exactly as published and is independently verifiable today.",
+      "logical_expected": "⁨sample⁩ တွင် ထုတ်ပြန်ခဲ့သည့် ⁨sample⁩ ⁨sample⁩ ၏ လက်မှတ်ထိုးမှတ်တမ်း ဖြစ်သည်။ အသစ်တစ်ခုနှင့် အစားထိုးခံထားရသည့် ဤကဲ့သို့ ထည့်သွင်းချက်များတွင် သီးခြား လတ်ဆတ်မှုကာလ မသတ်မှတ်ပါ။ ကွင်းဆက်၏ လက်ရှိအဆုံးတွင်သာ သီးခြား လက်မှတ်ထိုးထားသည့် လတ်ဆတ်မှု အတည်ပြုချက် ပါသည်။ ဤထည့်သွင်းချက်၏ လက်မှတ်သည် ထုတ်ပြန်ခဲ့သည့်အတိုင်း ရှိနေပြီး ယနေ့တိုင် သီးခြား စစ်ဆေးအတည်ပြုနိုင်သည်။",
       "message_id": "trust.vocab.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"my\", \"trust.vocab.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"version\", \"sample\"]])",
@@ -88446,7 +88446,7 @@
         "count": 0
       },
       "locale": "te",
-      "logical_expected": "the v1 release records (⁨0⁩ objects) are bound into the v2 root by signed manifests, and every one of them checked out when this page was built.",
+      "logical_expected": "v1 రిలీజ్ నమోదులు (⁨0⁩ ఆబ్జెక్ట్‌లు) సంతకం చేసిన మానిఫెస్ట్‌ల ద్వారా v2 రూట్‌లోకి బంధించబడ్డాయి, ఈ పేజీని బిల్డ్ చేసినప్పుడు వాటిలో ప్రతిదీ సరిపడింది.",
       "message_id": "trust.copy.thev1releaserecordscountobjectsareboundinto",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"te\", \"trust.copy.thev1releaserecordscountobjectsareboundinto\", [[\"count\", 0]])",
@@ -88490,7 +88490,7 @@
         "products": "sample"
       },
       "locale": "te",
-      "logical_expected": "the v1 release records of ⁨sample⁩ (⁨0⁩ objects) are bound into the v2 root by signed manifests that checked out when this page was built; the rest of the v1 release records are not yet bound.",
+      "logical_expected": "⁨sample⁩ యొక్క v1 రిలీజ్ నమోదులు (⁨0⁩ ఆబ్జెక్ట్‌లు) సంతకం చేసిన మానిఫెస్ట్‌ల ద్వారా v2 రూట్‌లోకి బంధించబడ్డాయి, ఆ మానిఫెస్ట్‌లు ఈ పేజీని బిల్డ్ చేసినప్పుడు సరిపడ్డాయి; మిగిలిన v1 రిలీజ్ నమోదులు ఇంకా బంధించబడలేదు.",
       "message_id": "trust.copy.thev1releaserecordsofproductscountobjectsare",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"te\", \"trust.copy.thev1releaserecordsofproductscountobjectsare\", [[\"count\", 0], [\"products\", \"sample\"]])",
@@ -88614,7 +88614,7 @@
         "version": "sample"
       },
       "locale": "te",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, and the v1 chain this record belongs to is closed, so no newer v1 pointer renews it. the record and its signature remain exactly as published and remain verifiable today.",
+      "logical_expected": "ఇది ⁨sample⁩ ⁨sample⁩ సంతకం చేసిన నమోదు. ప్రచురణ: ⁨sample⁩. ఉత్పత్తికి విడిగా సంతకం చేసిన తాజాదన పాయింటర్ ⁨sample⁩ వరకు చెల్లుబాటు అయ్యేది. ఆ గడువు ముగిసింది. ఈ నమోదు ఉన్న v1 గొలుసు ముగిసింది కాబట్టి దాని గడువును పొడిగించే కొత్త v1 పాయింటర్ ఏదీ లేదు. నమోదు, సంతకం ప్రచురించినట్లే ఉన్నాయి. ఇప్పటికీ ధృవీకరించవచ్చు.",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish1",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"te\", \"trust.copy.thisisthesignedrecordofproductversionpublish1\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -88670,7 +88670,7 @@
         "version": "sample"
       },
       "locale": "te",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, which reflects our publication pause, not a problem with the record itself. the record and its signature remain exactly as published and remain verifiable today.",
+      "logical_expected": "ఇది ⁨sample⁩ ⁨sample⁩ సంతకం చేసిన నమోదు, ప్రచురణ ⁨sample⁩. ఉత్పత్తికి విడిగా సంతకం చేసిన తాజాదన పాయింటర్ ⁨sample⁩ వరకు చెల్లుబాటు అయ్యేది; ఆ కాలం ఇప్పుడు దాటిపోయింది, అది మా ప్రచురణ ఆపును చూపిస్తుంది, నమోదులో సమస్య కాదు. నమోదు మరియు దాని సంతకం ప్రచురించినట్లే ఉన్నాయి, ఈ రోజూ ధృవీకరించగలం.",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"te\", \"trust.copy.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -89042,7 +89042,7 @@
         "version": "sample"
       },
       "locale": "te",
-      "logical_expected": "this register holds ⁨0⁩ signed records for solstone's linux releases, most recently version ⁨sample⁩, published ⁨sample⁩.",
+      "logical_expected": "ఈ రిజిస్టర్‌లో linux కోసం solstone రిలీజ్‌లకు ⁨0⁩ సంతకం చేసిన నమోదులు ఉన్నాయి, తాజాది వెర్షన్ ⁨sample⁩, ప్రచురణ ⁨sample⁩.",
       "message_id": "trust.copy.thisregisterholdscountsignedrecordforsolstone",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"te\", \"trust.copy.thisregisterholdscountsignedrecordforsolstone\", [[\"count\", 0], [\"date\", \"sample\"], [\"version\", \"sample\"]])",
@@ -90782,7 +90782,7 @@
         "count": 0
       },
       "locale": "te",
-      "logical_expected": "⁨0⁩ exact links below",
+      "logical_expected": "కింద ⁨0⁩ ఖచ్చితమైన లింక్‌లు",
       "message_id": "trust.evidence.linkcount",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"te\", \"trust.evidence.linkcount\", [[\"count\", 0]])",
@@ -90832,7 +90832,7 @@
         "version": "sample"
       },
       "locale": "te",
-      "logical_expected": "publication paused · no records in this register",
+      "logical_expected": "ప్రచురణ నిలిపివేయబడింది · ఈ రిజిస్టర్‌లో నమోదులు లేవు",
       "message_id": "trust.home.registerrow",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"te\", \"trust.home.registerrow\", [[\"date\", \"sample\"], [\"state\", \"empty\"], [\"version\", \"sample\"]])",
@@ -91686,7 +91686,7 @@
       "folder": null,
       "inputs": {},
       "locale": "te",
-      "logical_expected": "degraded",
+      "logical_expected": "పరిమిత స్థితి",
       "message_id": "trust.page.degraded",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"te\", \"trust.page.degraded\", [])",
@@ -92576,7 +92576,7 @@
         "last": "sample"
       },
       "locale": "te",
-      "logical_expected": "⁨sample⁩ and ⁨sample⁩",
+      "logical_expected": "⁨sample⁩ మరియు ⁨sample⁩",
       "message_id": "trust.page.namespair",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"te\", \"trust.page.namespair\", [[\"first\", \"sample\"], [\"last\", \"sample\"]])",
@@ -93536,7 +93536,7 @@
       "folder": null,
       "inputs": {},
       "locale": "te",
-      "logical_expected": "retired",
+      "logical_expected": "విరమించింది",
       "message_id": "trust.page.retired",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"te\", \"trust.page.retired\", [])",
@@ -93752,7 +93752,7 @@
         "length": 0
       },
       "locale": "te",
-      "logical_expected": "sha256 ⁨sample⁩ · ⁨0⁩ bytes",
+      "logical_expected": "sha256 ⁨sample⁩ · ⁨0⁩ బైట్లు",
       "message_id": "trust.page.sha256digestlengthbytes",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"te\", \"trust.page.sha256digestlengthbytes\", [[\"digest\", \"sample\"], [\"length\", 0]])",
@@ -95556,7 +95556,7 @@
         "version": "sample"
       },
       "locale": "te",
-      "logical_expected": "the record for ⁨sample⁩ could not be checked (⁨sample⁩), so nothing it claims is shown here.",
+      "logical_expected": "⁨sample⁩ నమోదును సరిచూడలేకపోయారు (⁨sample⁩). అందుకే అది చేసే వాదనలు ఏవీ ఇక్కడ చూపించలేదు.",
       "message_id": "trust.product.recordunavailable",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"te\", \"trust.product.recordunavailable\", [[\"reason\", \"sample\"], [\"version\", \"sample\"]])",
@@ -95594,7 +95594,7 @@
         "product": "sample"
       },
       "locale": "te",
-      "logical_expected": "this register holds no signed records for ⁨sample⁩.",
+      "logical_expected": "ఈ రిజిస్టర్‌లో ⁨sample⁩ కోసం సంతకం చేసిన నమోదులు ఏవీ లేవు.",
       "message_id": "trust.product.summaryempty",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"te\", \"trust.product.summaryempty\", [[\"product\", \"sample\"]])",
@@ -95632,7 +95632,7 @@
         "product": "sample"
       },
       "locale": "te",
-      "logical_expected": "no record for ⁨sample⁩ could be constructed from this register.",
+      "logical_expected": "ఈ రిజిస్టర్ నుండి ⁨sample⁩ కోసం ఏ నమోదునూ రూపొందించలేకపోయారు.",
       "message_id": "trust.product.summaryfailed",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"te\", \"trust.product.summaryfailed\", [[\"product\", \"sample\"]])",
@@ -95682,7 +95682,7 @@
         "version": "sample"
       },
       "locale": "te",
-      "logical_expected": "this register holds ⁨0⁩ signed records for solstone's journal releases, most recently version ⁨sample⁩, published ⁨sample⁩.",
+      "logical_expected": "ఈ రిజిస్టర్‌లో solstone జర్నల్ రిలీజ్‌లకు ⁨0⁩ సంతకం చేసిన నమోదులు ఉన్నాయి, తాజాది వెర్షన్ ⁨sample⁩, ప్రచురణ ⁨sample⁩.",
       "message_id": "trust.product.summaryjournalcount",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"te\", \"trust.product.summaryjournalcount\", [[\"count\", 0], [\"date\", \"sample\"], [\"version\", \"sample\"]])",
@@ -95720,7 +95720,7 @@
         "product": "sample"
       },
       "locale": "te",
-      "logical_expected": "no v1 record is listed for ⁨sample⁩; the v2 register could not be checked.",
+      "logical_expected": "⁨sample⁩ కోసం v1 నమోదు ఏదీ జాబితాలో లేదు; v2 రిజిస్టర్‌ను సరిచూడలేకపోయారు.",
       "message_id": "trust.product.summarynov1v2unchecked",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"te\", \"trust.product.summarynov1v2unchecked\", [[\"product\", \"sample\"]])",
@@ -95758,7 +95758,7 @@
         "product": "sample"
       },
       "locale": "te",
-      "logical_expected": "no v1 record is listed for ⁨sample⁩; see the v2 entries below.",
+      "logical_expected": "⁨sample⁩ కోసం v1 నమోదు ఏదీ జాబితాలో లేదు; కింద ఉన్న v2 ఎంట్రీలను చూడండి.",
       "message_id": "trust.product.summarynovalidv2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"te\", \"trust.product.summarynovalidv2\", [[\"product\", \"sample\"]])",
@@ -95796,7 +95796,7 @@
         "product": "sample"
       },
       "locale": "te",
-      "logical_expected": "the latest record for ⁨sample⁩ could not be constructed from this register.",
+      "logical_expected": "ఈ రిజిస్టర్ నుండి ⁨sample⁩ తాజా నమోదును రూపొందించలేకపోయారు.",
       "message_id": "trust.product.summarytipfailed",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"te\", \"trust.product.summarytipfailed\", [[\"product\", \"sample\"]])",
@@ -95840,7 +95840,7 @@
         "version": "sample"
       },
       "locale": "te",
-      "logical_expected": "the record for ⁨sample⁩ (⁨sample⁩) did not verify when this page was built. see verification below for the reason.",
+      "logical_expected": "ఈ పేజీని బిల్డ్ చేసినప్పుడు ⁨sample⁩ (⁨sample⁩) నమోదు ధృవీకరణ విఫలమైంది. కారణం కోసం కింద ఉన్న ధృవీకరణ విభాగాన్ని చూడండి.",
       "message_id": "trust.product.summarytipinvalid",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"te\", \"trust.product.summarytipinvalid\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -95884,7 +95884,7 @@
         "version": "sample"
       },
       "locale": "te",
-      "logical_expected": "the record for ⁨sample⁩ (⁨sample⁩) could not be checked when this page was built. see verification below for the reason.",
+      "logical_expected": "ఈ పేజీని బిల్డ్ చేసినప్పుడు ⁨sample⁩ (⁨sample⁩) నమోదును సరిచూడలేకపోయారు. కారణం కోసం కింద ఉన్న ధృవీకరణ విభాగాన్ని చూడండి.",
       "message_id": "trust.product.summarytipunavailable",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"te\", \"trust.product.summarytipunavailable\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -95922,7 +95922,7 @@
         "product": "sample"
       },
       "locale": "te",
-      "logical_expected": "a v1 record for ⁨sample⁩ could not be constructed from this register.",
+      "logical_expected": "ఈ రిజిస్టర్ నుండి ⁨sample⁩ కోసం ఒక v1 నమోదును రూపొందించలేకపోయారు.",
       "message_id": "trust.product.summaryv1failed",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"te\", \"trust.product.summaryv1failed\", [[\"product\", \"sample\"]])",
@@ -95978,7 +95978,7 @@
         "version": "sample"
       },
       "locale": "te",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer is valid through ⁨sample⁩. the record and its signature verified when this page was built.",
+      "logical_expected": "ఇది ⁨sample⁩ ⁨sample⁩ సంతకం చేసిన నమోదు. ప్రచురణ: ⁨sample⁩. ఉత్పత్తికి విడిగా సంతకం చేసిన తాజాదన పాయింటర్ ⁨sample⁩ వరకు చెల్లుతుంది. ఈ పేజీని బిల్డ్ చేసినప్పుడు నమోదు మరియు దాని సంతకం ధృవీకరించబడ్డాయి.",
       "message_id": "trust.product.versionsummaryfresh",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"te\", \"trust.product.versionsummaryfresh\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -96022,7 +96022,7 @@
         "version": "sample"
       },
       "locale": "te",
-      "logical_expected": "this entry for ⁨sample⁩ ⁨sample⁩ did not verify when this page was built. see verification below for the reason.",
+      "logical_expected": "ఈ పేజీని బిల్డ్ చేసినప్పుడు ⁨sample⁩ ⁨sample⁩ కోసం ఉన్న ఈ ఎంట్రీ ధృవీకరణ విఫలమైంది. కారణం కోసం కింద ఉన్న ధృవీకరణ విభాగాన్ని చూడండి.",
       "message_id": "trust.product.versionsummaryinvalid",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"te\", \"trust.product.versionsummaryinvalid\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -96066,7 +96066,7 @@
         "version": "sample"
       },
       "locale": "te",
-      "logical_expected": "this entry for ⁨sample⁩ ⁨sample⁩ could not be checked when this page was built. see verification below for the reason.",
+      "logical_expected": "ఈ పేజీని బిల్డ్ చేసినప్పుడు ⁨sample⁩ ⁨sample⁩ కోసం ఉన్న ఈ ఎంట్రీని సరిచూడలేకపోయారు. కారణం కోసం కింద ఉన్న ధృవీకరణ విభాగాన్ని చూడండి.",
       "message_id": "trust.product.versionsummaryunavailable",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"te\", \"trust.product.versionsummaryunavailable\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -97426,7 +97426,7 @@
       "folder": null,
       "inputs": {},
       "locale": "te",
-      "logical_expected": "release timeline",
+      "logical_expected": "రిలీజ్ కాలరేఖ",
       "message_id": "trust.vocab.releasetimeline",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"te\", \"trust.vocab.releasetimeline\", [])",
@@ -98218,7 +98218,7 @@
         "version": "sample"
       },
       "locale": "te",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. superseded entries like this one are not assigned their own freshness window; only the current tip of the chain carries a separately signed freshness assertion. this entry's own signature remains exactly as published and is independently verifiable today.",
+      "logical_expected": "ఇది ⁨sample⁩ ⁨sample⁩ సంతకం చేసిన నమోదు. ప్రచురణ: ⁨sample⁩. తర్వాతి ఎంట్రీలు వచ్చినప్పుడు ఇలాంటి ఎంట్రీలకు సొంత తాజాదన గడువు ఉండదు. గొలుసులోని తాజా ఎంట్రీకే విడిగా సంతకం చేసిన తాజాదన ప్రకటన ఉంటుంది. ఈ ఎంట్రీ సంతకం ప్రచురించినట్లే ఉంది. ఇప్పటికీ స్వతంత్రంగా ధృవీకరించవచ్చు.",
       "message_id": "trust.vocab.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"te\", \"trust.vocab.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"version\", \"sample\"]])",
@@ -100780,7 +100780,7 @@
         "count": 0
       },
       "locale": "th",
-      "logical_expected": "the v1 release records (⁨0⁩ objects) are bound into the v2 root by signed manifests, and every one of them checked out when this page was built.",
+      "logical_expected": "รายการข้อมูลการเผยแพร่ v1 (⁨0⁩ ออบเจ็กต์) ผูกกับราก v2 ด้วยแมนิเฟสต์ที่ลงลายเซ็น และทุกฉบับผ่านการตรวจสอบตอนสร้างหน้านี้",
       "message_id": "trust.copy.thev1releaserecordscountobjectsareboundinto",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"th\", \"trust.copy.thev1releaserecordscountobjectsareboundinto\", [[\"count\", 0]])",
@@ -100824,7 +100824,7 @@
         "products": "sample"
       },
       "locale": "th",
-      "logical_expected": "the v1 release records of ⁨sample⁩ (⁨0⁩ objects) are bound into the v2 root by signed manifests that checked out when this page was built; the rest of the v1 release records are not yet bound.",
+      "logical_expected": "รายการข้อมูลการเผยแพร่ v1 ของ ⁨sample⁩ (⁨0⁩ ออบเจ็กต์) ผูกกับราก v2 ด้วยแมนิเฟสต์ที่ลงลายเซ็นและผ่านการตรวจสอบตอนสร้างหน้านี้ รายการ v1 ที่เหลือยังไม่ได้ผูก",
       "message_id": "trust.copy.thev1releaserecordsofproductscountobjectsare",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"th\", \"trust.copy.thev1releaserecordsofproductscountobjectsare\", [[\"count\", 0], [\"products\", \"sample\"]])",
@@ -100948,7 +100948,7 @@
         "version": "sample"
       },
       "locale": "th",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, and the v1 chain this record belongs to is closed, so no newer v1 pointer renews it. the record and its signature remain exactly as published and remain verifiable today.",
+      "logical_expected": "นี่คือรายการที่ลงลายเซ็นของ ⁨sample⁩ ⁨sample⁩ เผยแพร่เมื่อ ⁨sample⁩ ตัวชี้ความเป็นปัจจุบันที่ลงลายเซ็นแยกของผลิตภัณฑ์ใช้ได้ถึง ⁨sample⁩ ช่วงเวลานั้นสิ้นสุดแล้ว และสายโซ่ v1 ที่รายการนี้อยู่ก็ปิดแล้ว จึงไม่มีตัวชี้ v1 ใหม่กว่านี้มาต่ออายุ รายการกับลายเซ็นยังคงตรงตามที่เผยแพร่และตรวจสอบได้ในวันนี้",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish1",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"th\", \"trust.copy.thisisthesignedrecordofproductversionpublish1\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -101004,7 +101004,7 @@
         "version": "sample"
       },
       "locale": "th",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, which reflects our publication pause, not a problem with the record itself. the record and its signature remain exactly as published and remain verifiable today.",
+      "logical_expected": "นี่คือรายการที่ลงลายเซ็นของ ⁨sample⁩ ⁨sample⁩ เผยแพร่เมื่อ ⁨sample⁩ ตัวชี้ความเป็นปัจจุบันที่ลงลายเซ็นแยกของผลิตภัณฑ์ใช้ได้ถึง ⁨sample⁩ ช่วงเวลานั้นสิ้นสุดแล้วเพราะเราพักการเผยแพร่ รายการเองไม่ได้มีปัญหา รายการกับลายเซ็นยังคงตรงตามที่เผยแพร่และตรวจสอบได้ในวันนี้",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"th\", \"trust.copy.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -101376,7 +101376,7 @@
         "version": "sample"
       },
       "locale": "th",
-      "logical_expected": "this register holds ⁨0⁩ signed records for solstone's linux releases, most recently version ⁨sample⁩, published ⁨sample⁩.",
+      "logical_expected": "ทะเบียนนี้มีรายการที่ลงลายเซ็น ⁨0⁩ รายการสำหรับการเผยแพร่ solstone บน linux ล่าสุดคือเวอร์ชัน ⁨sample⁩ เผยแพร่เมื่อ ⁨sample⁩",
       "message_id": "trust.copy.thisregisterholdscountsignedrecordforsolstone",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"th\", \"trust.copy.thisregisterholdscountsignedrecordforsolstone\", [[\"count\", 0], [\"date\", \"sample\"], [\"version\", \"sample\"]])",
@@ -103116,7 +103116,7 @@
         "count": 0
       },
       "locale": "th",
-      "logical_expected": "⁨0⁩ exact links below",
+      "logical_expected": "ลิงก์ตรงด้านล่าง ⁨0⁩ ลิงก์",
       "message_id": "trust.evidence.linkcount",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"th\", \"trust.evidence.linkcount\", [[\"count\", 0]])",
@@ -103166,7 +103166,7 @@
         "version": "sample"
       },
       "locale": "th",
-      "logical_expected": "publication paused · no records in this register",
+      "logical_expected": "พักการเผยแพร่ · ไม่มีรายการในทะเบียนนี้",
       "message_id": "trust.home.registerrow",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"th\", \"trust.home.registerrow\", [[\"date\", \"sample\"], [\"state\", \"empty\"], [\"version\", \"sample\"]])",
@@ -104020,7 +104020,7 @@
       "folder": null,
       "inputs": {},
       "locale": "th",
-      "logical_expected": "degraded",
+      "logical_expected": "ใช้งานได้จำกัด",
       "message_id": "trust.page.degraded",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"th\", \"trust.page.degraded\", [])",
@@ -104910,7 +104910,7 @@
         "last": "sample"
       },
       "locale": "th",
-      "logical_expected": "⁨sample⁩ and ⁨sample⁩",
+      "logical_expected": "⁨sample⁩ และ ⁨sample⁩",
       "message_id": "trust.page.namespair",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"th\", \"trust.page.namespair\", [[\"first\", \"sample\"], [\"last\", \"sample\"]])",
@@ -105870,7 +105870,7 @@
       "folder": null,
       "inputs": {},
       "locale": "th",
-      "logical_expected": "retired",
+      "logical_expected": "เลิกใช้งานแล้ว",
       "message_id": "trust.page.retired",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"th\", \"trust.page.retired\", [])",
@@ -106086,7 +106086,7 @@
         "length": 0
       },
       "locale": "th",
-      "logical_expected": "sha256 ⁨sample⁩ · ⁨0⁩ bytes",
+      "logical_expected": "sha256 ⁨sample⁩ · ⁨0⁩ ไบต์",
       "message_id": "trust.page.sha256digestlengthbytes",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"th\", \"trust.page.sha256digestlengthbytes\", [[\"digest\", \"sample\"], [\"length\", 0]])",
@@ -107890,7 +107890,7 @@
         "version": "sample"
       },
       "locale": "th",
-      "logical_expected": "the record for ⁨sample⁩ could not be checked (⁨sample⁩), so nothing it claims is shown here.",
+      "logical_expected": "ตรวจสอบรายการของ ⁨sample⁩ ไม่ได้ (⁨sample⁩) หน้านี้จึงไม่แสดงสิ่งที่รายการนั้นอ้าง",
       "message_id": "trust.product.recordunavailable",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"th\", \"trust.product.recordunavailable\", [[\"reason\", \"sample\"], [\"version\", \"sample\"]])",
@@ -107928,7 +107928,7 @@
         "product": "sample"
       },
       "locale": "th",
-      "logical_expected": "this register holds no signed records for ⁨sample⁩.",
+      "logical_expected": "ทะเบียนนี้ไม่มีรายการที่ลงลายเซ็นสำหรับ ⁨sample⁩",
       "message_id": "trust.product.summaryempty",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"th\", \"trust.product.summaryempty\", [[\"product\", \"sample\"]])",
@@ -107966,7 +107966,7 @@
         "product": "sample"
       },
       "locale": "th",
-      "logical_expected": "no record for ⁨sample⁩ could be constructed from this register.",
+      "logical_expected": "สร้างรายการข้อมูลสำหรับ ⁨sample⁩ จากทะเบียนนี้ไม่ได้",
       "message_id": "trust.product.summaryfailed",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"th\", \"trust.product.summaryfailed\", [[\"product\", \"sample\"]])",
@@ -108016,7 +108016,7 @@
         "version": "sample"
       },
       "locale": "th",
-      "logical_expected": "this register holds ⁨0⁩ signed records for solstone's journal releases, most recently version ⁨sample⁩, published ⁨sample⁩.",
+      "logical_expected": "ทะเบียนนี้มีรายการที่ลงลายเซ็น ⁨0⁩ รายการสำหรับการเผยแพร่ journal ของ solstone ล่าสุดคือเวอร์ชัน ⁨sample⁩ เผยแพร่เมื่อ ⁨sample⁩",
       "message_id": "trust.product.summaryjournalcount",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"th\", \"trust.product.summaryjournalcount\", [[\"count\", 0], [\"date\", \"sample\"], [\"version\", \"sample\"]])",
@@ -108054,7 +108054,7 @@
         "product": "sample"
       },
       "locale": "th",
-      "logical_expected": "no v1 record is listed for ⁨sample⁩; the v2 register could not be checked.",
+      "logical_expected": "ไม่มีรายการ v1 สำหรับ ⁨sample⁩ และตรวจสอบทะเบียน v2 ไม่ได้",
       "message_id": "trust.product.summarynov1v2unchecked",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"th\", \"trust.product.summarynov1v2unchecked\", [[\"product\", \"sample\"]])",
@@ -108092,7 +108092,7 @@
         "product": "sample"
       },
       "locale": "th",
-      "logical_expected": "no v1 record is listed for ⁨sample⁩; see the v2 entries below.",
+      "logical_expected": "ไม่มีรายการ v1 สำหรับ ⁨sample⁩ ดูรายการ v2 ด้านล่าง",
       "message_id": "trust.product.summarynovalidv2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"th\", \"trust.product.summarynovalidv2\", [[\"product\", \"sample\"]])",
@@ -108130,7 +108130,7 @@
         "product": "sample"
       },
       "locale": "th",
-      "logical_expected": "the latest record for ⁨sample⁩ could not be constructed from this register.",
+      "logical_expected": "สร้างรายการล่าสุดสำหรับ ⁨sample⁩ จากทะเบียนนี้ไม่ได้",
       "message_id": "trust.product.summarytipfailed",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"th\", \"trust.product.summarytipfailed\", [[\"product\", \"sample\"]])",
@@ -108174,7 +108174,7 @@
         "version": "sample"
       },
       "locale": "th",
-      "logical_expected": "the record for ⁨sample⁩ (⁨sample⁩) did not verify when this page was built. see verification below for the reason.",
+      "logical_expected": "รายการของ ⁨sample⁩ (⁨sample⁩) ตรวจสอบไม่ผ่านตอนสร้างหน้านี้ ดูเหตุผลได้ในส่วนการตรวจสอบด้านล่าง",
       "message_id": "trust.product.summarytipinvalid",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"th\", \"trust.product.summarytipinvalid\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -108218,7 +108218,7 @@
         "version": "sample"
       },
       "locale": "th",
-      "logical_expected": "the record for ⁨sample⁩ (⁨sample⁩) could not be checked when this page was built. see verification below for the reason.",
+      "logical_expected": "ตรวจสอบรายการของ ⁨sample⁩ (⁨sample⁩) ไม่ได้ตอนสร้างหน้านี้ ดูเหตุผลได้ในส่วนการตรวจสอบด้านล่าง",
       "message_id": "trust.product.summarytipunavailable",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"th\", \"trust.product.summarytipunavailable\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -108256,7 +108256,7 @@
         "product": "sample"
       },
       "locale": "th",
-      "logical_expected": "a v1 record for ⁨sample⁩ could not be constructed from this register.",
+      "logical_expected": "สร้างรายการ v1 สำหรับ ⁨sample⁩ จากทะเบียนนี้ไม่ได้",
       "message_id": "trust.product.summaryv1failed",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"th\", \"trust.product.summaryv1failed\", [[\"product\", \"sample\"]])",
@@ -108312,7 +108312,7 @@
         "version": "sample"
       },
       "locale": "th",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer is valid through ⁨sample⁩. the record and its signature verified when this page was built.",
+      "logical_expected": "นี่คือรายการที่ลงลายเซ็นของ ⁨sample⁩ ⁨sample⁩ เผยแพร่เมื่อ ⁨sample⁩ ตัวชี้ความเป็นปัจจุบันที่ลงลายเซ็นแยกของผลิตภัณฑ์ใช้ได้ถึง ⁨sample⁩ รายการและลายเซ็นผ่านการตรวจสอบตอนสร้างหน้านี้",
       "message_id": "trust.product.versionsummaryfresh",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"th\", \"trust.product.versionsummaryfresh\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -108356,7 +108356,7 @@
         "version": "sample"
       },
       "locale": "th",
-      "logical_expected": "this entry for ⁨sample⁩ ⁨sample⁩ did not verify when this page was built. see verification below for the reason.",
+      "logical_expected": "รายการนี้ของ ⁨sample⁩ ⁨sample⁩ ตรวจสอบไม่ผ่านตอนสร้างหน้านี้ ดูเหตุผลได้ในส่วนการตรวจสอบด้านล่าง",
       "message_id": "trust.product.versionsummaryinvalid",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"th\", \"trust.product.versionsummaryinvalid\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -108400,7 +108400,7 @@
         "version": "sample"
       },
       "locale": "th",
-      "logical_expected": "this entry for ⁨sample⁩ ⁨sample⁩ could not be checked when this page was built. see verification below for the reason.",
+      "logical_expected": "ตรวจสอบรายการนี้ของ ⁨sample⁩ ⁨sample⁩ ไม่ได้ตอนสร้างหน้านี้ ดูเหตุผลได้ในส่วนการตรวจสอบด้านล่าง",
       "message_id": "trust.product.versionsummaryunavailable",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"th\", \"trust.product.versionsummaryunavailable\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -109760,7 +109760,7 @@
       "folder": null,
       "inputs": {},
       "locale": "th",
-      "logical_expected": "release timeline",
+      "logical_expected": "ลำดับการเผยแพร่",
       "message_id": "trust.vocab.releasetimeline",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"th\", \"trust.vocab.releasetimeline\", [])",
@@ -110552,7 +110552,7 @@
         "version": "sample"
       },
       "locale": "th",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. superseded entries like this one are not assigned their own freshness window; only the current tip of the chain carries a separately signed freshness assertion. this entry's own signature remains exactly as published and is independently verifiable today.",
+      "logical_expected": "นี่คือรายการที่ลงลายเซ็นของ ⁨sample⁩ ⁨sample⁩ เผยแพร่เมื่อ ⁨sample⁩ รายการที่มีรายการใหม่มาแทนแล้วจะไม่มีช่วงยืนยันความเป็นปัจจุบันของตัวเอง มีเฉพาะรายการล่าสุดของสายโซ่ที่มีคำยืนยันความเป็นปัจจุบันพร้อมลายเซ็นแยก ลายเซ็นของรายการนี้ยังตรงตามที่เผยแพร่และตรวจสอบแยกได้ในวันนี้",
       "message_id": "trust.vocab.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"th\", \"trust.vocab.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"version\", \"sample\"]])",
@@ -113114,7 +113114,7 @@
         "count": 0
       },
       "locale": "zh-Hans",
-      "logical_expected": "the v1 release records (⁨0⁩ objects) are bound into the v2 root by signed manifests, and every one of them checked out when this page was built.",
+      "logical_expected": "v1 发布记录（⁨0⁩ 个对象）由已签名的清单绑定进 v2 根，并且在构建此页面时每一条都验证通过。",
       "message_id": "trust.copy.thev1releaserecordscountobjectsareboundinto",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"zh-Hans\", \"trust.copy.thev1releaserecordscountobjectsareboundinto\", [[\"count\", 0]])",
@@ -113158,7 +113158,7 @@
         "products": "sample"
       },
       "locale": "zh-Hans",
-      "logical_expected": "the v1 release records of ⁨sample⁩ (⁨0⁩ objects) are bound into the v2 root by signed manifests that checked out when this page was built; the rest of the v1 release records are not yet bound.",
+      "logical_expected": "⁨sample⁩ 的 v1 发布记录（⁨0⁩ 个对象）由已签名的清单绑定进 v2 根，这些清单在构建此页面时验证通过。其余的 v1 发布记录尚未绑定。",
       "message_id": "trust.copy.thev1releaserecordsofproductscountobjectsare",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"zh-Hans\", \"trust.copy.thev1releaserecordsofproductscountobjectsare\", [[\"count\", 0], [\"products\", \"sample\"]])",
@@ -113282,7 +113282,7 @@
         "version": "sample"
       },
       "locale": "zh-Hans",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, and the v1 chain this record belongs to is closed, so no newer v1 pointer renews it. the record and its signature remain exactly as published and remain verifiable today.",
+      "logical_expected": "这是 ⁨sample⁩ ⁨sample⁩ 的已签名记录，公布于 ⁨sample⁩。该产品单独签名的时效指针有效期截至 ⁨sample⁩。该期限已过，而此记录所在的 v1 链已经关闭，因此不会有更新的 v1 指针续期。记录和签名均保持公布时的原样，今天仍可验证。",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish1",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"zh-Hans\", \"trust.copy.thisisthesignedrecordofproductversionpublish1\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -113338,7 +113338,7 @@
         "version": "sample"
       },
       "locale": "zh-Hans",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer was valid through ⁨sample⁩; that window has since passed, which reflects our publication pause, not a problem with the record itself. the record and its signature remain exactly as published and remain verifiable today.",
+      "logical_expected": "这是 ⁨sample⁩ ⁨sample⁩ 的已签名记录，公布于 ⁨sample⁩。该产品单独签名的时效指针有效期截至 ⁨sample⁩。该期限已过，原因是我们暂停了公布，并非记录本身有问题。记录和签名均保持公布时的原样，今天仍可验证。",
       "message_id": "trust.copy.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"zh-Hans\", \"trust.copy.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -113710,7 +113710,7 @@
         "version": "sample"
       },
       "locale": "zh-Hans",
-      "logical_expected": "this register holds ⁨0⁩ signed records for solstone's linux releases, most recently version ⁨sample⁩, published ⁨sample⁩.",
+      "logical_expected": "此登记册保有 ⁨0⁩ 条 solstone 的 linux 发布的已签名记录，最近版本为 ⁨sample⁩，公布于 ⁨sample⁩。",
       "message_id": "trust.copy.thisregisterholdscountsignedrecordforsolstone",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"zh-Hans\", \"trust.copy.thisregisterholdscountsignedrecordforsolstone\", [[\"count\", 0], [\"date\", \"sample\"], [\"version\", \"sample\"]])",
@@ -115450,7 +115450,7 @@
         "count": 0
       },
       "locale": "zh-Hans",
-      "logical_expected": "⁨0⁩ exact links below",
+      "logical_expected": "下方 ⁨0⁩ 条确切链接",
       "message_id": "trust.evidence.linkcount",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"zh-Hans\", \"trust.evidence.linkcount\", [[\"count\", 0]])",
@@ -115500,7 +115500,7 @@
         "version": "sample"
       },
       "locale": "zh-Hans",
-      "logical_expected": "publication paused · no records in this register",
+      "logical_expected": "公布已暂停 · 此登记册中无记录",
       "message_id": "trust.home.registerrow",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"zh-Hans\", \"trust.home.registerrow\", [[\"date\", \"sample\"], [\"state\", \"empty\"], [\"version\", \"sample\"]])",
@@ -116354,7 +116354,7 @@
       "folder": null,
       "inputs": {},
       "locale": "zh-Hans",
-      "logical_expected": "degraded",
+      "logical_expected": "降级",
       "message_id": "trust.page.degraded",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"zh-Hans\", \"trust.page.degraded\", [])",
@@ -117200,7 +117200,7 @@
         "tail": "sample"
       },
       "locale": "zh-Hans",
-      "logical_expected": "⁨sample⁩, ⁨sample⁩",
+      "logical_expected": "⁨sample⁩、⁨sample⁩",
       "message_id": "trust.page.namesitem",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"zh-Hans\", \"trust.page.namesitem\", [[\"head\", \"sample\"], [\"tail\", \"sample\"]])",
@@ -117244,7 +117244,7 @@
         "last": "sample"
       },
       "locale": "zh-Hans",
-      "logical_expected": "⁨sample⁩ and ⁨sample⁩",
+      "logical_expected": "⁨sample⁩ 和 ⁨sample⁩",
       "message_id": "trust.page.namespair",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"zh-Hans\", \"trust.page.namespair\", [[\"first\", \"sample\"], [\"last\", \"sample\"]])",
@@ -118204,7 +118204,7 @@
       "folder": null,
       "inputs": {},
       "locale": "zh-Hans",
-      "logical_expected": "retired",
+      "logical_expected": "已停用",
       "message_id": "trust.page.retired",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"zh-Hans\", \"trust.page.retired\", [])",
@@ -118420,7 +118420,7 @@
         "length": 0
       },
       "locale": "zh-Hans",
-      "logical_expected": "sha256 ⁨sample⁩ · ⁨0⁩ bytes",
+      "logical_expected": "sha256 ⁨sample⁩ · ⁨0⁩ 字节",
       "message_id": "trust.page.sha256digestlengthbytes",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"zh-Hans\", \"trust.page.sha256digestlengthbytes\", [[\"digest\", \"sample\"], [\"length\", 0]])",
@@ -120224,7 +120224,7 @@
         "version": "sample"
       },
       "locale": "zh-Hans",
-      "logical_expected": "the record for ⁨sample⁩ could not be checked (⁨sample⁩), so nothing it claims is shown here.",
+      "logical_expected": "未能检查 ⁨sample⁩ 的记录（⁨sample⁩），所以它声称的内容这里一律不显示。",
       "message_id": "trust.product.recordunavailable",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"zh-Hans\", \"trust.product.recordunavailable\", [[\"reason\", \"sample\"], [\"version\", \"sample\"]])",
@@ -120262,7 +120262,7 @@
         "product": "sample"
       },
       "locale": "zh-Hans",
-      "logical_expected": "this register holds no signed records for ⁨sample⁩.",
+      "logical_expected": "此登记册没有 ⁨sample⁩ 的已签名记录。",
       "message_id": "trust.product.summaryempty",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"zh-Hans\", \"trust.product.summaryempty\", [[\"product\", \"sample\"]])",
@@ -120300,7 +120300,7 @@
         "product": "sample"
       },
       "locale": "zh-Hans",
-      "logical_expected": "no record for ⁨sample⁩ could be constructed from this register.",
+      "logical_expected": "无法从此登记册构建 ⁨sample⁩ 的记录。",
       "message_id": "trust.product.summaryfailed",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"zh-Hans\", \"trust.product.summaryfailed\", [[\"product\", \"sample\"]])",
@@ -120350,7 +120350,7 @@
         "version": "sample"
       },
       "locale": "zh-Hans",
-      "logical_expected": "this register holds ⁨0⁩ signed records for solstone's journal releases, most recently version ⁨sample⁩, published ⁨sample⁩.",
+      "logical_expected": "此登记册保有 ⁨0⁩ 条 solstone 的 journal 发布的已签名记录，最近版本为 ⁨sample⁩，公布于 ⁨sample⁩。",
       "message_id": "trust.product.summaryjournalcount",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"zh-Hans\", \"trust.product.summaryjournalcount\", [[\"count\", 0], [\"date\", \"sample\"], [\"version\", \"sample\"]])",
@@ -120388,7 +120388,7 @@
         "product": "sample"
       },
       "locale": "zh-Hans",
-      "logical_expected": "no v1 record is listed for ⁨sample⁩; the v2 register could not be checked.",
+      "logical_expected": "未列出 ⁨sample⁩ 的 v1 记录；未能检查 v2 登记册。",
       "message_id": "trust.product.summarynov1v2unchecked",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"zh-Hans\", \"trust.product.summarynov1v2unchecked\", [[\"product\", \"sample\"]])",
@@ -120426,7 +120426,7 @@
         "product": "sample"
       },
       "locale": "zh-Hans",
-      "logical_expected": "no v1 record is listed for ⁨sample⁩; see the v2 entries below.",
+      "logical_expected": "未列出 ⁨sample⁩ 的 v1 记录；见下方的 v2 条目。",
       "message_id": "trust.product.summarynovalidv2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"zh-Hans\", \"trust.product.summarynovalidv2\", [[\"product\", \"sample\"]])",
@@ -120464,7 +120464,7 @@
         "product": "sample"
       },
       "locale": "zh-Hans",
-      "logical_expected": "the latest record for ⁨sample⁩ could not be constructed from this register.",
+      "logical_expected": "无法从此登记册构建 ⁨sample⁩ 的最新记录。",
       "message_id": "trust.product.summarytipfailed",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"zh-Hans\", \"trust.product.summarytipfailed\", [[\"product\", \"sample\"]])",
@@ -120508,7 +120508,7 @@
         "version": "sample"
       },
       "locale": "zh-Hans",
-      "logical_expected": "the record for ⁨sample⁩ (⁨sample⁩) did not verify when this page was built. see verification below for the reason.",
+      "logical_expected": "构建此页面时 ⁨sample⁩（⁨sample⁩）的记录没有验证通过。原因见下方的验证。",
       "message_id": "trust.product.summarytipinvalid",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"zh-Hans\", \"trust.product.summarytipinvalid\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -120552,7 +120552,7 @@
         "version": "sample"
       },
       "locale": "zh-Hans",
-      "logical_expected": "the record for ⁨sample⁩ (⁨sample⁩) could not be checked when this page was built. see verification below for the reason.",
+      "logical_expected": "构建此页面时未能检查 ⁨sample⁩（⁨sample⁩）的记录。原因见下方的验证。",
       "message_id": "trust.product.summarytipunavailable",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"zh-Hans\", \"trust.product.summarytipunavailable\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -120590,7 +120590,7 @@
         "product": "sample"
       },
       "locale": "zh-Hans",
-      "logical_expected": "a v1 record for ⁨sample⁩ could not be constructed from this register.",
+      "logical_expected": "无法从此登记册构建 ⁨sample⁩ 的 v1 记录。",
       "message_id": "trust.product.summaryv1failed",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"zh-Hans\", \"trust.product.summaryv1failed\", [[\"product\", \"sample\"]])",
@@ -120646,7 +120646,7 @@
         "version": "sample"
       },
       "locale": "zh-Hans",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. the product's separately signed freshness pointer is valid through ⁨sample⁩. the record and its signature verified when this page was built.",
+      "logical_expected": "这是 ⁨sample⁩ ⁨sample⁩ 的已签名记录，公布于 ⁨sample⁩。该产品单独签名的时效指针有效期截至 ⁨sample⁩。构建此页面时，记录及其签名均验证通过。",
       "message_id": "trust.product.versionsummaryfresh",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"zh-Hans\", \"trust.product.versionsummaryfresh\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"valid_until\", \"sample\"], [\"version\", \"sample\"]])",
@@ -120690,7 +120690,7 @@
         "version": "sample"
       },
       "locale": "zh-Hans",
-      "logical_expected": "this entry for ⁨sample⁩ ⁨sample⁩ did not verify when this page was built. see verification below for the reason.",
+      "logical_expected": "构建此页面时 ⁨sample⁩ ⁨sample⁩ 的此条目没有验证通过。原因见下方的验证。",
       "message_id": "trust.product.versionsummaryinvalid",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"zh-Hans\", \"trust.product.versionsummaryinvalid\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -120734,7 +120734,7 @@
         "version": "sample"
       },
       "locale": "zh-Hans",
-      "logical_expected": "this entry for ⁨sample⁩ ⁨sample⁩ could not be checked when this page was built. see verification below for the reason.",
+      "logical_expected": "构建此页面时未能检查 ⁨sample⁩ ⁨sample⁩ 的此条目。原因见下方的验证。",
       "message_id": "trust.product.versionsummaryunavailable",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"zh-Hans\", \"trust.product.versionsummaryunavailable\", [[\"product\", \"sample\"], [\"version\", \"sample\"]])",
@@ -122094,7 +122094,7 @@
       "folder": null,
       "inputs": {},
       "locale": "zh-Hans",
-      "logical_expected": "release timeline",
+      "logical_expected": "发布时间线",
       "message_id": "trust.vocab.releasetimeline",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"zh-Hans\", \"trust.vocab.releasetimeline\", [])",
@@ -122886,7 +122886,7 @@
         "version": "sample"
       },
       "locale": "zh-Hans",
-      "logical_expected": "this is the signed record of ⁨sample⁩ ⁨sample⁩, published ⁨sample⁩. superseded entries like this one are not assigned their own freshness window; only the current tip of the chain carries a separately signed freshness assertion. this entry's own signature remains exactly as published and is independently verifiable today.",
+      "logical_expected": "这是 ⁨sample⁩ ⁨sample⁩ 的已签名记录，公布于 ⁨sample⁩。这类已被后续记录取代的条目没有各自的时效期限。只有链上最新一条记录附有单独签名的时效声明。此条目的签名保持公布时的原样，今天仍可独立验证。",
       "message_id": "trust.vocab.thisisthesignedrecordofproductversionpublish2",
       "own_reader": "fluent-js",
       "own_reader_call": "render(\"zh-Hans\", \"trust.vocab.thisisthesignedrecordofproductversionpublish2\", [[\"product\", \"sample\"], [\"published_utc\", \"sample\"], [\"version\", \"sample\"]])",

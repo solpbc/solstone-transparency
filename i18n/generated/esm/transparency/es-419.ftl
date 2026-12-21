@@ -127,22 +127,24 @@ m74727573742e636f70792e7468657631636861696e6f6670726f64756374636c6f7365646174766
 m74727573742e636f70792e7468657631636861696e7265636f726465646e6f72656c656173656f66736f6c73746f6e65666f7277696e = la cadena v1 no registró ninguna publicación de solstone para windows y está cerrada, así que nunca registrará una. cualquier registro de solstone para windows aparecerá bajo la raíz v2 y esta página lo mostrará.
 
 m74727573742e636f70792e746865763172656c656173657265636f726473636f756e746f626a65637473617265626f756e64696e746f = { $i18nCategory ->
-    [one] the v1 release records ({ NUMBER($count, useGrouping: 0) } object) are bound into the v2 root by signed manifests, and every one of them checked out when this page was built.
-   *[other] the v1 release records ({ NUMBER($count, useGrouping: 0) } objects) are bound into the v2 root by signed manifests, and every one of them checked out when this page was built.
+    [one] los registros de publicación v1 ({ NUMBER($count, useGrouping: 0) } objeto) están ligados a la raíz v2 por manifiestos firmados, y cada uno pasó la revisión cuando se construyó esta página.
+    [many] los registros de publicación v1 ({ NUMBER($count, useGrouping: 0) } de objetos) están ligados a la raíz v2 por manifiestos firmados, y cada uno pasó la revisión cuando se construyó esta página.
+   *[other] los registros de publicación v1 ({ NUMBER($count, useGrouping: 0) } objetos) están ligados a la raíz v2 por manifiestos firmados, y cada uno pasó la revisión cuando se construyó esta página.
 }
 
 m74727573742e636f70792e746865763172656c656173657265636f7264736f6670726f6475637473636f756e746f626a65637473617265 = { $i18nCategory ->
-    [one] the v1 release records of { $products } ({ NUMBER($count, useGrouping: 0) } object) are bound into the v2 root by signed manifests that checked out when this page was built; the rest of the v1 release records are not yet bound.
-   *[other] the v1 release records of { $products } ({ NUMBER($count, useGrouping: 0) } objects) are bound into the v2 root by signed manifests that checked out when this page was built; the rest of the v1 release records are not yet bound.
+    [one] los registros de publicación v1 de { $products } ({ NUMBER($count, useGrouping: 0) } objeto) están ligados a la raíz v2 por manifiestos firmados que pasaron la revisión cuando se construyó esta página; el resto de los registros de publicación v1 todavía no está ligado.
+    [many] los registros de publicación v1 de { $products } ({ NUMBER($count, useGrouping: 0) } de objetos) están ligados a la raíz v2 por manifiestos firmados que pasaron la revisión cuando se construyó esta página; el resto de los registros de publicación v1 todavía no está ligado.
+   *[other] los registros de publicación v1 de { $products } ({ NUMBER($count, useGrouping: 0) } objetos) están ligados a la raíz v2 por manifiestos firmados que pasaron la revisión cuando se construyó esta página; el resto de los registros de publicación v1 todavía no está ligado.
 }
 
 m74727573742e636f70792e746865763272656769737465726469646e6f747665726966797768656e74686973706167657761736275 = el índice v2 no se verificó cuando se construyó esta página ({ $reason }), así que aquí no se muestra nada de él. eso es una declaración sobre esta revisión, no sobre ningún registro.
 
 m74727573742e636f70792e7468697366696c656465736372696265737468657631636861696e696e7468657631636861696e736f77 = este archivo describe la cadena v1, con las palabras de la propia cadena v1, y se muestra exactamente como se publicó.
 
-m74727573742e636f70792e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736831 = this is the signed record of { $product } { $version }, published { $published_utc }. the product's separately signed freshness pointer was valid through { $valid_until }; that window has since passed, and the v1 chain this record belongs to is closed, so no newer v1 pointer renews it. the record and its signature remain exactly as published and remain verifiable today.
+m74727573742e636f70792e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736831 = este es el registro firmado de { $product } { $version }, publicado el { $published_utc }. el puntero de vigencia del producto, firmado por separado, fue válido hasta el { $valid_until }; esa ventana ya venció, y la cadena v1 a la que pertenece este registro está cerrada, así que ningún puntero v1 más reciente lo renueva. el registro y su firma siguen exactamente como se publicaron y se pueden verificar hoy.
 
-m74727573742e636f70792e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = this is the signed record of { $product } { $version }, published { $published_utc }. the product's separately signed freshness pointer was valid through { $valid_until }; that window has since passed, which reflects our publication pause, not a problem with the record itself. the record and its signature remain exactly as published and remain verifiable today.
+m74727573742e636f70792e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = este es el registro firmado de { $product } { $version }, publicado el { $published_utc }. el puntero de vigencia del producto, firmado por separado, fue válido hasta el { $valid_until }; esa ventana ya venció, lo que refleja nuestra pausa de publicación, no un problema del registro en sí. el registro y su firma siguen exactamente como se publicaron y se pueden verificar hoy.
 
 m74727573742e636f70792e746869736973746865763272656c656173657265636f72646f6670726f6475637476657273696f6e736967 = este es el registro v2 de la versión { $product } { $version }, firmado el { $issued_at }. indica los bytes finales exactos que sol pbc registró para esa versión: la url, la longitud y { "sha256" } de cada archivo. la vigencia declarada del índice llega hasta { $asserted_until }.
 
@@ -161,8 +163,9 @@ m74727573742e636f70792e746869737265676973746572686f6c647361763272656c65617365726
 m74727573742e636f70792e746869737265676973746572686f6c647361763272656c656173657265636f72646f6670726f647563747632 = este índice guarda un registro de publicación v2 de { $product } { $version }, firmado el { $issued_at }. la historia v1 de { $product } sigue abajo, sin cambios, y todavía se puede verificar con la clave v1.
 
 m74727573742e636f70792e746869737265676973746572686f6c6473636f756e747369676e65647265636f7264666f72736f6c73746f6e65 = { $i18nCategory ->
-    [one] this register holds { NUMBER($count, useGrouping: 0) } signed record for solstone's linux release, version { $version }, published { $date }.
-   *[other] this register holds { NUMBER($count, useGrouping: 0) } signed records for solstone's linux releases, most recently version { $version }, published { $date }.
+    [one] este índice contiene { NUMBER($count, useGrouping: 0) } registro firmado de la publicación de solstone para linux, versión { $version }, publicada el { $date }.
+    [many] este índice contiene { NUMBER($count, useGrouping: 0) } de registros firmados de las publicaciones de solstone para linux, más recientemente la versión { $version }, publicada el { $date }.
+   *[other] este índice contiene { NUMBER($count, useGrouping: 0) } registros firmados de las publicaciones de solstone para linux, más recientemente la versión { $version }, publicada el { $date }.
 }
 
 m74727573742e636f70792e746869737265676973746572686f6c64736e6f7369676e65647265636f726473666f72736f6c73746f6e6573 = este índice no guarda registros firmados de la publicación de solstone para windows.
@@ -266,13 +269,14 @@ m74727573742e646961672e74727573746564636f6d6d656e7469736e6f74617631656e747279636
 m74727573742e646961672e76657273696f6e6d69736d61746368636f6d6d656e74636f6d6d656e74626f6479626f6479 = version mismatch: comment={ $comment } body={ $body }
 
 m74727573742e65766964656e63652e6c696e6b636f756e74 = { $i18nCategory ->
-    [one] { NUMBER($count, useGrouping: 0) } exact link below
-   *[other] { NUMBER($count, useGrouping: 0) } exact links below
+    [one] { NUMBER($count, useGrouping: 0) } enlace exacto abajo
+    [many] { NUMBER($count, useGrouping: 0) } de enlaces exactos abajo
+   *[other] { NUMBER($count, useGrouping: 0) } enlaces exactos abajo
 }
 
-m74727573742e686f6d652e7265676973746572726f77_v656d707479 = publication paused · no records in this register
+m74727573742e686f6d652e7265676973746572726f77_v656d707479 = publicación en pausa · no hay registros en este índice
 
-m74727573742e686f6d652e7265676973746572726f77_v6861737265636f7264 = publication paused · latest recorded release { $version } (published { $date })
+m74727573742e686f6d652e7265676973746572726f77_v6861737265636f7264 = publicación en pausa · última publicación registrada { $version } (publicada el { $date })
 
 m74727573742e686f6d652e7665726966796c656164_v7631 = cómo verificar un registro por tu cuenta
 
@@ -334,7 +338,7 @@ m74727573742e706167652e636f756c646e6f7472756e6578697432 = no se pudo ejecutar, s
 
 m74727573742e706167652e6375726c6f7266657463686661696c73 = curl o fetch falla
 
-m74727573742e706167652e6465677261646564 = degraded
+m74727573742e706167652e6465677261646564 = degradado
 
 m74727573742e706167652e65643235353139 = ed25519
 
@@ -390,7 +394,7 @@ m74727573742e706167652e6e616d6573616e64 = { $items }
 
 m74727573742e706167652e6e616d65736974656d = { $head }, { $tail }
 
-m74727573742e706167652e6e616d657370616972 = { $first } and { $last }
+m74727573742e706167652e6e616d657370616972 = { $first } y { $last }
 
 m74727573742e706167652e6e617469766570726f6f667265636569707473 = recibos de prueba nativos
 
@@ -452,7 +456,7 @@ m74727573742e706167652e72656c656173656d616e696665737473 = manifiestos de publica
 
 m74727573742e706167652e72656c656173657265636f7264 = registro de publicación
 
-m74727573742e706167652e72657469726564 = retired
+m74727573742e706167652e72657469726564 = retirada
 
 m74727573742e706167652e726f6f7466696c65736861323536 = sha256 del archivo de raíz
 
@@ -466,6 +470,7 @@ m74727573742e706167652e73657173657170726576696f757376657273696f6e = { "seq" } { 
 
 m74727573742e706167652e7368613235366469676573746c656e6774686279746573 = { $i18nCategory ->
     [one] { "sha256" } { $digest } · { NUMBER($length, useGrouping: 0) } byte
+    [many] { "sha256" } { $digest } · { NUMBER($length, useGrouping: 0) } de bytes
    *[other] { "sha256" } { $digest } · { NUMBER($length, useGrouping: 0) } bytes
 }
 
@@ -581,34 +586,35 @@ m74727573742e7069636b65722e63757272656e74 = idioma: { $language }
 
 m74727573742e7069636b65722e6c6162656c = idioma
 
-m74727573742e70726f647563742e7265636f7264756e617661696c61626c65 = the record for { $version } could not be checked ({ $reason }), so nothing it claims is shown here.
+m74727573742e70726f647563742e7265636f7264756e617661696c61626c65 = no se pudo revisar el registro de { $version } ({ $reason }). por eso aquí no se muestra nada de lo que afirma.
 
-m74727573742e70726f647563742e73756d6d617279656d707479 = this register holds no signed records for { $product }.
+m74727573742e70726f647563742e73756d6d617279656d707479 = este índice no guarda registros firmados de { $product }.
 
-m74727573742e70726f647563742e73756d6d6172796661696c6564 = no record for { $product } could be constructed from this register.
+m74727573742e70726f647563742e73756d6d6172796661696c6564 = no se pudo construir ningún registro de { $product } a partir de este índice.
 
 m74727573742e70726f647563742e73756d6d6172796a6f75726e616c636f756e74 = { $i18nCategory ->
-    [one] this register holds { NUMBER($count, useGrouping: 0) } signed record for solstone's journal release, version { $version }, published { $date }.
-   *[other] this register holds { NUMBER($count, useGrouping: 0) } signed records for solstone's journal releases, most recently version { $version }, published { $date }.
+    [one] este índice contiene { NUMBER($count, useGrouping: 0) } registro firmado de la publicación del diario de solstone, versión { $version }, publicada el { $date }.
+    [many] este índice contiene { NUMBER($count, useGrouping: 0) } de registros firmados de las publicaciones del diario de solstone. el más reciente corresponde a la versión { $version }, publicada el { $date }.
+   *[other] este índice contiene { NUMBER($count, useGrouping: 0) } registros firmados de las publicaciones del diario de solstone. el más reciente corresponde a la versión { $version }, publicada el { $date }.
 }
 
-m74727573742e70726f647563742e73756d6d6172796e6f76317632756e636865636b6564 = no v1 record is listed for { $product }; the v2 register could not be checked.
+m74727573742e70726f647563742e73756d6d6172796e6f76317632756e636865636b6564 = no hay ningún registro v1 listado para { $product }; no se pudo revisar el índice v2.
 
-m74727573742e70726f647563742e73756d6d6172796e6f76616c69647632 = no v1 record is listed for { $product }; see the v2 entries below.
+m74727573742e70726f647563742e73756d6d6172796e6f76616c69647632 = no hay ningún registro v1 listado para { $product }; consulta las entradas v2 abajo.
 
-m74727573742e70726f647563742e73756d6d6172797469706661696c6564 = the latest record for { $product } could not be constructed from this register.
+m74727573742e70726f647563742e73756d6d6172797469706661696c6564 = no se pudo construir el registro más reciente de { $product } a partir de este índice.
 
-m74727573742e70726f647563742e73756d6d617279746970696e76616c6964 = the record for { $product } ({ $version }) did not verify when this page was built. see verification below for the reason.
+m74727573742e70726f647563742e73756d6d617279746970696e76616c6964 = el registro de { $product } ({ $version }) no pasó la verificación cuando se construyó esta página. mira el motivo abajo en verificación.
 
-m74727573742e70726f647563742e73756d6d617279746970756e617661696c61626c65 = the record for { $product } ({ $version }) could not be checked when this page was built. see verification below for the reason.
+m74727573742e70726f647563742e73756d6d617279746970756e617661696c61626c65 = no se pudo revisar el registro de { $product } ({ $version }) cuando se construyó esta página. mira el motivo abajo en verificación.
 
-m74727573742e70726f647563742e73756d6d61727976316661696c6564 = a v1 record for { $product } could not be constructed from this register.
+m74727573742e70726f647563742e73756d6d61727976316661696c6564 = no se pudo construir un registro v1 de { $product } a partir de este índice.
 
-m74727573742e70726f647563742e76657273696f6e73756d6d6172796672657368 = this is the signed record of { $product } { $version }, published { $published_utc }. the product's separately signed freshness pointer is valid through { $valid_until }. the record and its signature verified when this page was built.
+m74727573742e70726f647563742e76657273696f6e73756d6d6172796672657368 = este es el registro firmado de { $product } { $version }, publicado el { $published_utc }. el puntero de vigencia del producto, firmado por separado, es válido hasta el { $valid_until }. el registro y su firma se verificaron cuando se construyó esta página.
 
-m74727573742e70726f647563742e76657273696f6e73756d6d617279696e76616c6964 = this entry for { $product } { $version } did not verify when this page was built. see verification below for the reason.
+m74727573742e70726f647563742e76657273696f6e73756d6d617279696e76616c6964 = esta entrada de { $product } { $version } no pasó la verificación cuando se construyó esta página. mira el motivo abajo en verificación.
 
-m74727573742e70726f647563742e76657273696f6e73756d6d617279756e617661696c61626c65 = this entry for { $product } { $version } could not be checked when this page was built. see verification below for the reason.
+m74727573742e70726f647563742e76657273696f6e73756d6d617279756e617661696c61626c65 = no se pudo revisar esta entrada de { $product } { $version } cuando se construyó esta página. mira el motivo abajo en verificación.
 
 m74727573742e736f6674776172652e6a6f75726e616c706c6174666f726d73 = el registro más reciente del diario, { $version }, nombra archivos para { $platforms }.
 
@@ -698,7 +704,7 @@ m74727573742e766f6361622e72656275696c64 = reconstrucción
 
 m74727573742e766f6361622e7265676973746572 = ▤ índice
 
-m74727573742e766f6361622e72656c6561736574696d656c696e65 = release timeline
+m74727573742e766f6361622e72656c6561736574696d656c696e65 = línea de tiempo de publicaciones
 
 m74727573742e766f6361622e73617665746865726177726f6f7466696c656c696e6b65646f6e6b6579736173747566726f6f746a73 = guarda el archivo de raíz en bruto enlazado en /keys/ como tuf-root.json, byte por byte; esa copia guardada es tu ancla. antes de usarla, revísala contra el registro de testigos: encuentra la línea sha256 que nombra el signed.version de tu copia y haz coincidir su resumen con el sha256 de los bytes de tu copia; haz coincidir los ids de clave que tu copia enumera para su rol root con la línea de id de clave más cercana por encima de esa; después confirma que no aparece una línea de versión más alta, porque el registro de testigos conserva la línea de cada versión anterior mientras el ancla guarda solo una. después ejecuta:
 
@@ -744,7 +750,7 @@ m74727573742e766f6361622e7468657769746e6573736c6f676c696e6573666f7274686973726f6
 
 m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736831 = este es el registro firmado de { $product } { $version }, publicado el { $published_utc }. no es la última entrada de la cadena v1, así que no lleva una ventana de vigencia propia; solo la lleva la última entrada de la cadena. su firma permanece exactamente como se publicó y es verificable hoy.
 
-m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = this is the signed record of { $product } { $version }, published { $published_utc }. superseded entries like this one are not assigned their own freshness window; only the current tip of the chain carries a separately signed freshness assertion. this entry's own signature remains exactly as published and is independently verifiable today.
+m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = este es el registro firmado de { $product } { $version }, publicado el { $published_utc }. las entradas reemplazadas, como esta, no tienen un plazo de vigencia propio. solo la última entrada de la cadena tiene una declaración de vigencia con su propia firma. la firma de esta entrada sigue tal como se publicó y hoy se puede verificar de forma independiente.
 
 m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736833 = este es el registro firmado de { $product } { $version }, publicado el { $published_utc }. es la última entrada de la cadena, pero no se pudo revisar su puntero de vigencia, que tiene su propia firma ({ $reason }). eso solo describe esta revisión. la firma de la entrada sigue tal como se publicó y se puede verificar de forma independiente.
 

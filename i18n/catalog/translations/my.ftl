@@ -329,7 +329,7 @@ trust.page.couldnotrunexit2 = မလုပ်ဆောင်နိုင်ပ�
 
 trust.page.curlorfetchfails = curl သို့မဟုတ် ဖိုင်ရယူမှု မအောင်မြင်ပါ
 
-trust.page.degraded = ချို့ယွင်းနေသည်
+trust.page.degraded = ကန့်သတ်ထားသည်
 
 trust.page.ed25519 = ed25519
 

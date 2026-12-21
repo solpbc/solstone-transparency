@@ -336,7 +336,7 @@ trust.page.couldnotrunexit2 = चल नहीं सका, एग्ज़ि�
 
 trust.page.curlorfetchfails = curl या fetch विफल
 
-trust.page.degraded = प्रभावित
+trust.page.degraded = सीमित
 
 trust.page.ed25519 = ed25519
 

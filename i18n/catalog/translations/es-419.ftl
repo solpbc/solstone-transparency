@@ -142,7 +142,7 @@ trust.copy.thev2registerdidnotverifywhenthispagewasbu = el índice v2 no se veri
 
 trust.copy.thisfiledescribesthev1chaininthev1chainsow = este archivo describe la cadena v1, con las palabras de la propia cadena v1, y se muestra exactamente como se publicó.
 
-trust.copy.thisisthesignedrecordofproductversionpublish1 = este es el registro firmado de { $product } { $version }, publicado el { $published_utc }. el puntero de vigencia del producto, firmado por separado, fue válido hasta el { $valid_until }; esa ventana ya venció, y la cadena v1 a la que pertenece este registro está cerrada, así que ningún puntero v1 más reciente la renueva. el registro y su firma siguen exactamente como se publicaron y se pueden verificar hoy.
+trust.copy.thisisthesignedrecordofproductversionpublish1 = este es el registro firmado de { $product } { $version }, publicado el { $published_utc }. el puntero de vigencia del producto, firmado por separado, fue válido hasta el { $valid_until }; esa ventana ya venció, y la cadena v1 a la que pertenece este registro está cerrada, así que ningún puntero v1 más reciente lo renueva. el registro y su firma siguen exactamente como se publicaron y se pueden verificar hoy.
 
 trust.copy.thisisthesignedrecordofproductversionpublish2 = este es el registro firmado de { $product } { $version }, publicado el { $published_utc }. el puntero de vigencia del producto, firmado por separado, fue válido hasta el { $valid_until }; esa ventana ya venció, lo que refleja nuestra pausa de publicación, no un problema del registro en sí. el registro y su firma siguen exactamente como se publicaron y se pueden verificar hoy.
 
@@ -754,7 +754,7 @@ trust.vocab.thewitnessloglinesforthisroot = las líneas del registro de testigos
 
 trust.vocab.thisisthesignedrecordofproductversionpublish1 = este es el registro firmado de { $product } { $version }, publicado el { $published_utc }. no es la última entrada de la cadena v1, así que no lleva una ventana de vigencia propia; solo la lleva la última entrada de la cadena. su firma permanece exactamente como se publicó y es verificable hoy.
 
-trust.vocab.thisisthesignedrecordofproductversionpublish2 = este es el registro firmado de { $product } { $version }, publicado el { $published_utc }. las entradas reemplazadas, como esta, no tienen un plazo de vigencia propio. solo la última entrada de la cadena tiene una declaración de vigencia con su propia firma. la firma de esta entrada sigue tal como se publicó y se puede verificar de forma independiente.
+trust.vocab.thisisthesignedrecordofproductversionpublish2 = este es el registro firmado de { $product } { $version }, publicado el { $published_utc }. las entradas reemplazadas, como esta, no tienen un plazo de vigencia propio. solo la última entrada de la cadena tiene una declaración de vigencia con su propia firma. la firma de esta entrada sigue tal como se publicó y hoy se puede verificar de forma independiente.
 
 trust.vocab.thisisthesignedrecordofproductversionpublish3 = este es el registro firmado de { $product } { $version }, publicado el { $published_utc }. es la última entrada de la cadena, pero no se pudo revisar su puntero de vigencia, que tiene su propia firma ({ $reason }). eso solo describe esta revisión. la firma de la entrada sigue tal como se publicó y se puede verificar de forma independiente.
 

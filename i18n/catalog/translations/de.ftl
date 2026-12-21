@@ -131,8 +131,8 @@ trust.copy.thev1releaserecordscountobjectsareboundinto = { $count ->
 }
 
 trust.copy.thev1releaserecordsofproductscountobjectsare = { $count ->
-     [one] die v1-Veröffentlichungsdatensätze von { $products } ({ $count } Objekt) sind durch signierte Manifeste in die v2-Signierwurzel gebunden, die stimmten, als diese Seite erzeugt wurde; die übrigen v1-Veröffentlichungsdatensätze sind noch nicht gebunden.
-    *[other] die v1-Veröffentlichungsdatensätze von { $products } ({ $count } Objekte) sind durch signierte Manifeste in die v2-Signierwurzel gebunden, die stimmten, als diese Seite erzeugt wurde; die übrigen v1-Veröffentlichungsdatensätze sind noch nicht gebunden.
+     [one] die v1-Veröffentlichungsdatensätze von { $products } ({ $count } Objekt) sind durch signierte Manifeste, die stimmten, als diese Seite erzeugt wurde, in die v2-Signierwurzel gebunden; die übrigen v1-Veröffentlichungsdatensätze sind noch nicht gebunden.
+    *[other] die v1-Veröffentlichungsdatensätze von { $products } ({ $count } Objekte) sind durch signierte Manifeste, die stimmten, als diese Seite erzeugt wurde, in die v2-Signierwurzel gebunden; die übrigen v1-Veröffentlichungsdatensätze sind noch nicht gebunden.
 }
 
 trust.copy.thev2registerdidnotverifywhenthispagewasbu = das v2-Register hat die Überprüfung beim Erzeugen dieser Seite nicht bestanden ({ $reason }). deshalb wird hier nichts daraus angezeigt. das betrifft diese Überprüfung und sagt nichts über einen einzelnen Datensatz aus.

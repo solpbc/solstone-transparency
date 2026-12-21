@@ -142,7 +142,7 @@ trust.copy.thev2registerdidnotverifywhenthispagewasbu = le registre v2 n’a pas
 
 trust.copy.thisfiledescribesthev1chaininthev1chainsow = ce fichier décrit la chaîne v1 dans ses propres termes et s’affiche exactement tel qu’il a été publié.
 
-trust.copy.thisisthesignedrecordofproductversionpublish1 = voici la fiche signée pour { $product } { $version }, publiée le { $published_utc }. le pointeur d’actualité du produit, signé séparément, était valide jusqu’au { $valid_until }. ce délai a expiré et la chaîne v1 à laquelle appartient la fiche est close, donc aucun pointeur v1 plus récent ne la renouvelle. la fiche et sa signature restent telles que publiées et sont toujours vérifiables.
+trust.copy.thisisthesignedrecordofproductversionpublish1 = voici la fiche signée pour { $product } { $version }, publiée le { $published_utc }. le pointeur d’actualité du produit, signé séparément, était valide jusqu’au { $valid_until }. ce délai a expiré et la chaîne v1 à laquelle appartient la fiche est close, donc aucun pointeur v1 plus récent ne le renouvelle. la fiche et sa signature restent telles que publiées et sont toujours vérifiables.
 
 trust.copy.thisisthesignedrecordofproductversionpublish2 = voici la fiche signée pour { $product } { $version }, publiée le { $published_utc }. le pointeur d’actualité du produit, signé séparément, était valide jusqu’au { $valid_until }. ce délai a expiré en raison de la suspension des publications. cela n’indique aucun problème avec la fiche elle-même. la fiche et sa signature restent telles que publiées et sont toujours vérifiables.
 
@@ -459,7 +459,7 @@ trust.page.releasemanifests = manifestes de publication
 
 trust.page.releaserecord = fiche de publication
 
-trust.page.retired = retirée
+trust.page.retired = retiré
 
 trust.page.rootfilesha256 = sha256 du fichier de racine
 
@@ -596,9 +596,9 @@ trust.product.summaryempty = ce registre ne contient aucune fiche signée pour {
 trust.product.summaryfailed = aucune fiche pour { $product } n’a pu être construite à partir de ce registre.
 
 trust.product.summaryjournalcount = { $count ->
-    [one] ce registre contient { $count } fiche signée de la publication du journal solstone, version { $version }, publiée le { $date }.
-    [many] ce registre contient { $count } de fiches signées des publications du journal solstone, la plus récente étant la version { $version }, publiée le { $date }.
-   *[other] ce registre contient { $count } fiches signées des publications du journal solstone, la plus récente étant la version { $version }, publiée le { $date }.
+    [one] ce registre contient { $count } fiche signée de la publication du journal de solstone, version { $version }, publiée le { $date }.
+    [many] ce registre contient { $count } de fiches signées des publications du journal de solstone, la plus récente étant la version { $version }, publiée le { $date }.
+   *[other] ce registre contient { $count } fiches signées des publications du journal de solstone, la plus récente étant la version { $version }, publiée le { $date }.
 }
 
 trust.product.summarynov1v2unchecked = aucune fiche v1 n’est répertoriée pour { $product } ; le registre v2 n’a pas pu être vérifié.
