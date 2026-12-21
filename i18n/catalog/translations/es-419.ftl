@@ -90,6 +90,14 @@ trust.copy.thecommandexited2becauseitcouldntreaditsinp = el comando salió con 2
 
 trust.copy.thecommandexited2becausethepinnedrootcouldnt = el comando salió con 2 porque no se pudo leer la raíz anclada; la revisión no se hizo, lo que es distinto de una revisión fallida y no es evidencia sobre el índice.
 
+trust.copy.thecommandprintedacceptedandexited0theregist = el comando imprimió { $tok } y salió con 0: el índice que obtuviste coincide con lo que firmaron las claves que autoriza tu raíz anclada, los bytes de cada registro coinciden con su descripción firmada y ningún plazo de validez firmado había vencido cuando lo ejecutaste.
+
+trust.copy.thecommandprintedacceptedreleaserecordandexit = el comando imprimió { $tok } y salió con 0: el registro se verificó a través de tu raíz anclada, su firma pasó la revisión frente a una clave autorizada y cada archivo que nombra se obtuvo y coincidió con su longitud registrada y su { $tok2 }.
+
+trust.copy.thecommandprintedrejectedwithareasonandexite1 = el comando imprimió { $tok } con un motivo y salió con 1; lee el motivo. "{ $tok2 }" significa que venció uno de los plazos de validez firmados de sol pbc (un hecho sobre la afirmación de sol pbc, no sobre la firma de ningún registro). "{ $tok3 }" o "{ $tok4 }" significa que no se pudo obtener un objeto y la revisión no se completó. "{ $tok5 }" apunta a un archivo en tu computadora, no al índice; "{ $tok6 }" significa que no se pudo leer o analizar un archivo; la línea de detalle nombra el campo, no siempre el archivo, así que en una primera ejecución revisa primero el archivo raíz que guardaste. cualquier otro motivo significa que lo que sirvió { $tok7 } no pasó la revisión.
+
+trust.copy.thecommandprintedrejectedwithareasonandexite2 = el comando imprimió { $tok } con un motivo y salió con 1; lee el motivo. { $tok2 } significa que el id de producto o la versión que escribiste no es un nombre válido; { $tok3 } significa que no existe ningún registro con ese id de producto y esa versión, lo que es un hueco en el índice, no evidencia sobre una publicación. un motivo sobre el almacén de confianza apunta a un archivo en tu computadora. un motivo sobre una obtención significa que no se pudo recuperar un archivo y la revisión no se completó. { $tok4 } significa lo mismo que en el método 2. cualquier otro motivo, con el comando tal como aparece aquí, significa que el índice, el registro o un archivo que nombra no pasó la revisión tal como se te sirvió.
+
 trust.copy.thedistributedfilesthemselvesarenthostedonthi = los archivos distribuidos en sí no están alojados en esta superficie de evidencia. sus nombres y resúmenes se declaran en el registro firmado de arriba. verifícalos calculando el hash del archivo que tienes y comparándolo con el resumen de aquí, no siguiendo un enlace.
 
 trust.copy.theproductsbelowaretheoneswevepublishedatle = los productos de abajo son aquellos de los que hemos publicado al menos un registro firmado. un producto que no está en la lista, o un hueco entre dos versiones registradas de un producto que sí está, no es evidencia de que no se haya publicado nada. significa que nuestro índice no tiene un registro para eso, lo cual es un hecho sobre nuestro índice, no sobre lo que distribuimos.
@@ -119,24 +127,24 @@ trust.copy.thev1chainofproductclosedatversionitishist = la cadena v1 de { $produ
 trust.copy.thev1chainrecordednoreleaseofsolstoneforwin = la cadena v1 no registró ninguna publicación de solstone para windows y está cerrada, así que nunca registrará una. cualquier registro de solstone para windows aparecerá bajo la raíz v2 y esta página lo mostrará.
 
 trust.copy.thev1releaserecordscountobjectsareboundinto = { $count ->
-     [one] los registros de publicación v1 ({ $count } objetos) están ligados a la raíz v2 por manifiestos firmados, y cada uno pasó la revisión cuando se construyó esta página.
-     [many] los registros de publicación v1 ({ $count } objetos) están ligados a la raíz v2 por manifiestos firmados, y cada uno pasó la revisión cuando se construyó esta página.
-    *[other] los registros de publicación v1 ({ $count } objetos) están ligados a la raíz v2 por manifiestos firmados, y cada uno pasó la revisión cuando se construyó esta página.
+    [one] los registros de publicación v1 ({ $count } objeto) están ligados a la raíz v2 por manifiestos firmados, y cada uno pasó la revisión cuando se construyó esta página.
+    [many] los registros de publicación v1 ({ $count } de objetos) están ligados a la raíz v2 por manifiestos firmados, y cada uno pasó la revisión cuando se construyó esta página.
+   *[other] los registros de publicación v1 ({ $count } objetos) están ligados a la raíz v2 por manifiestos firmados, y cada uno pasó la revisión cuando se construyó esta página.
 }
 
 trust.copy.thev1releaserecordsofproductscountobjectsare = { $count ->
-     [one] los registros de publicación v1 de { $products } ({ $count } objetos) están ligados a la raíz v2 por manifiestos firmados que pasaron la revisión cuando se construyó esta página; el resto de los registros de publicación v1 todavía no está ligado.
-     [many] los registros de publicación v1 de { $products } ({ $count } objetos) están ligados a la raíz v2 por manifiestos firmados que pasaron la revisión cuando se construyó esta página; el resto de los registros de publicación v1 todavía no está ligado.
-    *[other] los registros de publicación v1 de { $products } ({ $count } objetos) están ligados a la raíz v2 por manifiestos firmados que pasaron la revisión cuando se construyó esta página; el resto de los registros de publicación v1 todavía no está ligado.
+    [one] los registros de publicación v1 de { $products } ({ $count } objeto) están ligados a la raíz v2 por manifiestos firmados que pasaron la revisión cuando se construyó esta página; el resto de los registros de publicación v1 todavía no está ligado.
+    [many] los registros de publicación v1 de { $products } ({ $count } de objetos) están ligados a la raíz v2 por manifiestos firmados que pasaron la revisión cuando se construyó esta página; el resto de los registros de publicación v1 todavía no está ligado.
+   *[other] los registros de publicación v1 de { $products } ({ $count } objetos) están ligados a la raíz v2 por manifiestos firmados que pasaron la revisión cuando se construyó esta página; el resto de los registros de publicación v1 todavía no está ligado.
 }
 
 trust.copy.thev2registerdidnotverifywhenthispagewasbu = el índice v2 no se verificó cuando se construyó esta página ({ $reason }), así que aquí no se muestra nada de él. eso es una declaración sobre esta revisión, no sobre ningún registro.
 
 trust.copy.thisfiledescribesthev1chaininthev1chainsow = este archivo describe la cadena v1, con las palabras de la propia cadena v1, y se muestra exactamente como se publicó.
 
-trust.copy.thisisthesignedrecordofproductversionpublish1 = este es el registro firmado de { $product } { $version }, publicado el { $published_utc }. sol pbc lo firmó como válido hasta { $valid_until }; esa ventana ya venció, y la cadena v1 a la que pertenece este registro está cerrada, así que ningún registro v1 posterior la renueva. el registro y su firma siguen exactamente como se publicaron y se pueden verificar hoy.
+trust.copy.thisisthesignedrecordofproductversionpublish1 = este es el registro firmado de { $product } { $version }, publicado el { $published_utc }. el puntero de vigencia del producto, firmado por separado, fue válido hasta el { $valid_until }; esa ventana ya venció, y la cadena v1 a la que pertenece este registro está cerrada, así que ningún puntero v1 más reciente la renueva. el registro y su firma siguen exactamente como se publicaron y se pueden verificar hoy.
 
-trust.copy.thisisthesignedrecordofproductversionpublish2 = este es el registro firmado de { $product } { $version }, publicado el { $published_utc }. sol pbc lo firmó como válido hasta { $valid_until }; esa ventana ya venció, lo que refleja nuestra pausa de publicación, no un problema del registro en sí. el registro y su firma siguen exactamente como se publicaron y se pueden verificar hoy.
+trust.copy.thisisthesignedrecordofproductversionpublish2 = este es el registro firmado de { $product } { $version }, publicado el { $published_utc }. el puntero de vigencia del producto, firmado por separado, fue válido hasta el { $valid_until }; esa ventana ya venció, lo que refleja nuestra pausa de publicación, no un problema del registro en sí. el registro y su firma siguen exactamente como se publicaron y se pueden verificar hoy.
 
 trust.copy.thisisthev2releaserecordofproductversionsig = este es el registro v2 de la versión { $product } { $version }, firmado el { $issued_at }. indica los bytes finales exactos que sol pbc registró para esa versión: la url, la longitud y { $tok } de cada archivo. la vigencia declarada del índice llega hasta { $asserted_until }.
 
@@ -155,9 +163,9 @@ trust.copy.thisregisterholdsav2releaserecordofproductv1 = este índice guarda un
 trust.copy.thisregisterholdsav2releaserecordofproductv2 = este índice guarda un registro de publicación v2 de { $product } { $version }, firmado el { $issued_at }. la historia v1 de { $product } sigue abajo, sin cambios, y todavía se puede verificar con la clave v1.
 
 trust.copy.thisregisterholdscountsignedrecordforsolstone = { $count ->
-    [one] este índice contiene { $count } registro firmado de solstone para linux, versión { $version }, firmado el { $date }.
-    [many] este índice contiene { $count } de registros firmados de solstone para linux, versión { $version }, firmados el { $date }.
-   *[other] este índice contiene { $count } registros firmados de solstone para linux, versión { $version }, firmados el { $date }.
+    [one] este índice contiene { $count } registro firmado de la publicación de solstone para linux, versión { $version }, publicada el { $date }.
+    [many] este índice contiene { $count } de registros firmados de las publicaciones de solstone para linux, más recientemente la versión { $version }, publicada el { $date }.
+   *[other] este índice contiene { $count } registros firmados de las publicaciones de solstone para linux, más recientemente la versión { $version }, publicada el { $date }.
 }
 
 trust.copy.thisregisterholdsnosignedrecordsforsolstones = este índice no guarda registros firmados de la publicación de solstone para windows.
@@ -176,9 +184,89 @@ trust.copy.verifyreleasechecksonev2recorditwalksfromyo = verify-release revisa u
 
 trust.copy.wecouldntcompletethecheckusuallyanetworkora = no se pudo completar la revisión, por lo general por un problema de red o de disponibilidad de nuestro lado; eso es distinto de una revisión fallida y no es evidencia de que el registro sea incorrecto.
 
+trust.diag.artifactsmanifestsproofsmusteachbearrays = artifacts/manifests/proofs must each be arrays
+
+trust.diag.brokenchainlinkentrydeclaresprevsha256declare = broken chain link: entry declares prev_sha256={ $declared } but the actual previous entry hashes to { $actual }
+
+trust.diag.candidatewasnotalreadyinnormalizedformrefusin = candidate was not already in normalized form — refusing to link a URL that differs from what it will actually resolve to
+
+trust.diag.couldnotfetchthepinnedpublickey = could not fetch the pinned public key
+
+trust.diag.couldnotparseminisignkeyidfromthepublickey = could not parse minisign key id from the public-key file
+
+trust.diag.couldnotruntheverifiererror = could not run the verifier: { $error }
+
+trust.diag.credentialsnotallowedinarawlink = credentials not allowed in a raw link
+
+trust.diag.entrybodyisnotvalidjson = entry body is not valid JSON
+
+trust.diag.entryhasnoproductfield = entry has no product field
+
+trust.diag.entryhasnoversionfield = entry has no version field
+
+trust.diag.fragmentnotallowedinarawlink = fragment not allowed in a raw link
+
+trust.diag.hostmustbeexpectedgothost = host must be { $expected }, got { $host }
+
+trust.diag.minisignverificationfailederror = minisign verification failed: { $error }
+
+trust.diag.nocanonicalartifactrouteforproductproduct = no canonical artifact route for product { $product }
+
+trust.diag.nonasciivalueatpath = non-ASCII value at { $path }
+
+trust.diag.nondefaultportnotallowed = non-default port not allowed
+
+trust.diag.notaparseableurl = not a parseable URL
+
 trust.diag.operatordecision2026081218 = decisión del operador, 2026-08-12/18
 
 trust.diag.operatordecision2026081218publicationisdelib = decisión del operador, 2026-08-12/18: la publicación está en pausa de forma deliberada
+
+trust.diag.pathcontainsadoubledseparator = path contains a doubled separator
+
+trust.diag.pathcontainsanencodedseparatorordotsegmentam = path contains an encoded separator or dot-segment ambiguity
+
+trust.diag.pathmustnameonefiledirectlyunderprefix = path must name one file directly under { $prefix }
+
+trust.diag.pointerbodyisnotvalidjson = pointer body is not valid JSON
+
+trust.diag.pointerismissingarequiredfield = pointer is missing a required field
+
+trust.diag.prevmismatchcommentcommentbodybody = prev mismatch: comment={ $comment } body={ $body }
+
+trust.diag.prevsha256mustbeexactly64lowercasehexcharact = prev_sha256 must be exactly 64 lowercase hex characters
+
+trust.diag.prevversionfieldmissinguseemptystringatgenes = prev_version field missing (use empty string at genesis)
+
+trust.diag.productmismatchcommentcommentbodybody = product mismatch: comment={ $comment } body={ $body }
+
+trust.diag.publishedutcmustbeexactlyyyyymmddthhmmsszg = published_utc must be exactly YYYY-MM-DDTHH:MM:SSZ, got { $value }
+
+trust.diag.querystringnotallowedinarawlink = query string not allowed in a raw link
+
+trust.diag.schememustbehttpsgotscheme = scheme must be https, got { $scheme }
+
+trust.diag.seq1mustbegenesisprevsha256allzeroandprev = seq=1 must be genesis: prev_sha256 all-zero and prev_version empty
+
+trust.diag.seqmismatchcommentcommentbodybody = seq mismatch: comment={ $comment } body={ $body }
+
+trust.diag.seqmustbeapositiveintegergotvalue = seq must be a positive integer, got { $value }
+
+trust.diag.sha256mismatchcommentcommentbodybody = sha256 mismatch: comment={ $comment } body={ $body }
+
+trust.diag.signatureverifiedbutnotrustedcommentwasreturn = signature verified but no trusted comment was returned
+
+trust.diag.signedatvaliduntilmustbeexactlyyyyymmddthh = signed_at/valid_until must be exactly YYYY-MM-DDTHH:MM:SSZ
+
+trust.diag.thesignedfreshnesspointercouldnotbefetched = the signed freshness pointer could not be fetched
+
+trust.diag.thesignedfreshnesspointerdidnotverifydetail = the signed freshness pointer did not verify: { $detail }
+
+trust.diag.trustedcommentbindingfaileddetail = trusted-comment binding failed: { $detail }
+
+trust.diag.trustedcommentisnotav1entrycommentcomment = trusted comment is not a v1 entry comment: { $comment }
+
+trust.diag.versionmismatchcommentcommentbodybody = version mismatch: comment={ $comment } body={ $body }
 
 trust.evidence.linkcount = { $count ->
     [one] { $count } enlace exacto abajo
@@ -188,7 +276,7 @@ trust.evidence.linkcount = { $count ->
 
 trust.home.registerrow = { $state ->
     *[empty] publicación en pausa · no hay registros en este índice
-     [hasrecord] publicación en pausa · última publicación registrada { $version } (firmada el { $date })
+     [hasrecord] publicación en pausa · última publicación registrada { $version } (publicada el { $date })
 }
 
 trust.home.verifylead = { $lead ->
@@ -217,6 +305,10 @@ trust.page.aboutthisregister = sobre este índice
 
 trust.page.aboutthisregistertrustsolstoneapp = sobre este índice — trust.solstone.app
 
+trust.page.acceptedexit0 = { $tok }, salida 0
+
+trust.page.acceptedreleaserecordexit0 = { $tok }, salida 0
+
 trust.page.active = activa
 
 trust.page.algorithm = algoritmo
@@ -236,6 +328,7 @@ trust.page.chainposition = posición en la cadena
 trust.page.confidentialprocessingappliance = equipo de procesamiento confidencial
 
 trust.page.confidentialprocessingappliancerecord1630bf4pub = registro del equipo de procesamiento confidencial, 1630bf4: publicado
+
 trust.page.confidentialprocessingappliancerecord8bd8173pub = registro del equipo de procesamiento confidencial, 8bd8173: publicado
 
 trust.page.confidentialprocessingappliancerecord8e4291dpub = registro del equipo de procesamiento confidencial, 8e4291d: publicado
@@ -247,6 +340,8 @@ trust.page.confidentialprocessingwhitepaper = confidential processing in solston
 trust.page.couldnotrunexit2 = no se pudo ejecutar, salida 2
 
 trust.page.curlorfetchfails = curl o fetch falla
+
+trust.page.degraded = degradado
 
 trust.page.ed25519 = ed25519
 
@@ -294,11 +389,19 @@ trust.page.minisignsignatureovertheentry = firma minisign sobre la entrada
 
 trust.page.minisignsignatureoverthepointer = firma minisign sobre el puntero
 
+trust.page.missingsubject = falta el sujeto
+
 trust.page.mutablelatestpointer = puntero mutable más reciente
 
 trust.page.namesand = { $items }
 
+trust.page.namesitem = { $head }, { $tail }
+
+trust.page.namespair = { $first } y { $last }
+
 trust.page.nativeproofreceipts = recibos de prueba nativos
+
+trust.page.noevidenceobjectatname = no hay objeto de evidencia en { $name }
 
 trust.page.nopublishdate = sin fecha de publicación
 
@@ -310,7 +413,11 @@ trust.page.norecordatthisversiontrustsolstoneapp = sin registro en esta versión
 
 trust.page.norecordsinthisregister = sin registros en este índice
 
+trust.page.norecordwasconstructedforthisproduct = no se construyó ningún registro para este producto
+
 trust.page.notarawlink = no es un enlace en bruto
+
+trust.page.notcheckedbecausethetipentryitselfcouldnotb = no se revisó porque no se pudo construir la última entrada en sí
 
 trust.page.notfoundtrustsolstoneapp = no se encontró — trust.solstone.app
 
@@ -344,9 +451,15 @@ trust.page.recordedbytes = bytes registrados
 
 trust.page.recordproduct = producto del registro
 
+trust.page.rejectedexit11 = { $tok }, salida 1
+
+trust.page.rejectedexit12 = { $tok }, salida 1
+
 trust.page.releasemanifests = manifiestos de publicación
 
 trust.page.releaserecord = registro de publicación
+
+trust.page.retired = retirada
 
 trust.page.rootfilesha256 = sha256 del archivo de raíz
 
@@ -391,6 +504,8 @@ trust.page.softwarepublicationregistersummary = resumen del índice de publicaci
 trust.page.softwareregister = índice de software
 
 trust.page.softwaretrustsolstoneapp = software — trust.solstone.app
+
+trust.page.state = { $state }
 
 trust.page.status = estado
 
@@ -468,13 +583,80 @@ trust.page.whycoverageisstatednotimplied = por qué decimos qué cubre el índic
 
 trust.page.windows = windows
 
+trust.picker.browser = idioma del navegador
+
+trust.picker.current = idioma: { $language }
+
+trust.picker.label = idioma
+
+trust.product.recordunavailable = no se pudo revisar el registro de { $version } ({ $reason }). por eso aquí no se muestra nada de lo que afirma.
+
+trust.product.summaryempty = este índice no guarda registros firmados de { $product }.
+
+trust.product.summaryfailed = no se pudo construir ningún registro de { $product } a partir de este índice.
+
 trust.product.summaryjournalcount = { $count ->
-    [one] este índice contiene { $count } registro firmado del diario de solstone. el más reciente corresponde a la versión { $version }, firmada el { $date }.
-    [many] este índice contiene { $count } de registros firmados del diario de solstone. el más reciente corresponde a la versión { $version }, firmada el { $date }.
-   *[other] este índice contiene { $count } registros firmados del diario de solstone. el más reciente corresponde a la versión { $version }, firmada el { $date }.
+    [one] este índice contiene { $count } registro firmado de la publicación del diario de solstone, versión { $version }, publicada el { $date }.
+    [many] este índice contiene { $count } de registros firmados de las publicaciones del diario de solstone. el más reciente corresponde a la versión { $version }, publicada el { $date }.
+   *[other] este índice contiene { $count } registros firmados de las publicaciones del diario de solstone. el más reciente corresponde a la versión { $version }, publicada el { $date }.
 }
 
+trust.product.summarynov1v2unchecked = no hay ningún registro v1 listado para { $product }; no se pudo revisar el índice v2.
+
+trust.product.summarynovalidv2 = no hay ningún registro v1 listado para { $product }; consulta las entradas v2 abajo.
+
+trust.product.summarytipfailed = no se pudo construir el registro más reciente de { $product } a partir de este índice.
+
+trust.product.summarytipinvalid = el registro de { $product } ({ $version }) no pasó la verificación cuando se construyó esta página. mira el motivo abajo en verificación.
+
+trust.product.summarytipunavailable = no se pudo revisar el registro de { $product } ({ $version }) cuando se construyó esta página. mira el motivo abajo en verificación.
+
+trust.product.summaryv1failed = no se pudo construir un registro v1 de { $product } a partir de este índice.
+
+trust.product.versionsummaryfresh = este es el registro firmado de { $product } { $version }, publicado el { $published_utc }. el puntero de vigencia del producto, firmado por separado, es válido hasta el { $valid_until }. el registro y su firma se verificaron cuando se construyó esta página.
+
+trust.product.versionsummaryinvalid = esta entrada de { $product } { $version } no pasó la verificación cuando se construyó esta página. mira el motivo abajo en verificación.
+
+trust.product.versionsummaryunavailable = no se pudo revisar esta entrada de { $product } { $version } cuando se construyó esta página. mira el motivo abajo en verificación.
+
 trust.software.journalplatforms = el registro más reciente del diario, { $version }, nombra archivos para { $platforms }.
+
+trust.verify.accepted = { $tok }
+
+trust.verify.acceptedreleaserecordproductversion = { $tok } { $product } { $version }
+
+trust.verify.advisoriesbody = { $kind ->
+     [none] { $sp2 }advisories     none
+    *[list] { $sp2 }advisories     { $body }
+}
+
+trust.verify.detailline = { $sp2 }detail: { $detail }
+
+trust.verify.evaluatedat = { $sp2 }evaluated at   { $when }
+
+trust.verify.fetchedcountobjects = { $count ->
+     [one] { $sp2 }fetched { $count } object(s)
+     [many] { $sp2 }fetched { $count } object(s)
+    *[other] { $sp2 }fetched { $count } object(s)
+}
+
+trust.verify.fetchedcountobjectsbeforerejecting = { $count ->
+     [one] { $sp2 }fetched { $count } object(s) before rejecting
+     [many] { $sp2 }fetched { $count } object(s) before rejecting
+    *[other] { $sp2 }fetched { $count } object(s) before rejecting
+}
+
+trust.verify.fingerprintline = { $sp2 }fingerprint    { $fingerprint }
+
+trust.verify.rejectedlinkreason = { $tok } { $link }/{ $reason }
+
+trust.verify.rejectedreason = { $tok } { $reason }
+
+trust.verify.rolefailedreason = { $sp4 }{ $role } failed ({ $reason })
+
+trust.verify.rolestate = { $sp4 }{ $role } { $state }
+
+trust.verify.rolestatevversion = { $sp4 }{ $role } { $state } (v{ $version })
 
 trust.vocab.afiledidnotmatchitssigneddescription = un archivo no coincidió con su descripción firmada
 
@@ -526,6 +708,8 @@ trust.vocab.rebuild = reconstrucción
 
 trust.vocab.register = ▤ índice
 
+trust.vocab.releasetimeline = línea de tiempo de publicaciones
+
 trust.vocab.savetherawrootfilelinkedonkeysastufrootjs = guarda el archivo de raíz en bruto enlazado en /keys/ como tuf-root.json, byte por byte; esa copia guardada es tu ancla. antes de usarla, revísala contra el registro de testigos: encuentra la línea sha256 que nombra el signed.version de tu copia y haz coincidir su resumen con el sha256 de los bytes de tu copia; haz coincidir los ids de clave que tu copia enumera para su rol root con la línea de id de clave más cercana por encima de esa; después confirma que no aparece una línea de versión más alta, porque el registro de testigos conserva la línea de cada versión anterior mientras el ancla guarda solo una. después ejecuta:
 
 trust.vocab.signaturedidnotverify = la firma no se verificó
@@ -551,6 +735,8 @@ trust.vocab.solstonetransparencyverifyreleaseroottufrootj2 = { $cmd }{ $product 
 trust.vocab.solstonetransparencyverifyv2roottufrootjsonm = { $cmd }{ $metadata }{ $cmd2 }{ $targets }
 
 trust.vocab.thecheckersownsavedstatedidnotreadback = el estado guardado del propio verificador no se pudo volver a leer
+
+trust.vocab.thecheckreportedreason = la revisión informó "{ $reason }"
 
 trust.vocab.thejournal = el diario
 
@@ -597,154 +783,3 @@ trust.vocab.whatthev1recordsdonotprove = qué no demuestran los registros v1
 trust.vocab.whatthev1recordsprove = qué demuestran los registros v1
 
 trust.vocab.withthesamepinnedtufrootjsonnametherecordb = con el mismo tuf-root.json anclado, nombra el registro por su id de producto y su versión tal como aparecen en la ruta del registro, software/PRODUCT/VERSION, no por su nombre visible, después ejecuta:
-
-trust.copy.thecommandprintedacceptedandexited0theregist = el comando imprimió { $tok } y salió con 0: el índice que obtuviste coincide con lo que firmaron las claves que autoriza tu raíz anclada, los bytes de cada registro coinciden con su descripción firmada y ningún plazo de validez firmado había vencido cuando lo ejecutaste.
-
-trust.copy.thecommandprintedacceptedreleaserecordandexit = el comando imprimió { $tok } y salió con 0: el registro se verificó a través de tu raíz anclada, su firma pasó la revisión frente a una clave autorizada y cada archivo que nombra se obtuvo y coincidió con su longitud registrada y su { $tok2 }.
-
-trust.copy.thecommandprintedrejectedwithareasonandexite1 = el comando imprimió { $tok } con un motivo y salió con 1; lee el motivo. "{ $tok2 }" significa que venció uno de los plazos de validez firmados de sol pbc (un hecho sobre la afirmación de sol pbc, no sobre la firma de ningún registro). "{ $tok3 }" o "{ $tok4 }" significa que no se pudo obtener un objeto y la revisión no se completó. "{ $tok5 }" apunta a un archivo en tu computadora, no al índice; "{ $tok6 }" significa que no se pudo leer o analizar un archivo; la línea de detalle nombra el campo, no siempre el archivo, así que en una primera ejecución revisa primero el archivo raíz que guardaste. cualquier otro motivo significa que lo que sirvió { $tok7 } no pasó la revisión.
-
-trust.copy.thecommandprintedrejectedwithareasonandexite2 = el comando imprimió { $tok } con un motivo y salió con 1; lee el motivo. { $tok2 } significa que el id de producto o la versión que escribiste no es un nombre válido; { $tok3 } significa que no existe ningún registro con ese id de producto y esa versión, lo que es un hueco en el índice, no evidencia sobre una publicación. un motivo sobre el almacén de confianza apunta a un archivo en tu computadora. un motivo sobre una obtención significa que no se pudo recuperar un archivo y la revisión no se completó. { $tok4 } significa lo mismo que en el método 2. cualquier otro motivo, con el comando tal como aparece aquí, significa que el índice, el registro o un archivo que nombra no pasó la revisión tal como se te sirvió.
-
-trust.diag.artifactsmanifestsproofsmusteachbearrays = artifacts/manifests/proofs must each be arrays
-
-trust.diag.brokenchainlinkentrydeclaresprevsha256declare = broken chain link: entry declares prev_sha256={ $declared } but the actual previous entry hashes to { $actual }
-
-trust.diag.candidatewasnotalreadyinnormalizedformrefusin = candidate was not already in normalized form — refusing to link a URL that differs from what it will actually resolve to
-
-trust.diag.couldnotfetchthepinnedpublickey = could not fetch the pinned public key
-
-trust.diag.couldnotparseminisignkeyidfromthepublickey = could not parse minisign key id from the public-key file
-
-trust.diag.couldnotruntheverifiererror = could not run the verifier: { $error }
-
-trust.diag.credentialsnotallowedinarawlink = credentials not allowed in a raw link
-
-trust.diag.entrybodyisnotvalidjson = entry body is not valid JSON
-
-trust.diag.entryhasnoproductfield = entry has no product field
-
-trust.diag.entryhasnoversionfield = entry has no version field
-
-trust.diag.fragmentnotallowedinarawlink = fragment not allowed in a raw link
-
-trust.diag.hostmustbeexpectedgothost = host must be { $expected }, got { $host }
-
-trust.diag.minisignverificationfailederror = minisign verification failed: { $error }
-
-trust.diag.nocanonicalartifactrouteforproductproduct = no canonical artifact route for product { $product }
-
-trust.diag.nonasciivalueatpath = non-ASCII value at { $path }
-
-trust.diag.nondefaultportnotallowed = non-default port not allowed
-
-trust.diag.notaparseableurl = not a parseable URL
-
-trust.diag.pathcontainsadoubledseparator = path contains a doubled separator
-
-trust.diag.pathcontainsanencodedseparatorordotsegmentam = path contains an encoded separator or dot-segment ambiguity
-
-trust.diag.pathmustnameonefiledirectlyunderprefix = path must name one file directly under { $prefix }
-
-trust.diag.pointerbodyisnotvalidjson = pointer body is not valid JSON
-
-trust.diag.pointerismissingarequiredfield = pointer is missing a required field
-
-trust.diag.prevmismatchcommentcommentbodybody = prev mismatch: comment={ $comment } body={ $body }
-
-trust.diag.prevsha256mustbeexactly64lowercasehexcharact = prev_sha256 must be exactly 64 lowercase hex characters
-
-trust.diag.prevversionfieldmissinguseemptystringatgenes = prev_version field missing (use empty string at genesis)
-
-trust.diag.productmismatchcommentcommentbodybody = product mismatch: comment={ $comment } body={ $body }
-
-trust.diag.publishedutcmustbeexactlyyyyymmddthhmmsszg = published_utc must be exactly YYYY-MM-DDTHH:MM:SSZ, got { $value }
-
-trust.diag.querystringnotallowedinarawlink = query string not allowed in a raw link
-
-trust.diag.schememustbehttpsgotscheme = scheme must be https, got { $scheme }
-
-trust.diag.seq1mustbegenesisprevsha256allzeroandprev = seq=1 must be genesis: prev_sha256 all-zero and prev_version empty
-
-trust.diag.seqmismatchcommentcommentbodybody = seq mismatch: comment={ $comment } body={ $body }
-
-trust.diag.seqmustbeapositiveintegergotvalue = seq must be a positive integer, got { $value }
-
-trust.diag.sha256mismatchcommentcommentbodybody = sha256 mismatch: comment={ $comment } body={ $body }
-
-trust.diag.signatureverifiedbutnotrustedcommentwasreturn = signature verified but no trusted comment was returned
-
-trust.diag.signedatvaliduntilmustbeexactlyyyyymmddthh = signed_at/valid_until must be exactly YYYY-MM-DDTHH:MM:SSZ
-
-trust.diag.thesignedfreshnesspointercouldnotbefetched = the signed freshness pointer could not be fetched
-
-trust.diag.thesignedfreshnesspointerdidnotverifydetail = the signed freshness pointer did not verify: { $detail }
-
-trust.diag.trustedcommentbindingfaileddetail = trusted-comment binding failed: { $detail }
-
-trust.diag.trustedcommentisnotav1entrycommentcomment = trusted comment is not a v1 entry comment: { $comment }
-
-trust.diag.versionmismatchcommentcommentbodybody = version mismatch: comment={ $comment } body={ $body }
-
-trust.page.acceptedexit0 = { $tok }, salida 0
-
-trust.page.acceptedreleaserecordexit0 = { $tok }, salida 0
-
-trust.page.missingsubject = falta el sujeto
-
-trust.page.noevidenceobjectatname = no hay objeto de evidencia en { $name }
-
-trust.page.norecordwasconstructedforthisproduct = no se construyó ningún registro para este producto
-
-trust.page.notcheckedbecausethetipentryitselfcouldnotb = no se revisó porque no se pudo construir la última entrada en sí
-
-trust.page.rejectedexit11 = { $tok }, salida 1
-
-trust.page.rejectedexit12 = { $tok }, salida 1
-
-trust.page.state = { $state }
-
-trust.verify.accepted = { $tok }
-
-trust.verify.acceptedreleaserecordproductversion = { $tok } { $product } { $version }
-
-trust.verify.advisoriesbody = { $kind ->
-     [none] { $sp2 }advisories     none
-    *[list] { $sp2 }advisories     { $body }
-}
-
-trust.verify.detailline = { $sp2 }detail: { $detail }
-
-trust.verify.evaluatedat = { $sp2 }evaluated at   { $when }
-
-trust.verify.fetchedcountobjects = { $count ->
-     [one] { $sp2 }fetched { $count } object(s)
-     [many] { $sp2 }fetched { $count } object(s)
-    *[other] { $sp2 }fetched { $count } object(s)
-}
-
-trust.verify.fetchedcountobjectsbeforerejecting = { $count ->
-     [one] { $sp2 }fetched { $count } object(s) before rejecting
-     [many] { $sp2 }fetched { $count } object(s) before rejecting
-    *[other] { $sp2 }fetched { $count } object(s) before rejecting
-}
-
-trust.verify.fingerprintline = { $sp2 }fingerprint    { $fingerprint }
-
-trust.verify.rejectedlinkreason = { $tok } { $link }/{ $reason }
-
-trust.verify.rejectedreason = { $tok } { $reason }
-
-trust.verify.rolefailedreason = { $sp4 }{ $role } failed ({ $reason })
-
-trust.verify.rolestate = { $sp4 }{ $role } { $state }
-
-trust.verify.rolestatevversion = { $sp4 }{ $role } { $state } (v{ $version })
-
-trust.vocab.thecheckreportedreason = la revisión informó "{ $reason }"
-
-trust.picker.label = idioma
-
-trust.picker.current = idioma: { $language }
-
-trust.picker.browser = idioma del navegador

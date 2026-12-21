@@ -142,9 +142,9 @@ trust.copy.thev2registerdidnotverifywhenthispagewasbu = l'albo v2 non ha superat
 
 trust.copy.thisfiledescribesthev1chaininthev1chainsow = questo file descrive la catena v1, con le parole proprie della catena v1, ed è mostrato esattamente come pubblicato.
 
-trust.copy.thisisthesignedrecordofproductversionpublish1 = questo è il registro firmato di { $product } { $version }, pubblicato { $published_utc }. sol pbc l'ha firmato come valido fino a { $valid_until }; quella finestra è scaduta da allora, e la catena v1 a cui questo registro appartiene è chiusa, quindi nessun registro v1 successivo lo rinnova. il registro e la sua firma restano esattamente come pubblicati e restano verificabili oggi.
+trust.copy.thisisthesignedrecordofproductversionpublish1 = questo è il registro firmato di { $product } { $version }, pubblicato il { $published_utc }. il puntatore di attualità del prodotto, firmato separatamente, era valido fino al { $valid_until }; quella finestra è scaduta da allora, e la catena v1 a cui questo registro appartiene è chiusa, quindi nessun puntatore v1 più recente lo rinnova. il registro e la sua firma restano esattamente come pubblicati e restano verificabili oggi.
 
-trust.copy.thisisthesignedrecordofproductversionpublish2 = questo è il registro firmato di { $product } { $version }, pubblicato { $published_utc }. sol pbc l'ha firmato come valido fino a { $valid_until }; quella finestra è scaduta da allora, il che riflette la nostra pausa della pubblicazione, non un problema del registro stesso. il registro e la sua firma restano esattamente come pubblicati e restano verificabili oggi.
+trust.copy.thisisthesignedrecordofproductversionpublish2 = questo è il registro firmato di { $product } { $version }, pubblicato il { $published_utc }. il puntatore di attualità del prodotto, firmato separatamente, era valido fino al { $valid_until }; quella finestra è scaduta da allora, il che riflette la nostra pausa della pubblicazione, non un problema del registro stesso. il registro e la sua firma restano esattamente come pubblicati e restano verificabili oggi.
 
 trust.copy.thisisthev2releaserecordofproductversionsig = questo è il registro v2 della versione { $product } { $version }, firmato il { $issued_at }. indica i byte finali esatti che sol pbc ha registrato per questa versione: url, lunghezza e { $tok } di ogni file. l'albo è dichiarato aggiornato fino al { $asserted_until }.
 
@@ -163,9 +163,9 @@ trust.copy.thisregisterholdsav2releaserecordofproductv1 = questo albo contiene u
 trust.copy.thisregisterholdsav2releaserecordofproductv2 = questo albo contiene un registro di versione v2 di { $product } { $version }, firmato { $issued_at }. la cronologia v1 di { $product } resta sotto, invariata e ancora verificabile con la chiave v1.
 
 trust.copy.thisregisterholdscountsignedrecordforsolstone = { $count ->
-    [one] questo albo contiene { $count } registro firmato per la versione linux di solstone, versione { $version }, firmato il { $date }.
-    [many] questo albo contiene { $count } di registri firmati per la versione linux di solstone, versione { $version }, firmati il { $date }.
-   *[other] questo albo contiene { $count } registri firmati per la versione linux di solstone, versione { $version }, firmati il { $date }.
+    [one] questo albo contiene { $count } registro firmato per la versione linux di solstone, versione { $version }, pubblicata il { $date }.
+    [many] questo albo contiene { $count } di registri firmati per le versioni linux di solstone, più recentemente la versione { $version }, pubblicata il { $date }.
+   *[other] questo albo contiene { $count } registri firmati per le versioni linux di solstone, più recentemente la versione { $version }, pubblicata il { $date }.
 }
 
 trust.copy.thisregisterholdsnosignedrecordsforsolstones = questo albo non contiene registri firmati per la versione windows di solstone.
@@ -276,7 +276,7 @@ trust.evidence.linkcount = { $count ->
 
 trust.home.registerrow = { $state ->
     *[empty] pubblicazione in pausa · nessun registro in questo albo
-     [hasrecord] pubblicazione in pausa · versione più recente messa a registro { $version } (firmata il { $date })
+     [hasrecord] pubblicazione in pausa · versione più recente messa a registro { $version } (pubblicata il { $date })
 }
 
 trust.home.verifylead = { $lead ->
@@ -328,6 +328,7 @@ trust.page.chainposition = posizione nella catena
 trust.page.confidentialprocessingappliance = apparato di elaborazione confidenziale
 
 trust.page.confidentialprocessingappliancerecord1630bf4pub = registro dell'apparato di elaborazione confidenziale, 1630bf4: pubblicato
+
 trust.page.confidentialprocessingappliancerecord8bd8173pub = registro dell'apparato di elaborazione confidenziale, 8bd8173: pubblicato
 
 trust.page.confidentialprocessingappliancerecord8e4291dpub = registro dell'apparato di elaborazione confidenziale, 8e4291d: pubblicato
@@ -339,6 +340,8 @@ trust.page.confidentialprocessingwhitepaper = confidential processing in solston
 trust.page.couldnotrunexit2 = non è stato possibile eseguire, exit 2
 
 trust.page.curlorfetchfails = curl o fetch fallisce
+
+trust.page.degraded = degradato
 
 trust.page.ed25519 = ed25519
 
@@ -391,6 +394,10 @@ trust.page.missingsubject = soggetto mancante
 trust.page.mutablelatestpointer = puntatore mutabile all'ultimo
 
 trust.page.namesand = { $items }
+
+trust.page.namesitem = { $head }, { $tail }
+
+trust.page.namespair = { $first } e { $last }
 
 trust.page.nativeproofreceipts = ricevute di prova native
 
@@ -451,6 +458,8 @@ trust.page.rejectedexit12 = { $tok }, exit 1
 trust.page.releasemanifests = manifest delle versioni
 
 trust.page.releaserecord = registro di versione
+
+trust.page.retired = ritirata
 
 trust.page.rootfilesha256 = sha256 del file della radice
 
@@ -574,11 +583,41 @@ trust.page.whycoverageisstatednotimplied = perché la copertura è dichiarata, n
 
 trust.page.windows = windows
 
+trust.picker.browser = lingua del browser
+
+trust.picker.current = lingua: { $language }
+
+trust.picker.label = lingua
+
+trust.product.recordunavailable = non è stato possibile controllare il registro di { $version } ({ $reason }), quindi qui non è mostrato niente di ciò che afferma.
+
+trust.product.summaryempty = questo albo non contiene registri firmati per { $product }.
+
+trust.product.summaryfailed = non è stato possibile costruire alcun registro per { $product } da questo albo.
+
 trust.product.summaryjournalcount = { $count ->
-    [one] questo albo contiene { $count } registro firmato per la versione del diario di solstone, più di recente la versione { $version }, firmato il { $date }.
-    [many] questo albo contiene { $count } di registri firmati per la versione del diario di solstone, più di recente la versione { $version }, firmato il { $date }.
-   *[other] questo albo contiene { $count } registri firmati per la versione del diario di solstone, più di recente la versione { $version }, firmato il { $date }.
+    [one] questo albo contiene { $count } registro firmato per la versione del diario di solstone, versione { $version }, pubblicata il { $date }.
+    [many] questo albo contiene { $count } di registri firmati per le versioni del diario di solstone, più recentemente la versione { $version }, pubblicata il { $date }.
+   *[other] questo albo contiene { $count } registri firmati per le versioni del diario di solstone, più recentemente la versione { $version }, pubblicata il { $date }.
 }
+
+trust.product.summarynov1v2unchecked = non risulta alcun registro v1 per { $product }; non è stato possibile controllare l'albo v2.
+
+trust.product.summarynovalidv2 = non risulta alcun registro v1 per { $product }; vedi le voci v2 sotto.
+
+trust.product.summarytipfailed = non è stato possibile costruire il registro più recente per { $product } da questo albo.
+
+trust.product.summarytipinvalid = il registro di { $product } ({ $version }) non ha superato la verifica quando questa pagina è stata generata. vedi il motivo sotto in verifica.
+
+trust.product.summarytipunavailable = non è stato possibile controllare il registro di { $product } ({ $version }) quando questa pagina è stata generata. vedi il motivo sotto in verifica.
+
+trust.product.summaryv1failed = non è stato possibile costruire un registro v1 per { $product } da questo albo.
+
+trust.product.versionsummaryfresh = questo è il registro firmato di { $product } { $version }, pubblicato il { $published_utc }. il puntatore di attualità del prodotto, firmato separatamente, è valido fino al { $valid_until }. il registro e la sua firma hanno superato la verifica quando questa pagina è stata generata.
+
+trust.product.versionsummaryinvalid = questa voce per { $product } { $version } non ha superato la verifica quando questa pagina è stata generata. vedi il motivo sotto in verifica.
+
+trust.product.versionsummaryunavailable = non è stato possibile controllare questa voce per { $product } { $version } quando questa pagina è stata generata. vedi il motivo sotto in verifica.
 
 trust.software.journalplatforms = il registro più recente del diario, { $version }, nomina i file per { $platforms }.
 
@@ -669,6 +708,8 @@ trust.vocab.rebuild = ricostruzione
 
 trust.vocab.register = ▤ albo
 
+trust.vocab.releasetimeline = linea temporale delle versioni
+
 trust.vocab.savetherawrootfilelinkedonkeysastufrootjs = salva il file grezzo della radice collegato su /keys/ come tuf-root.json, byte per byte; quella copia salvata è il tuo pin. prima di usarla, controllala rispetto al registro dei testimoni: trova la riga sha256 che nomina il signed.version della tua copia e fai corrispondere il suo hash allo sha256 dei byte della tua copia; fai corrispondere gli id delle chiavi che la tua copia elenca per il suo ruolo root alla riga di id di chiave più vicina sopra quella; poi conferma che non compare nessuna riga di versione più alta, perché il registro dei testimoni conserva la riga di ogni versione precedente mentre il pin ne tiene una sola. poi esegui:
 
 trust.vocab.signaturedidnotverify = la firma non ha superato la verifica
@@ -742,9 +783,3 @@ trust.vocab.whatthev1recordsdonotprove = cosa non dimostrano i registri v1
 trust.vocab.whatthev1recordsprove = cosa dimostrano i registri v1
 
 trust.vocab.withthesamepinnedtufrootjsonnametherecordb = con lo stesso tuf-root.json fissato, nomina il registro in base al suo id di prodotto e alla sua versione come compaiono nel percorso del registro, software/PRODUCT/VERSION, non in base al suo nome visibile, poi esegui:
-
-trust.picker.label = lingua
-
-trust.picker.current = lingua: { $language }
-
-trust.picker.browser = lingua del browser

@@ -78,9 +78,9 @@ trust.copy.thatsolpbcssigningkeyattestedtheseexactartif = คีย์ลงล�
 
 trust.copy.thatsolstonehasneverbeenreleasedforwindows = solstone ไม่เคยออกบน windows
 
-trust.copy.thatthesourcecodewepointtoproducedtheseexac = ซอร์สโค้ดที่เราอ้างถึงสร้างไฟล์ที่ตรงกันทุกไบต์ (เราไม่ได้อ้างว่าสร้างซ้ำแล้วได้ไฟล์เดิม) หรือรุ่นนี้คือรุ่นที่ติดตั้งอยู่หรือดาวน์โหลดได้ในขณะนี้
-
 trust.copy.thattheseareallthejournalversionsweverelease = รุ่นของ journal ที่แสดงเป็นทุกรุ่นที่เราเผยแพร่ หรือรุ่นที่ระบุเป็นรุ่นที่คุณใช้อยู่
+
+trust.copy.thatthesourcecodewepointtoproducedtheseexac = ซอร์สโค้ดที่เราอ้างถึงสร้างไฟล์ที่ตรงกันทุกไบต์ (เราไม่ได้อ้างว่าสร้างซ้ำแล้วได้ไฟล์เดิม) หรือรุ่นนี้คือรุ่นที่ติดตั้งอยู่หรือดาวน์โหลดได้ในขณะนี้
 
 trust.copy.thatthisistheonlylinuxreleasewevemadeortha = รุ่นนี้เป็นรุ่นเดียวที่เราเคยเผยแพร่สำหรับ linux หรือเป็นรุ่นที่คุณใช้อยู่
 
@@ -100,11 +100,21 @@ trust.copy.thedistributedfilesthemselvesarenthostedonthi = เว็บไซต
 
 trust.copy.theproductsbelowaretheoneswevepublishedatle = ผลิตภัณฑ์ด้านล่างมีรายการข้อมูลที่เราลงลายเซ็นและเผยแพร่อย่างน้อย 1 รายการ ถ้าไม่มีชื่อผลิตภัณฑ์หรือมีช่องว่างระหว่างเวอร์ชันในทะเบียน ก็ใช้สรุปว่าไม่ได้เผยแพร่ไม่ได้ ทะเบียนของเราเพียงไม่มีรายการข้อมูลนั้น
 
+trust.copy.therearethreewaystocheckwhatisherev1record = ตรวจสอบข้อมูลที่นี่ได้ 3 วิธี ใช้ minisign กับคีย์ v1 เพื่อตรวจรายการ v1 ใช้ verify-v2 กับราก v2 ที่ตรึงไว้เพื่อตรวจทะเบียน v2 ทั้งหมด หรือใช้ verify-release เพื่อตรวจรายการ v2 ฉบับเดียว ซึ่งจะตรวจลายเซ็นของรายการเองและดึงไฟล์ที่รายการระบุ หน้าของแต่ละรายการบอกว่าอยู่ในสายโซ่ใด
+
 trust.copy.therecordforversiondidnotverifyreasonsonoth = ตรวจสอบรายการของ { $version } ไม่ผ่าน ({ $reason }) หน้านี้จึงไม่แสดงสิ่งที่รายการนั้นอ้าง
 
 trust.copy.therecordstateswhatitdoesanddoesnotprovebo = รายการระบุว่ายืนยันอะไรได้และยืนยันอะไรไม่ได้ รายการทั้งสองด้านล่างแสดงข้อความตรงตามรายการข้อมูลที่ลงลายเซ็นทุกคำ
 
 trust.copy.theregistermovesfromthev1tipprevtothefirst = ทะเบียนต่อจากรายการสุดท้ายของ v1 คือ { $prev } ไปยังรายการแรกของ v2 คือ { $next } เวอร์ชันระหว่างสองรายการนี้ไม่มีบันทึกที่นี่ ข้อมูลนี้บอกเพียงสิ่งที่มีในทะเบียน
+
+trust.copy.theresnorecordhereforthatversionthatisntevi = ไม่มีรายการของเวอร์ชันนี้ที่นี่ จึงสรุปไม่ได้ว่าไม่ได้เผยแพร่ ทะเบียนของเราเพียงไม่มีรายการที่ลงลายเซ็นสำหรับเวอร์ชันนี้
+
+trust.copy.theresnorecordhereforversionthechainrunsfro = ไม่มีรายการของ { $version } ที่นี่ สายโซ่ต่อจาก { $prev } ไปยัง { $next } ช่องว่างในทะเบียนนี้ใช้ยืนยันไม่ได้ว่า { $version } ไม่เคยเผยแพร่
+
+trust.copy.theresnothingatthisaddressheadbacktothetrus = ไม่มีข้อมูลที่ที่อยู่นี้ กลับไปหน้าหลักของหน้าความน่าเชื่อถือ หรือตรวจทะเบียนซอฟต์แวร์เพื่อหาผลิตภัณฑ์ที่ต้องการ
+
+trust.copy.theselinesarepublishedatmorethanonelocation = บรรทัดเหล่านี้เผยแพร่ในหลายตำแหน่งที่ sol pbc ควบคุมตามรายการด้านล่าง ใช้ตรวจเทียบรากที่คุณตรึงไว้แล้ว บรรทัดเหล่านี้เองใช้เป็นรากความเชื่อถือไม่ได้ ในบันทึกระบบของพยาน รากแต่ละเวอร์ชันเพิ่มบรรทัด sha256 หนึ่งบรรทัด บรรทัดรหัสคีย์ครอบคลุมทุกบรรทัด sha256 ถัดลงไปและจะปรากฏอีกครั้งเมื่อชุดคีย์เปลี่ยนเท่านั้น
 
 trust.copy.thesignaturechecksoutthisexactrecordmatchesw = ลายเซ็นผ่านการตรวจสอบ รายการนี้ตรงกับฉบับที่เราลงลายเซ็นและไม่ได้ถูกแก้ไข
 
@@ -124,21 +134,11 @@ trust.copy.thev1releaserecordsofproductscountobjectsare = { $count ->
 
 trust.copy.thev2registerdidnotverifywhenthispagewasbu = ตรวจสอบทะเบียน v2 ไม่ผ่านตอนสร้างหน้านี้ ({ $reason }) จึงไม่แสดงข้อมูลจากทะเบียนนั้น ข้อความนี้บอกผลการตรวจครั้งนี้เท่านั้น โดยไม่ได้ตัดสินรายการใด
 
-trust.copy.therearethreewaystocheckwhatisherev1record = ตรวจสอบข้อมูลที่นี่ได้ 3 วิธี ใช้ minisign กับคีย์ v1 เพื่อตรวจรายการ v1 ใช้ verify-v2 กับราก v2 ที่ตรึงไว้เพื่อตรวจทะเบียน v2 ทั้งหมด หรือใช้ verify-release เพื่อตรวจรายการ v2 ฉบับเดียว ซึ่งจะตรวจลายเซ็นของรายการเองและดึงไฟล์ที่รายการระบุ หน้าของแต่ละรายการบอกว่าอยู่ในสายโซ่ใด
-
-trust.copy.theresnorecordhereforthatversionthatisntevi = ไม่มีรายการของเวอร์ชันนี้ที่นี่ จึงสรุปไม่ได้ว่าไม่ได้เผยแพร่ ทะเบียนของเราเพียงไม่มีรายการที่ลงลายเซ็นสำหรับเวอร์ชันนี้
-
-trust.copy.theresnorecordhereforversionthechainrunsfro = ไม่มีรายการของ { $version } ที่นี่ สายโซ่ต่อจาก { $prev } ไปยัง { $next } ช่องว่างในทะเบียนนี้ใช้ยืนยันไม่ได้ว่า { $version } ไม่เคยเผยแพร่
-
-trust.copy.theresnothingatthisaddressheadbacktothetrus = ไม่มีข้อมูลที่ที่อยู่นี้ กลับไปหน้าหลักของหน้าความน่าเชื่อถือ หรือตรวจทะเบียนซอฟต์แวร์เพื่อหาผลิตภัณฑ์ที่ต้องการ
-
-trust.copy.theselinesarepublishedatmorethanonelocation = บรรทัดเหล่านี้เผยแพร่ในหลายตำแหน่งที่ sol pbc ควบคุมตามรายการด้านล่าง ใช้ตรวจเทียบรากที่คุณตรึงไว้แล้ว บรรทัดเหล่านี้เองใช้เป็นรากความเชื่อถือไม่ได้ ในบันทึกระบบของพยาน รากแต่ละเวอร์ชันเพิ่มบรรทัด sha256 หนึ่งบรรทัด บรรทัดรหัสคีย์ครอบคลุมทุกบรรทัด sha256 ถัดลงไปและจะปรากฏอีกครั้งเมื่อชุดคีย์เปลี่ยนเท่านั้น
-
 trust.copy.thisfiledescribesthev1chaininthev1chainsow = ไฟล์นี้อธิบายสายโซ่ v1 ด้วยข้อความจากสายโซ่นั้น และแสดงตรงตามที่เผยแพร่
 
-trust.copy.thisisthesignedrecordofproductversionpublish1 = นี่คือรายการที่ลงลายเซ็นของ { $product } { $version } เผยแพร่เมื่อ { $published_utc } sol pbc ลงลายเซ็นรับรองถึง { $valid_until } ช่วงเวลานั้นสิ้นสุดแล้ว และสายโซ่ v1 ที่รายการนี้อยู่ก็ปิดแล้ว จึงไม่มีรายการ v1 หลังจากนี้มาต่ออายุ รายการกับลายเซ็นยังคงตรงตามที่เผยแพร่และตรวจสอบได้ในวันนี้
+trust.copy.thisisthesignedrecordofproductversionpublish1 = นี่คือรายการที่ลงลายเซ็นของ { $product } { $version } เผยแพร่เมื่อ { $published_utc } ตัวชี้ความเป็นปัจจุบันที่ลงลายเซ็นแยกของผลิตภัณฑ์ใช้ได้ถึง { $valid_until } ช่วงเวลานั้นสิ้นสุดแล้ว และสายโซ่ v1 ที่รายการนี้อยู่ก็ปิดแล้ว จึงไม่มีตัวชี้ v1 ใหม่กว่านี้มาต่ออายุ รายการกับลายเซ็นยังคงตรงตามที่เผยแพร่และตรวจสอบได้ในวันนี้
 
-trust.copy.thisisthesignedrecordofproductversionpublish2 = นี่คือรายการที่ลงลายเซ็นของ { $product } { $version } เผยแพร่เมื่อ { $published_utc } sol pbc ลงลายเซ็นรับรองถึง { $valid_until } ช่วงเวลานั้นสิ้นสุดแล้วเพราะเราพักการเผยแพร่ รายการเองไม่ได้มีปัญหา รายการกับลายเซ็นยังคงตรงตามที่เผยแพร่และตรวจสอบได้ในวันนี้
+trust.copy.thisisthesignedrecordofproductversionpublish2 = นี่คือรายการที่ลงลายเซ็นของ { $product } { $version } เผยแพร่เมื่อ { $published_utc } ตัวชี้ความเป็นปัจจุบันที่ลงลายเซ็นแยกของผลิตภัณฑ์ใช้ได้ถึง { $valid_until } ช่วงเวลานั้นสิ้นสุดแล้วเพราะเราพักการเผยแพร่ รายการเองไม่ได้มีปัญหา รายการกับลายเซ็นยังคงตรงตามที่เผยแพร่และตรวจสอบได้ในวันนี้
 
 trust.copy.thisisthev2releaserecordofproductversionsig = นี่คือรายการข้อมูลการเผยแพร่ v2 ของ { $product } { $version } ลงลายเซ็นเมื่อ { $issued_at } ระบุไบต์ฉบับสุดท้ายที่ sol pbc บันทึกเป็นรุ่นนี้ โดยระบุ url ความยาว และ { $tok } ของแต่ละไฟล์ การยืนยันว่าทะเบียนเป็นปัจจุบันมีผลถึง { $asserted_until }
 
@@ -157,7 +157,7 @@ trust.copy.thisregisterholdsav2releaserecordofproductv1 = ทะเบียน�
 trust.copy.thisregisterholdsav2releaserecordofproductv2 = ทะเบียนนี้มีรายการข้อมูลการเผยแพร่ v2 ของ { $product } { $version } ลงลายเซ็นเมื่อ { $issued_at } ประวัติ v1 ของ { $product } ยังอยู่ด้านล่างตามเดิม และตรวจสอบได้ด้วยคีย์ v1
 
 trust.copy.thisregisterholdscountsignedrecordforsolstone = { $count ->
-    *[other] ทะเบียนนี้มีรายการที่ลงลายเซ็น { $count } รายการสำหรับ solstone บน linux เวอร์ชัน { $version } ลงลายเซ็นเมื่อ { $date }
+    *[other] ทะเบียนนี้มีรายการที่ลงลายเซ็น { $count } รายการสำหรับการเผยแพร่ solstone บน linux ล่าสุดคือเวอร์ชัน { $version } เผยแพร่เมื่อ { $date }
 }
 
 trust.copy.thisregisterholdsnosignedrecordsforsolstones = ทะเบียนนี้ไม่มีรายการที่ลงลายเซ็นสำหรับการเผยแพร่ solstone บน windows
@@ -266,7 +266,7 @@ trust.evidence.linkcount = { $count ->
 
 trust.home.registerrow = { $state ->
     *[empty] พักการเผยแพร่ · ไม่มีรายการในทะเบียนนี้
-    [hasrecord] พักการเผยแพร่ · รุ่นล่าสุดในทะเบียน { $version } (ลงลายเซ็นเมื่อ { $date })
+    [hasrecord] พักการเผยแพร่ · รุ่นล่าสุดในทะเบียน { $version } (เผยแพร่เมื่อ { $date })
 }
 
 trust.home.verifylead = { $lead ->
@@ -316,6 +316,7 @@ trust.page.chainposition = ตำแหน่งในสายโซ่
 trust.page.confidentialprocessingappliance = อุปกรณ์ confidential processing
 
 trust.page.confidentialprocessingappliancerecord1630bf4pub = รายการข้อมูลอุปกรณ์ confidential processing, 1630bf4: เผยแพร่แล้ว
+
 trust.page.confidentialprocessingappliancerecord8bd8173pub = รายการข้อมูลอุปกรณ์ confidential processing, 8bd8173: เผยแพร่แล้ว
 
 trust.page.confidentialprocessingappliancerecord8e4291dpub = รายการข้อมูลอุปกรณ์ confidential processing, 8e4291d: เผยแพร่แล้ว
@@ -327,6 +328,8 @@ trust.page.confidentialprocessingwhitepaper = confidential processing in solston
 trust.page.couldnotrunexit2 = เรียกใช้ไม่ได้ รหัสออก 2
 
 trust.page.curlorfetchfails = curl หรือ fetch ล้มเหลว
+
+trust.page.degraded = ใช้งานได้จำกัด
 
 trust.page.ed25519 = ed25519
 
@@ -350,9 +353,9 @@ trust.page.home = หน้าหลัก
 
 trust.page.immutableentry = รายการที่แก้ไขไม่ได้
 
-trust.page.issuetime = เวลาที่ออก
-
 trust.page.issuedat = ออกเมื่อ
+
+trust.page.issuetime = เวลาที่ออก
 
 trust.page.keys = คีย์
 
@@ -380,6 +383,10 @@ trust.page.mutablelatestpointer = ตัวชี้รุ่นล่าสุ�
 
 trust.page.namesand = { $items }
 
+trust.page.namesitem = { $head }, { $tail }
+
+trust.page.namespair = { $first } และ { $last }
+
 trust.page.nativeproofreceipts = หลักฐานการทดสอบแบบเนทีฟ
 
 trust.page.noevidenceobjectatname = ไม่มีออบเจ็กต์หลักฐานที่ { $name }
@@ -392,9 +399,9 @@ trust.page.norecordatthisversion = ไม่มีรายการของเ
 
 trust.page.norecordatthisversiontrustsolstoneapp = ไม่มีรายการของเวอร์ชันนี้ — trust.solstone.app
 
-trust.page.norecordwasconstructedforthisproduct = ไม่ได้สร้างรายการข้อมูลสำหรับผลิตภัณฑ์นี้
-
 trust.page.norecordsinthisregister = ไม่มีรายการในทะเบียนนี้
+
+trust.page.norecordwasconstructedforthisproduct = ไม่ได้สร้างรายการข้อมูลสำหรับผลิตภัณฑ์นี้
 
 trust.page.notarawlink = ไม่ใช่ลิงก์ข้อมูลดิบ
 
@@ -412,11 +419,11 @@ trust.page.policysha256 = sha256 ของนโยบาย
 
 trust.page.product = ผลิตภัณฑ์
 
+trust.page.products = ผลิตภัณฑ์
+
 trust.page.producttrustsolstoneapp = { $product } — { $tok }
 
 trust.page.productversiontrustsolstoneapp = { $product } { $version } — { $tok }
-
-trust.page.products = ผลิตภัณฑ์
 
 trust.page.rawevidence = หลักฐานดิบ
 
@@ -428,9 +435,9 @@ trust.page.readingtheresult = วิธีอ่านผล
 
 trust.page.record = รายการข้อมูล
 
-trust.page.recordproduct = ผลิตภัณฑ์ในรายการ
-
 trust.page.recordedbytes = ไบต์ที่บันทึกไว้
+
+trust.page.recordproduct = ผลิตภัณฑ์ในรายการ
 
 trust.page.rejectedexit11 = { $tok }, รหัสออก 1
 
@@ -439,6 +446,8 @@ trust.page.rejectedexit12 = { $tok }, รหัสออก 1
 trust.page.releasemanifests = แมนิเฟสต์รุ่น
 
 trust.page.releaserecord = รายการข้อมูลการเผยแพร่
+
+trust.page.retired = เลิกใช้งานแล้ว
 
 trust.page.rootfilesha256 = sha256 ของไฟล์ราก
 
@@ -560,9 +569,39 @@ trust.page.whycoverageisstatednotimplied = ทำไมต้องระบุ�
 
 trust.page.windows = windows
 
+trust.picker.browser = ภาษาของเบราว์เซอร์
+
+trust.picker.current = ภาษา: { $language }
+
+trust.picker.label = ภาษา
+
+trust.product.recordunavailable = ตรวจสอบรายการของ { $version } ไม่ได้ ({ $reason }) หน้านี้จึงไม่แสดงสิ่งที่รายการนั้นอ้าง
+
+trust.product.summaryempty = ทะเบียนนี้ไม่มีรายการที่ลงลายเซ็นสำหรับ { $product }
+
+trust.product.summaryfailed = สร้างรายการข้อมูลสำหรับ { $product } จากทะเบียนนี้ไม่ได้
+
 trust.product.summaryjournalcount = { $count ->
-    *[other] ทะเบียนนี้มีรายการที่ลงลายเซ็น { $count } รายการสำหรับการเผยแพร่ journal ของ solstone รุ่นล่าสุดในทะเบียนคือ { $version } ลงลายเซ็นเมื่อ { $date }
+    *[other] ทะเบียนนี้มีรายการที่ลงลายเซ็น { $count } รายการสำหรับการเผยแพร่ journal ของ solstone ล่าสุดคือเวอร์ชัน { $version } เผยแพร่เมื่อ { $date }
 }
+
+trust.product.summarynov1v2unchecked = ไม่มีรายการ v1 สำหรับ { $product } และตรวจสอบทะเบียน v2 ไม่ได้
+
+trust.product.summarynovalidv2 = ไม่มีรายการ v1 สำหรับ { $product } ดูรายการ v2 ด้านล่าง
+
+trust.product.summarytipfailed = สร้างรายการล่าสุดสำหรับ { $product } จากทะเบียนนี้ไม่ได้
+
+trust.product.summarytipinvalid = รายการของ { $product } ({ $version }) ตรวจสอบไม่ผ่านตอนสร้างหน้านี้ ดูเหตุผลได้ในส่วนการตรวจสอบด้านล่าง
+
+trust.product.summarytipunavailable = ตรวจสอบรายการของ { $product } ({ $version }) ไม่ได้ตอนสร้างหน้านี้ ดูเหตุผลได้ในส่วนการตรวจสอบด้านล่าง
+
+trust.product.summaryv1failed = สร้างรายการ v1 สำหรับ { $product } จากทะเบียนนี้ไม่ได้
+
+trust.product.versionsummaryfresh = นี่คือรายการที่ลงลายเซ็นของ { $product } { $version } เผยแพร่เมื่อ { $published_utc } ตัวชี้ความเป็นปัจจุบันที่ลงลายเซ็นแยกของผลิตภัณฑ์ใช้ได้ถึง { $valid_until } รายการและลายเซ็นผ่านการตรวจสอบตอนสร้างหน้านี้
+
+trust.product.versionsummaryinvalid = รายการนี้ของ { $product } { $version } ตรวจสอบไม่ผ่านตอนสร้างหน้านี้ ดูเหตุผลได้ในส่วนการตรวจสอบด้านล่าง
+
+trust.product.versionsummaryunavailable = ตรวจสอบรายการนี้ของ { $product } { $version } ไม่ได้ตอนสร้างหน้านี้ ดูเหตุผลได้ในส่วนการตรวจสอบด้านล่าง
 
 trust.software.journalplatforms = รายการล่าสุดของ journal คือ { $version } ระบุไฟล์สำหรับ { $platforms }
 
@@ -575,6 +614,10 @@ trust.verify.advisoriesbody = { $kind ->
     *[list] { $sp2 }advisories     { $body }
 }
 
+trust.verify.detailline = { $sp2 }detail: { $detail }
+
+trust.verify.evaluatedat = { $sp2 }evaluated at   { $when }
+
 trust.verify.fetchedcountobjects = { $count ->
     *[other] { $sp2 }fetched { $count } object(s)
 }
@@ -583,11 +626,15 @@ trust.verify.fetchedcountobjectsbeforerejecting = { $count ->
     *[other] { $sp2 }fetched { $count } object(s) before rejecting
 }
 
+trust.verify.fingerprintline = { $sp2 }fingerprint    { $fingerprint }
+
 trust.verify.rejectedlinkreason = { $tok } { $link }/{ $reason }
 
 trust.verify.rejectedreason = { $tok } { $reason }
 
 trust.verify.rolefailedreason = { $sp4 }{ $role } failed ({ $reason })
+
+trust.verify.rolestate = { $sp4 }{ $role } { $state }
 
 trust.verify.rolestatevversion = { $sp4 }{ $role } { $state } (v{ $version })
 
@@ -595,13 +642,13 @@ trust.vocab.afiledidnotmatchitssigneddescription = ไฟล์ไม่ตร�
 
 trust.vocab.afiledidnotparse = แยกวิเคราะห์ไฟล์ไม่ได้
 
-trust.vocab.asignaturedidnotcheckout = ลายเซ็นไม่ผ่านการตรวจสอบ
-
-trust.vocab.av1objectdidnotmatchthemanifest = ออบเจ็กต์ v1 ไม่ตรงกับแมนิเฟสต์
-
 trust.vocab.anolderversionwasservedthanonealreadyseen = ได้รับเวอร์ชันเก่ากว่าเวอร์ชันที่เคยได้รับแล้ว
 
+trust.vocab.asignaturedidnotcheckout = ลายเซ็นไม่ผ่านการตรวจสอบ
+
 trust.vocab.asserteduntil = ยืนยันไว้ถึง
+
+trust.vocab.av1objectdidnotmatchthemanifest = ออบเจ็กต์ v1 ไม่ตรงกับแมนิเฟสต์
 
 trust.vocab.couldnotbechecked = ตรวจสอบไม่ได้
 
@@ -641,6 +688,8 @@ trust.vocab.rebuild = สร้างใหม่
 
 trust.vocab.register = ▤ ทะเบียน
 
+trust.vocab.releasetimeline = ลำดับการเผยแพร่
+
 trust.vocab.savetherawrootfilelinkedonkeysastufrootjs = บันทึกไฟล์รากดิบที่ลิงก์จาก /keys/ เป็น tuf-root.json โดยคงทุกไบต์ไว้ ใช้สำเนานี้เป็นรากที่ตรึงไว้ ก่อนใช้ ให้เทียบกับบันทึกระบบของพยาน ค้นหาบรรทัด sha256 ที่ระบุ signed.version ของสำเนา แล้วเทียบค่าแฮชกับ sha256 ที่คำนวณจากไบต์ในสำเนา เทียบรหัสคีย์ที่สำเนาระบุสำหรับบทบาทรากกับบรรทัดรหัสคีย์ที่อยู่เหนือบรรทัดนั้นและใกล้ที่สุด จากนั้นตรวจว่าไม่มีบรรทัดที่ระบุเวอร์ชันสูงกว่า เพราะบันทึกระบบเก็บทุกบรรทัดของเวอร์ชันก่อนหน้า แต่รากที่ตรึงไว้มีเพียงเวอร์ชันเดียว แล้วรันคำสั่งนี้:
 
 trust.vocab.signaturedidnotverify = ลายเซ็นไม่ผ่านการตรวจสอบ
@@ -665,9 +714,9 @@ trust.vocab.solstonetransparencyverifyreleaseroottufrootj2 = { $cmd }{ $product 
 
 trust.vocab.solstonetransparencyverifyv2roottufrootjsonm = { $cmd }{ $metadata }{ $cmd2 }{ $targets }
 
-trust.vocab.thecheckreportedreason = การตรวจสอบรายงานว่า "{ $reason }"
-
 trust.vocab.thecheckersownsavedstatedidnotreadback = อ่านสถานะที่ตัวตรวจสอบบันทึกเองกลับมาไม่ได้
+
+trust.vocab.thecheckreportedreason = การตรวจสอบรายงานว่า "{ $reason }"
 
 trust.vocab.thejournal = journal
 
@@ -714,17 +763,3 @@ trust.vocab.whatthev1recordsdonotprove = สิ่งที่รายการ
 trust.vocab.whatthev1recordsprove = สิ่งที่รายการ v1 ยืนยันได้
 
 trust.vocab.withthesamepinnedtufrootjsonnametherecordb = ใช้ tuf-root.json ที่ตรึงไว้ฉบับเดิม ระบุรายการด้วยรหัสผลิตภัณฑ์และเวอร์ชันตามพาธของรายการ software/PRODUCT/VERSION โดยไม่ใช้ชื่อที่แสดง แล้วรันคำสั่งนี้:
-
-trust.verify.detailline = { $sp2 }detail: { $detail }
-
-trust.verify.evaluatedat = { $sp2 }evaluated at   { $when }
-
-trust.verify.fingerprintline = { $sp2 }fingerprint    { $fingerprint }
-
-trust.verify.rolestate = { $sp4 }{ $role } { $state }
-
-trust.picker.label = ภาษา
-
-trust.picker.current = ภาษา: { $language }
-
-trust.picker.browser = ภาษาของเบราว์เซอร์

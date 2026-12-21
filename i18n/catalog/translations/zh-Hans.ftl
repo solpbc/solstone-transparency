@@ -136,9 +136,9 @@ trust.copy.thev2registerdidnotverifywhenthispagewasbu = 构建此页面时 v2 �
 
 trust.copy.thisfiledescribesthev1chaininthev1chainsow = 此文件用 v1 链自己的措辞描述这条 v1 链，并按公布时的原样显示。
 
-trust.copy.thisisthesignedrecordofproductversionpublish1 = 这是 { $product } { $version } 的已签名记录，公布于 { $published_utc }。sol pbc 签名确认其有效期截至 { $valid_until }。该期限已过，而此记录所在的 v1 链已经关闭，因此不会有后续 v1 记录续期。记录和签名均保持公布时的原样，今天仍可验证。
+trust.copy.thisisthesignedrecordofproductversionpublish1 = 这是 { $product } { $version } 的已签名记录，公布于 { $published_utc }。该产品单独签名的时效指针有效期截至 { $valid_until }。该期限已过，而此记录所在的 v1 链已经关闭，因此不会有更新的 v1 指针续期。记录和签名均保持公布时的原样，今天仍可验证。
 
-trust.copy.thisisthesignedrecordofproductversionpublish2 = 这是 { $product } { $version } 的已签名记录，公布于 { $published_utc }。sol pbc 签名确认其有效期截至 { $valid_until }。该期限已过，原因是我们暂停了公布，并非记录本身有问题。记录和签名均保持公布时的原样，今天仍可验证。
+trust.copy.thisisthesignedrecordofproductversionpublish2 = 这是 { $product } { $version } 的已签名记录，公布于 { $published_utc }。该产品单独签名的时效指针有效期截至 { $valid_until }。该期限已过，原因是我们暂停了公布，并非记录本身有问题。记录和签名均保持公布时的原样，今天仍可验证。
 
 trust.copy.thisisthev2releaserecordofproductversionsig = 这是 { $product } { $version } 的 v2 发布记录，签名于 { $issued_at }。记录明确列出了 sol pbc 登记为此次发布的最终字节，包括每个文件的 url、长度和 { $tok }。登记册声明有效至 { $asserted_until }。
 
@@ -157,7 +157,7 @@ trust.copy.thisregisterholdsav2releaserecordofproductv1 = 此登记册保有一�
 trust.copy.thisregisterholdsav2releaserecordofproductv2 = 此登记册保有一条 { $product } { $version } 的 v2 发布记录，签名于 { $issued_at }。{ $product } 的 v1 历史留在下面，保持不变，仍然可以用 v1 密钥验证。
 
 trust.copy.thisregisterholdscountsignedrecordforsolstone = { $count ->
-    *[other] 此登记册保有 { $count } 条 solstone 的 linux 发布的已签名记录，版本 { $version }，签名于 { $date }。
+    *[other] 此登记册保有 { $count } 条 solstone 的 linux 发布的已签名记录，最近版本为 { $version }，公布于 { $date }。
 }
 
 trust.copy.thisregisterholdsnosignedrecordsforsolstones = 此登记册没有 solstone 的 windows 发布的已签名记录。
@@ -266,7 +266,7 @@ trust.evidence.linkcount = { $count ->
 
 trust.home.registerrow = { $state ->
     *[empty] 公布已暂停 · 此登记册中无记录
-     [hasrecord] 公布已暂停 · 最近记录的发布 { $version }（签名于 { $date }）
+     [hasrecord] 公布已暂停 · 最近记录的发布 { $version }（公布于 { $date }）
 }
 
 trust.home.verifylead = { $lead ->
@@ -316,6 +316,7 @@ trust.page.chainposition = 链上位置
 trust.page.confidentialprocessingappliance = confidential processing 设备
 
 trust.page.confidentialprocessingappliancerecord1630bf4pub = confidential processing 设备记录，1630bf4：已公布
+
 trust.page.confidentialprocessingappliancerecord8bd8173pub = confidential processing 设备记录，8bd8173：已公布
 
 trust.page.confidentialprocessingappliancerecord8e4291dpub = confidential processing 设备记录，8e4291d：已公布
@@ -327,6 +328,8 @@ trust.page.confidentialprocessingwhitepaper = solstone 里的 confidential proce
 trust.page.couldnotrunexit2 = 无法运行，退出码 2
 
 trust.page.curlorfetchfails = curl 或 fetch 失败
+
+trust.page.degraded = 降级
 
 trust.page.ed25519 = ed25519
 
@@ -379,6 +382,10 @@ trust.page.missingsubject = 缺少主题
 trust.page.mutablelatestpointer = 可变的最新指针
 
 trust.page.namesand = { $items }
+
+trust.page.namesitem = { $head }、{ $tail }
+
+trust.page.namespair = { $first } 和 { $last }
 
 trust.page.nativeproofreceipts = 原生证明回执
 
@@ -439,6 +446,8 @@ trust.page.rejectedexit12 = { $tok }，退出码 1
 trust.page.releasemanifests = 发布清单
 
 trust.page.releaserecord = 发布记录
+
+trust.page.retired = 已停用
 
 trust.page.rootfilesha256 = 根文件 sha256
 
@@ -560,9 +569,39 @@ trust.page.whycoverageisstatednotimplied = 为什么覆盖范围要写明，而�
 
 trust.page.windows = windows
 
+trust.picker.browser = 浏览器语言
+
+trust.picker.current = 语言：{ $language }
+
+trust.picker.label = 语言
+
+trust.product.recordunavailable = 未能检查 { $version } 的记录（{ $reason }），所以它声称的内容这里一律不显示。
+
+trust.product.summaryempty = 此登记册没有 { $product } 的已签名记录。
+
+trust.product.summaryfailed = 无法从此登记册构建 { $product } 的记录。
+
 trust.product.summaryjournalcount = { $count ->
-    *[other] 此登记册保有 { $count } 条 solstone 的 journal 发布的已签名记录，最近的版本是 { $version }，签名于 { $date }。
+    *[other] 此登记册保有 { $count } 条 solstone 的 journal 发布的已签名记录，最近版本为 { $version }，公布于 { $date }。
 }
+
+trust.product.summarynov1v2unchecked = 未列出 { $product } 的 v1 记录；未能检查 v2 登记册。
+
+trust.product.summarynovalidv2 = 未列出 { $product } 的 v1 记录；见下方的 v2 条目。
+
+trust.product.summarytipfailed = 无法从此登记册构建 { $product } 的最新记录。
+
+trust.product.summarytipinvalid = 构建此页面时 { $product }（{ $version }）的记录没有验证通过。原因见下方的验证。
+
+trust.product.summarytipunavailable = 构建此页面时未能检查 { $product }（{ $version }）的记录。原因见下方的验证。
+
+trust.product.summaryv1failed = 无法从此登记册构建 { $product } 的 v1 记录。
+
+trust.product.versionsummaryfresh = 这是 { $product } { $version } 的已签名记录，公布于 { $published_utc }。该产品单独签名的时效指针有效期截至 { $valid_until }。构建此页面时，记录及其签名均验证通过。
+
+trust.product.versionsummaryinvalid = 构建此页面时 { $product } { $version } 的此条目没有验证通过。原因见下方的验证。
+
+trust.product.versionsummaryunavailable = 构建此页面时未能检查 { $product } { $version } 的此条目。原因见下方的验证。
 
 trust.software.journalplatforms = journal 的最新记录 { $version } 列出了 { $platforms } 的文件。
 
@@ -649,6 +688,8 @@ trust.vocab.rebuild = 重建
 
 trust.vocab.register = ▤ 登记册
 
+trust.vocab.releasetimeline = 发布时间线
+
 trust.vocab.savetherawrootfilelinkedonkeysastufrootjs = 把 /keys/ 上链接的原始根文件按字节原样存成 tuf-root.json。这份存下的副本就是你的固定点。使用前先对照见证日志：找到写着你这份副本的 signed.version 的那一行 sha256，把它的摘要和你这份副本字节的 sha256 比对；把你这份副本为根角色列出的密钥 id，和那一行上方最近的密钥 id 行比对；再确认没有出现更高的版本行，因为日志保留每一个更早版本的行，而固定点只留一份。然后运行：
 
 trust.vocab.signaturedidnotverify = 签名没有验证通过
@@ -722,9 +763,3 @@ trust.vocab.whatthev1recordsdonotprove = v1 记录不证明什么
 trust.vocab.whatthev1recordsprove = v1 记录证明什么
 
 trust.vocab.withthesamepinnedtufrootjsonnametherecordb = 用同一份已固定的 tuf-root.json，按记录路径里的产品 id 和版本来点名这条记录，也就是 software/PRODUCT/VERSION，而不是用显示名称。然后运行：
-
-trust.picker.label = 语言
-
-trust.picker.current = 语言：{ $language }
-
-trust.picker.browser = 浏览器语言

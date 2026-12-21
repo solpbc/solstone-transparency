@@ -142,9 +142,9 @@ trust.copy.thev2registerdidnotverifywhenthispagewasbu = le registre v2 n’a pas
 
 trust.copy.thisfiledescribesthev1chaininthev1chainsow = ce fichier décrit la chaîne v1 dans ses propres termes et s’affiche exactement tel qu’il a été publié.
 
-trust.copy.thisisthesignedrecordofproductversionpublish1 = voici la fiche signée pour { $product } { $version }, publiée le { $published_utc }. sol pbc l’a signée avec une validité jusqu’au { $valid_until }. ce délai a expiré et la chaîne v1 à laquelle appartient la fiche est close, donc aucune fiche v1 ultérieure ne la renouvelle. la fiche et sa signature restent telles que publiées et sont toujours vérifiables.
+trust.copy.thisisthesignedrecordofproductversionpublish1 = voici la fiche signée pour { $product } { $version }, publiée le { $published_utc }. le pointeur d’actualité du produit, signé séparément, était valide jusqu’au { $valid_until }. ce délai a expiré et la chaîne v1 à laquelle appartient la fiche est close, donc aucun pointeur v1 plus récent ne la renouvelle. la fiche et sa signature restent telles que publiées et sont toujours vérifiables.
 
-trust.copy.thisisthesignedrecordofproductversionpublish2 = voici la fiche signée pour { $product } { $version }, publiée le { $published_utc }. sol pbc l’a signée avec une validité jusqu’au { $valid_until }. ce délai a expiré en raison de la suspension des publications. cela n’indique aucun problème avec la fiche elle-même. la fiche et sa signature restent telles que publiées et sont toujours vérifiables.
+trust.copy.thisisthesignedrecordofproductversionpublish2 = voici la fiche signée pour { $product } { $version }, publiée le { $published_utc }. le pointeur d’actualité du produit, signé séparément, était valide jusqu’au { $valid_until }. ce délai a expiré en raison de la suspension des publications. cela n’indique aucun problème avec la fiche elle-même. la fiche et sa signature restent telles que publiées et sont toujours vérifiables.
 
 trust.copy.thisisthev2releaserecordofproductversionsig = voici la fiche de publication v2 pour { $product } { $version }, signée le { $issued_at }. elle identifie exactement les octets définitifs consignés par sol pbc pour cette version : l’URL, la taille et le { $tok } de chaque fichier. le registre est déclaré à jour jusqu’au { $asserted_until }.
 
@@ -163,9 +163,9 @@ trust.copy.thisregisterholdsav2releaserecordofproductv1 = ce registre contient u
 trust.copy.thisregisterholdsav2releaserecordofproductv2 = ce registre contient une fiche de publication v2 pour { $product } { $version }, signée le { $issued_at }. l’historique v1 de { $product } reste ci-dessous, intact et toujours vérifiable avec la clé v1.
 
 trust.copy.thisregisterholdscountsignedrecordforsolstone = { $count ->
-    [one] ce registre contient { $count } fiche signée de solstone pour linux, version { $version }, signée le { $date }.
-    [many] ce registre contient { $count } de fiches signées de solstone pour linux, version { $version }, signées le { $date }.
-   *[other] ce registre contient { $count } fiches signées de solstone pour linux, version { $version }, signées le { $date }.
+    [one] ce registre contient { $count } fiche signée de la publication de solstone pour linux, version { $version }, publiée le { $date }.
+    [many] ce registre contient { $count } de fiches signées des publications de solstone pour linux, la plus récente étant la version { $version }, publiée le { $date }.
+   *[other] ce registre contient { $count } fiches signées des publications de solstone pour linux, la plus récente étant la version { $version }, publiée le { $date }.
 }
 
 trust.copy.thisregisterholdsnosignedrecordsforsolstones = ce registre ne contient aucune fiche signée pour la version windows de solstone.
@@ -276,7 +276,7 @@ trust.evidence.linkcount = { $count ->
 
 trust.home.registerrow = { $state ->
    *[empty] publication suspendue · aucune fiche dans ce registre
-    [hasrecord] publication suspendue · dernière version consignée { $version } (signature du { $date })
+    [hasrecord] publication suspendue · dernière version consignée { $version } (publiée le { $date })
 }
 
 trust.home.verifylead = { $lead ->
@@ -328,6 +328,7 @@ trust.page.chainposition = position dans la chaîne
 trust.page.confidentialprocessingappliance = appareil de traitement confidentiel
 
 trust.page.confidentialprocessingappliancerecord1630bf4pub = fiche de l’appareil de traitement confidentiel, 1630bf4 : publiée
+
 trust.page.confidentialprocessingappliancerecord8bd8173pub = fiche de l’appareil de traitement confidentiel, 8bd8173 : publiée
 
 trust.page.confidentialprocessingappliancerecord8e4291dpub = fiche de l’appareil de traitement confidentiel, 8e4291d : publiée
@@ -339,6 +340,8 @@ trust.page.confidentialprocessingwhitepaper = confidential processing in solston
 trust.page.couldnotrunexit2 = exécution impossible, code de sortie 2
 
 trust.page.curlorfetchfails = curl ou fetch échoue
+
+trust.page.degraded = dégradé
 
 trust.page.ed25519 = ed25519
 
@@ -391,6 +394,10 @@ trust.page.missingsubject = sujet manquant
 trust.page.mutablelatestpointer = pointeur modifiable vers la dernière version
 
 trust.page.namesand = { $items }
+
+trust.page.namesitem = { $head }, { $tail }
+
+trust.page.namespair = { $first } et { $last }
 
 trust.page.nativeproofreceipts = justificatifs de vérification native
 
@@ -451,6 +458,8 @@ trust.page.rejectedexit12 = { $tok }, code de sortie 1
 trust.page.releasemanifests = manifestes de publication
 
 trust.page.releaserecord = fiche de publication
+
+trust.page.retired = retirée
 
 trust.page.rootfilesha256 = sha256 du fichier de racine
 
@@ -574,11 +583,41 @@ trust.page.whycoverageisstatednotimplied = pourquoi la couverture est énoncée,
 
 trust.page.windows = windows
 
+trust.picker.browser = langue du navigateur
+
+trust.picker.current = langue : { $language }
+
+trust.picker.label = langue
+
+trust.product.recordunavailable = la fiche de la version { $version } n’a pas pu être vérifiée ({ $reason }). aucune de ses affirmations n’est donc affichée ici.
+
+trust.product.summaryempty = ce registre ne contient aucune fiche signée pour { $product }.
+
+trust.product.summaryfailed = aucune fiche pour { $product } n’a pu être construite à partir de ce registre.
+
 trust.product.summaryjournalcount = { $count ->
-    [one] ce registre contient { $count } fiche signée de publication du journal de solstone. la plus récente porte sur la version { $version } et a été signée le { $date }.
-    [many] ce registre contient { $count } de fiches signées de publication du journal de solstone. la plus récente porte sur la version { $version } et a été signée le { $date }.
-   *[other] ce registre contient { $count } fiches signées de publication du journal de solstone. la plus récente porte sur la version { $version } et a été signée le { $date }.
+    [one] ce registre contient { $count } fiche signée de la publication du journal solstone, version { $version }, publiée le { $date }.
+    [many] ce registre contient { $count } de fiches signées des publications du journal solstone, la plus récente étant la version { $version }, publiée le { $date }.
+   *[other] ce registre contient { $count } fiches signées des publications du journal solstone, la plus récente étant la version { $version }, publiée le { $date }.
 }
+
+trust.product.summarynov1v2unchecked = aucune fiche v1 n’est répertoriée pour { $product } ; le registre v2 n’a pas pu être vérifié.
+
+trust.product.summarynovalidv2 = aucune fiche v1 n’est répertoriée pour { $product } ; voir les entrées v2 ci-dessous.
+
+trust.product.summarytipfailed = la dernière fiche pour { $product } n’a pu être construite à partir de ce registre.
+
+trust.product.summarytipinvalid = la fiche pour { $product } ({ $version }) n’a pas passé la vérification à la génération de cette page. voir le motif ci-dessous dans vérification.
+
+trust.product.summarytipunavailable = la fiche pour { $product } ({ $version }) n’a pas pu être vérifiée à la génération de cette page. voir le motif ci-dessous dans vérification.
+
+trust.product.summaryv1failed = une fiche v1 pour { $product } n’a pu être construite à partir de ce registre.
+
+trust.product.versionsummaryfresh = voici la fiche signée pour { $product } { $version }, publiée le { $published_utc }. le pointeur d’actualité du produit, signé séparément, est valide jusqu’au { $valid_until }. la fiche et sa signature ont été vérifiées à la génération de cette page.
+
+trust.product.versionsummaryinvalid = cette entrée pour { $product } { $version } n’a pas passé la vérification à la génération de cette page. voir le motif ci-dessous dans vérification.
+
+trust.product.versionsummaryunavailable = cette entrée pour { $product } { $version } n’a pas pu être vérifiée à la génération de cette page. voir le motif ci-dessous dans vérification.
 
 trust.software.journalplatforms = la dernière fiche du journal, { $version }, désigne des fichiers pour { $platforms }.
 
@@ -669,6 +708,8 @@ trust.vocab.rebuild = reconstituer
 
 trust.vocab.register = ▤ registre
 
+trust.vocab.releasetimeline = chronologie des publications
+
 trust.vocab.savetherawrootfilelinkedonkeysastufrootjs = enregistre à l’identique le fichier de racine brut indiqué sur /keys/ sous le nom tuf-root.json. cette copie est ta racine épinglée. avant de l’utiliser, compare-la au registre des témoins : repère la ligne sha256 qui indique la valeur signed.version de ta copie et compare son empreinte au sha256 des octets de ta copie. compare les identifiants de clé que ta copie indique pour le rôle racine à la ligne d’identifiants de clé la plus proche au-dessus. vérifie enfin qu’aucune ligne ne porte de version supérieure : le registre conserve la ligne de chaque version antérieure, mais la copie épinglée n’en contient qu’une. lance ensuite la commande :
 
 trust.vocab.signaturedidnotverify = la signature n’a pas passé la vérification
@@ -742,9 +783,3 @@ trust.vocab.whatthev1recordsdonotprove = ce que les fiches v1 ne prouvent pas
 trust.vocab.whatthev1recordsprove = ce que les fiches v1 prouvent
 
 trust.vocab.withthesamepinnedtufrootjsonnametherecordb = avec le même tuf-root.json épinglé, désigne la fiche par l’identifiant du produit et la version tels qu’ils figurent dans son chemin software/PRODUCT/VERSION, sans utiliser son nom d’affichage. lance ensuite la commande :
-
-trust.picker.label = langue
-
-trust.picker.current = langue : { $language }
-
-trust.picker.browser = langue du navigateur

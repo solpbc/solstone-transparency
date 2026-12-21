@@ -139,9 +139,9 @@ trust.copy.thev2registerdidnotverifywhenthispagewasbu = इस पेज को 
 
 trust.copy.thisfiledescribesthev1chaininthev1chainsow = यह फ़ाइल v1 शृंखला का वर्णन उसी के शब्दों में करती है। इसे ठीक वैसे ही दिखाया गया है जैसे यह प्रकाशित हुई थी।
 
-trust.copy.thisisthesignedrecordofproductversionpublish1 = यह { $product } { $version } का हस्ताक्षरित रिकॉर्ड है। इसे { $published_utc } को प्रकाशित किया गया। sol pbc ने हस्ताक्षर करके इसे { $valid_until } तक वैध बताया था। वह अवधि बीत चुकी है और इस रिकॉर्ड की v1 शृंखला बंद है, इसलिए बाद का कोई v1 रिकॉर्ड इसकी वैधता नहीं बढ़ाता। रिकॉर्ड और हस्ताक्षर ठीक उसी रूप में हैं जिस रूप में वे प्रकाशित हुए थे, और आज भी सत्यापित किए जा सकते हैं।
+trust.copy.thisisthesignedrecordofproductversionpublish1 = यह { $product } { $version } का हस्ताक्षरित रिकॉर्ड है। इसे { $published_utc } को प्रकाशित किया गया। उत्पाद के ताज़ा होने का दावा करने वाला अलग से हस्ताक्षरित पॉइंटर { $valid_until } तक वैध था। वह अवधि बीत चुकी है और इस रिकॉर्ड की v1 शृंखला बंद है, इसलिए बाद का कोई नया v1 पॉइंटर इसकी वैधता नहीं बढ़ाता। रिकॉर्ड और हस्ताक्षर ठीक उसी रूप में हैं जिस रूप में वे प्रकाशित हुए थे, और आज भी सत्यापित किए जा सकते हैं।
 
-trust.copy.thisisthesignedrecordofproductversionpublish2 = यह { $product } { $version } का हस्ताक्षरित रिकॉर्ड है। इसे { $published_utc } को प्रकाशित किया गया। sol pbc ने हस्ताक्षर करके इसे { $valid_until } तक वैध बताया था। वह अवधि बीत चुकी है। इसकी वजह प्रकाशन का रुकना है। रिकॉर्ड में कोई समस्या नहीं है। रिकॉर्ड और हस्ताक्षर ठीक उसी रूप में हैं जिस रूप में वे प्रकाशित हुए थे, और आज भी सत्यापित किए जा सकते हैं।
+trust.copy.thisisthesignedrecordofproductversionpublish2 = यह { $product } { $version } का हस्ताक्षरित रिकॉर्ड है। इसे { $published_utc } को प्रकाशित किया गया। उत्पाद के ताज़ा होने का दावा करने वाला अलग से हस्ताक्षरित पॉइंटर { $valid_until } तक वैध था। वह अवधि बीत चुकी है। इसकी वजह प्रकाशन का रुकना है। रिकॉर्ड में कोई समस्या नहीं है। रिकॉर्ड और हस्ताक्षर ठीक उसी रूप में हैं जिस रूप में वे प्रकाशित हुए थे, और आज भी सत्यापित किए जा सकते हैं।
 
 trust.copy.thisisthev2releaserecordofproductversionsig = यह { $product } { $version } का v2 रिलीज़ रिकॉर्ड है। इस पर { $issued_at } को हस्ताक्षर हुए। इसमें ठीक वही अंतिम बाइट दर्ज हैं जिन्हें sol pbc ने इस रिलीज़ के रूप में दर्ज किया: हर फ़ाइल का URL, लंबाई और { $tok }। रजिस्टर के { $asserted_until } तक ताज़ा होने का दावा किया गया है।
 
@@ -160,8 +160,8 @@ trust.copy.thisregisterholdsav2releaserecordofproductv1 = इस रजिस्
 trust.copy.thisregisterholdsav2releaserecordofproductv2 = इस रजिस्टर में { $product } { $version } का v2 रिलीज़ रिकॉर्ड है। इस पर { $issued_at } को हस्ताक्षर हुए। { $product } का v1 इतिहास नीचे जस का तस है और इसे अब भी v1 कुंजी से सत्यापित किया जा सकता है।
 
 trust.copy.thisregisterholdscountsignedrecordforsolstone = { $count ->
-    [one] इस रजिस्टर में Linux के लिए solstone की रिलीज़ { $version } के हस्ताक्षरित रिकॉर्ड की संख्या { $count } है। हस्ताक्षर की तारीख { $date } है।
-   *[other] इस रजिस्टर में Linux के लिए solstone की रिलीज़ { $version } के हस्ताक्षरित रिकॉर्ड की संख्या { $count } है। हस्ताक्षर की तारीख { $date } है।
+    [one] इस रजिस्टर में Linux के लिए solstone की रिलीज़ का { $count } हस्ताक्षरित रिकॉर्ड है, संस्करण { $version }, प्रकाशित { $date }।
+   *[other] इस रजिस्टर में Linux के लिए solstone की रिलीज़ के { $count } हस्ताक्षरित रिकॉर्ड हैं, सबसे हालिया संस्करण { $version }, प्रकाशित { $date }।
 }
 
 trust.copy.thisregisterholdsnosignedrecordsforsolstones = इस रजिस्टर में Windows के लिए solstone की रिलीज़ के हस्ताक्षरित रिकॉर्ड नहीं हैं।
@@ -271,7 +271,7 @@ trust.evidence.linkcount = { $count ->
 
 trust.home.registerrow = { $state ->
    *[empty] प्रकाशन रुका है · इस रजिस्टर में कोई रिकॉर्ड नहीं है
-    [hasrecord] प्रकाशन रुका है · सबसे नई दर्ज रिलीज़ { $version } ({ $date } को हस्ताक्षर हुए)
+    [hasrecord] प्रकाशन रुका है · सबसे नई दर्ज रिलीज़ { $version } ({ $date } को प्रकाशित)
 }
 
 trust.home.verifylead =
@@ -323,6 +323,7 @@ trust.page.chainposition = शृंखला में जगह
 trust.page.confidentialprocessingappliance = गोपनीय प्रोसेसिंग का उपकरण
 
 trust.page.confidentialprocessingappliancerecord1630bf4pub = गोपनीय प्रोसेसिंग के उपकरण का रिकॉर्ड, 1630bf4: प्रकाशित
+
 trust.page.confidentialprocessingappliancerecord8bd8173pub = गोपनीय प्रोसेसिंग के उपकरण का रिकॉर्ड, 8bd8173: प्रकाशित
 
 trust.page.confidentialprocessingappliancerecord8e4291dpub = गोपनीय प्रोसेसिंग के उपकरण का रिकॉर्ड, 8e4291d: प्रकाशित
@@ -334,6 +335,8 @@ trust.page.confidentialprocessingwhitepaper = confidential processing in solston
 trust.page.couldnotrunexit2 = चल नहीं सका, एग्ज़िट कोड 2
 
 trust.page.curlorfetchfails = curl या fetch विफल
+
+trust.page.degraded = प्रभावित
 
 trust.page.ed25519 = ed25519
 
@@ -386,6 +389,10 @@ trust.page.missingsubject = विषय मौजूद नहीं
 trust.page.mutablelatestpointer = बदला जा सकने वाला नवीनतम पॉइंटर
 
 trust.page.namesand = { $items }
+
+trust.page.namesitem = { $head }, { $tail }
+
+trust.page.namespair = { $first } और { $last }
 
 trust.page.nativeproofreceipts = मूल जाँच की पुष्टियाँ
 
@@ -446,6 +453,8 @@ trust.page.rejectedexit12 = { $tok }, एग्ज़िट कोड 1
 trust.page.releasemanifests = रिलीज़ के मैनिफ़ेस्ट
 
 trust.page.releaserecord = रिलीज़ रिकॉर्ड
+
+trust.page.retired = निवृत्त
 
 trust.page.rootfilesha256 = रूट फ़ाइल का sha256
 
@@ -568,10 +577,40 @@ trust.page.whycoverageisstatednotimplied = कौन-से रिकॉर्�
 
 trust.page.windows = Windows
 
+trust.picker.browser = ब्राउज़र की भाषा
+
+trust.picker.current = भाषा: { $language }
+
+trust.picker.label = भाषा
+
+trust.product.recordunavailable = { $version } के रिकॉर्ड की जाँच नहीं हो सकी ({ $reason }), इसलिए इसके दावे यहाँ नहीं दिखाए गए हैं।
+
+trust.product.summaryempty = इस रजिस्टर में { $product } के हस्ताक्षरित रिकॉर्ड नहीं हैं।
+
+trust.product.summaryfailed = इस रजिस्टर से { $product } का कोई रिकॉर्ड तैयार नहीं हो सका।
+
 trust.product.summaryjournalcount = { $count ->
-    [one] इस रजिस्टर में solstone के जर्नल की रिलीज़ के हस्ताक्षरित रिकॉर्ड की संख्या { $count } है। सबसे नए रिकॉर्ड का वर्शन { $version } है। उस पर { $date } को हस्ताक्षर हुए।
-   *[other] इस रजिस्टर में solstone के जर्नल की रिलीज़ के हस्ताक्षरित रिकॉर्ड की संख्या { $count } है। सबसे नए रिकॉर्ड का वर्शन { $version } है। उस पर { $date } को हस्ताक्षर हुए।
+    [one] इस रजिस्टर में solstone के जर्नल रिलीज़ का { $count } हस्ताक्षरित रिकॉर्ड है, संस्करण { $version }, प्रकाशित { $date }।
+   *[other] इस रजिस्टर में solstone के जर्नल रिलीज़ के { $count } हस्ताक्षरित रिकॉर्ड हैं, सबसे हालिया संस्करण { $version }, प्रकाशित { $date }।
 }
+
+trust.product.summarynov1v2unchecked = { $product } के लिए कोई v1 रिकॉर्ड सूचीबद्ध नहीं है; v2 रजिस्टर की जाँच नहीं हो सकी।
+
+trust.product.summarynovalidv2 = { $product } के लिए कोई v1 रिकॉर्ड सूचीबद्ध नहीं है; नीचे दी गई v2 प्रविष्टियाँ देखें।
+
+trust.product.summarytipfailed = इस रजिस्टर से { $product } का सबसे नया रिकॉर्ड तैयार नहीं हो सका।
+
+trust.product.summarytipinvalid = इस पेज को बनाते समय { $product } ({ $version }) का रिकॉर्ड सत्यापित नहीं हुआ। वजह के लिए नीचे सत्यापन देखें।
+
+trust.product.summarytipunavailable = इस पेज को बनाते समय { $product } ({ $version }) के रिकॉर्ड की जाँच नहीं हो सकी। वजह के लिए नीचे सत्यापन देखें।
+
+trust.product.summaryv1failed = इस रजिस्टर से { $product } का एक v1 रिकॉर्ड तैयार नहीं हो सका।
+
+trust.product.versionsummaryfresh = यह { $product } { $version } का हस्ताक्षरित रिकॉर्ड है। इसे { $published_utc } को प्रकाशित किया गया। उत्पाद के ताज़ा होने का दावा करने वाला अलग से हस्ताक्षरित पॉइंटर { $valid_until } तक वैध है। इस पेज को बनाते समय रिकॉर्ड और उसके हस्ताक्षर सत्यापित हो गए थे।
+
+trust.product.versionsummaryinvalid = इस पेज को बनाते समय { $product } { $version } की यह प्रविष्टि सत्यापित नहीं हुई। वजह के लिए नीचे सत्यापन देखें।
+
+trust.product.versionsummaryunavailable = इस पेज को बनाते समय { $product } { $version } की इस प्रविष्टि की जाँच नहीं हो सकी। वजह के लिए नीचे सत्यापन देखें।
 
 trust.software.journalplatforms = जर्नल का सबसे नया रिकॉर्ड { $version } है। उसमें { $platforms } के लिए फ़ाइलें दर्ज हैं।
 
@@ -660,6 +699,8 @@ trust.vocab.rebuild = फिर से बनाएँ
 
 trust.vocab.register = ▤ रजिस्टर
 
+trust.vocab.releasetimeline = रिलीज़ का क्रम
+
 trust.vocab.savetherawrootfilelinkedonkeysastufrootjs = /keys/ पर लिंक की गई मूल रूट फ़ाइल को tuf-root.json नाम से सहेजें। हर बाइट जस का तस रखें। यही कॉपी आपका पिन है। इस्तेमाल से पहले इसे गवाह लॉग से मिलाएँ। अपनी कॉपी के signed.version वाली sha256 पंक्ति खोजें और उसका डाइजेस्ट अपनी कॉपी के बाइट के sha256 से मिलाएँ। कॉपी में root भूमिका के लिए दी कुंजी ID का मिलान उसके ठीक ऊपर की सबसे नज़दीकी कुंजी ID पंक्ति से करें। फिर पक्का करें कि उससे ऊँचे वर्शन की कोई पंक्ति नहीं है। लॉग हर पुराने वर्शन की पंक्ति रखता है, जबकि पिन में सिर्फ़ एक वर्शन है। फिर चलाएँ:
 
 trust.vocab.signaturedidnotverify = हस्ताक्षर सत्यापित नहीं हुआ
@@ -733,9 +774,3 @@ trust.vocab.whatthev1recordsdonotprove = v1 रिकॉर्ड से क्�
 trust.vocab.whatthev1recordsprove = v1 रिकॉर्ड से क्या साबित होता है
 
 trust.vocab.withthesamepinnedtufrootjsonnametherecordb = उसी पिन की गई tuf-root.json के साथ रिकॉर्ड का उत्पाद ID और वर्शन ठीक उसी तरह दें जैसे उसके पाथ software/PRODUCT/VERSION में हैं। दिखने वाला नाम न दें। फिर चलाएँ:
-
-trust.picker.label = भाषा
-
-trust.picker.current = भाषा: { $language }
-
-trust.picker.browser = ब्राउज़र की भाषा

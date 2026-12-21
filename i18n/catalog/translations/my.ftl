@@ -136,9 +136,9 @@ trust.copy.thev2registerdidnotverifywhenthispagewasbu = ဤစာမျက်န
 
 trust.copy.thisfiledescribesthev1chaininthev1chainsow = ဤဖိုင်က v1 ကွင်းဆက်ကို ၎င်း၏ မူရင်းစကားလုံးများနှင့် ရှင်းပြထားသည်။ ထုတ်ပြန်ခဲ့သည့်အတိုင်း ပြထားသည်။
 
-trust.copy.thisisthesignedrecordofproductversionpublish1 = { $published_utc } တွင် ထုတ်ပြန်ခဲ့သည့် { $product } { $version } ၏ လက်မှတ်ထိုးမှတ်တမ်း ဖြစ်သည်။ { $valid_until } အထိ အကျုံးဝင်သည်ဟု sol pbc က လက်မှတ်ထိုးထားသည်။ ထိုကာလက ကျော်လွန်ပြီး မှတ်တမ်းပါဝင်သည့် v1 ကွင်းဆက်ကိုလည်း ပိတ်ထားသဖြင့် နောက်ထပ် v1 မှတ်တမ်းနှင့် သက်တမ်းမတိုးတော့ပါ။ မှတ်တမ်းနှင့် လက်မှတ်က ထုတ်ပြန်ခဲ့သည့်အတိုင်း ရှိနေပြီး ယနေ့လည်း စစ်ဆေးအတည်ပြုနိုင်သည်။
+trust.copy.thisisthesignedrecordofproductversionpublish1 = { $published_utc } တွင် ထုတ်ပြန်ခဲ့သည့် { $product } { $version } ၏ လက်မှတ်ထိုးမှတ်တမ်း ဖြစ်သည်။ ထုတ်ကုန်၏ သီးခြား လက်မှတ်ထိုးထားသည့် လတ်ဆတ်မှု ညွှန်းချက်က { $valid_until } အထိ အကျုံးဝင်ခဲ့သည်။ ထိုကာလက ကျော်လွန်ပြီး မှတ်တမ်းပါဝင်သည့် v1 ကွင်းဆက်ကိုလည်း ပိတ်ထားသဖြင့် ပိုမိုသစ်လွင်သည့် v1 ညွှန်းချက်နှင့် သက်တမ်းမတိုးတော့ပါ။ မှတ်တမ်းနှင့် လက်မှတ်က ထုတ်ပြန်ခဲ့သည့်အတိုင်း ရှိနေပြီး ယနေ့လည်း စစ်ဆေးအတည်ပြုနိုင်သည်။
 
-trust.copy.thisisthesignedrecordofproductversionpublish2 = { $published_utc } တွင် ထုတ်ပြန်ခဲ့သည့် { $product } { $version } ၏ လက်မှတ်ထိုးမှတ်တမ်း ဖြစ်သည်။ { $valid_until } အထိ အကျုံးဝင်သည်ဟု sol pbc က လက်မှတ်ထိုးထားသည်။ ထိုကာလက ကျော်လွန်ပြီးပြီ။ ထုတ်ပြန်မှု ခဏရပ်ထားခြင်းကြောင့် ဖြစ်ပြီး မှတ်တမ်းကိုယ်တိုင်တွင် ပြဿနာရှိသောကြောင့် မဟုတ်ပါ။ မှတ်တမ်းနှင့် လက်မှတ်က ထုတ်ပြန်ခဲ့သည့်အတိုင်း ရှိနေပြီး ယနေ့လည်း စစ်ဆေးအတည်ပြုနိုင်သည်။
+trust.copy.thisisthesignedrecordofproductversionpublish2 = { $published_utc } တွင် ထုတ်ပြန်ခဲ့သည့် { $product } { $version } ၏ လက်မှတ်ထိုးမှတ်တမ်း ဖြစ်သည်။ ထုတ်ကုန်၏ သီးခြား လက်မှတ်ထိုးထားသည့် လတ်ဆတ်မှု ညွှန်းချက်က { $valid_until } အထိ အကျုံးဝင်ခဲ့သည်။ ထိုကာလက ကျော်လွန်ပြီးပြီ။ ထုတ်ပြန်မှု ခဏရပ်ထားခြင်းကြောင့် ဖြစ်ပြီး မှတ်တမ်းကိုယ်တိုင်တွင် ပြဿနာရှိသောကြောင့် မဟုတ်ပါ။ မှတ်တမ်းနှင့် လက်မှတ်က ထုတ်ပြန်ခဲ့သည့်အတိုင်း ရှိနေပြီး ယနေ့လည်း စစ်ဆေးအတည်ပြုနိုင်သည်။
 
 trust.copy.thisisthev2releaserecordofproductversionsig = { $issued_at } တွင် လက်မှတ်ထိုးခဲ့သည့် { $product } { $version } ဆိုင်ရာ v2 ထုတ်ဝေမှု မှတ်တမ်း ဖြစ်သည်။ ဤထုတ်ဝေမှုအဖြစ် sol pbc မှတ်တမ်းတင်ထားသည့် နောက်ဆုံးဘိုက် အတိအကျကို ဖော်ပြသည်။ ဖိုင်တစ်ခုစီ၏ url၊ အလျားနှင့် { $tok } ပါဝင်သည်။ မှတ်ပုံတင်စာရင်းသည် { $asserted_until } အထိ လတ်ဆတ်ကြောင်း အတည်ပြုဖော်ပြထားသည်။
 
@@ -157,7 +157,7 @@ trust.copy.thisregisterholdsav2releaserecordofproductv1 = ဤစာရင်း�
 trust.copy.thisregisterholdsav2releaserecordofproductv2 = ဤစာရင်းတွင် { $issued_at } တွင် လက်မှတ်ထိုးခဲ့သည့် { $product } { $version } ဆိုင်ရာ v2 ထုတ်ဝေမှု မှတ်တမ်း ရှိသည်။ { $product } ဆိုင်ရာ v1 သမိုင်းမှတ်တမ်းက အောက်တွင် မူလအတိုင်း ရှိနေပြီး v1 ကီးနှင့် စစ်ဆေးအတည်ပြုနိုင်ဆဲ ဖြစ်သည်။
 
 trust.copy.thisregisterholdscountsignedrecordforsolstone = { $count ->
-    *[other] ဤစာရင်းတွင် solstone ဆိုင်ရာ linux ထုတ်ဝေမှု ဗားရှင်း { $version } အတွက် { $date } တွင် လက်မှတ်ထိုးခဲ့သည့် မှတ်တမ်း { $count } ခု ရှိသည်။
+    *[other] ဤစာရင်းတွင် solstone ဆိုင်ရာ linux ထုတ်ဝေမှုများအတွက် လက်မှတ်ထိုးထားသည့် မှတ်တမ်း { $count } ခု ရှိပြီး နောက်ဆုံးမှာ ဗားရှင်း { $version } ({ $date } တွင် ထုတ်ပြန်) ဖြစ်သည်။
 }
 
 trust.copy.thisregisterholdsnosignedrecordsforsolstones = ဤစာရင်းတွင် solstone ဆိုင်ရာ windows ထုတ်ဝေမှုအတွက် လက်မှတ်ထိုးထားသည့် မှတ်တမ်း မရှိပါ။
@@ -266,7 +266,7 @@ trust.evidence.linkcount = { $count ->
 
 trust.home.registerrow = { $state ->
     *[empty] ထုတ်ပြန်မှု ရပ်ထားသည် · ဤစာရင်းတွင် မှတ်တမ်းမရှိ
-    [hasrecord] ထုတ်ပြန်မှု ရပ်ထားသည် · မှတ်တမ်းထဲရှိ နောက်ဆုံးထုတ်ဝေမှု { $version } ({ $date } တွင် လက်မှတ်ထိုး)
+    [hasrecord] ထုတ်ပြန်မှု ရပ်ထားသည် · မှတ်တမ်းထဲရှိ နောက်ဆုံးထုတ်ဝေမှု { $version } ({ $date } တွင် ထုတ်ပြန်)
 }
 
 trust.home.verifylead = { $lead ->
@@ -316,6 +316,7 @@ trust.page.chainposition = ကွင်းဆက်အတွင်း နေရ�
 trust.page.confidentialprocessingappliance = လျှို့ဝှက် စီမံလုပ်ဆောင်မှု စနစ်
 
 trust.page.confidentialprocessingappliancerecord1630bf4pub = လျှို့ဝှက် စီမံလုပ်ဆောင်မှု စနစ် မှတ်တမ်း၊ 1630bf4 ထုတ်ပြန်ပြီး
+
 trust.page.confidentialprocessingappliancerecord8bd8173pub = လျှို့ဝှက် စီမံလုပ်ဆောင်မှု စနစ် မှတ်တမ်း၊ 8bd8173 ထုတ်ပြန်ပြီး
 
 trust.page.confidentialprocessingappliancerecord8e4291dpub = လျှို့ဝှက် စီမံလုပ်ဆောင်မှု စနစ် မှတ်တမ်း၊ 8e4291d ထုတ်ပြန်ပြီး
@@ -327,6 +328,8 @@ trust.page.confidentialprocessingwhitepaper = confidential processing in solston
 trust.page.couldnotrunexit2 = မလုပ်ဆောင်နိုင်ပါ၊ ထွက်ကုဒ် 2
 
 trust.page.curlorfetchfails = curl သို့မဟုတ် ဖိုင်ရယူမှု မအောင်မြင်ပါ
+
+trust.page.degraded = ချို့ယွင်းနေသည်
 
 trust.page.ed25519 = ed25519
 
@@ -379,6 +382,10 @@ trust.page.missingsubject = စစ်ဆေးသည့်အရာ မရှိ
 trust.page.mutablelatestpointer = ပြောင်းလဲနိုင်သည့် နောက်ဆုံး ညွှန်းချက်
 
 trust.page.namesand = { $items }
+
+trust.page.namesitem = { $head }၊ { $tail }
+
+trust.page.namespair = { $first } နှင့် { $last }
 
 trust.page.nativeproofreceipts = စက်စနစ်သုံး စစ်ဆေးအထောက်အထားများ
 
@@ -439,6 +446,8 @@ trust.page.rejectedexit12 = { $tok }၊ ထွက်ကုဒ် 1
 trust.page.releasemanifests = ထုတ်ဝေမှု ဖိုင်စာရင်းများ
 
 trust.page.releaserecord = ထုတ်ဝေမှု မှတ်တမ်း
+
+trust.page.retired = ရပ်နားထားသည်
 
 trust.page.rootfilesha256 = အခြေခံအထောက်အထားဖိုင်၏ sha256
 
@@ -560,9 +569,39 @@ trust.page.whycoverageisstatednotimplied = အကျုံးဝင်သည့�
 
 trust.page.windows = windows
 
+trust.picker.browser = ဘရောက်ဇာ ဘာသာစကား
+
+trust.picker.current = ဘာသာစကား: { $language }
+
+trust.picker.label = ဘာသာစကား
+
+trust.product.recordunavailable = { $version } အတွက် မှတ်တမ်းကို စစ်ဆေး၍ မရခဲ့ပါ ({ $reason })။ ထို့ကြောင့် ၎င်းက ဖော်ပြထားသည်များကို ဤနေရာတွင် မပြပါ။
+
+trust.product.summaryempty = ဤစာရင်းတွင် { $product } အတွက် လက်မှတ်ထိုးထားသည့် မှတ်တမ်း မရှိပါ။
+
+trust.product.summaryfailed = ဤစာရင်းမှ { $product } အတွက် မှတ်တမ်း မတည်ဆောက်နိုင်ခဲ့ပါ။
+
 trust.product.summaryjournalcount = { $count ->
-    *[other] ဤစာရင်းတွင် solstone ၏ ဂျာနယ်ထုတ်ဝေမှုအတွက် လက်မှတ်ထိုးထားသည့် မှတ်တမ်း { $count } ခု ရှိသည်။ နောက်ဆုံးက ဗားရှင်း { $version } ဖြစ်ပြီး { $date } တွင် လက်မှတ်ထိုးခဲ့သည်။
+    *[other] ဤစာရင်းတွင် solstone ဂျာနယ် ထုတ်ဝေမှုများအတွက် လက်မှတ်ထိုးထားသည့် မှတ်တမ်း { $count } ခု ရှိပြီး နောက်ဆုံးမှာ ဗားရှင်း { $version } ({ $date } တွင် ထုတ်ပြန်) ဖြစ်သည်။
 }
+
+trust.product.summarynov1v2unchecked = { $product } အတွက် v1 မှတ်တမ်း မဖော်ပြထားပါ။ v2 မှတ်ပုံတင်စာရင်းကို စစ်ဆေး၍ မရခဲ့ပါ။
+
+trust.product.summarynovalidv2 = { $product } အတွက် v1 မှတ်တမ်း မဖော်ပြထားပါ။ အောက်ပါ v2 ထည့်သွင်းချက်များကို ကြည့်ပါ။
+
+trust.product.summarytipfailed = ဤစာရင်းမှ { $product } အတွက် နောက်ဆုံးမှတ်တမ်းကို မတည်ဆောက်နိုင်ခဲ့ပါ။
+
+trust.product.summarytipinvalid = ဤစာမျက်နှာ တည်ဆောက်ချိန်တွင် { $product } ({ $version }) အတွက် မှတ်တမ်းသည် စစ်ဆေးအတည်ပြုမှု မအောင်မြင်ခဲ့ပါ။ အကြောင်းရင်းကို အောက်ပါ စစ်ဆေးအတည်ပြုမှုတွင် ကြည့်ပါ။
+
+trust.product.summarytipunavailable = ဤစာမျက်နှာ တည်ဆောက်ချိန်တွင် { $product } ({ $version }) အတွက် မှတ်တမ်းကို စစ်ဆေး၍ မရခဲ့ပါ။ အကြောင်းရင်းကို အောက်ပါ စစ်ဆေးအတည်ပြုမှုတွင် ကြည့်ပါ။
+
+trust.product.summaryv1failed = ဤစာရင်းမှ { $product } အတွက် v1 မှတ်တမ်းတစ်ခု မတည်ဆောက်နိုင်ခဲ့ပါ။
+
+trust.product.versionsummaryfresh = { $published_utc } တွင် ထုတ်ပြန်ခဲ့သည့် { $product } { $version } ၏ လက်မှတ်ထိုးမှတ်တမ်း ဖြစ်သည်။ ထုတ်ကုန်၏ သီးခြား လက်မှတ်ထိုးထားသည့် လတ်ဆတ်မှု ညွှန်းချက်က { $valid_until } အထိ အကျုံးဝင်သည်။ ဤစာမျက်နှာ တည်ဆောက်ချိန်တွင် မှတ်တမ်းနှင့် ၎င်း၏ လက်မှတ်ကို စစ်ဆေးအတည်ပြုပြီး ဖြစ်သည်။
+
+trust.product.versionsummaryinvalid = ဤစာမျက်နှာ တည်ဆောက်ချိန်တွင် { $product } { $version } အတွက် ဤထည့်သွင်းချက်သည် စစ်ဆေးအတည်ပြုမှု မအောင်မြင်ခဲ့ပါ။ အကြောင်းရင်းကို အောက်ပါ စစ်ဆေးအတည်ပြုမှုတွင် ကြည့်ပါ။
+
+trust.product.versionsummaryunavailable = ဤစာမျက်နှာ တည်ဆောက်ချိန်တွင် { $product } { $version } အတွက် ဤထည့်သွင်းချက်ကို စစ်ဆေး၍ မရခဲ့ပါ။ အကြောင်းရင်းကို အောက်ပါ စစ်ဆေးအတည်ပြုမှုတွင် ကြည့်ပါ။
 
 trust.software.journalplatforms = ဂျာနယ်၏ နောက်ဆုံးမှတ်တမ်း { $version } က { $platforms } အတွက် ဖိုင်အမည်များကို ဖော်ပြသည်။
 
@@ -649,6 +688,8 @@ trust.vocab.rebuild = ပြန်တည်ဆောက်
 
 trust.vocab.register = ▤ မှတ်ပုံတင်စာရင်း
 
+trust.vocab.releasetimeline = ထုတ်ဝေမှု အချိန်စဉ်
+
 trust.vocab.savetherawrootfilelinkedonkeysastufrootjs = /keys/ တွင် လင့်ခ်ပေးထားသည့် မူရင်း အခြေခံအထောက်အထားဖိုင်ကို tuf-root.json အဖြစ် ဘိုက်တစ်လုံးမျှ မပြောင်းဘဲ သိမ်းဆည်းပါ။ ထိုမိတ္တူသည် တွယ်ထားမည့် ဖိုင် ဖြစ်သည်။ အသုံးမပြုမီ သက်သေမှတ်တမ်းနှင့် တိုက်စစ်ပါ။ မိတ္တူ၏ signed.version နှင့် ကိုက်ညီသည့် sha256 စာကြောင်းကို ရှာပြီး ၎င်း၏ ဟက်ရှ်တန်ဖိုးကို မိတ္တူထဲရှိ ဘိုက်များ၏ sha256 နှင့် တိုက်စစ်ပါ။ မိတ္တူက root အခန်းကဏ္ဍအတွက် ဖော်ပြထားသည့် ကီး ID များကို ထိုစာကြောင်းအပေါ်ရှိ အနီးဆုံး ကီး ID စာကြောင်းနှင့် တိုက်စစ်ပါ။ ဗားရှင်း ပိုမြင့်သည့် စာကြောင်း မရှိကြောင်းလည်း စစ်ဆေးပါ။ သက်သေမှတ်တမ်းတွင် ယခင် ဗားရှင်းတိုင်း၏ စာကြောင်း ရှိပြီး တွယ်ထားသည့်ဖိုင်တွင် ဗားရှင်းတစ်ခုသာ ပါဝင်သည်။ ထို့နောက် အောက်ပါကွန်မန်းကို လုပ်ဆောင်ပါ:
 
 trust.vocab.signaturedidnotverify = လက်မှတ် စစ်ဆေးမအောင်မြင်ပါ
@@ -722,9 +763,3 @@ trust.vocab.whatthev1recordsdonotprove = v1 မှတ်တမ်းများ
 trust.vocab.whatthev1recordsprove = v1 မှတ်တမ်းများက သက်သေပြသည့် အချက်များ
 
 trust.vocab.withthesamepinnedtufrootjsonnametherecordb = တွယ်ထားသည့် tuf-root.json ဖိုင်ကိုပင် သုံးပါ။ ပြထားသည့် အမည်အစား မှတ်တမ်း၏ software/PRODUCT/VERSION လမ်းကြောင်းထဲတွင် ပါဝင်သည့် ထုတ်ကုန် ID နှင့် ဗားရှင်းကို သုံး၍ မှတ်တမ်းကို သတ်မှတ်ပါ။ ထို့နောက် အောက်ပါကွန်မန်းကို လုပ်ဆောင်ပါ:
-
-trust.picker.label = ဘာသာစကား
-
-trust.picker.current = ဘာသာစကား: { $language }
-
-trust.picker.browser = ဘရောက်ဇာ ဘာသာစကား

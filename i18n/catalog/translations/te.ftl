@@ -126,22 +126,22 @@ trust.copy.thev1chainofproductclosedatversionitishist = { $product } యొక�
 trust.copy.thev1chainrecordednoreleaseofsolstoneforwin = v1 గొలుసు windows కోసం solstone రిలీజ్‌ను నమోదు చేయలేదు, అది ముగిసింది, కాబట్టి ఎప్పటికీ నమోదు చేయదు. windows కోసం solstone నమోదు ఏదైనా v2 రూట్ కింద కనిపిస్తుంది, ఈ పేజీ దాన్ని చూపిస్తుంది.
 
 trust.copy.thev1releaserecordscountobjectsareboundinto = { $count ->
-    [one] v1 రిలీజ్ నమోదులు ({ $count } ఆబ్జెక్ట్‌లు) సంతకం చేసిన మానిఫెస్ట్‌ల ద్వారా v2 రూట్‌లోకి బంధించబడ్డాయి, ఈ పేజీని బిల్డ్ చేసినప్పుడు వాటిలో ప్రతిదీ సరిపడింది.
-    *[other] v1 రిలీజ్ నమోదులు ({ $count } ఆబ్జెక్ట్‌లు) సంతకం చేసిన మానిఫెస్ట్‌ల ద్వారా v2 రూట్‌లోకి బంధించబడ్డాయి, ఈ పేజీని బిల్డ్ చేసినప్పుడు వాటిలో ప్రతిదీ సరిపడింది.
-    }
+    [one] v1 రిలీజ్ నమోదులు ({ $count } ఆబ్జెక్ట్) సంతకం చేసిన మానిఫెస్ట్‌ల ద్వారా v2 రూట్‌లోకి బంధించబడ్డాయి, ఈ పేజీని బిల్డ్ చేసినప్పుడు వాటిలో ప్రతిదీ సరిపడింది.
+   *[other] v1 రిలీజ్ నమోదులు ({ $count } ఆబ్జెక్ట్‌లు) సంతకం చేసిన మానిఫెస్ట్‌ల ద్వారా v2 రూట్‌లోకి బంధించబడ్డాయి, ఈ పేజీని బిల్డ్ చేసినప్పుడు వాటిలో ప్రతిదీ సరిపడింది.
+}
 
 trust.copy.thev1releaserecordsofproductscountobjectsare = { $count ->
-    [one] { $products } యొక్క v1 రిలీజ్ నమోదులు ({ $count } ఆబ్జెక్ట్‌లు) సంతకం చేసిన మానిఫెస్ట్‌ల ద్వారా v2 రూట్‌లోకి బంధించబడ్డాయి, ఆ మానిఫెస్ట్‌లు ఈ పేజీని బిల్డ్ చేసినప్పుడు సరిపడ్డాయి; మిగిలిన v1 రిలీజ్ నమోదులు ఇంకా బంధించబడలేదు.
-    *[other] { $products } యొక్క v1 రిలీజ్ నమోదులు ({ $count } ఆబ్జెక్ట్‌లు) సంతకం చేసిన మానిఫెస్ట్‌ల ద్వారా v2 రూట్‌లోకి బంధించబడ్డాయి, ఆ మానిఫెస్ట్‌లు ఈ పేజీని బిల్డ్ చేసినప్పుడు సరిపడ్డాయి; మిగిలిన v1 రిలీజ్ నమోదులు ఇంకా బంధించబడలేదు.
-    }
+    [one] { $products } యొక్క v1 రిలీజ్ నమోదులు ({ $count } ఆబ్జెక్ట్) సంతకం చేసిన మానిఫెస్ట్‌ల ద్వారా v2 రూట్‌లోకి బంధించబడ్డాయి, ఆ మానిఫెస్ట్‌లు ఈ పేజీని బిల్డ్ చేసినప్పుడు సరిపడ్డాయి; మిగిలిన v1 రిలీజ్ నమోదులు ఇంకా బంధించబడలేదు.
+   *[other] { $products } యొక్క v1 రిలీజ్ నమోదులు ({ $count } ఆబ్జెక్ట్‌లు) సంతకం చేసిన మానిఫెస్ట్‌ల ద్వారా v2 రూట్‌లోకి బంధించబడ్డాయి, ఆ మానిఫెస్ట్‌లు ఈ పేజీని బిల్డ్ చేసినప్పుడు సరిపడ్డాయి; మిగిలిన v1 రిలీజ్ నమోదులు ఇంకా బంధించబడలేదు.
+}
 
 trust.copy.thev2registerdidnotverifywhenthispagewasbu = ఈ పేజీని బిల్డ్ చేసినప్పుడు v2 రిజిస్టర్‌ను ధృవీకరించలేకపోయారు ({ $reason }). అందుకే దానిలోనిది ఏదీ ఇక్కడ చూపించలేదు. ఇది ఆ సరిచూపు గురించిన మాట మాత్రమే. ఏ నమోదు గురించీ కాదు.
 
 trust.copy.thisfiledescribesthev1chaininthev1chainsow = ఈ ఫైల్ v1 గొలుసును, v1 గొలుసు సొంత మాటల్లో, ప్రచురించినట్లే చూపిస్తుంది.
 
-trust.copy.thisisthesignedrecordofproductversionpublish1 = ఇది { $product } { $version } సంతకం చేసిన నమోదు. ప్రచురణ: { $published_utc }. { $valid_until } వరకు చెల్లుతుందని sol pbc సంతకం చేసింది. ఆ గడువు ముగిసింది. ఈ నమోదు ఉన్న v1 గొలుసు ముగిసింది కాబట్టి దాని గడువును పొడిగించే తదుపరి v1 నమోదు లేదు. నమోదు, సంతకం ప్రచురించినట్లే ఉన్నాయి. ఇప్పటికీ ధృవీకరించవచ్చు.
+trust.copy.thisisthesignedrecordofproductversionpublish1 = ఇది { $product } { $version } సంతకం చేసిన నమోదు. ప్రచురణ: { $published_utc }. ఉత్పత్తికి విడిగా సంతకం చేసిన తాజాదన పాయింటర్ { $valid_until } వరకు చెల్లుబాటు అయ్యేది. ఆ గడువు ముగిసింది. ఈ నమోదు ఉన్న v1 గొలుసు ముగిసింది కాబట్టి దాని గడువును పొడిగించే కొత్త v1 పాయింటర్ ఏదీ లేదు. నమోదు, సంతకం ప్రచురించినట్లే ఉన్నాయి. ఇప్పటికీ ధృవీకరించవచ్చు.
 
-trust.copy.thisisthesignedrecordofproductversionpublish2 = ఇది { $product } { $version } సంతకం చేసిన నమోదు, ప్రచురణ { $published_utc }. { $valid_until } వరకు చెల్లుతుందని sol pbc సంతకం చేసింది; ఆ కాలం ఇప్పుడు దాటిపోయింది, అది మా ప్రచురణ ఆపును చూపిస్తుంది, నమోదులో సమస్య కాదు. నమోదు మరియు దాని సంతకం ప్రచురించినట్లే ఉన్నాయి, ఈ రోజూ ధృవీకరించగలం.
+trust.copy.thisisthesignedrecordofproductversionpublish2 = ఇది { $product } { $version } సంతకం చేసిన నమోదు, ప్రచురణ { $published_utc }. ఉత్పత్తికి విడిగా సంతకం చేసిన తాజాదన పాయింటర్ { $valid_until } వరకు చెల్లుబాటు అయ్యేది; ఆ కాలం ఇప్పుడు దాటిపోయింది, అది మా ప్రచురణ ఆపును చూపిస్తుంది, నమోదులో సమస్య కాదు. నమోదు మరియు దాని సంతకం ప్రచురించినట్లే ఉన్నాయి, ఈ రోజూ ధృవీకరించగలం.
 
 trust.copy.thisisthev2releaserecordofproductversionsig = ఇది { $product } { $version } v2 రిలీజ్ నమోదు. సంతకం: { $issued_at }. ఈ రిలీజ్‌కు sol pbc నమోదు చేసిన ఖచ్చితమైన చివరి బైట్లను ఇది చూపిస్తుంది. ప్రతి ఫైల్‌కు url, పొడవు, { $tok } ఉంటాయి. రిజిస్టర్ { $asserted_until } వరకు తాజాగా ఉంటుందని ప్రకటించారు.
 
@@ -160,8 +160,8 @@ trust.copy.thisregisterholdsav2releaserecordofproductv1 = ఈ రిజిస్
 trust.copy.thisregisterholdsav2releaserecordofproductv2 = ఈ రిజిస్టర్‌లో { $product } { $version } v2 రిలీజ్ నమోదు ఉంది. సంతకం: { $issued_at }. { $product } v1 చరిత్ర కింద యథాతథంగా ఉంది. దాన్ని ఇప్పటికీ v1 కీతో ధృవీకరించవచ్చు.
 
 trust.copy.thisregisterholdscountsignedrecordforsolstone = { $count ->
-    [one] linux కోసం solstone వెర్షన్ { $version } రిలీజ్‌కు ఈ రిజిస్టర్‌లో { $count } సంతకం చేసిన నమోదు ఉంది. సంతకం: { $date }.
-   *[other] linux కోసం solstone వెర్షన్ { $version } రిలీజ్‌కు ఈ రిజిస్టర్‌లో { $count } సంతకం చేసిన నమోదులు ఉన్నాయి. సంతకం: { $date }.
+    [one] ఈ రిజిస్టర్‌లో linux కోసం solstone రిలీజ్‌కు { $count } సంతకం చేసిన నమోదు ఉంది, వెర్షన్ { $version }, ప్రచురణ { $date }.
+   *[other] ఈ రిజిస్టర్‌లో linux కోసం solstone రిలీజ్‌లకు { $count } సంతకం చేసిన నమోదులు ఉన్నాయి, తాజాది వెర్షన్ { $version }, ప్రచురణ { $date }.
 }
 
 trust.copy.thisregisterholdsnosignedrecordsforsolstones = ఈ రిజిస్టర్ solstone యొక్క windows రిలీజ్‌కు సంతకం చేసిన నమోదులను ఏవీ ఉంచదు.
@@ -271,8 +271,8 @@ trust.evidence.linkcount = { $count ->
 
 trust.home.registerrow = { $state ->
     *[empty] ప్రచురణ నిలిపివేయబడింది · ఈ రిజిస్టర్‌లో నమోదులు లేవు
-    [hasrecord] ప్రచురణ నిలిపివేయబడింది · చివరిగా నమోదు అయిన రిలీజ్ { $version } (సంతకం { $date })
-    }
+    [hasrecord] ప్రచురణ నిలిపివేయబడింది · చివరిగా నమోదు అయిన రిలీజ్ { $version } (ప్రచురణ { $date })
+}
 
 trust.home.verifylead = { $lead ->
    *[v1] నమోదును మీరే ఎలా ధృవీకరించాలి
@@ -322,6 +322,7 @@ trust.page.chainposition = గొలుసు స్థానం
 trust.page.confidentialprocessingappliance = కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ అప్లయన్స్
 
 trust.page.confidentialprocessingappliancerecord1630bf4pub = కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ అప్లయన్స్ నమోదు, 1630bf4: ప్రచురించబడింది
+
 trust.page.confidentialprocessingappliancerecord8bd8173pub = కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ అప్లయన్స్ నమోదు, 8bd8173: ప్రచురించబడింది
 
 trust.page.confidentialprocessingappliancerecord8e4291dpub = కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ అప్లయన్స్ నమోదు, 8e4291d: ప్రచురించబడింది
@@ -333,6 +334,8 @@ trust.page.confidentialprocessingwhitepaper = confidential processing in solston
 trust.page.couldnotrunexit2 = నడపడం సాధ్యం కాలేదు, exit 2
 
 trust.page.curlorfetchfails = curl లేదా fetch విఫలమైంది
+
+trust.page.degraded = పరిమిత స్థితి
 
 trust.page.ed25519 = ed25519
 
@@ -385,6 +388,10 @@ trust.page.missingsubject = విషయం లేదు
 trust.page.mutablelatestpointer = మార్చగలిగే చివరి పాయింటర్
 
 trust.page.namesand = { $items }
+
+trust.page.namesitem = { $head }, { $tail }
+
+trust.page.namespair = { $first } మరియు { $last }
 
 trust.page.nativeproofreceipts = స్థానిక రుజువు పత్రాలు
 
@@ -445,6 +452,8 @@ trust.page.rejectedexit12 = { $tok }, ఎగ్జిట్ 1
 trust.page.releasemanifests = రిలీజ్ మానిఫెస్ట్‌లు
 
 trust.page.releaserecord = రిలీజ్ నమోదు
+
+trust.page.retired = విరమించింది
 
 trust.page.rootfilesha256 = రూట్ ఫైల్ sha256
 
@@ -567,10 +576,40 @@ trust.page.whycoverageisstatednotimplied = రిజిస్టర్ పరి
 
 trust.page.windows = windows
 
+trust.picker.browser = బ్రౌజర్ భాష
+
+trust.picker.current = భాష: { $language }
+
+trust.picker.label = భాష
+
+trust.product.recordunavailable = { $version } నమోదును సరిచూడలేకపోయారు ({ $reason }). అందుకే అది చేసే వాదనలు ఏవీ ఇక్కడ చూపించలేదు.
+
+trust.product.summaryempty = ఈ రిజిస్టర్‌లో { $product } కోసం సంతకం చేసిన నమోదులు ఏవీ లేవు.
+
+trust.product.summaryfailed = ఈ రిజిస్టర్ నుండి { $product } కోసం ఏ నమోదునూ రూపొందించలేకపోయారు.
+
 trust.product.summaryjournalcount = { $count ->
-    [one] solstone జర్నల్ రిలీజ్‌కు ఈ రిజిస్టర్‌లో { $count } సంతకం చేసిన నమోదు ఉంది. తాజా వెర్షన్ { $version }. సంతకం: { $date }.
-   *[other] solstone జర్నల్ రిలీజ్‌కు ఈ రిజిస్టర్‌లో { $count } సంతకం చేసిన నమోదులు ఉన్నాయి. తాజా వెర్షన్ { $version }. సంతకం: { $date }.
+    [one] ఈ రిజిస్టర్‌లో solstone జర్నల్ రిలీజ్‌కు { $count } సంతకం చేసిన నమోదు ఉంది, వెర్షన్ { $version }, ప్రచురణ { $date }.
+   *[other] ఈ రిజిస్టర్‌లో solstone జర్నల్ రిలీజ్‌లకు { $count } సంతకం చేసిన నమోదులు ఉన్నాయి, తాజాది వెర్షన్ { $version }, ప్రచురణ { $date }.
 }
+
+trust.product.summarynov1v2unchecked = { $product } కోసం v1 నమోదు ఏదీ జాబితాలో లేదు; v2 రిజిస్టర్‌ను సరిచూడలేకపోయారు.
+
+trust.product.summarynovalidv2 = { $product } కోసం v1 నమోదు ఏదీ జాబితాలో లేదు; కింద ఉన్న v2 ఎంట్రీలను చూడండి.
+
+trust.product.summarytipfailed = ఈ రిజిస్టర్ నుండి { $product } తాజా నమోదును రూపొందించలేకపోయారు.
+
+trust.product.summarytipinvalid = ఈ పేజీని బిల్డ్ చేసినప్పుడు { $product } ({ $version }) నమోదు ధృవీకరణ విఫలమైంది. కారణం కోసం కింద ఉన్న ధృవీకరణ విభాగాన్ని చూడండి.
+
+trust.product.summarytipunavailable = ఈ పేజీని బిల్డ్ చేసినప్పుడు { $product } ({ $version }) నమోదును సరిచూడలేకపోయారు. కారణం కోసం కింద ఉన్న ధృవీకరణ విభాగాన్ని చూడండి.
+
+trust.product.summaryv1failed = ఈ రిజిస్టర్ నుండి { $product } కోసం ఒక v1 నమోదును రూపొందించలేకపోయారు.
+
+trust.product.versionsummaryfresh = ఇది { $product } { $version } సంతకం చేసిన నమోదు. ప్రచురణ: { $published_utc }. ఉత్పత్తికి విడిగా సంతకం చేసిన తాజాదన పాయింటర్ { $valid_until } వరకు చెల్లుతుంది. ఈ పేజీని బిల్డ్ చేసినప్పుడు నమోదు మరియు దాని సంతకం ధృవీకరించబడ్డాయి.
+
+trust.product.versionsummaryinvalid = ఈ పేజీని బిల్డ్ చేసినప్పుడు { $product } { $version } కోసం ఉన్న ఈ ఎంట్రీ ధృవీకరణ విఫలమైంది. కారణం కోసం కింద ఉన్న ధృవీకరణ విభాగాన్ని చూడండి.
+
+trust.product.versionsummaryunavailable = ఈ పేజీని బిల్డ్ చేసినప్పుడు { $product } { $version } కోసం ఉన్న ఈ ఎంట్రీని సరిచూడలేకపోయారు. కారణం కోసం కింద ఉన్న ధృవీకరణ విభాగాన్ని చూడండి.
 
 trust.software.journalplatforms = జర్నల్‌కు సంబంధించిన తాజా నమోదు { $version }. అందులో { $platforms } కోసం ఫైల్‌లు పేర్కొన్నారు.
 
@@ -662,6 +701,8 @@ trust.vocab.rebuild = పునర్నిర్మాణం
 
 trust.vocab.register = ▤ రిజిస్టర్
 
+trust.vocab.releasetimeline = రిలీజ్ కాలరేఖ
+
 trust.vocab.savetherawrootfilelinkedonkeysastufrootjs = /keys/లో లింక్ చేసిన అసలు రూట్ ఫైల్‌ను ఒక్క బైట్ కూడా మార్చకుండా tuf-root.json పేరుతో సేవ్ చేయండి. ఈ కాపీయే మీ పిన్. వాడే ముందు విట్నెస్ లాగ్‌తో సరిచూడండి. మీ కాపీలోని signed.version ఉన్న sha256 పంక్తిని వెతకండి. ఆ పంక్తిలోని డైజెస్ట్‌ను మీ కాపీ బైట్ల sha256తో పోల్చండి. మీ కాపీలో root పాత్ర కోసం ఇచ్చిన కీ idలను దాని పైన అతి దగ్గరగా ఉన్న కీ id పంక్తితో పోల్చండి. అంతకంటే ఎక్కువ వెర్షన్ ఉన్న పంక్తి లేదని నిర్ధారించండి. లాగ్‌లో పాత వెర్షన్‌ల పంక్తులన్నీ ఉంటాయి. పిన్‌లో ఒకే వెర్షన్ ఉంటుంది. తర్వాత ఈ కమాండ్‌ను నడపండి:
 
 trust.vocab.signaturedidnotverify = సంతకం ధృవీకరణ విఫలమైంది
@@ -735,9 +776,3 @@ trust.vocab.whatthev1recordsdonotprove = v1 నమోదులు ఏమి ర�
 trust.vocab.whatthev1recordsprove = v1 నమోదులు ఏమి రుజువు చేస్తాయి
 
 trust.vocab.withthesamepinnedtufrootjsonnametherecordb = అదే పిన్ చేసిన tuf-root.json వాడండి. నమోదును ఎంచుకోవడానికి దాని మార్గం software/PRODUCT/VERSIONలో ఉన్న ప్రాడక్ట్ id, వెర్షన్ ఇవ్వండి. తెరపై కనిపించే పేరు వాడవద్దు. తర్వాత ఈ కమాండ్‌ను నడపండి:
-
-trust.picker.label = భాష
-
-trust.picker.current = భాష: { $language }
-
-trust.picker.browser = బ్రౌజర్ భాష
