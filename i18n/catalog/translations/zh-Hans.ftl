@@ -266,7 +266,7 @@ trust.evidence.linkcount = { $count ->
 
 trust.home.registerrow = { $state ->
     *[empty] 公布已暂停 · 此登记册中无记录
-     [hasrecord] 公布已暂停 · 最近记录的发布 { $version }（公布于 { $date }）
+     [hasrecord] 公布已暂停 · 最新有记录的版本 { $version }（公布于 { $date }）
 }
 
 trust.home.verifylead = { $lead ->
@@ -329,7 +329,7 @@ trust.page.couldnotrunexit2 = 无法运行，退出码 2
 
 trust.page.curlorfetchfails = curl 或 fetch 失败
 
-trust.page.degraded = 降级
+trust.page.degraded = 已降级
 
 trust.page.ed25519 = ed25519
 
@@ -377,7 +377,7 @@ trust.page.minisignsignatureovertheentry = 覆盖条目的 minisign 签名
 
 trust.page.minisignsignatureoverthepointer = 覆盖指针的 minisign 签名
 
-trust.page.missingsubject = 缺少主题
+trust.page.missingsubject = 缺少记录对象
 
 trust.page.mutablelatestpointer = 可变的最新指针
 
@@ -495,7 +495,7 @@ trust.page.state = { $state }
 
 trust.page.status = 状态
 
-trust.page.subject = 主题
+trust.page.subject = 记录对象
 
 trust.page.targetpath = 目标路径
 
