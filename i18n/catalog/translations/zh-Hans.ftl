@@ -658,7 +658,7 @@ trust.vocab.evidencefreshness = 证据时效
 
 trust.vocab.expired = 已过期
 
-trust.vocab.fromanyreleasesrawevidencetabledownloadledger = 在任意一次发布的原始证据表里，下载 ledger-entry.json、ledger-entry.json.minisig，以及 /keys/ 上点名的已固定密钥文件。然后运行：
+trust.vocab.fromanyreleasesrawevidencetabledownloadledger = 在任意一次发布的原始证据表里，下载 ledger-entry.json、ledger-entry.json.minisig，以及 /keys/ 上列出的已固定密钥文件。然后运行：
 
 trust.vocab.itssigningkeyismarkedcompromisedinthepolicy = 它的签名密钥在策略里被标为已泄露
 
@@ -762,6 +762,6 @@ trust.vocab.whatthev1recordsdonotprove = v1 记录不证明什么
 
 trust.vocab.whatthev1recordsprove = v1 记录证明什么
 
-trust.vocab.withthesamepinnedtufrootjsonnametherecordb = 用同一份已固定的 tuf-root.json，按记录路径里的产品 id 和版本来点名这条记录，也就是 software/PRODUCT/VERSION，而不是用显示名称。然后运行：
+trust.vocab.withthesamepinnedtufrootjsonnametherecordb = 用同一份已固定的 tuf-root.json，按记录路径里的产品 id 和版本来指定这条记录，也就是 software/PRODUCT/VERSION，而不是用显示名称。然后运行：
 
 trust.diag.pointerdoesnotmatchtipdetail = the pointer does not name this release: { $detail }
