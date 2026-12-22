@@ -774,3 +774,5 @@ trust.vocab.whatthev1recordsdonotprove = v1 रिकॉर्ड से क्�
 trust.vocab.whatthev1recordsprove = v1 रिकॉर्ड से क्या साबित होता है
 
 trust.vocab.withthesamepinnedtufrootjsonnametherecordb = उसी पिन की गई tuf-root.json के साथ रिकॉर्ड का उत्पाद ID और वर्शन ठीक उसी तरह दें जैसे उसके पाथ software/PRODUCT/VERSION में हैं। दिखने वाला नाम न दें। फिर चलाएँ:
+
+trust.diag.pointerdoesnotmatchtipdetail = the pointer does not name this release: { $detail }

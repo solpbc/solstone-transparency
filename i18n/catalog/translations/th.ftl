@@ -763,3 +763,5 @@ trust.vocab.whatthev1recordsdonotprove = สิ่งที่รายการ
 trust.vocab.whatthev1recordsprove = สิ่งที่รายการ v1 ยืนยันได้
 
 trust.vocab.withthesamepinnedtufrootjsonnametherecordb = ใช้ tuf-root.json ที่ตรึงไว้ฉบับเดิม ระบุรายการด้วยรหัสผลิตภัณฑ์และเวอร์ชันตามพาธของรายการ software/PRODUCT/VERSION โดยไม่ใช้ชื่อที่แสดง แล้วรันคำสั่งนี้:
+
+trust.diag.pointerdoesnotmatchtipdetail = the pointer does not name this release: { $detail }

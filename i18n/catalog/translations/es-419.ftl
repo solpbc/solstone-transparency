@@ -783,3 +783,5 @@ trust.vocab.whatthev1recordsdonotprove = qué no demuestran los registros v1
 trust.vocab.whatthev1recordsprove = qué demuestran los registros v1
 
 trust.vocab.withthesamepinnedtufrootjsonnametherecordb = con el mismo tuf-root.json anclado, nombra el registro por su id de producto y su versión tal como aparecen en la ruta del registro, software/PRODUCT/VERSION, no por su nombre visible, después ejecuta:
+
+trust.diag.pointerdoesnotmatchtipdetail = the pointer does not name this release: { $detail }

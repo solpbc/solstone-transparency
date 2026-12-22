@@ -773,3 +773,5 @@ trust.vocab.whatthev1recordsdonotprove = was die v1-Datensätze nicht beweisen
 trust.vocab.whatthev1recordsprove = was die v1-Datensätze beweisen
 
 trust.vocab.withthesamepinnedtufrootjsonnametherecordb = mit derselben angehefteten tuf-root.json benenne den Datensatz nach seiner Produkt-ID und seiner Version, so wie sie im Pfad des Datensatzes stehen, software/PRODUCT/VERSION, nicht nach seinem Anzeigenamen, und führe dann aus:
+
+trust.diag.pointerdoesnotmatchtipdetail = the pointer does not name this release: { $detail }
