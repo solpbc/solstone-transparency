@@ -331,7 +331,7 @@ trust.page.couldnotrunexit2 = tidak dapat dijalankan, kode keluar 2
 
 trust.page.curlorfetchfails = curl atau fetch gagal
 
-trust.page.degraded = kinerja menurun
+trust.page.degraded = terganggu
 
 trust.page.ed25519 = ed25519
 
