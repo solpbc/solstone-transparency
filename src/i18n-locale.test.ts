@@ -108,8 +108,10 @@ describe("resolveLocale", () => {
 		expect(resolveLocale("es-Cyrl-MX", ALL_TEN)).toBe("en-US");
 		expect(resolveLocale("es-Cyrl-419", ALL_TEN)).toBe("en-US");
 		expect(resolveLocale("hi-Latn", ALL_TEN)).toBe("en-US");
-		expect(resolveLocale("pt", ["en-US", "pt-BR"])).toBe("en-US");
-		expect(resolveLocale("pt-PT", ["en-US", "pt-BR"])).toBe("en-US");
+		for (const tag of ["pt", "pt-BR", "pt-PT", "pt-AO", "pt-PT,en;q=0.8"]) {
+			expect(resolveLocale(tag, ["en-US", "pt-BR"])).toBe("pt-BR");
+		}
+		expect(resolveLocale("pt-Cyrl", ["en-US", "pt-BR"])).toBe("en-US");
 		expect(resolveLocale("en,de;q=0.8", ALL_TEN)).toBe("en-US");
 		expect(resolveLocale("en-GB,de;q=0.8", ALL_TEN)).toBe("en-US");
 		expect(resolveLocale("en-Cyrl,de;q=0.8", ALL_TEN)).toBe("de");

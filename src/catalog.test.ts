@@ -122,6 +122,7 @@ describe("catalog sync", () => {
 			"hi",
 			"it",
 			"my",
+			"pt-BR",
 			"te",
 			"th",
 			"zh-Hans",

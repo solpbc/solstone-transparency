@@ -65,6 +65,7 @@ const AUTONYMS: Readonly<Record<string, string>> = {
 	te: "తెలుగు",
 	th: "ไทย",
 	my: "မြန်မာ",
+	"pt-BR": "português (Brasil)",
 	"zh-Hans": "中文（简体）",
 };
 
@@ -126,6 +127,8 @@ export function hreflangFor(locale: string): string {
 	if (locale === SOURCE_LOCALE) return "en";
 	// Google Search Central does not accept UN M.49 macro-region codes in hreflang.
 	if (locale === "es-419") return "es";
+	// The one Portuguese edition serves Portuguese searches from any region.
+	if (locale === "pt-BR") return "pt";
 	return locale;
 }
 
