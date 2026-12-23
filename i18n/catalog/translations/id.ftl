@@ -38,17 +38,17 @@ trust.copy.amanifestbindingthev1releaserecordsintothev = manifes yang mengikat c
 
 trust.copy.arecordofproductversionwasexpectedbasisandi = catatan untuk { $product } { $version } diharapkan ada ({ $basis }) tetapi tidak ada di register ini. itu adalah kekosongan di register, bukan bukti tentang rilis tersebut.
 
-trust.copy.asignedvaliditywindowonthisregisterhadpassed = masa berlaku yang ditandatangani pada register ini sudah lewat per { $date }; catatan belum diperiksa ulang setelah tanggal tersebut. itu pernyataan tentang seberapa lama pernyataan sol pbc tersebut, bukan tentang tanda tangan catatan mana pun.
+trust.copy.asignedvaliditywindowonthisregisterhadpassed = masa berlaku yang ditandatangani pada register ini sudah lewat per { $date }; catatan belum diperiksa ulang setelah tanggal tersebut. itu menyangkut usia pernyataan sol pbc, bukan tanda tangan catatan mana pun.
 
 trust.copy.eachproductbelowshowswhetherithasasignedrec = setiap produk di bawah ini menunjukkan apakah produk tersebut memiliki catatan yang ditandatangani di register ini, v1 atau v2, dan setiap catatan mencantumkan file persis yang dicakupnya. aplikasi yang dikirim melalui toko aplikasi (iOS, Android) tidak memiliki URL artefak sol pbc dan tidak memiliki catatan di sini; itu adalah fakta tentang cara build tersebut dikirimkan, bukan pernyataan tentang build itu sendiri. produk yang tidak tercantum, atau versi tanpa catatan, bukan bukti bahwa tidak ada yang dirilis. itu berarti register ini tidak memiliki catatan untuknya.
 
-trust.copy.everyrecordonthissiteissignedandyoucanchec = setiap catatan di situs ini ditandatangani, dan Anda dapat memeriksa tanda tangan itu sendiri menggunakan kunci publik yang kami terbitkan di sampingnya. tanda tangan yang valid memberi tahu Anda bahwa catatan tersebut belum diubah sejak kami menandatanganinya; itu tidak memberi tahu Anda apa pun tentang apakah perangkat lunak itu sendiri aman atau berfungsi seperti yang dijelaskan.
+trust.copy.everyrecordonthissiteissignedandyoucanchec = setiap catatan di situs ini ditandatangani, dan Anda dapat memeriksa sendiri tanda tangan itu menggunakan kunci publik yang kami terbitkan di sampingnya. tanda tangan yang valid memberi tahu Anda bahwa catatan tersebut tidak diubah sejak kami menandatanganinya; itu tidak memberi tahu Anda apa pun tentang apakah perangkat lunak itu sendiri aman atau berfungsi seperti yang dijelaskan.
 
 trust.copy.newestrecordedreleaseversionsigneddate = rilis tercatat terbaru { $version } (ditandatangani { $date })
 
 trust.copy.nonepublishedyet = belum ada yang diterbitkan
 
-trust.copy.publicationtothisregisterispausedrightnowby = publikasi ke register ini sedang dijeda saat ini, berdasarkan keputusan yang disengaja, bukan karena insiden atau gangguan. sol pbc menahan catatan baru yang ditandatangani hingga kami merilis satu rilis terkoordinasi di setiap permukaan solstone, dan kami akan mengevaluasi ulang publikasi pada saat itu. setiap catatan yang sudah diterbitkan di sini tetap terbit, tidak berubah, dan dapat diverifikasi persis seperti adanya.
+trust.copy.publicationtothisregisterispausedrightnowby = publikasi ke register ini sedang dijeda saat ini, berdasarkan keputusan yang disengaja, bukan karena insiden atau gangguan. sol pbc menahan catatan baru yang ditandatangani hingga kami meluncurkan satu rilis terkoordinasi di setiap platform solstone, dan kami akan mengevaluasi ulang publikasi pada saat itu. setiap catatan yang sudah diterbitkan di sini tetap terbit, tidak berubah, dan dapat diverifikasi persis seperti adanya.
 
 trust.copy.publishingrecords = menerbitkan catatan
 
@@ -60,7 +60,7 @@ trust.copy.solpbchascreateditsv2signingrooteveryv1rec = sol pbc telah membuat ro
 
 trust.copy.solpbchascreateditsv2signingrootnoreleaser = sol pbc telah membuat root penandatanganan v2. belum ada catatan rilis yang diterbitkan di bawahnya. setiap catatan v1 tetap terbit, tidak berubah, dan dapat diverifikasi persis seperti adanya, dengan kunci v1.
 
-trust.copy.solpbchaspublishedsignedrecordsforsomeofits = sol pbc telah menerbitkan catatan yang ditandatangani untuk sebagian perangkat lunaknya, tidak harus semuanya.
+trust.copy.solpbchaspublishedsignedrecordsforsomeofits = sol pbc telah menerbitkan catatan yang ditandatangani untuk sebagian perangkat lunaknya, belum tentu semuanya.
 
 trust.copy.solpbcpublishesreleaserecordsunderitsv2signi = sol pbc menerbitkan catatan rilis di bawah root penandatanganan v2. yang pertama adalah { $product } { $version }. halaman perangkat lunak mencantumkan produk mana saja yang memiliki catatan di sini.
 
@@ -72,15 +72,15 @@ trust.copy.thatourregistercurrentlyhasnosignedrecordfor = bahwa register kami sa
 
 trust.copy.thatsolpbcsignedarecordnamingtheseexactarti = bahwa sol pbc menandatangani catatan yang mencantumkan artefak persis ini, hash-nya, dan tanggal rilisnya, serta bahwa setiap entri terhubung dengan benar ke entri sebelumnya dalam rantai.
 
-trust.copy.thatsolpbcsignedarecordnamingthisreleasesex = bahwa sol pbc menandatangani catatan yang mencantumkan artefak persis, hash, dan tanggal rilis dari rilis ini.
+trust.copy.thatsolpbcsignedarecordnamingthisreleasesex = bahwa sol pbc menandatangani catatan yang mencantumkan artefak persis untuk rilis ini, beserta hash dan tanggal rilisnya.
 
-trust.copy.thatsolpbcssigningkeyattestedtheseexactartif = bahwa kunci penandatanganan sol pbc mengatestasi artefak persis ini, yang dicantumkan nama, ukuran, dan hash-nya dalam catatan, pada waktu yang dinyatakan, serta bahwa entri ini terhubung dengan benar ke entri sebelumnya dalam rantai.
+trust.copy.thatsolpbcssigningkeyattestedtheseexactartif = bahwa kunci penandatanganan sol pbc mengatestasi artefak persis ini, yang nama, ukuran, dan hash-nya tercantum dalam catatan, pada waktu yang dinyatakan, serta bahwa entri ini terhubung dengan benar ke entri sebelumnya dalam rantai.
 
 trust.copy.thatsolstonehasneverbeenreleasedforwindows = bahwa solstone belum pernah dirilis untuk Windows.
 
 trust.copy.thattheseareallthejournalversionsweverelease = bahwa ini adalah seluruh versi jurnal yang telah kami rilis, atau bahwa versi yang tercatat adalah versi yang sedang Anda jalankan.
 
-trust.copy.thatthesourcecodewepointtoproducedtheseexac = bahwa kode sumber yang kami tunjuk menghasilkan byte persis ini (itu adalah klaim build yang dapat direproduksi ulang yang tidak kami buat), atau bahwa ini adalah versi yang saat ini terinstal atau tersedia untuk diunduh.
+trust.copy.thatthesourcecodewepointtoproducedtheseexac = bahwa kode sumber yang kami tunjuk menghasilkan byte persis ini (itu adalah klaim bahwa build dapat direproduksi, dan kami tidak membuat klaim itu), atau bahwa ini adalah versi yang saat ini terinstal atau tersedia untuk diunduh.
 
 trust.copy.thatthisistheonlylinuxreleasewevemadeortha = bahwa ini adalah satu-satunya rilis Linux yang kami buat, atau bahwa ini adalah versi yang Anda jalankan sekarang.
 
@@ -96,7 +96,7 @@ trust.copy.thecommandprintedrejectedwithareasonandexite1 = perintah mencetak { $
 
 trust.copy.thecommandprintedrejectedwithareasonandexite2 = perintah mencetak { $tok } beserta alasannya dan keluar dengan kode 1; baca alasannya. { $tok2 } berarti ID produk atau versi yang Anda ketik bukan nama yang valid; { $tok3 } berarti tidak ada catatan di bawah ID produk dan versi tersebut, yang merupakan kekosongan di register, bukan bukti tentang suatu rilis. alasan trust-store menunjuk ke file di komputer Anda. alasan tentang pengambilan berarti sebuah file tidak dapat diambil dan pemeriksaan tidak selesai. { $tok4 } memiliki arti yang sama seperti pada metode 2. alasan lain, dengan perintah seperti yang tertulis di sini, berarti register, catatan, atau file yang disebutkannya tidak lolos pemeriksaan sebagaimana disajikan kepada Anda.
 
-trust.copy.thedistributedfilesthemselvesarenthostedonthi = file yang didistribusikan itu sendiri tidak di-host di permukaan bukti ini. nama dan hash-nya dinyatakan dalam catatan yang ditandatangani di atas. verifikasi file tersebut dengan menghitung hash file yang Anda miliki dan membandingkannya dengan hash di sini, bukan dengan mengikuti tautan.
+trust.copy.thedistributedfilesthemselvesarenthostedonthi = file yang didistribusikan itu sendiri tidak di-host di situs bukti ini. nama dan hash-nya dinyatakan dalam catatan yang ditandatangani di atas. verifikasi file tersebut dengan menghitung hash file yang Anda miliki dan membandingkannya dengan hash di sini, bukan dengan mengikuti tautan.
 
 trust.copy.theproductsbelowaretheoneswevepublishedatle = produk di bawah ini adalah produk yang setidaknya sudah kami terbitkan satu catatan bertanda tangan untuknya. produk yang tidak tercantum, atau kekosongan di antara dua versi tercatat dari produk yang tercantum, bukan bukti bahwa tidak ada yang dirilis. itu berarti register kami tidak memiliki catatan untuknya, yang merupakan fakta tentang register kami, bukan tentang apa yang kami rilis.
 
@@ -116,7 +116,7 @@ trust.copy.theresnothingatthisaddressheadbacktothetrus = tidak ada apa pun di al
 
 trust.copy.theselinesarepublishedatmorethanonelocation = baris-baris ini diterbitkan di lebih dari satu lokasi yang dikontrol sol pbc, yang tercantum di bawah ini; baris tersebut adalah pemeriksaan silang untuk root yang sudah Anda sematkan, bukan root kepercayaan itu sendiri. dalam log saksi, setiap versi root menambahkan satu baris sha256, dan baris ID kunci mencakup setiap baris sha256 di bawahnya, muncul lagi hanya saat himpunan kunci berubah.
 
-trust.copy.thesignaturechecksoutthisexactrecordmatchesw = tanda tangan cocok. catatan persis ini sesuai dengan apa yang kami tandatangani dan belum diubah.
+trust.copy.thesignaturechecksoutthisexactrecordmatchesw = tanda tangan cocok. catatan persis ini sesuai dengan apa yang kami tandatangani dan tidak diubah.
 
 trust.copy.thesignaturedoesntcheckoutdonttrustthiscopy = tanda tangan tidak cocok. jangan percayai salinan ini, dan beri tahu kami bagaimana Anda mendapatkannya.
 
@@ -129,7 +129,7 @@ trust.copy.thev1releaserecordscountobjectsareboundinto = { $count ->
 }
 
 trust.copy.thev1releaserecordsofproductscountobjectsare = { $count ->
-    *[other] catatan rilis v1 untuk { $products } ({ $count } objek) diikat ke dalam root v2 melalui manifes yang ditandatangani yang lolos pemeriksaan saat halaman ini dibuat; sisa catatan rilis v1 belum diikat.
+    *[other] catatan rilis v1 untuk { $products } ({ $count } objek) diikat ke dalam root v2 melalui manifes bertanda tangan yang lolos pemeriksaan saat halaman ini dibuat; sisa catatan rilis v1 belum diikat.
 }
 
 trust.copy.thev2registerdidnotverifywhenthispagewasbu = register v2 tidak lolos verifikasi saat halaman ini dibuat ({ $reason }), sehingga tidak ada isinya yang ditampilkan di sini. itu adalah pernyataan tentang pemeriksaan ini, bukan tentang catatan mana pun.
@@ -148,7 +148,7 @@ trust.copy.thiskeyverifiesthev1chainonlyitsignsnothing = kunci ini hanya memveri
 
 trust.copy.thispageisaboutproductthesolstoneappthejour = halaman ini tentang { $product }, aplikasi solstone. jurnal adalah produk terpisah dengan catatannya sendiri.
 
-trust.copy.thisregisteralsoholdsrecordsforproductsthisp = register ini juga menyimpan catatan untuk { $products }; portal ini belum memiliki halaman untuknya, jadi portal ini menautkan catatan mentahnya secara langsung.
+trust.copy.thisregisteralsoholdsrecordsforproductsthisp = register ini juga menyimpan catatan untuk { $products }; portal ini belum memiliki halaman untuknya, jadi sebagai gantinya portal ini menautkan catatan mentahnya.
 
 trust.copy.thisregisterhasnosignedrecordsforawindowsre = register ini tidak memiliki catatan yang ditandatangani untuk rilis Windows. itu adalah fakta tentang apa yang kami terbitkan ke register ini, bukan klaim tentang apakah solstone berjalan di Windows. nol catatan di sini berarti kami belum mencatatnya, bukan berarti tidak ada yang dapat dicatat.
 
@@ -157,7 +157,7 @@ trust.copy.thisregisterholdsav2releaserecordofproductv1 = register ini menyimpan
 trust.copy.thisregisterholdsav2releaserecordofproductv2 = register ini menyimpan catatan rilis v2 untuk { $product } { $version }, ditandatangani { $issued_at }. riwayat v1 untuk { $product } tetap ada di bawah ini, tidak berubah dan tetap dapat diverifikasi dengan kunci v1.
 
 trust.copy.thisregisterholdscountsignedrecordforsolstone = { $count ->
-    *[other] register ini menyimpan { $count } catatan bertanda tangan untuk rilis Linux solstone, versi terbaru { $version }, diterbitkan { $date }.
+    *[other] register ini menyimpan { $count } catatan bertanda tangan untuk rilis Linux solstone, yang terbaru versi { $version }, diterbitkan { $date }.
 }
 
 trust.copy.thisregisterholdsnosignedrecordsforsolstones = register ini tidak menyimpan catatan yang ditandatangani untuk rilis Windows solstone.
@@ -166,7 +166,7 @@ trust.copy.trustsolstoneappiswheresolpbcexplainsinplai = trust.solstone.app adal
 
 trust.copy.v1chainclosedatversionnov2recordinthisregi = rantai v1 ditutup pada { $version } · tidak ada catatan v2 di register ini
 
-trust.copy.v1chainclosedatversionv2registernotchecked = rantai v1 ditutup pada { $version } · register v2 belum diperiksa
+trust.copy.v1chainclosedatversionv2registernotchecked = rantai v1 ditutup pada { $version } · register v2 tidak diperiksa
 
 trust.copy.v1onlynonewsignatures = hanya v1, tidak ada tanda tangan baru
 
@@ -272,8 +272,8 @@ trust.home.registerrow = { $state ->
 }
 
 trust.home.verifylead = { $lead ->
-   *[v1] cara memverifikasi catatan sendiri
-    [v2] cara memverifikasi apa yang ada di sini sendiri
+   *[v1] cara memverifikasi catatan secara mandiri
+    [v2] cara memverifikasi sendiri apa yang ada di sini
 }
 
 trust.keys.linklabel = { $label ->
@@ -281,7 +281,7 @@ trust.keys.linklabel = { $label ->
     [v2] kunci penandatanganan
 }
 
-trust.keys.namedasexpectedatbuildtime = disebut sesuai harapan saat waktu build
+trust.keys.namedasexpectedatbuildtime = disebut sebagai rilis yang diharapkan saat build
 
 trust.keys.rootintro = { $key_count ->
     *[other] ini adalah root penandatanganan v2 sol pbc, versi { $root_version }: { $key_count } ID kunci, dan { $threshold } di antaranya harus menandatangani. root ini diperpanjang setiap tahun, dan setiap baris log saksi sebelumnya tetap terbit saat diperpanjang.
@@ -509,7 +509,7 @@ trust.page.thecommand = perintah
 
 trust.page.thederivedchainledger = buku besar rantai turunan
 
-trust.page.thejournalsrecords = catatan jurnal
+trust.page.thejournalsrecords = catatan rilis jurnal
 
 trust.page.theregisterataglance = sekilas tentang register
 
@@ -547,13 +547,13 @@ trust.page.valid = valid
 
 trust.page.verify = verifikasi
 
-trust.page.verifyarecordyourself = verifikasi catatan sendiri
+trust.page.verifyarecordyourself = verifikasi catatan secara mandiri
 
-trust.page.verifythisrecordyourself = verifikasi catatan ini sendiri
+trust.page.verifythisrecordyourself = verifikasi sendiri catatan ini
 
 trust.page.verifytrustsolstoneapp = verifikasi — trust.solstone.app
 
-trust.page.verifywhatishereyourself = verifikasi apa yang ada di sini sendiri
+trust.page.verifywhatishereyourself = verifikasi sendiri apa yang ada di sini
 
 trust.page.versionversion = versi { $version }
 
@@ -584,7 +584,7 @@ trust.product.summaryempty = register ini tidak menyimpan catatan yang ditandata
 trust.product.summaryfailed = tidak ada catatan untuk { $product } yang dapat disusun dari register ini.
 
 trust.product.summaryjournalcount = { $count ->
-    *[other] register ini menyimpan { $count } catatan bertanda tangan untuk rilis jurnal solstone, versi terbaru { $version }, diterbitkan { $date }.
+    *[other] register ini menyimpan { $count } catatan bertanda tangan untuk rilis jurnal solstone, yang terbaru versi { $version }, diterbitkan { $date }.
 }
 
 trust.product.summarynov1v2unchecked = tidak ada catatan v1 yang tercantum untuk { $product }; register v2 tidak dapat diperiksa.
@@ -605,7 +605,7 @@ trust.product.versionsummaryinvalid = entri untuk { $product } { $version } ini 
 
 trust.product.versionsummaryunavailable = entri untuk { $product } { $version } ini tidak dapat diperiksa saat halaman ini dibuat. lihat verifikasi di bawah ini untuk alasannya.
 
-trust.software.journalplatforms = catatan terbaru jurnal, { $version }, mencantumkan file untuk { $platforms }.
+trust.software.journalplatforms = catatan rilis terbaru jurnal, { $version }, mencantumkan file untuk { $platforms }.
 
 trust.verify.accepted = { $tok }
 
@@ -644,7 +644,7 @@ trust.vocab.afiledidnotmatchitssigneddescription = file tidak cocok dengan deskr
 
 trust.vocab.afiledidnotparse = file tidak dapat diurai
 
-trust.vocab.anolderversionwasservedthanonealreadyseen = versi yang lebih lama disajikan dibandingkan versi yang sudah dilihat
+trust.vocab.anolderversionwasservedthanonealreadyseen = versi yang disajikan lebih lama daripada versi yang sudah pernah dilihat
 
 trust.vocab.asignaturedidnotcheckout = tanda tangan tidak cocok
 
@@ -660,7 +660,7 @@ trust.vocab.evidencefreshness = keterkinian bukti
 
 trust.vocab.expired = kedaluwarsa
 
-trust.vocab.fromanyreleasesrawevidencetabledownloadledger = dari tabel bukti mentah rilis mana pun, unduh ledger-entry.json, ledger-entry.json.minisig, dan file kunci yang disematkan yang disebutkan di /keys/. lalu jalankan:
+trust.vocab.fromanyreleasesrawevidencetabledownloadledger = dari tabel bukti mentah rilis mana pun, unduh ledger-entry.json, ledger-entry.json.minisig, dan file kunci tersemat yang disebutkan di /keys/. lalu jalankan:
 
 trust.vocab.itssigningkeyismarkedcompromisedinthepolicy = kunci penandatanganannya ditandai terkompromi dalam kebijakan
 
@@ -750,7 +750,7 @@ trust.vocab.v1releasetimelineclosedchain = linimasa rilis v1 (rantai tertutup)
 
 trust.vocab.v2record = catatan v2
 
-trust.vocab.v2registernotchecked = register v2 belum diperiksa
+trust.vocab.v2registernotchecked = register v2 tidak diperiksa
 
 trust.vocab.v2releaserecords = catatan rilis v2
 
@@ -758,13 +758,13 @@ trust.vocab.verification = verifikasi
 
 trust.vocab.verifier = ⟳ verifikator
 
-trust.vocab.whattherecordsaysitproves = yang dikatakan catatan ini dibuktikannya
+trust.vocab.whattherecordsaysitproves = yang menurut catatan ini dibuktikannya
 
 trust.vocab.whatthev1recordsdonotprove = yang tidak dibuktikan oleh catatan v1
 
 trust.vocab.whatthev1recordsprove = yang dibuktikan oleh catatan v1
 
-trust.vocab.withthesamepinnedtufrootjsonnametherecordb = dengan tuf-root.json yang disematkan yang sama, sebutkan catatan berdasarkan ID produk dan versinya seperti yang tercantum di jalur catatan, software/PRODUCT/VERSION, bukan berdasarkan nama tampilannya, lalu jalankan:
+trust.vocab.withthesamepinnedtufrootjsonnametherecordb = dengan tuf-root.json tersemat yang sama, sebutkan catatan berdasarkan ID produk dan versinya seperti yang tercantum di jalur catatan, software/PRODUCT/VERSION, bukan berdasarkan nama tampilannya, lalu jalankan:
 
 trust.whitepapers.columndescribes = menjelaskan layanan pada
 
