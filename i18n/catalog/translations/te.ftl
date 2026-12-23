@@ -6,7 +6,7 @@ trust.axis.detail = వివరం
 
 trust.axis.freshuntilwhen = { $when } వరకు తాజాగా ఉంది
 
-trust.axis.howthiswaschecked = ఎలా సరిచూశారు
+trust.axis.howthiswaschecked = ఎలా తనిఖీ చేశారు
 
 trust.axis.item = అంశం
 
@@ -35,11 +35,11 @@ trust.claims.doesnotprove = { $claim }
 
 trust.claims.doesprove = { $claim }
 
-trust.copy.amanifestbindingthev1releaserecordsintothev = v1 రిలీజ్ నమోదులను v2 రూట్‌కు జోడించే మానిఫెస్ట్‌ను ఈ పేజీని బిల్డ్ చేసినప్పుడు ధృవీకరించలేకపోయారు ({ $reason }). సరిచూపు అక్కడే ఆగింది. ఇది ఏ v1 నమోదు గురించిన తీర్పూ కాదు. ప్రతి నమోదు సరిచూపు దాని పేజీలో ఉంది.
+trust.copy.amanifestbindingthev1releaserecordsintothev = v1 రిలీజ్ నమోదులను v2 రూట్‌కు జోడించే మానిఫెస్ట్‌ను ఈ పేజీని బిల్డ్ చేసినప్పుడు ధృవీకరించలేకపోయారు ({ $reason }). తనిఖీ అక్కడే ఆగింది. ఇది ఏ v1 నమోదు గురించిన తీర్పూ కాదు. ప్రతి నమోదు తనిఖీ దాని పేజీలో ఉంది.
 
 trust.copy.arecordofproductversionwasexpectedbasisandi = { $product } { $version } నమోదు ఉంటుందని భావించాం ({ $basis }). అది ఈ రిజిస్టర్‌లో లేదు. ఇది రిజిస్టర్‌లో లోటు మాత్రమే. రిలీజ్ గురించిన ఆధారం కాదు.
 
-trust.copy.asignedvaliditywindowonthisregisterhadpassed = ఈ రిజిస్టర్‌పై సంతకం చేసి ప్రకటించిన చెల్లుబాటు గడువు { $date } నాటికి ముగిసింది. ఆ తేదీ తర్వాత నమోదులను మళ్ళీ సరిచూడలేదు. ఇది sol pbc ప్రకటన ఎంత పాతదో చెబుతుంది. ఏ నమోదు సంతకం గురించీ చెప్పదు.
+trust.copy.asignedvaliditywindowonthisregisterhadpassed = ఈ రిజిస్టర్‌పై సంతకం చేసి ప్రకటించిన చెల్లుబాటు గడువు { $date } నాటికి ముగిసింది. ఆ తేదీ తర్వాత నమోదులను మళ్ళీ తనిఖీ చేయలేదు. ఇది sol pbc ప్రకటన ఎంత పాతదో చెబుతుంది. ఏ నమోదు సంతకం గురించీ చెప్పదు.
 
 trust.copy.eachproductbelowshowswhetherithasasignedrec = కింద ప్రతి ప్రాడక్ట్‌కు ఈ రిజిస్టర్‌లో v1 లేదా v2 సంతకం చేసిన నమోదు ఉందో చూపిస్తాం. ప్రతి నమోదు దానికి వర్తించే ఖచ్చితమైన ఫైల్‌లను చూపిస్తుంది. యాప్ స్టోర్‌ల ద్వారా అందించే యాప్‌లకు (ios, android) sol pbc ఆర్టిఫ్యాక్ట్ url లేదు, ఇక్కడ నమోదూ లేదు. అది ఆ బిల్డ్‌లు ఎలా అందుతాయో చెబుతుంది. వాటి గురించి మరో వాదన చేయదు. ప్రాడక్ట్ జాబితాలో లేకపోయినా, వెర్షన్‌కు నమోదు లేకపోయినా, ఏదీ రిలీజ్ కాలేదని నిర్ధారణ కాదు. ఈ రిజిస్టర్‌లో దానికి నమోదు లేదని మాత్రమే అర్థం.
 
@@ -85,23 +85,23 @@ trust.copy.thatthesourcecodewepointtoproducedtheseexac = మేము చూప�
 
 trust.copy.thatthisistheonlylinuxreleasewevemadeortha = మేము చేసిన linux రిలీజ్ ఇదొక్కటే అని, లేదా మీరు ఇప్పుడు నడుపుతున్నది ఇదే అని.
 
-trust.copy.thecommandexited2becauseitcouldntreaditsinp = ఇన్‌పుట్‌లను చదవలేక కమాండ్ 2 కోడ్‌తో ముగిసింది. చాలా సందర్భాల్లో సమస్య పిన్ చేసిన రూట్ ఫైల్‌తో ఉంటుంది. సరిచూపు జరగలేదు. ఇది సరిచూపు విఫలమైనట్లూ కాదు, నమోదు గురించిన ఆధారమూ కాదు.
+trust.copy.thecommandexited2becauseitcouldntreaditsinp = ఇన్‌పుట్‌లను చదవలేక కమాండ్ 2 కోడ్‌తో ముగిసింది. చాలా సందర్భాల్లో సమస్య పిన్ చేసిన రూట్ ఫైల్‌తో ఉంటుంది. తనిఖీ జరగలేదు. ఇది తనిఖీ విఫలమైనట్లూ కాదు, నమోదు గురించిన ఆధారమూ కాదు.
 
-trust.copy.thecommandexited2becausethepinnedrootcouldnt = పిన్ చేసిన రూట్‌ను చదవలేక కమాండ్ 2 కోడ్‌తో ముగిసింది. సరిచూపు జరగలేదు. ఇది సరిచూపు విఫలమైనట్లూ కాదు, రిజిస్టర్ గురించిన ఆధారమూ కాదు.
+trust.copy.thecommandexited2becausethepinnedrootcouldnt = పిన్ చేసిన రూట్‌ను చదవలేక కమాండ్ 2 కోడ్‌తో ముగిసింది. తనిఖీ జరగలేదు. ఇది తనిఖీ విఫలమైనట్లూ కాదు, రిజిస్టర్ గురించిన ఆధారమూ కాదు.
 
 trust.copy.thecommandprintedacceptedandexited0theregist = కమాండ్ { $tok } ను ప్రింట్ చేసి exit 0 తో ముగిసింది: తీసుకున్న రిజిస్టర్ మీ పిన్ చేసిన రూట్ అనుమతించే కీల సంతకంతో సరిపోలుతుంది, ప్రతి నమోదు బైట్లు సంతక వివరణతో సరిపోలుతాయి, మీరు నడిపినప్పుడు సంతకం చేసిన చెల్లుబాటు గడువేదీ దాటలేదు.
 
 trust.copy.thecommandprintedacceptedreleaserecordandexit = కమాండ్ { $tok } ను ప్రింట్ చేసి exit 0 తో ముగిసింది: ఈ నమోదు మీ పిన్ చేసిన రూట్ ద్వారా ధృవీకరణ అయింది, దాని సంతకం అనుమతించిన కీతో సరిపోయింది, అది పేర్కొన్న ప్రతి ఫైల్ అందింది, నమోదైన పరిమాణం, { $tok2 } తో సరిపోలింది.
 
-trust.copy.thecommandprintedrejectedwithareasonandexite1 = కమాండ్ కారణంతో { $tok } ను ప్రింట్ చేసి exit 1 తో ముగిసింది; ఆ కారణాన్ని చదవండి. "{ $tok2 }" అంటే sol pbc సంతకం చేసిన చెల్లుబాటు గడువుల్లో ఒకటి ముగిసిందని అర్థం (ఇది sol pbc ప్రకటన గురించిన వాస్తవం, ఏ నమోదు సంతకం గురించీ కాదు). "{ $tok3 }" లేదా "{ $tok4 }" అంటే ఆబ్జెక్ట్ అందలేదని, సరిచూపు పూర్తి కాలేదని అర్థం. "{ $tok5 }" రిజిస్టర్ కాకుండా మీ మెషీన్‌లోని ఫైల్‌ను చూపిస్తుంది; "{ $tok6 }" అంటే ఫైల్‌ను చదవడం సాధ్యం కాలేదని లేదా అది పార్స్ కాలేదని అర్థం; వివరాల పంక్తి ఫీల్డ్‌ను పేర్కొంటుంది, ఫైల్‌ను ప్రతిసారీ కాదు, కనుక మొదటిసారి నడిపేటప్పుడు మీరు సేవ్ చేసిన రూట్ ఫైల్‌ను ముందుగా సరిచూడండి. మరో కారణం వస్తే { $tok7 } అందించినది సరిచూపులో నెగ్గలేదని అర్థం.
+trust.copy.thecommandprintedrejectedwithareasonandexite1 = కమాండ్ కారణంతో { $tok } ను ప్రింట్ చేసి exit 1 తో ముగిసింది; ఆ కారణాన్ని చదవండి. "{ $tok2 }" అంటే sol pbc సంతకం చేసిన చెల్లుబాటు గడువుల్లో ఒకటి ముగిసిందని అర్థం (ఇది sol pbc ప్రకటన గురించిన వాస్తవం, ఏ నమోదు సంతకం గురించీ కాదు). "{ $tok3 }" లేదా "{ $tok4 }" అంటే ఆబ్జెక్ట్ అందలేదని, తనిఖీ పూర్తి కాలేదని అర్థం. "{ $tok5 }" రిజిస్టర్ కాకుండా మీ మెషీన్‌లోని ఫైల్‌ను చూపిస్తుంది; "{ $tok6 }" అంటే ఫైల్‌ను చదవడం సాధ్యం కాలేదని లేదా అది పార్స్ కాలేదని అర్థం; వివరాల పంక్తి ఫీల్డ్‌ను పేర్కొంటుంది, ఫైల్‌ను ప్రతిసారీ కాదు, కనుక మొదటిసారి నడిపేటప్పుడు మీరు సేవ్ చేసిన రూట్ ఫైల్‌ను ముందుగా సరిచూడండి. మరో కారణం వస్తే { $tok7 } అందించినది తనిఖీలో నెగ్గలేదని అర్థం.
 
-trust.copy.thecommandprintedrejectedwithareasonandexite2 = కమాండ్ కారణంతో { $tok } ను ప్రింట్ చేసి exit 1 తో ముగిసింది; ఆ కారణాన్ని చదవండి. { $tok2 } అంటే మీరు టైప్ చేసిన ఉత్పత్తి ID లేదా వెర్షన్ చెల్లుబాటు అయ్యే పేరు కాదని అర్థం; { $tok3 } అంటే ఆ ఉత్పత్తి ID, వెర్షన్ కింద ఏ నమోదూ లేదని అర్థం, ఇది రిజిస్టర్ లోటు మాత్రమే తప్ప రిలీజ్ గురించిన ఆధారం కాదు. ట్రస్ట్-స్టోర్ కారణం మీ మెషీన్‌లోని ఫైల్‌ను సూచిస్తుంది. fetch కారణం అంటే ఫైల్ అందలేదని, సరిచూపు పూర్తి కాలేదని అర్థం. { $tok4 } కు పద్ధతి 2 లో ఉన్న అర్థమే ఇక్కడా వర్తిస్తుంది. ఇక్కడ చూపిన కమాండ్‌తో మరో కారణం ఏదైనా వస్తే, రిజిస్టర్, నమోదు లేదా అది పేర్కొన్న ఫైల్ మీకు అందిన రూపంలో సరిపడలేదని అర్థం.
+trust.copy.thecommandprintedrejectedwithareasonandexite2 = కమాండ్ కారణంతో { $tok } ను ప్రింట్ చేసి exit 1 తో ముగిసింది; ఆ కారణాన్ని చదవండి. { $tok2 } అంటే మీరు టైప్ చేసిన ఉత్పత్తి ID లేదా వెర్షన్ చెల్లుబాటు అయ్యే పేరు కాదని అర్థం; { $tok3 } అంటే ఆ ఉత్పత్తి ID, వెర్షన్ కింద ఏ నమోదూ లేదని అర్థం, ఇది రిజిస్టర్ లోటు మాత్రమే తప్ప రిలీజ్ గురించిన ఆధారం కాదు. ట్రస్ట్-స్టోర్ కారణం మీ మెషీన్‌లోని ఫైల్‌ను సూచిస్తుంది. fetch కారణం అంటే ఫైల్ అందలేదని, తనిఖీ పూర్తి కాలేదని అర్థం. { $tok4 } కు పద్ధతి 2 లో ఉన్న అర్థమే ఇక్కడా వర్తిస్తుంది. ఇక్కడ చూపిన కమాండ్‌తో మరో కారణం ఏదైనా వస్తే, రిజిస్టర్, నమోదు లేదా అది పేర్కొన్న ఫైల్ మీకు అందిన రూపంలో సరిపడలేదని అర్థం.
 
 trust.copy.thedistributedfilesthemselvesarenthostedonthi = పంపిణీ చేసిన ఫైల్‌లు ఈ ఆధార పేజీలో హోస్ట్ చేయబడవు. వాటి పేర్లు, డైజెస్ట్‌లు పైన సంతకం చేసిన నమోదులో ఉన్నాయి. మీ దగ్గరున్న ఫైల్‌కు హాష్ లెక్కించి ఇక్కడి డైజెస్ట్‌తో పోల్చి ధృవీకరించండి. దానికి లింక్ తెరవాల్సిన అవసరం లేదు.
 
 trust.copy.theproductsbelowaretheoneswevepublishedatle = కింద ఉన్న ప్రాడక్ట్‌లలో ప్రతిదానికీ కనీసం ఒక సంతకం చేసిన నమోదును ప్రచురించాం. ఏ ప్రాడక్ట్ జాబితాలో లేకపోయినా, నమోదైన రెండు వెర్షన్‌ల మధ్య లోటు ఉన్నా, ఏదీ రిలీజ్ కాలేదని నిర్ధారణ కాదు. మా రిజిస్టర్‌లో దానికి నమోదు లేదని మాత్రమే అర్థం.
 
-trust.copy.therearethreewaystocheckwhatisherev1record = ఇక్కడ ఉన్నదాన్ని సరిచూడడానికి మూడు మార్గాలు ఉన్నాయి. v1 నమోదులు minisign మరియు v1 కీతో సరిచూడబడతాయి; v2 రిజిస్టర్ మొత్తం, పిన్ చేసిన v2 రూట్‌కు ఎదురుగా, verify-v2 ద్వారా సరిచూడబడుతుంది; ఒక v2 నమోదు verify-release ద్వారా సరిచూడబడుతుంది, అది నమోదు సొంత సంతకాన్ని కూడా తెరుస్తుంది, అది పేర్కొన్న ఫైల్‌లను తెస్తుంది. ప్రతి నమోదు పేజీ అది ఏ గొలుసుకు చెందుతుందో చెబుతుంది.
+trust.copy.therearethreewaystocheckwhatisherev1record = ఇక్కడ ఉన్నదాన్ని సరిచూడడానికి మూడు మార్గాలు ఉన్నాయి. v1 నమోదులు minisign మరియు v1 కీతో తనిఖీ చేయబడతాయి; v2 రిజిస్టర్ మొత్తాన్ని verify-v2 పిన్ చేసిన v2 రూట్‌తో పోల్చి తనిఖీ చేస్తుంది; ఒక v2 నమోదు verify-release ద్వారా తనిఖీ చేయబడుతుంది, అది నమోదు సొంత సంతకాన్ని కూడా తెరుస్తుంది, అది పేర్కొన్న ఫైల్‌లను తెస్తుంది. ప్రతి నమోదు పేజీ అది ఏ గొలుసుకు చెందుతుందో చెబుతుంది.
 
 trust.copy.therecordforversiondidnotverifyreasonsonoth = { $version } నమోదును ధృవీకరించలేకపోయారు ({ $reason }). అందుకే అది చేసే వాదనలు ఏవీ ఇక్కడ చూపించలేదు.
 
@@ -115,7 +115,7 @@ trust.copy.theresnorecordhereforversionthechainrunsfro = వెర్షన్ {
 
 trust.copy.theresnothingatthisaddressheadbacktothetrus = ఈ చిరునామా వద్ద ఏమీ లేదు. ట్రస్ట్ పోర్టల్ హోమ్‌కు తిరిగి వెళ్ళండి, లేదా ఒక ప్రాడక్ట్ కోసం సాఫ్ట్‌వేర్ రిజిస్టర్‌ను సరిచూడండి.
 
-trust.copy.theselinesarepublishedatmorethanonelocation = ఈ పంక్తులు, కింద పేర్కొన్నట్లు, sol pbc నియంత్రించే ఒకటి కంటే ఎక్కువ చోట్ల ప్రచురించబడ్డాయి; మీరు ఇప్పటికే పిన్ చేసిన రూట్‌కు ఇవి అదనపు సరిచూపు, అవి స్వయంగా ట్రస్ట్ రూట్ కావు. విట్నెస్ లాగ్‌లో ప్రతి రూట్ వెర్షన్ ఒక sha256 పంక్తిని చేరుస్తుంది, కీ id పంక్తి దాని కింద ఉన్న ప్రతి sha256 పంక్తికీ వర్తిస్తుంది, కీ సెట్ మారినప్పుడు మాత్రమే మళ్ళీ కనిపిస్తుంది.
+trust.copy.theselinesarepublishedatmorethanonelocation = ఈ పంక్తులు, కింద పేర్కొన్నట్లు, sol pbc నియంత్రించే ఒకటి కంటే ఎక్కువ చోట్ల ప్రచురించబడ్డాయి; మీరు ఇప్పటికే పిన్ చేసిన రూట్‌కు ఇవి అదనపు తనిఖీ, అవి స్వయంగా ట్రస్ట్ రూట్ కావు. విట్నెస్ లాగ్‌లో ప్రతి రూట్ వెర్షన్ ఒక sha256 పంక్తిని చేరుస్తుంది, కీ id పంక్తి దాని కింద ఉన్న ప్రతి sha256 పంక్తికీ వర్తిస్తుంది, కీ సెట్ మారినప్పుడు మాత్రమే మళ్ళీ కనిపిస్తుంది.
 
 trust.copy.thesignaturechecksoutthisexactrecordmatchesw = సంతకం చెల్లుతుంది. ఈ నమోదు మేము సంతకం చేసినదానితో సరిగ్గా సరిపోతుంది. దాన్ని మార్చలేదు.
 
@@ -135,7 +135,7 @@ trust.copy.thev1releaserecordsofproductscountobjectsare = { $count ->
    *[other] { $products } యొక్క v1 రిలీజ్ నమోదులు ({ $count } ఆబ్జెక్ట్‌లు) సంతకం చేసిన మానిఫెస్ట్‌ల ద్వారా v2 రూట్‌లోకి బంధించబడ్డాయి, ఆ మానిఫెస్ట్‌లు ఈ పేజీని బిల్డ్ చేసినప్పుడు సరిపడ్డాయి; మిగిలిన v1 రిలీజ్ నమోదులు ఇంకా బంధించబడలేదు.
 }
 
-trust.copy.thev2registerdidnotverifywhenthispagewasbu = ఈ పేజీని బిల్డ్ చేసినప్పుడు v2 రిజిస్టర్ ధృవీకరణ కాలేదు ({ $reason }). అందుకే దానిలోనిది ఏదీ ఇక్కడ చూపించలేదు. ఇది ఆ సరిచూపు గురించిన మాట మాత్రమే. ఏ నమోదు గురించీ కాదు.
+trust.copy.thev2registerdidnotverifywhenthispagewasbu = ఈ పేజీని బిల్డ్ చేసినప్పుడు v2 రిజిస్టర్ ధృవీకరణ కాలేదు ({ $reason }). అందుకే దానిలోనిది ఏదీ ఇక్కడ చూపించలేదు. ఇది ఆ తనిఖీ గురించిన మాట మాత్రమే. ఏ నమోదు గురించీ కాదు.
 
 trust.copy.thisfiledescribesthev1chaininthev1chainsow = ఈ ఫైల్ v1 గొలుసును, v1 గొలుసు సొంత మాటల్లో, ప్రచురించినట్లే చూపిస్తుంది.
 
@@ -170,15 +170,15 @@ trust.copy.trustsolstoneappiswheresolpbcexplainsinplai = trust.solstone.app అ�
 
 trust.copy.v1chainclosedatversionnov2recordinthisregi = v1 గొలుసు { $version } వద్ద మూసివేయబడింది · ఈ రిజిస్టర్‌లో v2 నమోదు లేదు
 
-trust.copy.v1chainclosedatversionv2registernotchecked = v1 గొలుసు { $version } వద్ద మూసివేయబడింది · v2 రిజిస్టర్ సరిచూడలేదు
+trust.copy.v1chainclosedatversionv2registernotchecked = v1 గొలుసు { $version } వద్ద మూసివేయబడింది · v2 రిజిస్టర్ తనిఖీ చేయబడలేదు
 
 trust.copy.v1onlynonewsignatures = v1 మాత్రమే, కొత్త సంతకాలు లేవు
 
-trust.copy.v2recordsarecoveredbyverifyv2whichchecksthe = verify-v2 మొత్తం v2 రిజిస్టర్‌ను sol pbc v2 సంతకం రూట్‌కు చెందిన పిన్ చేసిన కాపీతో సరిచూస్తుంది. సరిచూపు సఫలమైతే, మీరు తెచ్చుకున్న రిజిస్టర్ పిన్ చేసిన రూట్ అనుమతించిన కీలు సంతకం చేసినదానితో సరిపోతుంది. ప్రతి నమోదు బైట్లు దాని సంతకం చేసిన వివరణతో సరిపోతాయి. మీరు కమాండ్ నడిపినప్పుడు sol pbc సంతకం చేసిన చెల్లుబాటు గడువుల్లో ఏదీ ముగియలేదు. ప్రతి నమోదు సొంత సంతకాన్ని ఈ కమాండ్ తెరవదు. అది కింద పద్ధతి 3లో ఉంది. మీరు సరైన రూట్‌ను పిన్ చేశారో లేదో ఈ కమాండ్ చెప్పదు. కీల పేజీలో ఇచ్చిన విట్నెస్ లాగ్ పంక్తులతో మీరే పోల్చుకోండి. ఇది రిజిస్టర్ గురించే చెబుతుంది. నమోదుల్లో పేర్కొన్న సాఫ్ట్‌వేర్ గురించి కాదు.
+trust.copy.v2recordsarecoveredbyverifyv2whichchecksthe = verify-v2 మొత్తం v2 రిజిస్టర్‌ను sol pbc v2 సంతకం రూట్‌కు చెందిన పిన్ చేసిన కాపీతో పోల్చి తనిఖీ చేస్తుంది. తనిఖీ సఫలమైతే, మీరు తెచ్చుకున్న రిజిస్టర్ పిన్ చేసిన రూట్ అనుమతించిన కీలు సంతకం చేసినదానితో సరిపోతుంది. ప్రతి నమోదు బైట్లు దాని సంతకం చేసిన వివరణతో సరిపోతాయి. మీరు కమాండ్ నడిపినప్పుడు sol pbc సంతకం చేసిన చెల్లుబాటు గడువుల్లో ఏదీ ముగియలేదు. ప్రతి నమోదు సొంత సంతకాన్ని ఈ కమాండ్ తెరవదు. అది కింద పద్ధతి 3లో ఉంది. మీరు సరైన రూట్‌ను పిన్ చేశారో లేదో ఈ కమాండ్ చెప్పదు. కీల పేజీలో ఇచ్చిన విట్నెస్ లాగ్ పంక్తులతో మీరే పోల్చుకోండి. ఇది రిజిస్టర్ గురించే చెబుతుంది. నమోదుల్లో పేర్కొన్న సాఫ్ట్‌వేర్ గురించి కాదు.
 
-trust.copy.verifyreleasechecksonev2recorditwalksfromyo = verify-release ఒక v2 నమోదును సరిచూస్తుంది. అది మీ పిన్ చేసిన రూట్ నుండి రిజిస్టర్ గుండా ఆ నమోదు వరకు నడుస్తుంది, రిజిస్టర్ అధికారం ఇచ్చే సంతకం కీలతో నమోదు యొక్క సొంత సంతకాన్ని సరిచూస్తుంది, ఆపై నమోదు పేర్కొనే ప్రతి ఫైల్‌ను దాని నమోదు అయిన url నుండి తెచ్చుకుంటుంది, అందుకున్న బైట్లను నమోదు అయిన పొడవుతోనూ sha256‌తోనూ పోలుస్తుంది. సరిపడిన సరిచూపు మీకు చెబుతుంది: ఆ క్షణంలో మీకు అందించిన ఆ ఫైల్‌లు, ఆ రిలీజ్‌గా sol pbc నమోదు చేసిన బైట్లే. సాఫ్ట్‌వేర్ సురక్షితమని, లేదా మీ దగ్గర ఇప్పటికే ఉన్న బిల్డ్ ఈ బైట్లేనని, అది చెప్పదు; మీ సొంత కాపీ యొక్క sha256‌ను నమోదు యొక్క దానితో మీరే పోల్చుకోండి.
+trust.copy.verifyreleasechecksonev2recorditwalksfromyo = verify-release ఒక v2 నమోదును తనిఖీ చేస్తుంది. అది మీ పిన్ చేసిన రూట్ నుండి రిజిస్టర్ గుండా ఆ నమోదు వరకు నడుస్తుంది, రిజిస్టర్ అధికారం ఇచ్చే సంతకం కీలతో నమోదు యొక్క సొంత సంతకాన్ని తనిఖీ చేస్తుంది, ఆపై నమోదు పేర్కొనే ప్రతి ఫైల్‌ను దాని నమోదు అయిన url నుండి తెచ్చుకుంటుంది, అందుకున్న బైట్లను నమోదు అయిన పొడవుతోనూ sha256‌తోనూ పోలుస్తుంది. తనిఖీ విజయవంతమైతే, ఆ క్షణంలో మీకు అందించిన ఆ ఫైల్‌లు, ఆ రిలీజ్‌గా sol pbc నమోదు చేసిన బైట్లేనని అది చెబుతుంది. సాఫ్ట్‌వేర్ సురక్షితమని, లేదా మీ దగ్గర ఇప్పటికే ఉన్న బిల్డ్ ఈ బైట్లేనని, అది చెప్పదు; మీ సొంత కాపీ యొక్క sha256‌ను నమోదు యొక్క దానితో మీరే పోల్చుకోండి.
 
-trust.copy.wecouldntcompletethecheckusuallyanetworkora = సరిచూపును పూర్తి చేయలేకపోయాం. సాధారణంగా మా వైపు నెట్‌వర్క్ లేదా అందుబాటు సమస్యే కారణం. ఇది సరిచూపు విఫలమైందని కాదు. నమోదు తప్పు అనడానికి ఆధారమూ కాదు.
+trust.copy.wecouldntcompletethecheckusuallyanetworkora = తనిఖీని పూర్తి చేయలేకపోయాం. సాధారణంగా మా వైపు నెట్‌వర్క్ లేదా అందుబాటు సమస్యే కారణం. ఇది తనిఖీ విఫలమైందని కాదు. నమోదు తప్పు అనడానికి ఆధారమూ కాదు.
 
 trust.diag.artifactsmanifestsproofsmusteachbearrays = artifacts/manifests/proofs must each be arrays
 
@@ -313,7 +313,7 @@ trust.page.backtothesoftwareregister = తిరిగి సాఫ్ట్‌�
 
 trust.page.breadcrumb = నావిగేషన్ మార్గం
 
-trust.page.buildandverificationreportid = బిల్డ్ మరియు సరిచూపు నివేదిక, { $id }
+trust.page.buildandverificationreportid = బిల్డ్ మరియు ధృవీకరణ నివేదిక, { $id }
 
 trust.page.chainledgerderived = గొలుసు లెడ్జర్ (ఉత్పన్నం)
 
@@ -411,7 +411,7 @@ trust.page.norecordwasconstructedforthisproduct = ఈ ఉత్పత్తి�
 
 trust.page.notarawlink = అసలు ఆధారపు లింక్ కాదు
 
-trust.page.notcheckedbecausethetipentryitselfcouldnotb = తాజా ఎంట్రీనే రూపొందించలేకపోవడంతో సరిచూడలేదు
+trust.page.notcheckedbecausethetipentryitselfcouldnotb = తాజా ఎంట్రీనే రూపొందించలేకపోవడంతో తనిఖీ చేయలేదు
 
 trust.page.notfoundtrustsolstoneapp = కనబడలేదు — trust.solstone.app
 
@@ -582,7 +582,7 @@ trust.picker.current = భాష: { $language }
 
 trust.picker.label = భాష
 
-trust.product.recordunavailable = { $version } నమోదును సరిచూడలేకపోయారు ({ $reason }). అందుకే అది చేసే వాదనలు ఏవీ ఇక్కడ చూపించలేదు.
+trust.product.recordunavailable = { $version } నమోదును తనిఖీ చేయలేకపోయారు ({ $reason }). అందుకే అది చేసే వాదనలు ఏవీ ఇక్కడ చూపించలేదు.
 
 trust.product.summaryempty = ఈ రిజిస్టర్‌లో { $product } కోసం సంతకం చేసిన నమోదులు ఏవీ లేవు.
 
@@ -593,7 +593,7 @@ trust.product.summaryjournalcount = { $count ->
    *[other] ఈ రిజిస్టర్‌లో solstone జర్నల్ రిలీజ్‌లకు { $count } సంతకం చేసిన నమోదులు ఉన్నాయి, తాజాది వెర్షన్ { $version }, ప్రచురణ { $date }.
 }
 
-trust.product.summarynov1v2unchecked = { $product } కోసం v1 నమోదు ఏదీ జాబితాలో లేదు; v2 రిజిస్టర్‌ను సరిచూడలేకపోయారు.
+trust.product.summarynov1v2unchecked = { $product } కోసం v1 నమోదు ఏదీ జాబితాలో లేదు; v2 రిజిస్టర్‌ను తనిఖీ చేయలేకపోయారు.
 
 trust.product.summarynovalidv2 = { $product } కోసం v1 నమోదు ఏదీ జాబితాలో లేదు; కింద ఉన్న v2 ఎంట్రీలను చూడండి.
 
@@ -601,7 +601,7 @@ trust.product.summarytipfailed = ఈ రిజిస్టర్ నుండి
 
 trust.product.summarytipinvalid = ఈ పేజీని బిల్డ్ చేసినప్పుడు { $product } ({ $version }) నమోదు ధృవీకరణ విఫలమైంది. కారణం కోసం కింద ఉన్న ధృవీకరణ విభాగాన్ని చూడండి.
 
-trust.product.summarytipunavailable = ఈ పేజీని బిల్డ్ చేసినప్పుడు { $product } ({ $version }) నమోదును సరిచూడలేకపోయారు. కారణం కోసం కింద ఉన్న ధృవీకరణ విభాగాన్ని చూడండి.
+trust.product.summarytipunavailable = ఈ పేజీని బిల్డ్ చేసినప్పుడు { $product } ({ $version }) నమోదును తనిఖీ చేయలేకపోయారు. కారణం కోసం కింద ఉన్న ధృవీకరణ విభాగాన్ని చూడండి.
 
 trust.product.summaryv1failed = ఈ రిజిస్టర్ నుండి { $product } కోసం ఒక v1 నమోదును రూపొందించలేకపోయారు.
 
@@ -609,7 +609,7 @@ trust.product.versionsummaryfresh = ఇది { $product } { $version } సం�
 
 trust.product.versionsummaryinvalid = ఈ పేజీని బిల్డ్ చేసినప్పుడు { $product } { $version } కోసం ఉన్న ఈ ఎంట్రీ ధృవీకరణ విఫలమైంది. కారణం కోసం కింద ఉన్న ధృవీకరణ విభాగాన్ని చూడండి.
 
-trust.product.versionsummaryunavailable = ఈ పేజీని బిల్డ్ చేసినప్పుడు { $product } { $version } కోసం ఉన్న ఈ ఎంట్రీని సరిచూడలేకపోయారు. కారణం కోసం కింద ఉన్న ధృవీకరణ విభాగాన్ని చూడండి.
+trust.product.versionsummaryunavailable = ఈ పేజీని బిల్డ్ చేసినప్పుడు { $product } { $version } కోసం ఉన్న ఈ ఎంట్రీని తనిఖీ చేయలేకపోయారు. కారణం కోసం కింద ఉన్న ధృవీకరణ విభాగాన్ని చూడండి.
 
 trust.software.journalplatforms = జర్నల్‌కు సంబంధించిన తాజా నమోదు { $version }. అందులో { $platforms } కోసం ఫైల్‌లు పేర్కొన్నారు.
 
@@ -663,7 +663,7 @@ trust.vocab.asserteduntil = ప్రకటన గడువు
 
 trust.vocab.av1objectdidnotmatchthemanifest = ఒక v1 ఆబ్జెక్ట్ మానిఫెస్ట్‌కు సరిపోలలేదు
 
-trust.vocab.couldnotbechecked = సరిచూడటం సాధ్యం కాలేదు
+trust.vocab.couldnotbechecked = తనిఖీ చేయడం సాధ్యం కాలేదు
 
 trust.vocab.didnotverify = ధృవీకరణ విఫలమైంది
 
@@ -691,7 +691,7 @@ trust.vocab.nottimebound = కాలపరిమితి లేదు
 
 trust.vocab.oneofitssignedvaliditywindowshadpassed = సంతకం చేసిన చెల్లుబాటు గడువుల్లో ఒకటి ముగిసింది
 
-trust.vocab.partoftheregistercouldnotbefetchedorchecked = రిజిస్టర్‌లో కొంత భాగాన్ని తెచ్చుకోలేకపోయారు లేదా సరిచూడలేకపోయారు
+trust.vocab.partoftheregistercouldnotbefetchedorchecked = రిజిస్టర్‌లో కొంత భాగాన్ని తెచ్చుకోలేకపోయారు లేదా తనిఖీ చేయలేకపోయారు
 
 trust.vocab.paused = పాజ్ అయి ఉంది
 
@@ -729,13 +729,13 @@ trust.vocab.solstonetransparencyverifyv2roottufrootjsonm = { $cmd }{ $metadata }
 
 trust.vocab.thecheckersownsavedstatedidnotreadback = వెరిఫైయర్ తన సేవ్ చేసిన స్థితిని మళ్ళీ చదవలేకపోయింది
 
-trust.vocab.thecheckreportedreason = సరిచూపు "{ $reason }" నివేదించింది
+trust.vocab.thecheckreportedreason = తనిఖీ "{ $reason }" నివేదించింది
 
 trust.vocab.thejournal = జర్నల్
 
 trust.vocab.therecorddoesnotnamewhatitwaspublishedas = ప్రచురించిన ప్రాడక్ట్, వెర్షన్‌ను నమోదు పేర్కొనడం లేదు
 
-trust.vocab.therootsrolesetupdidnotcheckout = రూట్‌లోని పాత్రల అమరిక సరిచూపులో విఫలమైంది
+trust.vocab.therootsrolesetupdidnotcheckout = రూట్‌లోని పాత్రల అమరిక తనిఖీలో విఫలమైంది
 
 trust.vocab.thesigningkeywasnotauthorizedforthisrecord = ఈ నమోదుకు సంతకం కీకి అధికారం ఇవ్వబడలేదు
 
@@ -749,7 +749,7 @@ trust.vocab.thisisthesignedrecordofproductversionpublish1 = ఇది { $product
 
 trust.vocab.thisisthesignedrecordofproductversionpublish2 = ఇది { $product } { $version } సంతకం చేసిన నమోదు. ప్రచురణ: { $published_utc }. తర్వాతి ఎంట్రీలు వచ్చినప్పుడు ఇలాంటి ఎంట్రీలకు సొంత తాజాదన గడువు ఉండదు. గొలుసులోని తాజా ఎంట్రీకే విడిగా సంతకం చేసిన తాజాదన ప్రకటన ఉంటుంది. ఈ ఎంట్రీ సంతకం ప్రచురించినట్లే ఉంది. ఇప్పటికీ స్వతంత్రంగా ధృవీకరించవచ్చు.
 
-trust.vocab.thisisthesignedrecordofproductversionpublish3 = ఇది { $product } { $version } సంతకం చేసిన నమోదు. ప్రచురణ: { $published_utc }. ఇది గొలుసులో తాజా ఎంట్రీ. దీనికి విడిగా సంతకం చేసిన తాజాదన పాయింటర్‌ను సరిచూడలేకపోయారు ({ $reason }). ఇది ఆ సరిచూపు గురించే. ఎంట్రీ సంతకం ప్రచురించినట్లే ఉంది. ఇప్పటికీ స్వతంత్రంగా ధృవీకరించవచ్చు.
+trust.vocab.thisisthesignedrecordofproductversionpublish3 = ఇది { $product } { $version } సంతకం చేసిన నమోదు. ప్రచురణ: { $published_utc }. ఇది గొలుసులో తాజా ఎంట్రీ. దీనికి విడిగా సంతకం చేసిన తాజాదన పాయింటర్‌ను తనిఖీ చేయలేకపోయారు ({ $reason }). ఇది ఆ తనిఖీ గురించే. ఎంట్రీ సంతకం ప్రచురించినట్లే ఉంది. ఇప్పటికీ స్వతంత్రంగా ధృవీకరించవచ్చు.
 
 trust.vocab.thispageshowsonefactratherthanfourseparatea = ఈ పేజీ నాలుగు వేర్వేరు అంశాలకు బదులు ఒకే విషయం చెబుతుంది. నమోదులు లేవు కాబట్టి తాజాదన గడువు లేదు. ధృవీకరించడానికి లేదా తిరిగి నిర్మించడానికి ఏమీ లేదు.
 
@@ -761,7 +761,7 @@ trust.vocab.v1releasetimelineclosedchain = v1 రిలీజ్ కాలరే
 
 trust.vocab.v2record = v2 నమోదు
 
-trust.vocab.v2registernotchecked = v2 రిజిస్టర్ సరిచూడబడలేదు
+trust.vocab.v2registernotchecked = v2 రిజిస్టర్ తనిఖీ చేయబడలేదు
 
 trust.vocab.v2releaserecords = v2 రిలీజ్ నమోదులు
 

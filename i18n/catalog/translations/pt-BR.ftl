@@ -36,13 +36,13 @@ trust.claims.doesnotprove = { $claim }
 
 trust.claims.doesprove = { $claim }
 
-trust.copy.amanifestbindingthev1releaserecordsintothev = um manifesto que liga os registros de versão v1 à raiz v2 não passou na verificação quando esta página foi construída ({ $reason }); a verificação parou ali, e isso não é um veredito sobre nenhum registro v1; a verificação de cada registro está na página dele.
+trust.copy.amanifestbindingthev1releaserecordsintothev = um manifesto que vincula os registros de versão v1 à raiz v2 não passou na verificação quando esta página foi construída ({ $reason }); a verificação parou ali, e isso não é um veredito sobre nenhum registro v1; a verificação de cada registro está na página dele.
 
 trust.copy.arecordofproductversionwasexpectedbasisandi = um registro de { $product } { $version } era esperado ({ $basis }) e não está neste registro público. isso é uma lacuna no registro público, não uma evidência sobre a versão.
 
 trust.copy.asignedvaliditywindowonthisregisterhadpassed = uma janela de validade assinada neste registro público já tinha passado em { $date }; os registros não foram verificados de novo depois dessa data. isso é uma afirmação sobre a idade da asserção de sol pbc, não sobre a assinatura de nenhum registro.
 
-trust.copy.eachproductbelowshowswhetherithasasignedrec = cada produto abaixo mostra se tem um registro assinado neste registro público, v1 ou v2, e cada registro lista os arquivos exatos que cobre. apps distribuídos pelas lojas (ios, android) não têm url de artefato de sol pbc e não têm registro aqui; isso é um fato sobre como essas builds são entregues, não uma afirmação sobre elas. um produto que não está na lista, ou uma versão sem registro, não é evidência de que nada foi publicado. significa que este registro público não tem um registro para ele.
+trust.copy.eachproductbelowshowswhetherithasasignedrec = cada produto abaixo mostra se tem um registro assinado neste registro público, v1 ou v2, e cada registro lista os arquivos exatos que cobre. apps distribuídos pelas lojas (ios, android) não têm url de artefato de sol pbc e não têm registro aqui; isso é um fato sobre como esses builds são entregues, não uma afirmação sobre eles. um produto que não está na lista, ou uma versão sem registro, não é evidência de que nada foi publicado. significa que este registro público não tem um registro para ele.
 
 trust.copy.everyrecordonthissiteissignedandyoucanchec = cada registro neste site é assinado, e você pode verificar essa assinatura por conta própria com a chave pública que publicamos junto dele. uma assinatura válida diz que o registro não foi alterado desde que o assinamos; não diz nada sobre o software em si ser seguro ou se comportar como foi descrito.
 
@@ -54,9 +54,9 @@ trust.copy.publicationtothisregisterispausedrightnowby = a publicação neste re
 
 trust.copy.publishingrecords = publicando registros
 
-trust.copy.solpbchascreateditsv2signingrootandboundth1 = sol pbc criou a raiz de assinatura v2 e ligou os registros de versão v1 a ela. nenhum registro de versão foi publicado sob ela ainda. cada registro v1 continua publicado, sem alteração, e verificável exatamente como está, com a chave v1.
+trust.copy.solpbchascreateditsv2signingrootandboundth1 = sol pbc criou a raiz de assinatura v2 e vinculou os registros de versão v1 a ela. nenhum registro de versão foi publicado sob ela ainda. cada registro v1 continua publicado, sem alteração, e verificável exatamente como está, com a chave v1.
 
-trust.copy.solpbchascreateditsv2signingrootandboundth2 = sol pbc criou a raiz de assinatura v2 e ligou a ela os registros de versão v1 de { $products }; o restante dos registros de versão v1 ainda não está ligado. nenhum registro de versão foi publicado sob ela ainda. cada registro v1 continua publicado, sem alteração, e verificável exatamente como está, com a chave v1.
+trust.copy.solpbchascreateditsv2signingrootandboundth2 = sol pbc criou a raiz de assinatura v2 e vinculou a ela os registros de versão v1 de { $products }; o restante dos registros de versão v1 ainda não está vinculado. nenhum registro de versão foi publicado sob ela ainda. cada registro v1 continua publicado, sem alteração, e verificável exatamente como está, com a chave v1.
 
 trust.copy.solpbchascreateditsv2signingrooteveryv1rec = sol pbc criou a raiz de assinatura v2. cada registro v1 continua publicado, sem alteração, e verificável exatamente como está, com a chave v1.
 
@@ -72,9 +72,9 @@ trust.copy.solstoneisatrademarkofsolpbc = solstone é uma marca de sol pbc.
 
 trust.copy.thatourregistercurrentlyhasnosignedrecordfor = que o nosso registro público atualmente não tem um registro assinado de uma versão para windows.
 
-trust.copy.thatsolpbcsignedarecordnamingtheseexactarti = que sol pbc assinou um registro nomeando estes artefatos exatos, os resumos deles e a data da versão, e que cada entrada está ligada corretamente à anterior na cadeia.
+trust.copy.thatsolpbcsignedarecordnamingtheseexactarti = que sol pbc assinou um registro nomeando estes artefatos exatos, os digests deles e a data da versão, e que cada entrada está ligada corretamente à anterior na cadeia.
 
-trust.copy.thatsolpbcsignedarecordnamingthisreleasesex = que sol pbc assinou um registro nomeando os artefatos exatos desta versão, os resumos e a data da versão.
+trust.copy.thatsolpbcsignedarecordnamingthisreleasesex = que sol pbc assinou um registro nomeando os artefatos exatos desta versão, os digests e a data da versão.
 
 trust.copy.thatsolpbcssigningkeyattestedtheseexactartif = que a chave de assinatura de sol pbc atestou estes artefatos exatos, nomeados, com tamanho e com hash no registro, na hora declarada, e que esta entrada está ligada corretamente à anterior na cadeia.
 
@@ -98,7 +98,7 @@ trust.copy.thecommandprintedrejectedwithareasonandexite1 = o comando imprimiu { 
 
 trust.copy.thecommandprintedrejectedwithareasonandexite2 = o comando imprimiu { $tok } com um motivo e saiu com 1; leia o motivo. { $tok2 } significa que o id de produto ou a versão que você digitou não é um nome válido; { $tok3 } significa que não existe registro sob esse id de produto e essa versão, o que é uma lacuna no registro público, não uma evidência sobre uma versão. um motivo de trust-store aponta para um arquivo na sua máquina. um motivo sobre uma busca significa que um arquivo não pôde ser recuperado e a verificação não terminou. { $tok4 } significa o que significa no método 2. qualquer outro motivo, com o comando impresso aqui, significa que o registro público, o registro ou um arquivo que ele nomeia não conferiu como foi servido a você.
 
-trust.copy.thedistributedfilesthemselvesarenthostedonthi = os arquivos distribuídos em si não estão hospedados nesta superfície de evidência. os nomes e os resumos estão declarados no registro assinado acima. verifique-os calculando o hash do arquivo que você tem e comparando com o resumo aqui, não seguindo um link.
+trust.copy.thedistributedfilesthemselvesarenthostedonthi = os arquivos distribuídos em si não estão hospedados nesta superfície de evidência. os nomes e os digests estão declarados no registro assinado acima. verifique-os calculando o hash do arquivo que você tem e comparando com o digest aqui, não seguindo um link.
 
 trust.copy.theproductsbelowaretheoneswevepublishedatle = os produtos abaixo são aqueles para os quais publicamos pelo menos um registro assinado. um produto que não está na lista, ou uma lacuna entre duas versões registradas de um produto que está, não é evidência de que nada foi publicado. significa que o nosso registro público não tem um registro para ele, o que é um fato sobre o nosso registro público, não sobre o que publicamos.
 
@@ -127,15 +127,15 @@ trust.copy.thev1chainofproductclosedatversionitishist = a cadeia v1 de { $produc
 trust.copy.thev1chainrecordednoreleaseofsolstoneforwin = a cadeia v1 não registrou nenhuma versão do solstone para windows e está fechada, então nunca vai registrar uma. qualquer registro do solstone para windows vai aparecer sob a raiz v2 e esta página vai mostrá-lo.
 
 trust.copy.thev1releaserecordscountobjectsareboundinto = { $count ->
-     [one] os registros de versão v1 ({ $count } objeto) estão ligados à raiz v2 por manifestos assinados, e cada um deles conferiu quando esta página foi construída.
-    *[other] os registros de versão v1 ({ $count } objetos) estão ligados à raiz v2 por manifestos assinados, e cada um deles conferiu quando esta página foi construída.
-     [many] os registros de versão v1 ({ $count } de objetos) estão ligados à raiz v2 por manifestos assinados, e cada um deles conferiu quando esta página foi construída.
+     [one] os registros de versão v1 ({ $count } objeto) estão vinculados à raiz v2 por manifestos assinados, e cada um deles conferiu quando esta página foi construída.
+    *[other] os registros de versão v1 ({ $count } objetos) estão vinculados à raiz v2 por manifestos assinados, e cada um deles conferiu quando esta página foi construída.
+     [many] os registros de versão v1 ({ $count } de objetos) estão vinculados à raiz v2 por manifestos assinados, e cada um deles conferiu quando esta página foi construída.
 }
 
 trust.copy.thev1releaserecordsofproductscountobjectsare = { $count ->
-     [one] os registros de versão v1 de { $products } ({ $count } objeto) estão ligados à raiz v2 por manifestos assinados que conferiram quando esta página foi construída; o restante dos registros de versão v1 ainda não está ligado.
-    *[other] os registros de versão v1 de { $products } ({ $count } objetos) estão ligados à raiz v2 por manifestos assinados que conferiram quando esta página foi construída; o restante dos registros de versão v1 ainda não está ligado.
-     [many] os registros de versão v1 de { $products } ({ $count } de objetos) estão ligados à raiz v2 por manifestos assinados que conferiram quando esta página foi construída; o restante dos registros de versão v1 ainda não está ligado.
+     [one] os registros de versão v1 de { $products } ({ $count } objeto) estão vinculados à raiz v2 por manifestos assinados que conferiram quando esta página foi construída; o restante dos registros de versão v1 ainda não está vinculado.
+    *[other] os registros de versão v1 de { $products } ({ $count } objetos) estão vinculados à raiz v2 por manifestos assinados que conferiram quando esta página foi construída; o restante dos registros de versão v1 ainda não está vinculado.
+     [many] os registros de versão v1 de { $products } ({ $count } de objetos) estão vinculados à raiz v2 por manifestos assinados que conferiram quando esta página foi construída; o restante dos registros de versão v1 ainda não está vinculado.
 }
 
 trust.copy.thev2registerdidnotverifywhenthispagewasbu = o registro público v2 não passou na verificação quando esta página foi construída ({ $reason }), então nada dele aparece aqui. isso é uma afirmação sobre esta verificação, não sobre nenhum registro.
@@ -712,7 +712,7 @@ trust.vocab.register = ▤ registro público
 
 trust.vocab.releasetimeline = linha do tempo das versões
 
-trust.vocab.savetherawrootfilelinkedonkeysastufrootjs = salve o arquivo bruto da raiz com link em /keys/ como tuf-root.json, byte por byte; essa cópia salva é a sua fixação. antes de usá-la, confira com o log testemunha: ache a linha sha256 que nomeia o signed.version da sua cópia e compare o resumo com o sha256 dos bytes da sua cópia; compare os ids de chave que a sua cópia lista para o papel de raiz com a linha de id de chave mais próxima acima; depois confirme que não aparece uma linha de versão mais alta, porque o log guarda a linha de cada versão anterior enquanto a fixação guarda só uma. depois execute:
+trust.vocab.savetherawrootfilelinkedonkeysastufrootjs = salve o arquivo bruto da raiz com link em /keys/ como tuf-root.json, byte por byte; essa cópia salva é a sua fixação. antes de usá-la, confira com o log testemunha: ache a linha sha256 que nomeia o signed.version da sua cópia e compare o digest com o sha256 dos bytes da sua cópia; compare os ids de chave que a sua cópia lista para o papel de raiz com a linha de id de chave mais próxima acima; depois confirme que não aparece uma linha de versão mais alta, porque o log guarda a linha de cada versão anterior enquanto a fixação guarda só uma. depois execute:
 
 trust.vocab.signaturedidnotverify = a assinatura não passou na verificação
 
