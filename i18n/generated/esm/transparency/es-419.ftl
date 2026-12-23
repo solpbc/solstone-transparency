@@ -72,9 +72,9 @@ m74727573742e636f70792e736f6c73746f6e6569736174726164656d61726b6f66736f6c706263 
 
 m74727573742e636f70792e746861746f7572726567697374657263757272656e746c796861736e6f7369676e65647265636f7264666f72 = que nuestro índice no tiene en este momento un registro firmado de una publicación para windows.
 
-m74727573742e636f70792e74686174736f6c7062637369676e6564617265636f72646e616d696e677468657365657861637461727469 = que sol pbc firmó un registro que nombra estos artefactos exactos, sus resúmenes y su fecha de publicación, y que cada entrada está ligada correctamente a la anterior en la cadena.
+m74727573742e636f70792e74686174736f6c7062637369676e6564617265636f72646e616d696e677468657365657861637461727469 = que sol pbc firmó un registro que nombra estos artefactos exactos, sus hashes y su fecha de publicación, y que cada entrada está ligada correctamente a la anterior en la cadena.
 
-m74727573742e636f70792e74686174736f6c7062637369676e6564617265636f72646e616d696e677468697372656c65617365736578 = que sol pbc firmó un registro que nombra los artefactos exactos de esta publicación, sus resúmenes y su fecha de publicación.
+m74727573742e636f70792e74686174736f6c7062637369676e6564617265636f72646e616d696e677468697372656c65617365736578 = que sol pbc firmó un registro que nombra los artefactos exactos de esta publicación, sus hashes y su fecha de publicación.
 
 m74727573742e636f70792e74686174736f6c706263737369676e696e676b65796174746573746564746865736565786163746172746966 = que la clave de firma de sol pbc atestiguó estos artefactos exactos, nombrados, con su tamaño y su hash en el registro, en el momento indicado, y que esta entrada está ligada correctamente a la anterior en la cadena.
 
@@ -98,7 +98,7 @@ m74727573742e636f70792e746865636f6d6d616e647072696e74656472656a65637465647769746
 
 m74727573742e636f70792e746865636f6d6d616e647072696e74656472656a65637465647769746861726561736f6e616e64657869746532 = el comando imprimió { "rejected:" } con un motivo y salió con 1; lee el motivo. { "invalid-coordinate" } significa que el id de producto o la versión que escribiste no es un nombre válido; { "record-missing" } significa que no existe ningún registro con ese id de producto y esa versión, lo que es un hueco en el índice, no evidencia sobre una publicación. un motivo sobre el almacén de confianza apunta a un archivo en tu computadora. un motivo sobre una obtención significa que no se pudo recuperar un archivo y la revisión no se completó. { "expired" } significa lo mismo que en el método 2. cualquier otro motivo, con el comando tal como aparece aquí, significa que el índice, el registro o un archivo que nombra no pasó la revisión tal como se te sirvió.
 
-m74727573742e636f70792e746865646973747269627574656466696c65737468656d73656c7665736172656e74686f737465646f6e746869 = los archivos distribuidos en sí no están alojados en esta superficie de evidencia. sus nombres y resúmenes se declaran en el registro firmado de arriba. verifícalos calculando el hash del archivo que tienes y comparándolo con el resumen de aquí, no siguiendo un enlace.
+m74727573742e636f70792e746865646973747269627574656466696c65737468656d73656c7665736172656e74686f737465646f6e746869 = los archivos distribuidos en sí no están alojados en esta superficie de evidencia. sus nombres y hashes se declaran en el registro firmado de arriba. verifícalos calculando el hash del archivo que tienes y comparándolo con el hash que aparece aquí, no siguiendo un enlace.
 
 m74727573742e636f70792e74686570726f647563747362656c6f776172657468656f6e6573776576657075626c697368656461746c65 = los productos de abajo son aquellos de los que hemos publicado al menos un registro firmado. un producto que no está en la lista, o un hueco entre dos versiones registradas de un producto que sí está, no es evidencia de que no se haya publicado nada. significa que nuestro índice no tiene un registro para eso, lo cual es un hecho sobre nuestro índice, no sobre lo que distribuimos.
 
@@ -708,7 +708,7 @@ m74727573742e766f6361622e7265676973746572 = ▤ índice
 
 m74727573742e766f6361622e72656c6561736574696d656c696e65 = línea de tiempo de publicaciones
 
-m74727573742e766f6361622e73617665746865726177726f6f7466696c656c696e6b65646f6e6b6579736173747566726f6f746a73 = guarda el archivo de raíz en bruto enlazado en /keys/ como tuf-root.json, byte por byte; esa copia guardada es tu ancla. antes de usarla, revísala contra el registro de testigos: encuentra la línea sha256 que nombra el signed.version de tu copia y haz coincidir su resumen con el sha256 de los bytes de tu copia; haz coincidir los ids de clave que tu copia enumera para su rol root con la línea de id de clave más cercana por encima de esa; después confirma que no aparece una línea de versión más alta, porque el registro de testigos conserva la línea de cada versión anterior mientras el ancla guarda solo una. después ejecuta:
+m74727573742e766f6361622e73617665746865726177726f6f7466696c656c696e6b65646f6e6b6579736173747566726f6f746a73 = guarda el archivo de raíz en bruto enlazado en /keys/ como tuf-root.json, byte por byte; esa copia guardada es tu ancla. antes de usarla, revísala contra el registro de testigos: encuentra la línea sha256 que nombra el signed.version de tu copia y haz coincidir su hash con el sha256 de los bytes de tu copia; haz coincidir los ids de clave que tu copia enumera para su rol root con la línea de id de clave más cercana por encima de esa; después confirma que no aparece una línea de versión más alta, porque el registro de testigos conserva la línea de cada versión anterior mientras el ancla guarda solo una. después ejecuta:
 
 m74727573742e766f6361622e7369676e61747572656469646e6f74766572696679 = la firma no se verificó
 

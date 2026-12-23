@@ -72,9 +72,9 @@ trust.copy.solstoneisatrademarkofsolpbc = solstone es una marca comercial de sol
 
 trust.copy.thatourregistercurrentlyhasnosignedrecordfor = que nuestro índice no tiene en este momento un registro firmado de una publicación para windows.
 
-trust.copy.thatsolpbcsignedarecordnamingtheseexactarti = que sol pbc firmó un registro que nombra estos artefactos exactos, sus resúmenes y su fecha de publicación, y que cada entrada está ligada correctamente a la anterior en la cadena.
+trust.copy.thatsolpbcsignedarecordnamingtheseexactarti = que sol pbc firmó un registro que nombra estos artefactos exactos, sus hashes y su fecha de publicación, y que cada entrada está ligada correctamente a la anterior en la cadena.
 
-trust.copy.thatsolpbcsignedarecordnamingthisreleasesex = que sol pbc firmó un registro que nombra los artefactos exactos de esta publicación, sus resúmenes y su fecha de publicación.
+trust.copy.thatsolpbcsignedarecordnamingthisreleasesex = que sol pbc firmó un registro que nombra los artefactos exactos de esta publicación, sus hashes y su fecha de publicación.
 
 trust.copy.thatsolpbcssigningkeyattestedtheseexactartif = que la clave de firma de sol pbc atestiguó estos artefactos exactos, nombrados, con su tamaño y su hash en el registro, en el momento indicado, y que esta entrada está ligada correctamente a la anterior en la cadena.
 
@@ -98,7 +98,7 @@ trust.copy.thecommandprintedrejectedwithareasonandexite1 = el comando imprimió 
 
 trust.copy.thecommandprintedrejectedwithareasonandexite2 = el comando imprimió { $tok } con un motivo y salió con 1; lee el motivo. { $tok2 } significa que el id de producto o la versión que escribiste no es un nombre válido; { $tok3 } significa que no existe ningún registro con ese id de producto y esa versión, lo que es un hueco en el índice, no evidencia sobre una publicación. un motivo sobre el almacén de confianza apunta a un archivo en tu computadora. un motivo sobre una obtención significa que no se pudo recuperar un archivo y la revisión no se completó. { $tok4 } significa lo mismo que en el método 2. cualquier otro motivo, con el comando tal como aparece aquí, significa que el índice, el registro o un archivo que nombra no pasó la revisión tal como se te sirvió.
 
-trust.copy.thedistributedfilesthemselvesarenthostedonthi = los archivos distribuidos en sí no están alojados en esta superficie de evidencia. sus nombres y resúmenes se declaran en el registro firmado de arriba. verifícalos calculando el hash del archivo que tienes y comparándolo con el resumen de aquí, no siguiendo un enlace.
+trust.copy.thedistributedfilesthemselvesarenthostedonthi = los archivos distribuidos en sí no están alojados en esta superficie de evidencia. sus nombres y hashes se declaran en el registro firmado de arriba. verifícalos calculando el hash del archivo que tienes y comparándolo con el hash que aparece aquí, no siguiendo un enlace.
 
 trust.copy.theproductsbelowaretheoneswevepublishedatle = los productos de abajo son aquellos de los que hemos publicado al menos un registro firmado. un producto que no está en la lista, o un hueco entre dos versiones registradas de un producto que sí está, no es evidencia de que no se haya publicado nada. significa que nuestro índice no tiene un registro para eso, lo cual es un hecho sobre nuestro índice, no sobre lo que distribuimos.
 
@@ -710,7 +710,7 @@ trust.vocab.register = ▤ índice
 
 trust.vocab.releasetimeline = línea de tiempo de publicaciones
 
-trust.vocab.savetherawrootfilelinkedonkeysastufrootjs = guarda el archivo de raíz en bruto enlazado en /keys/ como tuf-root.json, byte por byte; esa copia guardada es tu ancla. antes de usarla, revísala contra el registro de testigos: encuentra la línea sha256 que nombra el signed.version de tu copia y haz coincidir su resumen con el sha256 de los bytes de tu copia; haz coincidir los ids de clave que tu copia enumera para su rol root con la línea de id de clave más cercana por encima de esa; después confirma que no aparece una línea de versión más alta, porque el registro de testigos conserva la línea de cada versión anterior mientras el ancla guarda solo una. después ejecuta:
+trust.vocab.savetherawrootfilelinkedonkeysastufrootjs = guarda el archivo de raíz en bruto enlazado en /keys/ como tuf-root.json, byte por byte; esa copia guardada es tu ancla. antes de usarla, revísala contra el registro de testigos: encuentra la línea sha256 que nombra el signed.version de tu copia y haz coincidir su hash con el sha256 de los bytes de tu copia; haz coincidir los ids de clave que tu copia enumera para su rol root con la línea de id de clave más cercana por encima de esa; después confirma que no aparece una línea de versión más alta, porque el registro de testigos conserva la línea de cada versión anterior mientras el ancla guarda solo una. después ejecuta:
 
 trust.vocab.signaturedidnotverify = la firma no se verificó
 

@@ -86,13 +86,13 @@ trust.copy.thatthesourcecodewepointtoproducedtheseexac = che il codice sorgente 
 
 trust.copy.thatthisistheonlylinuxreleasewevemadeortha = che questa è l'unica versione linux che abbiamo fatto, o che è ciò che stai eseguendo ora.
 
-trust.copy.thecommandexited2becauseitcouldntreaditsinp = il comando è uscito con 2 perché non è stato possibile leggerne gli input, il più delle volte il file della radice con pin; il controllo non è avvenuto, il che è diverso da un controllo non riuscito e non è una prova sul registro.
+trust.copy.thecommandexited2becauseitcouldntreaditsinp = il comando è uscito con 2 perché non è stato possibile leggerne gli input, il più delle volte il file della radice fissata; il controllo non è avvenuto, il che è diverso da un controllo non riuscito e non è una prova sul registro.
 
-trust.copy.thecommandexited2becausethepinnedrootcouldnt = il comando è uscito con 2 perché non è stato possibile leggere la radice con pin; il controllo non è avvenuto, il che è diverso da un controllo non riuscito e non è una prova sull'albo.
+trust.copy.thecommandexited2becausethepinnedrootcouldnt = il comando è uscito con 2 perché non è stato possibile leggere la radice fissata; il controllo non è avvenuto, il che è diverso da un controllo non riuscito e non è una prova sull'albo.
 
-trust.copy.thecommandprintedacceptedandexited0theregist = il comando ha stampato { $tok } ed è uscito con 0: l'albo che hai recuperato corrisponde a ciò che è stato firmato dalle chiavi autorizzate dalla tua radice con pin, i byte di ogni registro corrispondono alla loro descrizione firmata e nessuna finestra di validità firmata era scaduta quando lo hai eseguito.
+trust.copy.thecommandprintedacceptedandexited0theregist = il comando ha stampato { $tok } ed è uscito con 0: l'albo che hai recuperato corrisponde a ciò che è stato firmato dalle chiavi autorizzate dalla tua radice fissata, i byte di ogni registro corrispondono alla loro descrizione firmata e nessuna finestra di validità firmata era scaduta quando lo hai eseguito.
 
-trust.copy.thecommandprintedacceptedreleaserecordandexit = il comando ha stampato { $tok } ed è uscito con 0: il registro ha superato la verifica attraverso la tua radice con pin, la sua firma è risultata valida rispetto a una chiave autorizzata e ogni file che nomina è stato recuperato e corrispondeva alla lunghezza messa a registro e allo { $tok2 }.
+trust.copy.thecommandprintedacceptedreleaserecordandexit = il comando ha stampato { $tok } ed è uscito con 0: il registro ha superato la verifica attraverso la tua radice fissata, la sua firma è risultata valida rispetto a una chiave autorizzata e ogni file che nomina è stato recuperato e corrispondeva alla lunghezza messa a registro e allo { $tok2 }.
 
 trust.copy.thecommandprintedrejectedwithareasonandexite1 = il comando ha stampato { $tok } con un motivo ed è uscito con 1; leggi il motivo. "{ $tok2 }" significa che una delle finestre di validità firmate di sol pbc è scaduta (un fatto sull'asserzione di sol pbc, non sulla firma di alcun registro). "{ $tok3 }" o "{ $tok4 }" significa che non è stato possibile recuperare un oggetto e il controllo non è stato completato. "{ $tok5 }" indica un file sulla tua macchina, non l'albo; "{ $tok6 }" significa che non è stato possibile leggere o interpretare un file; la riga di dettaglio nomina il campo, non sempre il file, quindi al primo avvio controlla per primo il file della radice che hai salvato. qualsiasi altro motivo significa che ciò che { $tok7 } ha servito non ha superato il controllo.
 
@@ -102,7 +102,7 @@ trust.copy.thedistributedfilesthemselvesarenthostedonthi = i file distribuiti st
 
 trust.copy.theproductsbelowaretheoneswevepublishedatle = i prodotti sotto sono quelli per cui abbiamo pubblicato almeno un registro firmato. un prodotto che non è elencato, o una lacuna tra due versioni messe a registro di un prodotto che lo è, non è una prova che non sia stato rilasciato niente. vuol dire che il nostro albo non ne ha un registro, il che è un fatto sul nostro albo, non su ciò che abbiamo distribuito.
 
-trust.copy.therearethreewaystocheckwhatisherev1record = ci sono tre modi per controllare ciò che c'è qui. i registri v1 si controllano con minisign e la chiave v1; l'albo v2 si controlla per intero con verify-v2 contro la radice v2 con pin; un registro v2 si controlla con verify-release, che apre anche la firma propria del registro e recupera i file che esso nomina. la pagina di ogni registro dice a quale catena appartiene.
+trust.copy.therearethreewaystocheckwhatisherev1record = ci sono tre modi per controllare ciò che c'è qui. i registri v1 si controllano con minisign e la chiave v1; l'albo v2 si controlla per intero con verify-v2 contro la radice v2 fissata; un registro v2 si controlla con verify-release, che apre anche la firma propria del registro e recupera i file che esso nomina. la pagina di ogni registro dice a quale catena appartiene.
 
 trust.copy.therecordforversiondidnotverifyreasonsonoth = il registro di { $version } non ha superato la verifica ({ $reason }), quindi niente di ciò che esso afferma è mostrato qui.
 
@@ -116,7 +116,7 @@ trust.copy.theresnorecordhereforversionthechainrunsfro = qui non c'è un registr
 
 trust.copy.theresnothingatthisaddressheadbacktothetrus = a questo indirizzo non c'è niente. torna all'inizio del portale di fiducia, o controlla l'albo del software per un prodotto specifico.
 
-trust.copy.theselinesarepublishedatmorethanonelocation = queste righe sono pubblicate in più di una posizione che sol pbc controlla, elencate sotto; sono un controllo incrociato per una radice di cui hai già il pin, e non sono esse stesse una radice di fiducia. nel registro dei testimoni, ogni versione della radice aggiunge una riga sha256, e la riga dell'id di chiave copre ogni riga sha256 sotto di essa, e riappare solo quando cambia l'insieme delle chiavi.
+trust.copy.theselinesarepublishedatmorethanonelocation = queste righe sono pubblicate in più di una posizione che sol pbc controlla, elencate sotto; sono un controllo incrociato per una radice che hai già fissato, e non sono esse stesse una radice di fiducia. nel registro dei testimoni, ogni versione della radice aggiunge una riga sha256, e la riga dell'id di chiave copre ogni riga sha256 sotto di essa, e riappare solo quando cambia l'insieme delle chiavi.
 
 trust.copy.thesignaturechecksoutthisexactrecordmatchesw = la firma risulta valida. questo registro esatto corrisponde a ciò che abbiamo firmato e non è stato alterato.
 
@@ -178,9 +178,9 @@ trust.copy.v1chainclosedatversionv2registernotchecked = catena v1 chiusa a { $ve
 
 trust.copy.v1onlynonewsignatures = solo v1, nessuna firma nuova
 
-trust.copy.v2recordsarecoveredbyverifyv2whichchecksthe = i registri v2 sono coperti da verify-v2, che controlla l'intero albo contro una copia con pin della radice di firma v2 di sol pbc. un controllo che riesce ti dice che l'albo che hai recuperato corrisponde a ciò che è stato firmato dalle chiavi che la tua radice con pin autorizza, che i byte di ogni registro corrispondono alla loro descrizione firmata, e che nessuna finestra di validità firmata di sol pbc era scaduta quando l'hai eseguito. non apre la firma propria di un registro; quello è il metodo 3 sotto. non ti dice che la radice che hai messo in pin sia quella giusta; la confronti tu con le righe del registro dei testimoni, elencate sulla pagina delle chiavi. e parla solo dell'albo, non del software che i registri nominano.
+trust.copy.v2recordsarecoveredbyverifyv2whichchecksthe = i registri v2 sono coperti da verify-v2, che controlla l'intero albo contro una copia fissata della radice di firma v2 di sol pbc. un controllo che riesce ti dice che l'albo che hai recuperato corrisponde a ciò che è stato firmato dalle chiavi che la tua radice fissata autorizza, che i byte di ogni registro corrispondono alla loro descrizione firmata, e che nessuna finestra di validità firmata di sol pbc era scaduta quando l'hai eseguito. non apre la firma propria di un registro; quello è il metodo 3 sotto. non ti dice che la radice che hai fissato sia quella giusta; la confronti tu con le righe del registro dei testimoni, elencate sulla pagina delle chiavi. e parla solo dell'albo, non del software che i registri nominano.
 
-trust.copy.verifyreleasechecksonev2recorditwalksfromyo = verify-release controlla un registro v2. parte dalla tua radice con pin fino al registro attraverso l'albo, controlla la firma propria del registro contro le chiavi di firma che l'albo autorizza, e poi recupera ogni file che il registro nomina dal suo url messo a registro e confronta i byte che riceve con la lunghezza messa a registro e lo sha256. un controllo che riesce ti dice che quei file, come ti sono stati serviti in quel momento, sono i byte che sol pbc ha messo a registro come quella versione. non ti dice che il software sia sicuro, o che una build che hai già sia questi byte; confronta tu lo sha256 della tua copia con quello del registro.
+trust.copy.verifyreleasechecksonev2recorditwalksfromyo = verify-release controlla un registro v2. parte dalla tua radice fissata fino al registro attraverso l'albo, controlla la firma propria del registro contro le chiavi di firma che l'albo autorizza, e poi recupera ogni file che il registro nomina dal suo url messo a registro e confronta i byte che riceve con la lunghezza messa a registro e lo sha256. un controllo che riesce ti dice che quei file, come ti sono stati serviti in quel momento, sono i byte che sol pbc ha messo a registro come quella versione. non ti dice che il software sia sicuro, o che una build che hai già sia questi byte; confronta tu lo sha256 della tua copia con quello del registro.
 
 trust.copy.wecouldntcompletethecheckusuallyanetworkora = non è stato possibile completare il controllo, di solito un problema di rete o di disponibilità dalla nostra parte; è diverso da un controllo non riuscito e non è una prova che il registro sia sbagliato.
 
@@ -297,7 +297,7 @@ trust.keys.rootintro = { $key_count ->
    *[other] questa è la radice di firma v2 di sol pbc, versione { $root_version }: { $key_count } id di chiave, di cui { $threshold } devono firmare. viene rinnovata ogni anno, e ogni riga precedente del registro dei testimoni resta pubblicata quando la radice viene rinnovata.
 }
 
-trust.keys.thepinnedrootinthepublicverifierrepository = la radice con pin nel repository pubblico del verificatore
+trust.keys.thepinnedrootinthepublicverifierrepository = la radice fissata nel repository pubblico del verificatore
 
 trust.keys.thewitnesslogonsolpbcorg = il registro dei testimoni su solpbc.org
 
@@ -710,7 +710,7 @@ trust.vocab.register = ▤ albo
 
 trust.vocab.releasetimeline = linea temporale delle versioni
 
-trust.vocab.savetherawrootfilelinkedonkeysastufrootjs = salva il file grezzo della radice collegato su /keys/ come tuf-root.json, byte per byte; quella copia salvata è il tuo pin. prima di usarla, controllala rispetto al registro dei testimoni: trova la riga sha256 che nomina il signed.version della tua copia e fai corrispondere il suo hash allo sha256 dei byte della tua copia; fai corrispondere gli id delle chiavi che la tua copia elenca per il suo ruolo root alla riga di id di chiave più vicina sopra quella; poi conferma che non compare nessuna riga di versione più alta, perché il registro dei testimoni conserva la riga di ogni versione precedente mentre il pin ne tiene una sola. poi esegui:
+trust.vocab.savetherawrootfilelinkedonkeysastufrootjs = salva il file grezzo della radice collegato su /keys/ come tuf-root.json, byte per byte; quella copia salvata è la tua radice fissata. prima di usarla, controllala rispetto al registro dei testimoni: trova la riga sha256 che nomina il signed.version della tua copia e fai corrispondere il suo hash allo sha256 dei byte della tua copia; fai corrispondere gli id delle chiavi che la tua copia elenca per il suo ruolo root alla riga di id di chiave più vicina sopra quella; poi conferma che non compare nessuna riga di versione più alta, perché il registro dei testimoni conserva la riga di ogni versione precedente mentre la copia fissata contiene una sola versione. poi esegui:
 
 trust.vocab.signaturedidnotverify = la firma non ha superato la verifica
 
