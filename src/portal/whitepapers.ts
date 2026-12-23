@@ -24,6 +24,12 @@ type PaperVersions = readonly [PaperVersion, ...PaperVersion[]];
 /** Newest first. The first row is the current version. */
 export const WHITEPAPER_VERSIONS: PaperVersions = [
 	{
+		version: "2.2",
+		describes: "2026-12-22",
+		published: "2026-12-23",
+		sha256: "85fd9a0340780460b0edc30c6a6b1429d1b42768dd97e466fb3fda1263de1f68",
+	},
+	{
 		version: "2.1",
 		describes: "2026-12-02",
 		published: "2026-12-02",
