@@ -1966,7 +1966,7 @@ export function renderAbout(v2: V2Model, ctx: PageContext): string {
 		: "";
 	const main = `
 <h1>${trustedText(t("trust.page.aboutthisregister"))}</h1>
-${lead}<pre class="mono">${trustedText(aboutReadableBody())}</pre>
+${lead}<pre class="mono" lang="en">${trustedText(aboutReadableBody())}</pre>
 <p>${raw}</p>`;
 	return shell({
 		title: t("trust.page.aboutthisregistertrustsolstoneapp"),

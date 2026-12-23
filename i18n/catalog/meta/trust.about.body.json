@@ -1,6 +1,6 @@
 {
-  "description": "Copy on trust.solstone.app (trust.about.body).",
-  "context": "found as ABOUT_READABLE_BODY, a reflow of the published releases/ABOUT.txt. the page prints these bytes. not in the request's named protected set. same stay-verbatim rule.",
+  "description": "published text that stays in English in every language. do not translate it: each translation file carries the English entry unchanged.",
+  "context": "this is the published file https://transparency.solstone.app/releases/ABOUT.txt, reflowed, and the page prints it as is. /about introduces it as \"shown exactly as published\", in the reader's language, so a translation here would make that sentence false on the page people use to check what sol pbc claims.",
   "surfaces": [
     "trust.solstone.app"
   ],
