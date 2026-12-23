@@ -45,7 +45,7 @@ m74727573742e636f70792e6561636870726f6475637462656c6f7773686f7773776865746865726
 
 m74727573742e636f70792e65766572797265636f72646f6e746869737369746569737369676e6564616e64796f7563616e63686563 = jeder Datensatz auf dieser Website ist signiert, und du kannst diese Signatur selbst prüfen, mit dem öffentlichen Schlüssel, den wir daneben veröffentlichen. eine gültige Signatur sagt dir, dass der Datensatz seit unserer Signatur nicht verändert wurde; sie sagt dir nichts darüber, ob die Software selbst sicher ist oder sich so verhält, wie beschrieben.
 
-m74727573742e636f70792e6e65776573747265636f7264656472656c6561736576657273696f6e7369676e656464617465 = zuletzt aufgezeichnete Veröffentlichung { $version } (signiert { $date })
+m74727573742e636f70792e6e65776573747265636f7264656472656c6561736576657273696f6e7369676e656464617465 = neueste verzeichnete Veröffentlichung { $version } (signiert { $date })
 
 m74727573742e636f70792e6e6f6e657075626c6973686564796574 = noch nichts veröffentlicht
 
@@ -79,7 +79,7 @@ m74727573742e636f70792e74686174736f6c706263737369676e696e676b6579617474657374656
 
 m74727573742e636f70792e74686174736f6c73746f6e656861736e657665726265656e72656c6561736564666f7277696e646f7773 = dass solstone nie für Windows veröffentlicht wurde.
 
-m74727573742e636f70792e746861747468657365617265616c6c7468656a6f75726e616c76657273696f6e737765766572656c65617365 = dass das alle Journal-Versionen sind, die wir veröffentlicht haben, oder dass die aufgezeichnete Version die ist, die du gerade ausführst.
+m74727573742e636f70792e746861747468657365617265616c6c7468656a6f75726e616c76657273696f6e737765766572656c65617365 = dass das alle Journal-Versionen sind, die wir veröffentlicht haben, oder dass die verzeichnete Version die ist, die du gerade ausführst.
 
 m74727573742e636f70792e74686174746865736f75726365636f64657765706f696e74746f70726f6475636564746865736565786163 = dass der Quelltext, auf den wir verweisen, genau diese Bytes erzeugt hat (das ist eine Behauptung eines reproduzierbaren Builds, die wir nicht aufstellen), oder dass dies die Version ist, die gerade installiert oder zum Herunterladen verfügbar ist.
 
@@ -91,7 +91,7 @@ m74727573742e636f70792e746865636f6d6d616e646578697465643262656361757365746865706
 
 m74727573742e636f70792e746865636f6d6d616e647072696e7465646163636570746564616e6465786974656430746865726567697374 = der Befehl gab { "ACCEPTED" } aus und endete mit 0: das von dir abgerufene Register stimmt mit dem überein, was die von deiner angehefteten Root autorisierten Schlüssel signiert haben, die Bytes jedes Datensatzes passen zu ihrer signierten Beschreibung, und zum Zeitpunkt der Ausführung war kein signiertes Gültigkeitsfenster abgelaufen.
 
-m74727573742e636f70792e746865636f6d6d616e647072696e746564616363657074656472656c656173657265636f7264616e6465786974 = der Befehl gab { "accepted release record" } aus und endete mit 0: der Datensatz wurde über deine angeheftete Root überprüft, seine Signatur gegen einen autorisierten Schlüssel geprüft, und jede darin genannte Datei wurde abgerufen und stimmte mit der aufgezeichneten Länge sowie { "sha256" } überein.
+m74727573742e636f70792e746865636f6d6d616e647072696e746564616363657074656472656c656173657265636f7264616e6465786974 = der Befehl gab { "accepted release record" } aus und endete mit 0: der Datensatz wurde über deine angeheftete Root überprüft, seine Signatur anhand eines autorisierten Schlüssels geprüft, und jede darin genannte Datei wurde abgerufen und stimmte mit der verzeichneten Länge sowie { "sha256" } überein.
 
 m74727573742e636f70792e746865636f6d6d616e647072696e74656472656a65637465647769746861726561736f6e616e64657869746531 = der Befehl gab { "REJECTED" } mit einer Begründung aus und endete mit 1; lies die Begründung. "{ "expired" }" bedeutet, dass eines der signierten Gültigkeitsfenster von sol pbc abgelaufen ist (eine Tatsache über die Aussage von sol pbc, nicht über die Signatur eines Datensatzes). "{ "unavailable" }" oder "{ "retrieval-failed" }" bedeutet, dass ein Objekt nicht abgerufen werden konnte und die Prüfung nicht abgeschlossen wurde. "{ "trust-store-corrupt" }" verweist auf eine Datei auf deinem Rechner, nicht auf das Register; "{ "malformed" }" bedeutet, dass eine Datei nicht gelesen oder nicht geparst werden konnte; die Detailzeile nennt das Feld, nicht immer die Datei, prüfe beim ersten Lauf also zuerst die von dir gespeicherte Root-Datei. jede andere Begründung bedeutet, dass das, was { "transparency.solstone.app" } ausgeliefert hat, nicht stimmte.
 
@@ -99,9 +99,9 @@ m74727573742e636f70792e746865636f6d6d616e647072696e74656472656a65637465647769746
 
 m74727573742e636f70792e746865646973747269627574656466696c65737468656d73656c7665736172656e74686f737465646f6e746869 = die verteilten Dateien selbst werden auf dieser Belegoberfläche nicht gehostet. ihre Namen und Digests stehen im signierten Datensatz oben. überprüfe sie, indem du den Hash deiner Datei berechnest und ihn mit dem Digest hier vergleichst, nicht indem du einem Link folgst.
 
-m74727573742e636f70792e74686570726f647563747362656c6f776172657468656f6e6573776576657075626c697368656461746c65 = die Produkte unten sind die, für die wir mindestens einen signierten Datensatz veröffentlicht haben. ein Produkt, das nicht aufgeführt ist, oder eine Lücke zwischen zwei aufgezeichneten Versionen eines Produkts, das aufgeführt ist, ist kein Beleg dafür, dass nichts veröffentlicht wurde. es heißt, dass unser Register keinen Datensatz dafür hat, und das ist eine Tatsache über unser Register, nicht darüber, was wir ausgeliefert haben.
+m74727573742e636f70792e74686570726f647563747362656c6f776172657468656f6e6573776576657075626c697368656461746c65 = die Produkte unten sind die, für die wir mindestens einen signierten Datensatz veröffentlicht haben. ein Produkt, das nicht aufgeführt ist, oder eine Lücke zwischen zwei verzeichneten Versionen eines Produkts, das aufgeführt ist, ist kein Beleg dafür, dass nichts veröffentlicht wurde. es heißt, dass unser Register keinen Datensatz dafür hat, und das ist eine Tatsache über unser Register, nicht darüber, was wir ausgeliefert haben.
 
-m74727573742e636f70792e7468657265617265746872656577617973746f636865636b7768617469736865726576317265636f7264 = es gibt drei Wege, das hier zu prüfen. v1-Datensätze werden mit minisign und dem v1-Schlüssel geprüft; das v2-Register wird im Ganzen mit verify-v2 gegen die angeheftete v2-Root geprüft; ein v2-Datensatz wird mit verify-release geprüft. verify-release öffnet dabei auch die eigene Signatur des Datensatzes und holt die Dateien, die er nennt. die Seite jedes Datensatzes sagt, zu welcher Kette er gehört.
+m74727573742e636f70792e7468657265617265746872656577617973746f636865636b7768617469736865726576317265636f7264 = es gibt drei Wege, das hier zu prüfen. v1-Datensätze werden mit minisign und dem v1-Schlüssel geprüft; das v2-Register wird im Ganzen mit verify-v2 anhand der angehefteten v2-Root geprüft; ein v2-Datensatz wird mit verify-release geprüft. verify-release öffnet dabei auch die eigene Signatur des Datensatzes und holt die Dateien, die er nennt. die Seite jedes Datensatzes sagt, zu welcher Kette er gehört.
 
 m74727573742e636f70792e7468657265636f7264666f7276657273696f6e6469646e6f74766572696679726561736f6e736f6e6f7468 = der Datensatz für { $version } hat die Überprüfung nicht bestanden ({ $reason }), also wird hier nichts gezeigt, was er behauptet.
 
@@ -123,7 +123,7 @@ m74727573742e636f70792e7468657369676e6174757265646f65736e74636865636b6f7574646f6
 
 m74727573742e636f70792e7468657631636861696e6f6670726f64756374636c6f736564617476657273696f6e6974697368697374 = die v1-Kette von { $product } wurde bei { $version } geschlossen. sie ist Historie, weiter signiert und mit dem v1-Schlüssel weiter überprüfbar; nichts darin wurde neu signiert oder verschoben.
 
-m74727573742e636f70792e7468657631636861696e7265636f726465646e6f72656c656173656f66736f6c73746f6e65666f7277696e = die v1-Kette hat keine Veröffentlichung von solstone für Windows aufgezeichnet und ist geschlossen, also wird sie nie eine aufzeichnen. ein Datensatz von solstone für Windows erscheint unter der v2-Signierwurzel, und diese Seite zeigt ihn dann.
+m74727573742e636f70792e7468657631636861696e7265636f726465646e6f72656c656173656f66736f6c73746f6e65666f7277696e = die v1-Kette hat keine Veröffentlichung von solstone für Windows verzeichnet und ist geschlossen, also wird sie nie eine verzeichnen. ein Datensatz von solstone für Windows erscheint unter der v2-Signierwurzel, und diese Seite zeigt ihn dann.
 
 m74727573742e636f70792e746865763172656c656173657265636f726473636f756e746f626a65637473617265626f756e64696e746f = { $i18nCategory ->
     [one] die v1-Veröffentlichungsdatensätze ({ NUMBER($count, useGrouping: 0) } Objekt) sind durch signierte Manifeste in die v2-Signierwurzel gebunden, und jedes davon stimmte, als diese Seite erzeugt wurde.
@@ -139,11 +139,11 @@ m74727573742e636f70792e746865763272656769737465726469646e6f747665726966797768656
 
 m74727573742e636f70792e7468697366696c656465736372696265737468657631636861696e696e7468657631636861696e736f77 = diese Datei beschreibt die v1-Kette, in den eigenen Worten der v1-Kette, und wird genau so gezeigt, wie sie veröffentlicht wurde.
 
-m74727573742e636f70792e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736831 = das ist der signierte Datensatz von { $product } { $version }, veröffentlicht { $published_utc }. der getrennt signierte Frischezeiger des Produkts war gültig bis { $valid_until }; dieses Fenster ist seitdem abgelaufen, und die v1-Kette, zu der dieser Datensatz gehört, ist geschlossen, also erneuert ihn kein neuerer v1-Zeiger. der Datensatz und seine Signatur bleiben genau so wie veröffentlicht und lassen sich heute noch überprüfen.
+m74727573742e636f70792e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736831 = das ist der signierte Datensatz von { $product } { $version }, veröffentlicht { $published_utc }. der getrennt signierte Aktualitätszeiger des Produkts war gültig bis { $valid_until }; dieses Fenster ist seitdem abgelaufen, und die v1-Kette, zu der dieser Datensatz gehört, ist geschlossen, also erneuert ihn kein neuerer v1-Zeiger. der Datensatz und seine Signatur bleiben genau so wie veröffentlicht und lassen sich heute noch überprüfen.
 
-m74727573742e636f70792e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = das ist der signierte Datensatz von { $product } { $version }, veröffentlicht { $published_utc }. der getrennt signierte Frischezeiger des Produkts war gültig bis { $valid_until }; dieses Fenster ist seitdem abgelaufen, was unsere Veröffentlichungspause widerspiegelt, nicht ein Problem des Datensatzes selbst. der Datensatz und seine Signatur bleiben genau so wie veröffentlicht und lassen sich heute noch überprüfen.
+m74727573742e636f70792e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = das ist der signierte Datensatz von { $product } { $version }, veröffentlicht { $published_utc }. der getrennt signierte Aktualitätszeiger des Produkts war gültig bis { $valid_until }; dieses Fenster ist seitdem abgelaufen, was unsere Veröffentlichungspause widerspiegelt, nicht ein Problem des Datensatzes selbst. der Datensatz und seine Signatur bleiben genau so wie veröffentlicht und lassen sich heute noch überprüfen.
 
-m74727573742e636f70792e746869736973746865763272656c656173657265636f72646f6670726f6475637476657273696f6e736967 = das ist der v2-Veröffentlichungsdatensatz von { $product } { $version }, signiert { $issued_at }. er nennt genau die endgültigen Bytes, die sol pbc als diese Veröffentlichung aufgezeichnet hat: url, Länge und { "sha256" } jeder Datei. die Frische des Registers ist bis { $asserted_until } angegeben.
+m74727573742e636f70792e746869736973746865763272656c656173657265636f72646f6670726f6475637476657273696f6e736967 = das ist der v2-Veröffentlichungsdatensatz von { $product } { $version }, signiert { $issued_at }. er nennt genau die endgültigen Bytes, die sol pbc als diese Veröffentlichung verzeichnet hat: url, Länge und { "sha256" } jeder Datei. die Aktualität des Registers wird bis { $asserted_until } zugesichert.
 
 m74727573742e636f70792e746869736b6579766572696669657365766572797369676e65647265636f72647075626c6973686564696e74 = dieser Schlüssel überprüft jeden signierten Datensatz, der in diesem Register veröffentlicht ist.
 
@@ -153,7 +153,7 @@ m74727573742e636f70792e7468697370616765697361626f757470726f64756374746865736f6c7
 
 m74727573742e636f70792e746869737265676973746572616c736f686f6c64737265636f726473666f7270726f64756374737468697370 = dieses Register enthält auch Datensätze für { $products }; dieses Portal hat noch keine Seite für sie, also verlinkt es stattdessen die rohen Datensätze.
 
-m74727573742e636f70792e7468697372656769737465726861736e6f7369676e65647265636f726473666f726177696e646f77737265 = dieses Register hat keine signierten Datensätze für eine Windows-Veröffentlichung. das ist eine Tatsache darüber, was wir in diesem Register veröffentlicht haben, keine Behauptung darüber, ob solstone auf Windows läuft. null Datensätze hier heißt, dass wir noch keinen aufgezeichnet haben, nicht dass keiner zum Aufzeichnen existiert.
+m74727573742e636f70792e7468697372656769737465726861736e6f7369676e65647265636f726473666f726177696e646f77737265 = dieses Register hat keine signierten Datensätze für eine Windows-Veröffentlichung. das ist eine Tatsache darüber, was wir in diesem Register veröffentlicht haben, keine Behauptung darüber, ob solstone auf Windows läuft. null Datensätze hier heißt, dass wir noch keinen verzeichnet haben, nicht dass keiner zum Verzeichnen existiert.
 
 m74727573742e636f70792e746869737265676973746572686f6c647361763272656c656173657265636f72646f6670726f647563747631 = dieses Register enthält einen v2-Veröffentlichungsdatensatz von { $product } { $version }, signiert { $issued_at }.
 
@@ -174,9 +174,9 @@ m74727573742e636f70792e7631636861696e636c6f736564617476657273696f6e7632726567697
 
 m74727573742e636f70792e76316f6e6c796e6f6e65777369676e617475726573 = nur v1, keine neuen Signaturen
 
-m74727573742e636f70792e76327265636f726473617265636f7665726564627976657269667976327768696368636865636b73746865 = v2-Datensätze deckt verify-v2 ab. verify-v2 prüft das ganze Register gegen eine angeheftete Kopie der v2-Signierwurzel von sol pbc. eine bestandene Prüfung sagt dir, dass das Register, das du geholt hast, dem entspricht, was die Schlüssel signiert haben, die deine angeheftete Root erlaubt, dass die Bytes jedes Datensatzes zu seiner signierten Beschreibung passen und dass keines der signierten Gültigkeitsfenster von sol pbc abgelaufen war, als du sie ausgeführt hast. verify-v2 öffnet nicht die eigene Signatur eines Datensatzes; das ist Methode 3 unten. es sagt dir nicht, dass die Root, die du angeheftet hast, die richtige ist; das vergleichst du selbst mit den Zeilen des Zeugenprotokolls, aufgeführt auf der Schlüssel-Seite. und es spricht nur über das Register, nicht über die Software, die die Datensätze nennen.
+m74727573742e636f70792e76327265636f726473617265636f7665726564627976657269667976327768696368636865636b73746865 = v2-Datensätze deckt verify-v2 ab. verify-v2 prüft das ganze Register anhand einer angehefteten Kopie der v2-Signierwurzel von sol pbc. eine bestandene Prüfung sagt dir, dass das Register, das du geholt hast, dem entspricht, was die Schlüssel signiert haben, die deine angeheftete Root erlaubt, dass die Bytes jedes Datensatzes zu seiner signierten Beschreibung passen und dass keines der signierten Gültigkeitsfenster von sol pbc abgelaufen war, als du sie ausgeführt hast. verify-v2 öffnet nicht die eigene Signatur eines Datensatzes; das ist Methode 3 unten. es sagt dir nicht, dass die Root, die du angeheftet hast, die richtige ist; das vergleichst du selbst mit den Zeilen des Zeugenprotokolls, aufgeführt auf der Schlüssel-Seite. und es spricht nur über das Register, nicht über die Software, die die Datensätze nennen.
 
-m74727573742e636f70792e76657269667972656c65617365636865636b736f6e6576327265636f7264697477616c6b7366726f6d796f = verify-release prüft einen v2-Datensatz. der Weg führt von deiner angehefteten Root durch das Register zum Datensatz, die eigene Signatur des Datensatzes wird gegen die Signierschlüssel geprüft, die das Register erlaubt, und dann wird jede Datei, die der Datensatz nennt, von ihrer aufgezeichneten url geholt und die empfangenen Bytes werden mit der aufgezeichneten Länge und sha256 verglichen. eine bestandene Prüfung sagt dir, dass diese Dateien, so wie sie dir in dem Moment ausgeliefert werden, die Bytes sind, die sol pbc als diese Veröffentlichung aufgezeichnet hat. die Prüfung sagt dir nicht, dass die Software sicher ist, und auch nicht, dass ein Build, den du schon hast, diese Bytes sind; vergleiche die sha256 deiner eigenen Kopie selbst mit der des Datensatzes.
+m74727573742e636f70792e76657269667972656c65617365636865636b736f6e6576327265636f7264697477616c6b7366726f6d796f = verify-release prüft einen v2-Datensatz. der Weg führt von deiner angehefteten Root durch das Register zum Datensatz, die eigene Signatur des Datensatzes wird anhand der Signierschlüssel geprüft, die das Register erlaubt, und dann wird jede Datei, die der Datensatz nennt, von ihrer verzeichneten url geholt und die empfangenen Bytes werden mit der verzeichneten Länge und sha256 verglichen. eine bestandene Prüfung sagt dir, dass diese Dateien, so wie sie dir in dem Moment ausgeliefert werden, die Bytes sind, die sol pbc als diese Veröffentlichung verzeichnet hat. die Prüfung sagt dir nicht, dass die Software sicher ist, und auch nicht, dass ein Build, den du schon hast, diese Bytes sind; vergleiche die sha256 deiner eigenen Kopie selbst mit der des Datensatzes.
 
 m74727573742e636f70792e7765636f756c646e74636f6d706c657465746865636865636b757375616c6c79616e6574776f726b6f7261 = die Prüfung konnte nicht abgeschlossen werden, meist ein Netz- oder Verfügbarkeitsproblem bei uns; das ist etwas anderes als eine fehlgeschlagene Prüfung und kein Beleg dafür, dass der Datensatz falsch ist.
 
@@ -273,7 +273,7 @@ m74727573742e65766964656e63652e6c696e6b636f756e74 = { $i18nCategory ->
 
 m74727573742e686f6d652e7265676973746572726f77_v656d707479 = Veröffentlichung pausiert · keine Datensätze in diesem Register
 
-m74727573742e686f6d652e7265676973746572726f77_v6861737265636f7264 = Veröffentlichung pausiert · zuletzt aufgezeichnete Veröffentlichung { $version } (veröffentlicht { $date })
+m74727573742e686f6d652e7265676973746572726f77_v6861737265636f7264 = Veröffentlichung pausiert · zuletzt verzeichnete Veröffentlichung { $version } (veröffentlicht { $date })
 
 m74727573742e686f6d652e7665726966796c656164_v7631 = so überprüfst du einen Datensatz selbst
 
@@ -348,7 +348,7 @@ m74727573742e706167652e66696e6765727072696e74 = Fingerabdruck
 
 m74727573742e706167652e666f6f746572 = Fußzeile
 
-m74727573742e706167652e66726573686e657373617373657274696f6e = Frischeangabe
+m74727573742e706167652e66726573686e657373617373657274696f6e = Aktualitätsangabe
 
 m74727573742e706167652e66756c6c7075626c69636b657974657874 = vollständiger Text des öffentlichen Schlüssels
 
@@ -368,9 +368,9 @@ m74727573742e706167652e6b6579737472757374736f6c73746f6e65617070 = Schlüssel —
 
 m74727573742e706167652e6c6162656c636f756e74 = { $label } (×{ NUMBER($count, useGrouping: 0) })
 
-m74727573742e706167652e6c61746573747265636f72646564 = zuletzt aufgezeichnet
+m74727573742e706167652e6c61746573747265636f72646564 = zuletzt verzeichnet
 
-m74727573742e706167652e6c61746573747265636f7264656472656c65617365 = zuletzt aufgezeichnete Veröffentlichung
+m74727573742e706167652e6c61746573747265636f7264656472656c65617365 = zuletzt verzeichnete Veröffentlichung
 
 m74727573742e706167652e6c696e7578 = Linux
 
@@ -440,7 +440,7 @@ m74727573742e706167652e72656164696e67746865726573756c74 = das Ergebnis lesen
 
 m74727573742e706167652e7265636f7264 = Datensatz
 
-m74727573742e706167652e7265636f726465646279746573 = aufgezeichnete Bytes
+m74727573742e706167652e7265636f726465646279746573 = verzeichnete Bytes
 
 m74727573742e706167652e7265636f726470726f64756374 = Produkt des Datensatzes
 
@@ -604,7 +604,7 @@ m74727573742e70726f647563742e73756d6d617279746970756e617661696c61626c65 = der Da
 
 m74727573742e70726f647563742e73756d6d61727976316661696c6564 = aus diesem Register ließ sich kein v1-Datensatz für { $product } aufbauen.
 
-m74727573742e70726f647563742e76657273696f6e73756d6d6172796672657368 = das ist der signierte Datensatz von { $product } { $version }, veröffentlicht { $published_utc }. der getrennt signierte Frischezeiger des Produkts ist gültig bis { $valid_until }. der Datensatz und seine Signatur wurden beim Erzeugen dieser Seite erfolgreich überprüft.
+m74727573742e70726f647563742e76657273696f6e73756d6d6172796672657368 = das ist der signierte Datensatz von { $product } { $version }, veröffentlicht { $published_utc }. der getrennt signierte Aktualitätszeiger des Produkts ist gültig bis { $valid_until }. der Datensatz und seine Signatur wurden beim Erzeugen dieser Seite erfolgreich überprüft.
 
 m74727573742e70726f647563742e76657273696f6e73756d6d617279696e76616c6964 = dieser Eintrag für { $product } { $version } hat die Überprüfung beim Erzeugen dieser Seite nicht bestanden. den Grund findest du unten unter Überprüfung.
 
@@ -740,13 +740,13 @@ m74727573742e766f6361622e74686576327369676e696e67726f6f74 = die v2-Signierwurzel
 
 m74727573742e766f6361622e7468657769746e6573736c6f676c696e6573666f7274686973726f6f74 = die Zeilen des Zeugenprotokolls für diese Root
 
-m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736831 = das ist der signierte Datensatz von { $product } { $version }, veröffentlicht { $published_utc }. er ist nicht der letzte Eintrag in der v1-Kette, also trägt er kein eigenes Frischefenster; nur der letzte Eintrag der Kette tut das. seine Signatur bleibt genau so wie veröffentlicht und lässt sich heute überprüfen.
+m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736831 = das ist der signierte Datensatz von { $product } { $version }, veröffentlicht { $published_utc }. er ist nicht der letzte Eintrag in der v1-Kette, also trägt er kein eigenes Aktualitätsfenster; nur der letzte Eintrag der Kette tut das. seine Signatur bleibt genau so wie veröffentlicht und lässt sich heute überprüfen.
 
-m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = das ist der signierte Datensatz von { $product } { $version }, veröffentlicht { $published_utc }. abgelöste Einträge wie dieser bekommen kein eigenes Frischefenster — nur die aktuelle Spitze der Kette trägt eine getrennt signierte Frischezusicherung. die eigene Signatur dieses Eintrags bleibt genau so wie veröffentlicht und lässt sich heute unabhängig überprüfen.
+m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = das ist der signierte Datensatz von { $product } { $version }, veröffentlicht { $published_utc }. abgelöste Einträge wie dieser bekommen kein eigenes Aktualitätsfenster; nur die aktuelle Spitze der Kette trägt eine getrennt signierte Aktualitätszusicherung. die eigene Signatur dieses Eintrags bleibt genau so wie veröffentlicht und lässt sich heute unabhängig überprüfen.
 
-m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736833 = das ist der signierte Datensatz von { $product } { $version }, veröffentlicht { $published_utc }. das ist die aktuelle Spitze der Kette, aber ihr getrennt signierter Frischezeiger konnte nicht geprüft werden ({ $reason }); das ist eine Aussage über diese Prüfung, nicht über die eigene Signatur des Eintrags, die genau so wie veröffentlicht bleibt und sich heute unabhängig überprüfen lässt.
+m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736833 = das ist der signierte Datensatz von { $product } { $version }, veröffentlicht { $published_utc }. das ist die aktuelle Spitze der Kette, aber ihr getrennt signierter Aktualitätszeiger konnte nicht geprüft werden ({ $reason }); das ist eine Aussage über diese Prüfung, nicht über die eigene Signatur des Eintrags, die genau so wie veröffentlicht bleibt und sich heute unabhängig überprüfen lässt.
 
-m74727573742e766f6361622e746869737061676573686f77736f6e65666163747261746865727468616e666f7572736570617261746561 = diese Seite zeigt eine Tatsache statt vier getrennter Achsen: ohne Datensätze gibt es kein Frischefenster, nichts zu überprüfen und nichts neu aufzubauen.
+m74727573742e766f6361622e746869737061676573686f77736f6e65666163747261746865727468616e666f7572736570617261746561 = diese Seite zeigt eine Tatsache statt vier getrennter Achsen: ohne Datensätze gibt es kein Aktualitätsfenster, nichts zu überprüfen und nichts neu aufzubauen.
 
 m74727573742e766f6361622e74686973706f7274616c6973666f72616c6c6f66736f6c73746f6e656e6f746f6e6c797468656a6f7572 = dieses Portal ist für ganz solstone, nicht nur für das Journal. Produkte stehen hier, sobald sol pbc Veröffentlichungsdatensätze für sie veröffentlicht, und ein aufgeführtes Produkt ohne Datensätze sagt das.
 

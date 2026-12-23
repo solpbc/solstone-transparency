@@ -45,7 +45,7 @@ trust.copy.eachproductbelowshowswhetherithasasignedrec = jedes Produkt unten zei
 
 trust.copy.everyrecordonthissiteissignedandyoucanchec = jeder Datensatz auf dieser Website ist signiert, und du kannst diese Signatur selbst prüfen, mit dem öffentlichen Schlüssel, den wir daneben veröffentlichen. eine gültige Signatur sagt dir, dass der Datensatz seit unserer Signatur nicht verändert wurde; sie sagt dir nichts darüber, ob die Software selbst sicher ist oder sich so verhält, wie beschrieben.
 
-trust.copy.newestrecordedreleaseversionsigneddate = zuletzt aufgezeichnete Veröffentlichung { $version } (signiert { $date })
+trust.copy.newestrecordedreleaseversionsigneddate = neueste verzeichnete Veröffentlichung { $version } (signiert { $date })
 
 trust.copy.nonepublishedyet = noch nichts veröffentlicht
 
@@ -79,7 +79,7 @@ trust.copy.thatsolpbcssigningkeyattestedtheseexactartif = dass der Signierschlü
 
 trust.copy.thatsolstonehasneverbeenreleasedforwindows = dass solstone nie für Windows veröffentlicht wurde.
 
-trust.copy.thattheseareallthejournalversionsweverelease = dass das alle Journal-Versionen sind, die wir veröffentlicht haben, oder dass die aufgezeichnete Version die ist, die du gerade ausführst.
+trust.copy.thattheseareallthejournalversionsweverelease = dass das alle Journal-Versionen sind, die wir veröffentlicht haben, oder dass die verzeichnete Version die ist, die du gerade ausführst.
 
 trust.copy.thatthesourcecodewepointtoproducedtheseexac = dass der Quelltext, auf den wir verweisen, genau diese Bytes erzeugt hat (das ist eine Behauptung eines reproduzierbaren Builds, die wir nicht aufstellen), oder dass dies die Version ist, die gerade installiert oder zum Herunterladen verfügbar ist.
 
@@ -91,7 +91,7 @@ trust.copy.thecommandexited2becausethepinnedrootcouldnt = der Befehl endete mit 
 
 trust.copy.thecommandprintedacceptedandexited0theregist = der Befehl gab { $tok } aus und endete mit 0: das von dir abgerufene Register stimmt mit dem überein, was die von deiner angehefteten Root autorisierten Schlüssel signiert haben, die Bytes jedes Datensatzes passen zu ihrer signierten Beschreibung, und zum Zeitpunkt der Ausführung war kein signiertes Gültigkeitsfenster abgelaufen.
 
-trust.copy.thecommandprintedacceptedreleaserecordandexit = der Befehl gab { $tok } aus und endete mit 0: der Datensatz wurde über deine angeheftete Root überprüft, seine Signatur gegen einen autorisierten Schlüssel geprüft, und jede darin genannte Datei wurde abgerufen und stimmte mit der aufgezeichneten Länge sowie { $tok2 } überein.
+trust.copy.thecommandprintedacceptedreleaserecordandexit = der Befehl gab { $tok } aus und endete mit 0: der Datensatz wurde über deine angeheftete Root überprüft, seine Signatur anhand eines autorisierten Schlüssels geprüft, und jede darin genannte Datei wurde abgerufen und stimmte mit der verzeichneten Länge sowie { $tok2 } überein.
 
 trust.copy.thecommandprintedrejectedwithareasonandexite1 = der Befehl gab { $tok } mit einer Begründung aus und endete mit 1; lies die Begründung. "{ $tok2 }" bedeutet, dass eines der signierten Gültigkeitsfenster von sol pbc abgelaufen ist (eine Tatsache über die Aussage von sol pbc, nicht über die Signatur eines Datensatzes). "{ $tok3 }" oder "{ $tok4 }" bedeutet, dass ein Objekt nicht abgerufen werden konnte und die Prüfung nicht abgeschlossen wurde. "{ $tok5 }" verweist auf eine Datei auf deinem Rechner, nicht auf das Register; "{ $tok6 }" bedeutet, dass eine Datei nicht gelesen oder nicht geparst werden konnte; die Detailzeile nennt das Feld, nicht immer die Datei, prüfe beim ersten Lauf also zuerst die von dir gespeicherte Root-Datei. jede andere Begründung bedeutet, dass das, was { $tok7 } ausgeliefert hat, nicht stimmte.
 
@@ -99,9 +99,9 @@ trust.copy.thecommandprintedrejectedwithareasonandexite2 = der Befehl gab { $tok
 
 trust.copy.thedistributedfilesthemselvesarenthostedonthi = die verteilten Dateien selbst werden auf dieser Belegoberfläche nicht gehostet. ihre Namen und Digests stehen im signierten Datensatz oben. überprüfe sie, indem du den Hash deiner Datei berechnest und ihn mit dem Digest hier vergleichst, nicht indem du einem Link folgst.
 
-trust.copy.theproductsbelowaretheoneswevepublishedatle = die Produkte unten sind die, für die wir mindestens einen signierten Datensatz veröffentlicht haben. ein Produkt, das nicht aufgeführt ist, oder eine Lücke zwischen zwei aufgezeichneten Versionen eines Produkts, das aufgeführt ist, ist kein Beleg dafür, dass nichts veröffentlicht wurde. es heißt, dass unser Register keinen Datensatz dafür hat, und das ist eine Tatsache über unser Register, nicht darüber, was wir ausgeliefert haben.
+trust.copy.theproductsbelowaretheoneswevepublishedatle = die Produkte unten sind die, für die wir mindestens einen signierten Datensatz veröffentlicht haben. ein Produkt, das nicht aufgeführt ist, oder eine Lücke zwischen zwei verzeichneten Versionen eines Produkts, das aufgeführt ist, ist kein Beleg dafür, dass nichts veröffentlicht wurde. es heißt, dass unser Register keinen Datensatz dafür hat, und das ist eine Tatsache über unser Register, nicht darüber, was wir ausgeliefert haben.
 
-trust.copy.therearethreewaystocheckwhatisherev1record = es gibt drei Wege, das hier zu prüfen. v1-Datensätze werden mit minisign und dem v1-Schlüssel geprüft; das v2-Register wird im Ganzen mit verify-v2 gegen die angeheftete v2-Root geprüft; ein v2-Datensatz wird mit verify-release geprüft. verify-release öffnet dabei auch die eigene Signatur des Datensatzes und holt die Dateien, die er nennt. die Seite jedes Datensatzes sagt, zu welcher Kette er gehört.
+trust.copy.therearethreewaystocheckwhatisherev1record = es gibt drei Wege, das hier zu prüfen. v1-Datensätze werden mit minisign und dem v1-Schlüssel geprüft; das v2-Register wird im Ganzen mit verify-v2 anhand der angehefteten v2-Root geprüft; ein v2-Datensatz wird mit verify-release geprüft. verify-release öffnet dabei auch die eigene Signatur des Datensatzes und holt die Dateien, die er nennt. die Seite jedes Datensatzes sagt, zu welcher Kette er gehört.
 
 trust.copy.therecordforversiondidnotverifyreasonsonoth = der Datensatz für { $version } hat die Überprüfung nicht bestanden ({ $reason }), also wird hier nichts gezeigt, was er behauptet.
 
@@ -123,7 +123,7 @@ trust.copy.thesignaturedoesntcheckoutdonttrustthiscopy = die Signatur stimmt nic
 
 trust.copy.thev1chainofproductclosedatversionitishist = die v1-Kette von { $product } wurde bei { $version } geschlossen. sie ist Historie, weiter signiert und mit dem v1-Schlüssel weiter überprüfbar; nichts darin wurde neu signiert oder verschoben.
 
-trust.copy.thev1chainrecordednoreleaseofsolstoneforwin = die v1-Kette hat keine Veröffentlichung von solstone für Windows aufgezeichnet und ist geschlossen, also wird sie nie eine aufzeichnen. ein Datensatz von solstone für Windows erscheint unter der v2-Signierwurzel, und diese Seite zeigt ihn dann.
+trust.copy.thev1chainrecordednoreleaseofsolstoneforwin = die v1-Kette hat keine Veröffentlichung von solstone für Windows verzeichnet und ist geschlossen, also wird sie nie eine verzeichnen. ein Datensatz von solstone für Windows erscheint unter der v2-Signierwurzel, und diese Seite zeigt ihn dann.
 
 trust.copy.thev1releaserecordscountobjectsareboundinto = { $count ->
      [one] die v1-Veröffentlichungsdatensätze ({ $count } Objekt) sind durch signierte Manifeste in die v2-Signierwurzel gebunden, und jedes davon stimmte, als diese Seite erzeugt wurde.
@@ -139,11 +139,11 @@ trust.copy.thev2registerdidnotverifywhenthispagewasbu = das v2-Register hat die 
 
 trust.copy.thisfiledescribesthev1chaininthev1chainsow = diese Datei beschreibt die v1-Kette, in den eigenen Worten der v1-Kette, und wird genau so gezeigt, wie sie veröffentlicht wurde.
 
-trust.copy.thisisthesignedrecordofproductversionpublish1 = das ist der signierte Datensatz von { $product } { $version }, veröffentlicht { $published_utc }. der getrennt signierte Frischezeiger des Produkts war gültig bis { $valid_until }; dieses Fenster ist seitdem abgelaufen, und die v1-Kette, zu der dieser Datensatz gehört, ist geschlossen, also erneuert ihn kein neuerer v1-Zeiger. der Datensatz und seine Signatur bleiben genau so wie veröffentlicht und lassen sich heute noch überprüfen.
+trust.copy.thisisthesignedrecordofproductversionpublish1 = das ist der signierte Datensatz von { $product } { $version }, veröffentlicht { $published_utc }. der getrennt signierte Aktualitätszeiger des Produkts war gültig bis { $valid_until }; dieses Fenster ist seitdem abgelaufen, und die v1-Kette, zu der dieser Datensatz gehört, ist geschlossen, also erneuert ihn kein neuerer v1-Zeiger. der Datensatz und seine Signatur bleiben genau so wie veröffentlicht und lassen sich heute noch überprüfen.
 
-trust.copy.thisisthesignedrecordofproductversionpublish2 = das ist der signierte Datensatz von { $product } { $version }, veröffentlicht { $published_utc }. der getrennt signierte Frischezeiger des Produkts war gültig bis { $valid_until }; dieses Fenster ist seitdem abgelaufen, was unsere Veröffentlichungspause widerspiegelt, nicht ein Problem des Datensatzes selbst. der Datensatz und seine Signatur bleiben genau so wie veröffentlicht und lassen sich heute noch überprüfen.
+trust.copy.thisisthesignedrecordofproductversionpublish2 = das ist der signierte Datensatz von { $product } { $version }, veröffentlicht { $published_utc }. der getrennt signierte Aktualitätszeiger des Produkts war gültig bis { $valid_until }; dieses Fenster ist seitdem abgelaufen, was unsere Veröffentlichungspause widerspiegelt, nicht ein Problem des Datensatzes selbst. der Datensatz und seine Signatur bleiben genau so wie veröffentlicht und lassen sich heute noch überprüfen.
 
-trust.copy.thisisthev2releaserecordofproductversionsig = das ist der v2-Veröffentlichungsdatensatz von { $product } { $version }, signiert { $issued_at }. er nennt genau die endgültigen Bytes, die sol pbc als diese Veröffentlichung aufgezeichnet hat: url, Länge und { $tok } jeder Datei. die Frische des Registers ist bis { $asserted_until } angegeben.
+trust.copy.thisisthev2releaserecordofproductversionsig = das ist der v2-Veröffentlichungsdatensatz von { $product } { $version }, signiert { $issued_at }. er nennt genau die endgültigen Bytes, die sol pbc als diese Veröffentlichung verzeichnet hat: url, Länge und { $tok } jeder Datei. die Aktualität des Registers wird bis { $asserted_until } zugesichert.
 
 trust.copy.thiskeyverifieseverysignedrecordpublishedint = dieser Schlüssel überprüft jeden signierten Datensatz, der in diesem Register veröffentlicht ist.
 
@@ -153,7 +153,7 @@ trust.copy.thispageisaboutproductthesolstoneappthejour = diese Seite handelt von
 
 trust.copy.thisregisteralsoholdsrecordsforproductsthisp = dieses Register enthält auch Datensätze für { $products }; dieses Portal hat noch keine Seite für sie, also verlinkt es stattdessen die rohen Datensätze.
 
-trust.copy.thisregisterhasnosignedrecordsforawindowsre = dieses Register hat keine signierten Datensätze für eine Windows-Veröffentlichung. das ist eine Tatsache darüber, was wir in diesem Register veröffentlicht haben, keine Behauptung darüber, ob solstone auf Windows läuft. null Datensätze hier heißt, dass wir noch keinen aufgezeichnet haben, nicht dass keiner zum Aufzeichnen existiert.
+trust.copy.thisregisterhasnosignedrecordsforawindowsre = dieses Register hat keine signierten Datensätze für eine Windows-Veröffentlichung. das ist eine Tatsache darüber, was wir in diesem Register veröffentlicht haben, keine Behauptung darüber, ob solstone auf Windows läuft. null Datensätze hier heißt, dass wir noch keinen verzeichnet haben, nicht dass keiner zum Verzeichnen existiert.
 
 trust.copy.thisregisterholdsav2releaserecordofproductv1 = dieses Register enthält einen v2-Veröffentlichungsdatensatz von { $product } { $version }, signiert { $issued_at }.
 
@@ -174,9 +174,9 @@ trust.copy.v1chainclosedatversionv2registernotchecked = v1-Kette geschlossen bei
 
 trust.copy.v1onlynonewsignatures = nur v1, keine neuen Signaturen
 
-trust.copy.v2recordsarecoveredbyverifyv2whichchecksthe = v2-Datensätze deckt verify-v2 ab. verify-v2 prüft das ganze Register gegen eine angeheftete Kopie der v2-Signierwurzel von sol pbc. eine bestandene Prüfung sagt dir, dass das Register, das du geholt hast, dem entspricht, was die Schlüssel signiert haben, die deine angeheftete Root erlaubt, dass die Bytes jedes Datensatzes zu seiner signierten Beschreibung passen und dass keines der signierten Gültigkeitsfenster von sol pbc abgelaufen war, als du sie ausgeführt hast. verify-v2 öffnet nicht die eigene Signatur eines Datensatzes; das ist Methode 3 unten. es sagt dir nicht, dass die Root, die du angeheftet hast, die richtige ist; das vergleichst du selbst mit den Zeilen des Zeugenprotokolls, aufgeführt auf der Schlüssel-Seite. und es spricht nur über das Register, nicht über die Software, die die Datensätze nennen.
+trust.copy.v2recordsarecoveredbyverifyv2whichchecksthe = v2-Datensätze deckt verify-v2 ab. verify-v2 prüft das ganze Register anhand einer angehefteten Kopie der v2-Signierwurzel von sol pbc. eine bestandene Prüfung sagt dir, dass das Register, das du geholt hast, dem entspricht, was die Schlüssel signiert haben, die deine angeheftete Root erlaubt, dass die Bytes jedes Datensatzes zu seiner signierten Beschreibung passen und dass keines der signierten Gültigkeitsfenster von sol pbc abgelaufen war, als du sie ausgeführt hast. verify-v2 öffnet nicht die eigene Signatur eines Datensatzes; das ist Methode 3 unten. es sagt dir nicht, dass die Root, die du angeheftet hast, die richtige ist; das vergleichst du selbst mit den Zeilen des Zeugenprotokolls, aufgeführt auf der Schlüssel-Seite. und es spricht nur über das Register, nicht über die Software, die die Datensätze nennen.
 
-trust.copy.verifyreleasechecksonev2recorditwalksfromyo = verify-release prüft einen v2-Datensatz. der Weg führt von deiner angehefteten Root durch das Register zum Datensatz, die eigene Signatur des Datensatzes wird gegen die Signierschlüssel geprüft, die das Register erlaubt, und dann wird jede Datei, die der Datensatz nennt, von ihrer aufgezeichneten url geholt und die empfangenen Bytes werden mit der aufgezeichneten Länge und sha256 verglichen. eine bestandene Prüfung sagt dir, dass diese Dateien, so wie sie dir in dem Moment ausgeliefert werden, die Bytes sind, die sol pbc als diese Veröffentlichung aufgezeichnet hat. die Prüfung sagt dir nicht, dass die Software sicher ist, und auch nicht, dass ein Build, den du schon hast, diese Bytes sind; vergleiche die sha256 deiner eigenen Kopie selbst mit der des Datensatzes.
+trust.copy.verifyreleasechecksonev2recorditwalksfromyo = verify-release prüft einen v2-Datensatz. der Weg führt von deiner angehefteten Root durch das Register zum Datensatz, die eigene Signatur des Datensatzes wird anhand der Signierschlüssel geprüft, die das Register erlaubt, und dann wird jede Datei, die der Datensatz nennt, von ihrer verzeichneten url geholt und die empfangenen Bytes werden mit der verzeichneten Länge und sha256 verglichen. eine bestandene Prüfung sagt dir, dass diese Dateien, so wie sie dir in dem Moment ausgeliefert werden, die Bytes sind, die sol pbc als diese Veröffentlichung verzeichnet hat. die Prüfung sagt dir nicht, dass die Software sicher ist, und auch nicht, dass ein Build, den du schon hast, diese Bytes sind; vergleiche die sha256 deiner eigenen Kopie selbst mit der des Datensatzes.
 
 trust.copy.wecouldntcompletethecheckusuallyanetworkora = die Prüfung konnte nicht abgeschlossen werden, meist ein Netz- oder Verfügbarkeitsproblem bei uns; das ist etwas anderes als eine fehlgeschlagene Prüfung und kein Beleg dafür, dass der Datensatz falsch ist.
 
@@ -271,7 +271,7 @@ trust.evidence.linkcount = { $count ->
 
 trust.home.registerrow = { $state ->
     *[empty] Veröffentlichung pausiert · keine Datensätze in diesem Register
-     [hasrecord] Veröffentlichung pausiert · zuletzt aufgezeichnete Veröffentlichung { $version } (veröffentlicht { $date })
+     [hasrecord] Veröffentlichung pausiert · zuletzt verzeichnete Veröffentlichung { $version } (veröffentlicht { $date })
 }
 
 trust.home.verifylead = { $lead ->
@@ -349,7 +349,7 @@ trust.page.fingerprint = Fingerabdruck
 
 trust.page.footer = Fußzeile
 
-trust.page.freshnessassertion = Frischeangabe
+trust.page.freshnessassertion = Aktualitätsangabe
 
 trust.page.fullpublickeytext = vollständiger Text des öffentlichen Schlüssels
 
@@ -369,9 +369,9 @@ trust.page.keystrustsolstoneapp = Schlüssel — trust.solstone.app
 
 trust.page.labelcount = { $label } (×{ $count })
 
-trust.page.latestrecorded = zuletzt aufgezeichnet
+trust.page.latestrecorded = zuletzt verzeichnet
 
-trust.page.latestrecordedrelease = zuletzt aufgezeichnete Veröffentlichung
+trust.page.latestrecordedrelease = zuletzt verzeichnete Veröffentlichung
 
 trust.page.linux = Linux
 
@@ -441,7 +441,7 @@ trust.page.readingtheresult = das Ergebnis lesen
 
 trust.page.record = Datensatz
 
-trust.page.recordedbytes = aufgezeichnete Bytes
+trust.page.recordedbytes = verzeichnete Bytes
 
 trust.page.recordproduct = Produkt des Datensatzes
 
@@ -605,7 +605,7 @@ trust.product.summarytipunavailable = der Datensatz für { $product } ({ $versio
 
 trust.product.summaryv1failed = aus diesem Register ließ sich kein v1-Datensatz für { $product } aufbauen.
 
-trust.product.versionsummaryfresh = das ist der signierte Datensatz von { $product } { $version }, veröffentlicht { $published_utc }. der getrennt signierte Frischezeiger des Produkts ist gültig bis { $valid_until }. der Datensatz und seine Signatur wurden beim Erzeugen dieser Seite erfolgreich überprüft.
+trust.product.versionsummaryfresh = das ist der signierte Datensatz von { $product } { $version }, veröffentlicht { $published_utc }. der getrennt signierte Aktualitätszeiger des Produkts ist gültig bis { $valid_until }. der Datensatz und seine Signatur wurden beim Erzeugen dieser Seite erfolgreich überprüft.
 
 trust.product.versionsummaryinvalid = dieser Eintrag für { $product } { $version } hat die Überprüfung beim Erzeugen dieser Seite nicht bestanden. den Grund findest du unten unter Überprüfung.
 
@@ -742,13 +742,13 @@ trust.vocab.thev2signingroot = die v2-Signierwurzel
 
 trust.vocab.thewitnessloglinesforthisroot = die Zeilen des Zeugenprotokolls für diese Root
 
-trust.vocab.thisisthesignedrecordofproductversionpublish1 = das ist der signierte Datensatz von { $product } { $version }, veröffentlicht { $published_utc }. er ist nicht der letzte Eintrag in der v1-Kette, also trägt er kein eigenes Frischefenster; nur der letzte Eintrag der Kette tut das. seine Signatur bleibt genau so wie veröffentlicht und lässt sich heute überprüfen.
+trust.vocab.thisisthesignedrecordofproductversionpublish1 = das ist der signierte Datensatz von { $product } { $version }, veröffentlicht { $published_utc }. er ist nicht der letzte Eintrag in der v1-Kette, also trägt er kein eigenes Aktualitätsfenster; nur der letzte Eintrag der Kette tut das. seine Signatur bleibt genau so wie veröffentlicht und lässt sich heute überprüfen.
 
-trust.vocab.thisisthesignedrecordofproductversionpublish2 = das ist der signierte Datensatz von { $product } { $version }, veröffentlicht { $published_utc }. abgelöste Einträge wie dieser bekommen kein eigenes Frischefenster — nur die aktuelle Spitze der Kette trägt eine getrennt signierte Frischezusicherung. die eigene Signatur dieses Eintrags bleibt genau so wie veröffentlicht und lässt sich heute unabhängig überprüfen.
+trust.vocab.thisisthesignedrecordofproductversionpublish2 = das ist der signierte Datensatz von { $product } { $version }, veröffentlicht { $published_utc }. abgelöste Einträge wie dieser bekommen kein eigenes Aktualitätsfenster; nur die aktuelle Spitze der Kette trägt eine getrennt signierte Aktualitätszusicherung. die eigene Signatur dieses Eintrags bleibt genau so wie veröffentlicht und lässt sich heute unabhängig überprüfen.
 
-trust.vocab.thisisthesignedrecordofproductversionpublish3 = das ist der signierte Datensatz von { $product } { $version }, veröffentlicht { $published_utc }. das ist die aktuelle Spitze der Kette, aber ihr getrennt signierter Frischezeiger konnte nicht geprüft werden ({ $reason }); das ist eine Aussage über diese Prüfung, nicht über die eigene Signatur des Eintrags, die genau so wie veröffentlicht bleibt und sich heute unabhängig überprüfen lässt.
+trust.vocab.thisisthesignedrecordofproductversionpublish3 = das ist der signierte Datensatz von { $product } { $version }, veröffentlicht { $published_utc }. das ist die aktuelle Spitze der Kette, aber ihr getrennt signierter Aktualitätszeiger konnte nicht geprüft werden ({ $reason }); das ist eine Aussage über diese Prüfung, nicht über die eigene Signatur des Eintrags, die genau so wie veröffentlicht bleibt und sich heute unabhängig überprüfen lässt.
 
-trust.vocab.thispageshowsonefactratherthanfourseparatea = diese Seite zeigt eine Tatsache statt vier getrennter Achsen: ohne Datensätze gibt es kein Frischefenster, nichts zu überprüfen und nichts neu aufzubauen.
+trust.vocab.thispageshowsonefactratherthanfourseparatea = diese Seite zeigt eine Tatsache statt vier getrennter Achsen: ohne Datensätze gibt es kein Aktualitätsfenster, nichts zu überprüfen und nichts neu aufzubauen.
 
 trust.vocab.thisportalisforallofsolstonenotonlythejour = dieses Portal ist für ganz solstone, nicht nur für das Journal. Produkte stehen hier, sobald sol pbc Veröffentlichungsdatensätze für sie veröffentlicht, und ein aufgeführtes Produkt ohne Datensätze sagt das.
 
