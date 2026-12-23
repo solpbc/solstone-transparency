@@ -96,7 +96,7 @@ m74727573742e636f70792e746865636f6d6d616e647072696e746564616363657074656472656c6
 
 m74727573742e636f70792e746865636f6d6d616e647072696e74656472656a65637465647769746861726561736f6e616e64657869746531 = la commande a affiché { "REJECTED" } avec un motif et s’est terminée avec le code 1 ; lis le motif. "{ "expired" }" signifie qu’une des périodes de validité signées de sol pbc a expiré (un fait sur la déclaration de sol pbc, pas sur la signature d’une fiche). "{ "unavailable" }" ou "{ "retrieval-failed" }" signifie qu’un objet n’a pas pu être récupéré et que la vérification ne s’est pas terminée. "{ "trust-store-corrupt" }" désigne un fichier sur ta machine, pas le registre ; "{ "malformed" }" signifie qu’un fichier n’a pas pu être lu ou analysé ; la ligne de détail nomme le champ, pas toujours le fichier, donc lors d’une première exécution, vérifie d’abord le fichier de racine que tu as enregistré. tout autre motif signifie que ce que { "transparency.solstone.app" } a servi n’était pas conforme.
 
-m74727573742e636f70792e746865636f6d6d616e647072696e74656472656a65637465647769746861726561736f6e616e64657869746532 = la commande a affiché { "rejected:" } avec un motif et s’est terminée avec le code 1 ; lis le motif. { "invalid-coordinate" } signifie que l’identifiant de produit ou la version saisis ne sont pas un nom valide ; { "record-missing" } signifie qu’aucune fiche n’existe sous cet identifiant de produit et cette version, ce qui indique une lacune du registre et non un constat sur une publication. un motif lié au magasin de confiance désigne un fichier sur ta machine. un motif lié à une récupération signifie qu’un fichier n’a pas pu être récupéré et que la vérification ne s’est pas terminée. { "expired" } a le même sens que dans la méthode 2. tout autre motif, avec la commande telle qu’elle figure ici, signifie que le registre, la fiche ou un fichier qu’elle nomme ne correspondait pas à ce qui t’a été servi.
+m74727573742e636f70792e746865636f6d6d616e647072696e74656472656a65637465647769746861726561736f6e616e64657869746532 = la commande a affiché { "rejected:" } avec un motif et s’est terminée avec le code 1 ; lis le motif. { "invalid-coordinate" } signifie que l’identifiant de produit ou la version saisis ne sont pas un nom valide ; { "record-missing" } signifie qu’aucune fiche n’existe sous cet identifiant de produit et cette version, ce qui indique une lacune du registre et non un constat sur une publication. un motif lié au magasin de confiance désigne un fichier sur ta machine. un motif lié à une récupération signifie qu’un fichier n’a pas pu être récupéré et que la vérification ne s’est pas terminée. { "expired" } a le même sens que dans la méthode 2. tout autre motif, avec la commande telle qu’elle figure ici, signifie que le registre, la fiche ou un fichier qu’elle nomme n’a pas passé la vérification, tel qu’il t’a été servi.
 
 m74727573742e636f70792e746865646973747269627574656466696c65737468656d73656c7665736172656e74686f737465646f6e746869 = ce site de preuves n’héberge pas les fichiers distribués. la fiche signée ci-dessus indique leurs noms et leurs empreintes. pour vérifier un fichier, calcule son empreinte et compare-la à celle indiquée ici, sans suivre de lien.
 
@@ -468,7 +468,7 @@ m74727573742e706167652e726f6f7476657273696f6e = version de la racine
 
 m74727573742e706167652e73657173657167656e65736973 = { "seq" } { NUMBER($seq, useGrouping: 0) } origine
 
-m74727573742e706167652e73657173657170726576696f757376657273696f6e = { "seq" } { NUMBER($seq, useGrouping: 0) } précédente { $version }
+m74727573742e706167652e73657173657170726576696f757376657273696f6e = { "seq" } { NUMBER($seq, useGrouping: 0) } · version précédente { $version }
 
 m74727573742e706167652e7368613235366469676573746c656e6774686279746573 = { $i18nCategory ->
     [one] { "sha256" } { $digest } · { NUMBER($length, useGrouping: 0) } octet
@@ -702,7 +702,7 @@ m74727573742e766f6361622e706175736564 = en pause
 
 m74727573742e766f6361622e7075626c69636174696f6e = publication
 
-m74727573742e766f6361622e72656275696c64 = reconstituer
+m74727573742e766f6361622e72656275696c64 = reconstruction
 
 m74727573742e766f6361622e7265676973746572 = ▤ registre
 
@@ -756,7 +756,7 @@ m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f647
 
 m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736833 = voici la fiche signée pour { $product } { $version }, publiée le { $published_utc }. c’est la dernière entrée de la chaîne, mais son pointeur d’actualité, signé séparément, n’a pas pu être vérifié ({ $reason }). cela porte sur cette vérification, pas sur la signature propre à l’entrée. cette signature reste identique à celle publiée et peut être vérifiée indépendamment aujourd’hui.
 
-m74727573742e766f6361622e746869737061676573686f77736f6e65666163747261746865727468616e666f7572736570617261746561 = cette page présente un seul fait au lieu de quatre axes : en l’absence de fiches, il n’y a aucune période d’actualité, rien à vérifier et rien à reconstituer.
+m74727573742e766f6361622e746869737061676573686f77736f6e65666163747261746865727468616e666f7572736570617261746561 = cette page présente un seul fait au lieu de quatre axes : en l’absence de fiches, il n’y a aucune période d’actualité, rien à vérifier et rien à reconstruire.
 
 m74727573742e766f6361622e74686973706f7274616c6973666f72616c6c6f66736f6c73746f6e656e6f746f6e6c797468656a6f7572 = ce portail concerne tout solstone, pas seulement le journal. les produits y figurent au fur et à mesure que sol pbc publie leurs fiches de publication. quand un produit répertorié n’a pas de fiche, c’est indiqué.
 

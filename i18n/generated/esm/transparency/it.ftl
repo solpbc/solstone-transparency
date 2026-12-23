@@ -22,13 +22,13 @@ m74727573742e617869732e726177 = grezzo
 
 m74727573742e617869732e7369676e6564 = firmato
 
-m74727573742e617869732e7369676e65647768656e = firmato { $when }
+m74727573742e617869732e7369676e65647768656e = firmato il { $when }
 
 m74727573742e617869732e7374616d70 = scaduto il { $when }
 
 m74727573742e617869732e7665726966696564 = verificato
 
-m74727573742e617869732e76657269666965647768656e = verificato { $when }
+m74727573742e617869732e76657269666965647768656e = verificato il { $when }
 
 m74727573742e6368726f6d652e6261636b746f = torna a { $product }
 
@@ -40,7 +40,7 @@ m74727573742e636f70792e616d616e696665737462696e64696e67746865763172656c656173657
 
 m74727573742e636f70792e617265636f72646f6670726f6475637476657273696f6e77617365787065637465646261736973616e6469 = un registro di { $product } { $version } era atteso ({ $basis }) e non è in questo albo. è una lacuna nell'albo, non una prova sulla versione.
 
-m74727573742e636f70792e617369676e656476616c696469747977696e646f776f6e746869737265676973746572686164706173736564 = una finestra di validità firmata su questo albo era scaduta entro { $date }; i registri non sono stati ricontrollati dopo quella data. è un'affermazione su quanto è vecchia l'asserzione di sol pbc, non sulla firma di alcun registro.
+m74727573742e636f70792e617369676e656476616c696469747977696e646f776f6e746869737265676973746572686164706173736564 = una finestra di validità firmata su questo albo era scaduta entro il { $date }; i registri non sono stati ricontrollati dopo quella data. è un'affermazione su quanto è vecchia l'asserzione di sol pbc, non sulla firma di alcun registro.
 
 m74727573742e636f70792e6561636870726f6475637462656c6f7773686f7773776865746865726974686173617369676e6564726563 = ogni prodotto sotto mostra se ha un registro firmato in questo albo, v1 o v2, e ogni registro elenca i file esatti che copre. le app distribuite tramite store di app (ios, android) non hanno un url di artefatto di sol pbc e non hanno un registro qui; è un fatto su come quelle build vengono consegnate, non un'affermazione su di esse. un prodotto che non è elencato, o una versione senza registro, non è una prova che non sia stato rilasciato niente. vuol dire che questo albo non ne ha un registro.
 
@@ -76,7 +76,7 @@ m74727573742e636f70792e74686174736f6c7062637369676e6564617265636f72646e616d696e6
 
 m74727573742e636f70792e74686174736f6c7062637369676e6564617265636f72646e616d696e677468697372656c65617365736578 = che sol pbc ha firmato un registro che nomina gli artefatti esatti di questa versione, gli hash e la data di versione.
 
-m74727573742e636f70792e74686174736f6c706263737369676e696e676b65796174746573746564746865736565786163746172746966 = che la chiave di firma di sol pbc ha attestato questi artefatti esatti, nominati, dimensionati e con hash nel registro, al momento indicato, e che questo elemento è collegato correttamente a quello precedente nella catena.
+m74727573742e636f70792e74686174736f6c706263737369676e696e676b65796174746573746564746865736565786163746172746966 = che la chiave di firma di sol pbc ha attestato questi artefatti esatti, con nome, dimensione e hash nel registro, al momento indicato, e che questo elemento è collegato correttamente a quello precedente nella catena.
 
 m74727573742e636f70792e74686174736f6c73746f6e656861736e657665726265656e72656c6561736564666f7277696e646f7773 = che solstone non è mai stato rilasciato per windows.
 
@@ -114,7 +114,7 @@ m74727573742e636f70792e7468657265736e6f7265636f726468657265666f72746861747665727
 
 m74727573742e636f70792e7468657265736e6f7265636f726468657265666f7276657273696f6e746865636861696e72756e7366726f = qui non c'è un registro per { $version }; la catena va da { $prev } a { $next } senza di essa, e una lacuna in questo albo non è una prova che { $version } non sia mai stata rilasciata.
 
-m74727573742e636f70792e7468657265736e6f7468696e6761747468697361646472657373686561646261636b746f74686574727573 = a questo indirizzo non c'è niente. torna all'inizio del portale trust, o controlla l'albo del software per un prodotto specifico.
+m74727573742e636f70792e7468657265736e6f7468696e6761747468697361646472657373686561646261636b746f74686574727573 = a questo indirizzo non c'è niente. torna all'inizio del portale di fiducia, o controlla l'albo del software per un prodotto specifico.
 
 m74727573742e636f70792e74686573656c696e65736172657075626c697368656461746d6f72657468616e6f6e656c6f636174696f6e = queste righe sono pubblicate in più di una posizione che sol pbc controlla, elencate sotto; sono un controllo incrociato per una radice di cui hai già il pin, e non sono esse stesse una radice di fiducia. nel registro dei testimoni, ogni versione della radice aggiunge una riga sha256, e la riga dell'id di chiave copre ogni riga sha256 sotto di essa, e riappare solo quando cambia l'insieme delle chiavi.
 
@@ -158,9 +158,9 @@ m74727573742e636f70792e746869737265676973746572616c736f686f6c64737265636f7264736
 
 m74727573742e636f70792e7468697372656769737465726861736e6f7369676e65647265636f726473666f726177696e646f77737265 = questo albo non ha registri firmati per una versione windows. è un fatto su ciò che abbiamo pubblicato in questo albo, non un'affermazione sul fatto che solstone funziona su windows. zero registri qui vuol dire che non ne abbiamo ancora messo uno a registro, non che non ne esista uno da mettere a registro.
 
-m74727573742e636f70792e746869737265676973746572686f6c647361763272656c656173657265636f72646f6670726f647563747631 = questo albo contiene un registro di versione v2 di { $product } { $version }, firmato { $issued_at }.
+m74727573742e636f70792e746869737265676973746572686f6c647361763272656c656173657265636f72646f6670726f647563747631 = questo albo contiene un registro di versione v2 di { $product } { $version }, firmato il { $issued_at }.
 
-m74727573742e636f70792e746869737265676973746572686f6c647361763272656c656173657265636f72646f6670726f647563747632 = questo albo contiene un registro di versione v2 di { $product } { $version }, firmato { $issued_at }. la cronologia v1 di { $product } resta sotto, invariata e ancora verificabile con la chiave v1.
+m74727573742e636f70792e746869737265676973746572686f6c647361763272656c656173657265636f72646f6670726f647563747632 = questo albo contiene un registro di versione v2 di { $product } { $version }, firmato il { $issued_at }. la cronologia v1 di { $product } resta sotto, invariata e ancora verificabile con la chiave v1.
 
 m74727573742e636f70792e746869737265676973746572686f6c6473636f756e747369676e65647265636f7264666f72736f6c73746f6e65 = { $i18nCategory ->
     [one] questo albo contiene { NUMBER($count, useGrouping: 0) } registro firmato per la versione linux di solstone, versione { $version }, pubblicata il { $date }.
@@ -178,9 +178,9 @@ m74727573742e636f70792e7631636861696e636c6f736564617476657273696f6e7632726567697
 
 m74727573742e636f70792e76316f6e6c796e6f6e65777369676e617475726573 = solo v1, nessuna firma nuova
 
-m74727573742e636f70792e76327265636f726473617265636f7665726564627976657269667976327768696368636865636b73746865 = i registri v2 sono coperti da verify-v2, che controlla l'intero albo contro una copia con pin della radice di firma v2 di sol pbc. un controllo che riesce ti dice che l'albo che hai recuperato corrisponde a ciò che è stato firmato dalle chiavi che la tua radice con pin autorizza, che i bytes di ogni registro corrispondono alla loro descrizione firmata, e che nessuna finestra di validità firmata di sol pbc era scaduta quando l'hai eseguito. non apre la firma propria di un registro; quello è il metodo 3 sotto. non ti dice che la radice che hai messo in pin sia quella giusta; la confronti tu con le righe del registro dei testimoni, elencate sulla pagina delle chiavi. e parla solo dell'albo, non del software che i registri nominano.
+m74727573742e636f70792e76327265636f726473617265636f7665726564627976657269667976327768696368636865636b73746865 = i registri v2 sono coperti da verify-v2, che controlla l'intero albo contro una copia con pin della radice di firma v2 di sol pbc. un controllo che riesce ti dice che l'albo che hai recuperato corrisponde a ciò che è stato firmato dalle chiavi che la tua radice con pin autorizza, che i byte di ogni registro corrispondono alla loro descrizione firmata, e che nessuna finestra di validità firmata di sol pbc era scaduta quando l'hai eseguito. non apre la firma propria di un registro; quello è il metodo 3 sotto. non ti dice che la radice che hai messo in pin sia quella giusta; la confronti tu con le righe del registro dei testimoni, elencate sulla pagina delle chiavi. e parla solo dell'albo, non del software che i registri nominano.
 
-m74727573742e636f70792e76657269667972656c65617365636865636b736f6e6576327265636f7264697477616c6b7366726f6d796f = verify-release controlla un registro v2. parte dalla tua radice con pin fino al registro attraverso l'albo, controlla la firma propria del registro contro le chiavi di firma che l'albo autorizza, e poi recupera ogni file che il registro nomina dal suo url messo a registro e confronta i bytes che riceve con la lunghezza messa a registro e lo sha256. un controllo che riesce ti dice che quei file, come ti sono stati serviti in quel momento, sono i bytes che sol pbc ha messo a registro come quella versione. non ti dice che il software sia sicuro, o che una build che hai già sia questi bytes; confronta tu lo sha256 della tua copia con quello del registro.
+m74727573742e636f70792e76657269667972656c65617365636865636b736f6e6576327265636f7264697477616c6b7366726f6d796f = verify-release controlla un registro v2. parte dalla tua radice con pin fino al registro attraverso l'albo, controlla la firma propria del registro contro le chiavi di firma che l'albo autorizza, e poi recupera ogni file che il registro nomina dal suo url messo a registro e confronta i byte che riceve con la lunghezza messa a registro e lo sha256. un controllo che riesce ti dice che quei file, come ti sono stati serviti in quel momento, sono i byte che sol pbc ha messo a registro come quella versione. non ti dice che il software sia sicuro, o che una build che hai già sia questi byte; confronta tu lo sha256 della tua copia con quello del registro.
 
 m74727573742e636f70792e7765636f756c646e74636f6d706c657465746865636865636b757375616c6c79616e6574776f726b6f7261 = non è stato possibile completare il controllo, di solito un problema di rete o di disponibilità dalla nostra parte; è diverso da un controllo non riuscito e non è una prova che il registro sia sbagliato.
 
@@ -354,7 +354,7 @@ m74727573742e706167652e66696e6765727072696e74 = impronta
 
 m74727573742e706167652e666f6f746572 = piè di pagina
 
-m74727573742e706167652e66726573686e657373617373657274696f6e = asserzione di freschezza
+m74727573742e706167652e66726573686e657373617373657274696f6e = dichiarazione di attualità
 
 m74727573742e706167652e66756c6c7075626c69636b657974657874 = testo completo della chiave pubblica
 
@@ -538,7 +538,7 @@ m74727573742e706167652e746869737265636f7264636f756c646e6f746265636f6e73747275637
 
 m74727573742e706167652e7468726573686f6c646f666b6579636f756e74 = { NUMBER($threshold, useGrouping: 0) } di { NUMBER($key_count, useGrouping: 0) }
 
-m74727573742e706167652e74696d657374616d70726f6c65 = ruolo timestamp
+m74727573742e706167652e74696d657374616d70726f6c65 = ruolo di marca temporale
 
 m74727573742e706167652e7472757374706f7274616c686f6d65 = inizio del portale di fiducia
 
@@ -595,7 +595,7 @@ m74727573742e70726f647563742e73756d6d617279656d707479 = questo albo non contiene
 m74727573742e70726f647563742e73756d6d6172796661696c6564 = non è stato possibile costruire alcun registro per { $product } da questo albo.
 
 m74727573742e70726f647563742e73756d6d6172796a6f75726e616c636f756e74 = { $i18nCategory ->
-    [one] questo albo contiene { NUMBER($count, useGrouping: 0) } registro firmato per la versione del diario di solstone, versione { $version }, pubblicata il { $date }.
+    [one] questo albo contiene { NUMBER($count, useGrouping: 0) } registro firmato per la versione { $version } del diario di solstone, pubblicata il { $date }.
     [many] questo albo contiene { NUMBER($count, useGrouping: 0) } di registri firmati per le versioni del diario di solstone, più recentemente la versione { $version }, pubblicata il { $date }.
    *[other] questo albo contiene { NUMBER($count, useGrouping: 0) } registri firmati per le versioni del diario di solstone, più recentemente la versione { $version }, pubblicata il { $date }.
 }
@@ -754,7 +754,7 @@ m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f647
 
 m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = questo è il registro firmato di { $product } { $version }, pubblicato il { $published_utc }. le voci superate, come questa, non hanno un periodo di validità proprio. solo l'ultima voce della catena ha una dichiarazione di attualità firmata separatamente. la firma di questa voce è rimasta com'è stata pubblicata e si può verificare ancora oggi in modo indipendente.
 
-m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736833 = questo è il registro firmato di { $product } { $version }, pubblicato il { $published_utc }. è l'ultima voce della catena, ma non è stato possibile controllare il puntatore di attualità, firmato separatamente ({ $reason }). questo riguarda il controllo. la firma della voce resta com'è stata pubblicata e si può verificare ancora oggi in modo indipendente.
+m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736833 = questo è il registro firmato di { $product } { $version }, pubblicato il { $published_utc }. è l'ultimo elemento della catena, ma non è stato possibile controllare il puntatore di attualità, firmato separatamente ({ $reason }). questo riguarda il controllo, non la firma dell'elemento, che resta com'è stata pubblicata e si può verificare ancora oggi in modo indipendente.
 
 m74727573742e766f6361622e746869737061676573686f77736f6e65666163747261746865727468616e666f7572736570617261746561 = questa pagina mostra un fatto piuttosto che quattro assi separati: senza registri, non c'è una finestra di freschezza, niente da verificare e niente da ricostruire.
 

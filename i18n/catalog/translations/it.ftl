@@ -22,13 +22,13 @@ trust.axis.raw = grezzo
 
 trust.axis.signed = firmato
 
-trust.axis.signedwhen = firmato { $when }
+trust.axis.signedwhen = firmato il { $when }
 
 trust.axis.stamp = scaduto il { $when }
 
 trust.axis.verified = verificato
 
-trust.axis.verifiedwhen = verificato { $when }
+trust.axis.verifiedwhen = verificato il { $when }
 
 trust.chrome.backto = torna a { $product }
 
@@ -40,7 +40,7 @@ trust.copy.amanifestbindingthev1releaserecordsintothev = un manifest che vincola
 
 trust.copy.arecordofproductversionwasexpectedbasisandi = un registro di { $product } { $version } era atteso ({ $basis }) e non è in questo albo. è una lacuna nell'albo, non una prova sulla versione.
 
-trust.copy.asignedvaliditywindowonthisregisterhadpassed = una finestra di validità firmata su questo albo era scaduta entro { $date }; i registri non sono stati ricontrollati dopo quella data. è un'affermazione su quanto è vecchia l'asserzione di sol pbc, non sulla firma di alcun registro.
+trust.copy.asignedvaliditywindowonthisregisterhadpassed = una finestra di validità firmata su questo albo era scaduta entro il { $date }; i registri non sono stati ricontrollati dopo quella data. è un'affermazione su quanto è vecchia l'asserzione di sol pbc, non sulla firma di alcun registro.
 
 trust.copy.eachproductbelowshowswhetherithasasignedrec = ogni prodotto sotto mostra se ha un registro firmato in questo albo, v1 o v2, e ogni registro elenca i file esatti che copre. le app distribuite tramite store di app (ios, android) non hanno un url di artefatto di sol pbc e non hanno un registro qui; è un fatto su come quelle build vengono consegnate, non un'affermazione su di esse. un prodotto che non è elencato, o una versione senza registro, non è una prova che non sia stato rilasciato niente. vuol dire che questo albo non ne ha un registro.
 
@@ -76,7 +76,7 @@ trust.copy.thatsolpbcsignedarecordnamingtheseexactarti = che sol pbc ha firmato 
 
 trust.copy.thatsolpbcsignedarecordnamingthisreleasesex = che sol pbc ha firmato un registro che nomina gli artefatti esatti di questa versione, gli hash e la data di versione.
 
-trust.copy.thatsolpbcssigningkeyattestedtheseexactartif = che la chiave di firma di sol pbc ha attestato questi artefatti esatti, nominati, dimensionati e con hash nel registro, al momento indicato, e che questo elemento è collegato correttamente a quello precedente nella catena.
+trust.copy.thatsolpbcssigningkeyattestedtheseexactartif = che la chiave di firma di sol pbc ha attestato questi artefatti esatti, con nome, dimensione e hash nel registro, al momento indicato, e che questo elemento è collegato correttamente a quello precedente nella catena.
 
 trust.copy.thatsolstonehasneverbeenreleasedforwindows = che solstone non è mai stato rilasciato per windows.
 
@@ -114,7 +114,7 @@ trust.copy.theresnorecordhereforthatversionthatisntevi = qui non c'è un registr
 
 trust.copy.theresnorecordhereforversionthechainrunsfro = qui non c'è un registro per { $version }; la catena va da { $prev } a { $next } senza di essa, e una lacuna in questo albo non è una prova che { $version } non sia mai stata rilasciata.
 
-trust.copy.theresnothingatthisaddressheadbacktothetrus = a questo indirizzo non c'è niente. torna all'inizio del portale trust, o controlla l'albo del software per un prodotto specifico.
+trust.copy.theresnothingatthisaddressheadbacktothetrus = a questo indirizzo non c'è niente. torna all'inizio del portale di fiducia, o controlla l'albo del software per un prodotto specifico.
 
 trust.copy.theselinesarepublishedatmorethanonelocation = queste righe sono pubblicate in più di una posizione che sol pbc controlla, elencate sotto; sono un controllo incrociato per una radice di cui hai già il pin, e non sono esse stesse una radice di fiducia. nel registro dei testimoni, ogni versione della radice aggiunge una riga sha256, e la riga dell'id di chiave copre ogni riga sha256 sotto di essa, e riappare solo quando cambia l'insieme delle chiavi.
 
@@ -158,9 +158,9 @@ trust.copy.thisregisteralsoholdsrecordsforproductsthisp = questo albo contiene a
 
 trust.copy.thisregisterhasnosignedrecordsforawindowsre = questo albo non ha registri firmati per una versione windows. è un fatto su ciò che abbiamo pubblicato in questo albo, non un'affermazione sul fatto che solstone funziona su windows. zero registri qui vuol dire che non ne abbiamo ancora messo uno a registro, non che non ne esista uno da mettere a registro.
 
-trust.copy.thisregisterholdsav2releaserecordofproductv1 = questo albo contiene un registro di versione v2 di { $product } { $version }, firmato { $issued_at }.
+trust.copy.thisregisterholdsav2releaserecordofproductv1 = questo albo contiene un registro di versione v2 di { $product } { $version }, firmato il { $issued_at }.
 
-trust.copy.thisregisterholdsav2releaserecordofproductv2 = questo albo contiene un registro di versione v2 di { $product } { $version }, firmato { $issued_at }. la cronologia v1 di { $product } resta sotto, invariata e ancora verificabile con la chiave v1.
+trust.copy.thisregisterholdsav2releaserecordofproductv2 = questo albo contiene un registro di versione v2 di { $product } { $version }, firmato il { $issued_at }. la cronologia v1 di { $product } resta sotto, invariata e ancora verificabile con la chiave v1.
 
 trust.copy.thisregisterholdscountsignedrecordforsolstone = { $count ->
     [one] questo albo contiene { $count } registro firmato per la versione linux di solstone, versione { $version }, pubblicata il { $date }.
@@ -178,9 +178,9 @@ trust.copy.v1chainclosedatversionv2registernotchecked = catena v1 chiusa a { $ve
 
 trust.copy.v1onlynonewsignatures = solo v1, nessuna firma nuova
 
-trust.copy.v2recordsarecoveredbyverifyv2whichchecksthe = i registri v2 sono coperti da verify-v2, che controlla l'intero albo contro una copia con pin della radice di firma v2 di sol pbc. un controllo che riesce ti dice che l'albo che hai recuperato corrisponde a ciò che è stato firmato dalle chiavi che la tua radice con pin autorizza, che i bytes di ogni registro corrispondono alla loro descrizione firmata, e che nessuna finestra di validità firmata di sol pbc era scaduta quando l'hai eseguito. non apre la firma propria di un registro; quello è il metodo 3 sotto. non ti dice che la radice che hai messo in pin sia quella giusta; la confronti tu con le righe del registro dei testimoni, elencate sulla pagina delle chiavi. e parla solo dell'albo, non del software che i registri nominano.
+trust.copy.v2recordsarecoveredbyverifyv2whichchecksthe = i registri v2 sono coperti da verify-v2, che controlla l'intero albo contro una copia con pin della radice di firma v2 di sol pbc. un controllo che riesce ti dice che l'albo che hai recuperato corrisponde a ciò che è stato firmato dalle chiavi che la tua radice con pin autorizza, che i byte di ogni registro corrispondono alla loro descrizione firmata, e che nessuna finestra di validità firmata di sol pbc era scaduta quando l'hai eseguito. non apre la firma propria di un registro; quello è il metodo 3 sotto. non ti dice che la radice che hai messo in pin sia quella giusta; la confronti tu con le righe del registro dei testimoni, elencate sulla pagina delle chiavi. e parla solo dell'albo, non del software che i registri nominano.
 
-trust.copy.verifyreleasechecksonev2recorditwalksfromyo = verify-release controlla un registro v2. parte dalla tua radice con pin fino al registro attraverso l'albo, controlla la firma propria del registro contro le chiavi di firma che l'albo autorizza, e poi recupera ogni file che il registro nomina dal suo url messo a registro e confronta i bytes che riceve con la lunghezza messa a registro e lo sha256. un controllo che riesce ti dice che quei file, come ti sono stati serviti in quel momento, sono i bytes che sol pbc ha messo a registro come quella versione. non ti dice che il software sia sicuro, o che una build che hai già sia questi bytes; confronta tu lo sha256 della tua copia con quello del registro.
+trust.copy.verifyreleasechecksonev2recorditwalksfromyo = verify-release controlla un registro v2. parte dalla tua radice con pin fino al registro attraverso l'albo, controlla la firma propria del registro contro le chiavi di firma che l'albo autorizza, e poi recupera ogni file che il registro nomina dal suo url messo a registro e confronta i byte che riceve con la lunghezza messa a registro e lo sha256. un controllo che riesce ti dice che quei file, come ti sono stati serviti in quel momento, sono i byte che sol pbc ha messo a registro come quella versione. non ti dice che il software sia sicuro, o che una build che hai già sia questi byte; confronta tu lo sha256 della tua copia con quello del registro.
 
 trust.copy.wecouldntcompletethecheckusuallyanetworkora = non è stato possibile completare il controllo, di solito un problema di rete o di disponibilità dalla nostra parte; è diverso da un controllo non riuscito e non è una prova che il registro sia sbagliato.
 
@@ -355,7 +355,7 @@ trust.page.fingerprint = impronta
 
 trust.page.footer = piè di pagina
 
-trust.page.freshnessassertion = asserzione di freschezza
+trust.page.freshnessassertion = dichiarazione di attualità
 
 trust.page.fullpublickeytext = testo completo della chiave pubblica
 
@@ -539,7 +539,7 @@ trust.page.thisrecordcouldnotbeconstructednofieldsfrom = non è stato possibile 
 
 trust.page.thresholdofkeycount = { $threshold } di { $key_count }
 
-trust.page.timestamprole = ruolo timestamp
+trust.page.timestamprole = ruolo di marca temporale
 
 trust.page.trustportalhome = inizio del portale di fiducia
 
@@ -596,7 +596,7 @@ trust.product.summaryempty = questo albo non contiene registri firmati per { $pr
 trust.product.summaryfailed = non è stato possibile costruire alcun registro per { $product } da questo albo.
 
 trust.product.summaryjournalcount = { $count ->
-    [one] questo albo contiene { $count } registro firmato per la versione del diario di solstone, versione { $version }, pubblicata il { $date }.
+    [one] questo albo contiene { $count } registro firmato per la versione { $version } del diario di solstone, pubblicata il { $date }.
     [many] questo albo contiene { $count } di registri firmati per le versioni del diario di solstone, più recentemente la versione { $version }, pubblicata il { $date }.
    *[other] questo albo contiene { $count } registri firmati per le versioni del diario di solstone, più recentemente la versione { $version }, pubblicata il { $date }.
 }
@@ -756,7 +756,7 @@ trust.vocab.thisisthesignedrecordofproductversionpublish1 = questo è il registr
 
 trust.vocab.thisisthesignedrecordofproductversionpublish2 = questo è il registro firmato di { $product } { $version }, pubblicato il { $published_utc }. le voci superate, come questa, non hanno un periodo di validità proprio. solo l'ultima voce della catena ha una dichiarazione di attualità firmata separatamente. la firma di questa voce è rimasta com'è stata pubblicata e si può verificare ancora oggi in modo indipendente.
 
-trust.vocab.thisisthesignedrecordofproductversionpublish3 = questo è il registro firmato di { $product } { $version }, pubblicato il { $published_utc }. è l'ultima voce della catena, ma non è stato possibile controllare il puntatore di attualità, firmato separatamente ({ $reason }). questo riguarda il controllo. la firma della voce resta com'è stata pubblicata e si può verificare ancora oggi in modo indipendente.
+trust.vocab.thisisthesignedrecordofproductversionpublish3 = questo è il registro firmato di { $product } { $version }, pubblicato il { $published_utc }. è l'ultimo elemento della catena, ma non è stato possibile controllare il puntatore di attualità, firmato separatamente ({ $reason }). questo riguarda il controllo, non la firma dell'elemento, che resta com'è stata pubblicata e si può verificare ancora oggi in modo indipendente.
 
 trust.vocab.thispageshowsonefactratherthanfourseparatea = questa pagina mostra un fatto piuttosto che quattro assi separati: senza registri, non c'è una finestra di freschezza, niente da verificare e niente da ricostruire.
 

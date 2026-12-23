@@ -1,6 +1,6 @@
 m74727573742e61626f75742e626f6479 = sol pbc release transparency — { "https://transparency.solstone.app/releases/" }{ "\u000a" }{ "\u000a" }what this surface attests:{ "\u000a" }- what sol pbc released: for each product release, a signed ledger entry{ "\u000a" }  naming the exact artifacts, their sizes, and their SHA-256 digests, plus{ "\u000a" }  the companion release manifests and install/smoke proof receipts.{ "\u000a" }- that it is immutable: release entries and keys live under create-only,{ "\u000a" }  indefinitely retained object paths; nothing under releases/{ "<product>" }/v/{ "\u000a" }  or releases/keys/ is ever overwritten or deleted.{ "\u000a" }- that history is publicly reconstructible: entries are hash-chained,{ "\u000a" }  signed with the key below, and independently witnessed; anyone can{ "\u000a" }  re-derive and verify the full chain from this surface alone.{ "\u000a" }{ "\u000a" }what this surface does NOT claim:{ "\u000a" }- it does not claim the released binaries provably match their source (no{ "\u000a" }  reproducible-build claim). the guarantee is that any later rewrite of{ "\u000a" }  history is detectable, not that the original attestation is infallible.{ "\u000a" }{ "\u000a" }signing key: releases/keys/solpbc-transparency-1.pub (minisign). rotation{ "\u000a" }publishes a successor key cross-signed by its predecessor in the same{ "\u000a" }directory.{ "\u000a" }{ "\u000a" }delivery surfaces (where the attested bytes are actually served):{ "\u000a" }- solstone-journal: { "https://pypi.org/project/solstone-journal/" } (with the{ "\u000a" }  solstone, solstone-core, solstone-journal-cuda, and{ "\u000a" }  solstone-journal-models packages on the same index){ "\u000a" }- solstone-windows: { "https://solstone.app/download/windows" }{ "\u000a" }- solstone-linux: { "https://github.com/solpbc/solstone-linux/releases" }{ "\u000a" }{ "\u000a" }note: "schema" URLs inside ledger entries are version identifiers, not{ "\u000a" }dereferenceable documents.
 
-m74727573742e617869732e6173736572746564756e74696c7768656e = afirmación hasta { $when }
+m74727573742e617869732e6173736572746564756e74696c7768656e = declarado vigente hasta { $when }
 
 m74727573742e617869732e64657461696c = detalle
 
@@ -18,17 +18,17 @@ m74727573742e617869732e6e6f746573686132353664696765737462797465736c656e677468 = 
    *[other] { $note } { "sha256" } { $digest } · { NUMBER($length, useGrouping: 0) } bytes
 }
 
-m74727573742e617869732e726177 = bruto
+m74727573742e617869732e726177 = en bruto
 
 m74727573742e617869732e7369676e6564 = firmado
 
-m74727573742e617869732e7369676e65647768656e = firmado { $when }
+m74727573742e617869732e7369676e65647768656e = firmado el { $when }
 
 m74727573742e617869732e7374616d70 = vencido el { $when }
 
 m74727573742e617869732e7665726966696564 = verificado
 
-m74727573742e617869732e76657269666965647768656e = verificado { $when }
+m74727573742e617869732e76657269666965647768656e = verificado el { $when }
 
 m74727573742e6368726f6d652e6261636b746f = volver a { $product }
 
@@ -50,7 +50,7 @@ m74727573742e636f70792e6e65776573747265636f7264656472656c6561736576657273696f6e7
 
 m74727573742e636f70792e6e6f6e657075626c6973686564796574 = todavía sin publicar
 
-m74727573742e636f70792e7075626c69636174696f6e746f746869737265676973746572697370617573656472696768746e6f776279 = la publicación en este índice está en pausa ahora, por una decisión deliberada, no por un incidente ni una interrupción. sol pbc guarda los registros firmados nuevos hasta que publiquemos una publicación coordinada en todas las superficies de solstone, y en ese momento volveremos a evaluar la publicación. cada registro que ya está publicado aquí sigue publicado, sin cambios, y se puede verificar exactamente como está.
+m74727573742e636f70792e7075626c69636174696f6e746f746869737265676973746572697370617573656472696768746e6f776279 = la publicación en este índice está en pausa ahora, por una decisión deliberada, no por un incidente ni una interrupción. sol pbc guarda los registros firmados nuevos hasta que lancemos una versión coordinada en todas las superficies de solstone, y en ese momento volveremos a evaluar la publicación. cada registro que ya está publicado aquí sigue publicado, sin cambios, y se puede verificar exactamente como está.
 
 m74727573742e636f70792e7075626c697368696e677265636f726473 = publicando registros
 
@@ -138,7 +138,7 @@ m74727573742e636f70792e746865763172656c656173657265636f7264736f6670726f647563747
    *[other] los registros de publicación v1 de { $products } ({ NUMBER($count, useGrouping: 0) } objetos) están ligados a la raíz v2 por manifiestos firmados que pasaron la revisión cuando se construyó esta página; el resto de los registros de publicación v1 todavía no está ligado.
 }
 
-m74727573742e636f70792e746865763272656769737465726469646e6f747665726966797768656e74686973706167657761736275 = el índice v2 no se verificó cuando se construyó esta página ({ $reason }), así que aquí no se muestra nada de él. eso es una declaración sobre esta revisión, no sobre ningún registro.
+m74727573742e636f70792e746865763272656769737465726469646e6f747665726966797768656e74686973706167657761736275 = el índice v2 no pasó la verificación cuando se construyó esta página ({ $reason }), así que aquí no se muestra nada de él. eso es una declaración sobre esta revisión, no sobre ningún registro.
 
 m74727573742e636f70792e7468697366696c656465736372696265737468657631636861696e696e7468657631636861696e736f77 = este archivo describe la cadena v1, con las palabras de la propia cadena v1, y se muestra exactamente como se publicó.
 
@@ -178,9 +178,9 @@ m74727573742e636f70792e7631636861696e636c6f736564617476657273696f6e7632726567697
 
 m74727573742e636f70792e76316f6e6c796e6f6e65777369676e617475726573 = solo v1, sin firmas nuevas
 
-m74727573742e636f70792e76327265636f726473617265636f7665726564627976657269667976327768696368636865636b73746865 = los registros v2 están cubiertos por verify-v2, que revisa el índice entero contra una copia anclada de la raíz de firma v2 de sol pbc. una revisión que pasa te dice que el índice que obtuviste coincide con lo que firmaron las claves que autoriza tu raíz anclada, que los bytes de cada registro coinciden con su descripción firmada y que ninguna de las ventanas de validez firmadas de sol pbc había vencido cuando lo ejecutaste. no abre la firma propia de un registro; eso es el método 3, abajo. no te dice que la raíz que anclaste es la correcta; eso lo comparas por tu cuenta con las líneas del registro de testigos, listadas en la página de claves. y habla solo del índice, no del software que nombran los registros.
+m74727573742e636f70792e76327265636f726473617265636f7665726564627976657269667976327768696368636865636b73746865 = los registros v2 están cubiertos por verify-v2, que revisa el índice entero contra una copia anclada de la raíz de firma v2 de sol pbc. si la revisión resulta bien, eso te dice que el índice que obtuviste coincide con lo que firmaron las claves que autoriza tu raíz anclada, que los bytes de cada registro coinciden con su descripción firmada y que ninguna de las ventanas de validez firmadas de sol pbc había vencido cuando lo ejecutaste. no abre la firma propia de un registro; eso es el método 3, abajo. no te dice que la raíz que anclaste sea la correcta; eso lo comparas por tu cuenta con las líneas del registro de testigos, listadas en la página de claves. y habla solo del índice, no del software que nombran los registros.
 
-m74727573742e636f70792e76657269667972656c65617365636865636b736f6e6576327265636f7264697477616c6b7366726f6d796f = verify-release revisa un registro v2. recorre desde tu raíz anclada hasta el registro a través del índice, revisa la firma propia del registro contra las claves de firma que el índice autoriza y después obtiene cada archivo que el registro nombra desde su url registrada y compara los bytes que recibe con la longitud registrada y el sha256. una revisión que pasa te dice que esos archivos, tal como se te sirvieron en ese momento, son los bytes que sol pbc registró como esa publicación. no te dice que el software es seguro, ni que una compilación que ya tienes son estos bytes; compara por tu cuenta el sha256 de tu propia copia con el del registro.
+m74727573742e636f70792e76657269667972656c65617365636865636b736f6e6576327265636f7264697477616c6b7366726f6d796f = verify-release revisa un registro v2. recorre desde tu raíz anclada hasta el registro a través del índice, revisa la firma propia del registro contra las claves de firma que el índice autoriza y después obtiene cada archivo que el registro nombra desde su url registrada y compara los bytes que recibe con la longitud registrada y el sha256. si la revisión resulta bien, eso te dice que esos archivos, tal como se te sirvieron en ese momento, son los bytes que sol pbc registró como esa publicación. no te dice que el software sea seguro, ni que una compilación que ya tienes corresponda a estos bytes; compara por tu cuenta el sha256 de tu propia copia con el del registro.
 
 m74727573742e636f70792e7765636f756c646e74636f6d706c657465746865636865636b757375616c6c79616e6574776f726b6f7261 = no se pudo completar la revisión, por lo general por un problema de red o de disponibilidad de nuestro lado; eso es distinto de una revisión fallida y no es evidencia de que el registro sea incorrecto.
 
@@ -364,7 +364,7 @@ m74727573742e706167652e686f6d65 = inicio
 
 m74727573742e706167652e696d6d757461626c65656e747279 = entrada inmutable
 
-m74727573742e706167652e6973737565646174 = emitido
+m74727573742e706167652e6973737565646174 = emitido el
 
 m74727573742e706167652e697373756574696d65 = hora de emisión
 
@@ -390,7 +390,7 @@ m74727573742e706167652e6d696e697369676e7369676e61747572656f766572746865706f696e7
 
 m74727573742e706167652e6d697373696e677375626a656374 = falta el sujeto
 
-m74727573742e706167652e6d757461626c656c6174657374706f696e746572 = puntero mutable más reciente
+m74727573742e706167652e6d757461626c656c6174657374706f696e746572 = puntero mutable al más reciente
 
 m74727573742e706167652e6e616d6573616e64 = { $items }
 
@@ -398,7 +398,7 @@ m74727573742e706167652e6e616d65736974656d = { $head }, { $tail }
 
 m74727573742e706167652e6e616d657370616972 = { $first } y { $last }
 
-m74727573742e706167652e6e617469766570726f6f667265636569707473 = recibos de prueba nativos
+m74727573742e706167652e6e617469766570726f6f667265636569707473 = pruebas nativas
 
 m74727573742e706167652e6e6f65766964656e63656f626a65637461746e616d65 = no hay objeto de evidencia en { $name }
 
@@ -484,7 +484,7 @@ m74727573742e706167652e7369676e65646c6564676572656e747279 = entrada firmada del 
 
 m74727573742e706167652e7369676e6564706f696e746572 = puntero firmado
 
-m74727573742e706167652e7369676e65647265636f726464737365656e76656c6f7065696e73696465 = registro firmado (sobre DSSE dentro)
+m74727573742e706167652e7369676e65647265636f726464737365656e76656c6f7065696e73696465 = registro firmado (contiene un sobre DSSE)
 
 m74727573742e706167652e7369676e65726b6579696473 = ids de clave firmante
 
@@ -538,7 +538,7 @@ m74727573742e706167652e746869737265636f7264636f756c646e6f746265636f6e73747275637
 
 m74727573742e706167652e7468726573686f6c646f666b6579636f756e74 = { NUMBER($threshold, useGrouping: 0) } de { NUMBER($key_count, useGrouping: 0) }
 
-m74727573742e706167652e74696d657374616d70726f6c65 = rol timestamp
+m74727573742e706167652e74696d657374616d70726f6c65 = rol de marca de tiempo
 
 m74727573742e706167652e7472757374706f7274616c686f6d65 = inicio del portal de confianza
 
@@ -578,7 +578,7 @@ m74727573742e706167652e7768617474686973646f65736e6f7470726f7665 = qué no demues
 
 m74727573742e706167652e776861747468697370726f766573 = qué demuestra esto
 
-m74727573742e706167652e776879636f76657261676569737374617465646e6f74696d706c696564 = por qué decimos qué cubre el índice
+m74727573742e706167652e776879636f76657261676569737374617465646e6f74696d706c696564 = por qué la cobertura se declara, no se deja implícita
 
 m74727573742e706167652e77696e646f7773 = windows
 
@@ -754,7 +754,7 @@ m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f647
 
 m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736832 = este es el registro firmado de { $product } { $version }, publicado el { $published_utc }. las entradas reemplazadas, como esta, no tienen un plazo de vigencia propio. solo la última entrada de la cadena tiene una declaración de vigencia con su propia firma. la firma de esta entrada sigue tal como se publicó y hoy se puede verificar de forma independiente.
 
-m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736833 = este es el registro firmado de { $product } { $version }, publicado el { $published_utc }. es la última entrada de la cadena, pero no se pudo revisar su puntero de vigencia, que tiene su propia firma ({ $reason }). eso solo describe esta revisión. la firma de la entrada sigue tal como se publicó y se puede verificar de forma independiente.
+m74727573742e766f6361622e7468697369737468657369676e65647265636f72646f6670726f6475637476657273696f6e7075626c69736833 = este es el registro firmado de { $product } { $version }, publicado el { $published_utc }. es la última entrada de la cadena, pero no se pudo revisar su puntero de vigencia, que tiene su propia firma ({ $reason }). eso describe esta revisión, no la firma de la entrada, que sigue tal como se publicó y hoy se puede verificar de forma independiente.
 
 m74727573742e766f6361622e746869737061676573686f77736f6e65666163747261746865727468616e666f7572736570617261746561 = esta página muestra un solo hecho en lugar de cuatro ejes separados: sin registros, no hay ventana de vigencia, nada que verificar y nada que reconstruir.
 

@@ -96,7 +96,7 @@ trust.copy.thecommandprintedacceptedreleaserecordandexit = la commande a affich�
 
 trust.copy.thecommandprintedrejectedwithareasonandexite1 = la commande a affiché { $tok } avec un motif et s’est terminée avec le code 1 ; lis le motif. "{ $tok2 }" signifie qu’une des périodes de validité signées de sol pbc a expiré (un fait sur la déclaration de sol pbc, pas sur la signature d’une fiche). "{ $tok3 }" ou "{ $tok4 }" signifie qu’un objet n’a pas pu être récupéré et que la vérification ne s’est pas terminée. "{ $tok5 }" désigne un fichier sur ta machine, pas le registre ; "{ $tok6 }" signifie qu’un fichier n’a pas pu être lu ou analysé ; la ligne de détail nomme le champ, pas toujours le fichier, donc lors d’une première exécution, vérifie d’abord le fichier de racine que tu as enregistré. tout autre motif signifie que ce que { $tok7 } a servi n’était pas conforme.
 
-trust.copy.thecommandprintedrejectedwithareasonandexite2 = la commande a affiché { $tok } avec un motif et s’est terminée avec le code 1 ; lis le motif. { $tok2 } signifie que l’identifiant de produit ou la version saisis ne sont pas un nom valide ; { $tok3 } signifie qu’aucune fiche n’existe sous cet identifiant de produit et cette version, ce qui indique une lacune du registre et non un constat sur une publication. un motif lié au magasin de confiance désigne un fichier sur ta machine. un motif lié à une récupération signifie qu’un fichier n’a pas pu être récupéré et que la vérification ne s’est pas terminée. { $tok4 } a le même sens que dans la méthode 2. tout autre motif, avec la commande telle qu’elle figure ici, signifie que le registre, la fiche ou un fichier qu’elle nomme ne correspondait pas à ce qui t’a été servi.
+trust.copy.thecommandprintedrejectedwithareasonandexite2 = la commande a affiché { $tok } avec un motif et s’est terminée avec le code 1 ; lis le motif. { $tok2 } signifie que l’identifiant de produit ou la version saisis ne sont pas un nom valide ; { $tok3 } signifie qu’aucune fiche n’existe sous cet identifiant de produit et cette version, ce qui indique une lacune du registre et non un constat sur une publication. un motif lié au magasin de confiance désigne un fichier sur ta machine. un motif lié à une récupération signifie qu’un fichier n’a pas pu être récupéré et que la vérification ne s’est pas terminée. { $tok4 } a le même sens que dans la méthode 2. tout autre motif, avec la commande telle qu’elle figure ici, signifie que le registre, la fiche ou un fichier qu’elle nomme n’a pas passé la vérification, tel qu’il t’a été servi.
 
 trust.copy.thedistributedfilesthemselvesarenthostedonthi = ce site de preuves n’héberge pas les fichiers distribués. la fiche signée ci-dessus indique leurs noms et leurs empreintes. pour vérifier un fichier, calcule son empreinte et compare-la à celle indiquée ici, sans suivre de lien.
 
@@ -469,7 +469,7 @@ trust.page.rootversion = version de la racine
 
 trust.page.seqseqgenesis = { $tok } { $seq } origine
 
-trust.page.seqseqpreviousversion = { $tok } { $seq } précédente { $version }
+trust.page.seqseqpreviousversion = { $tok } { $seq } · version précédente { $version }
 
 trust.page.sha256digestlengthbytes = { $length ->
     [one] { $tok } { $digest } · { $length } octet
@@ -704,7 +704,7 @@ trust.vocab.paused = en pause
 
 trust.vocab.publication = publication
 
-trust.vocab.rebuild = reconstituer
+trust.vocab.rebuild = reconstruction
 
 trust.vocab.register = ▤ registre
 
@@ -758,7 +758,7 @@ trust.vocab.thisisthesignedrecordofproductversionpublish2 = voici la fiche sign�
 
 trust.vocab.thisisthesignedrecordofproductversionpublish3 = voici la fiche signée pour { $product } { $version }, publiée le { $published_utc }. c’est la dernière entrée de la chaîne, mais son pointeur d’actualité, signé séparément, n’a pas pu être vérifié ({ $reason }). cela porte sur cette vérification, pas sur la signature propre à l’entrée. cette signature reste identique à celle publiée et peut être vérifiée indépendamment aujourd’hui.
 
-trust.vocab.thispageshowsonefactratherthanfourseparatea = cette page présente un seul fait au lieu de quatre axes : en l’absence de fiches, il n’y a aucune période d’actualité, rien à vérifier et rien à reconstituer.
+trust.vocab.thispageshowsonefactratherthanfourseparatea = cette page présente un seul fait au lieu de quatre axes : en l’absence de fiches, il n’y a aucune période d’actualité, rien à vérifier et rien à reconstruire.
 
 trust.vocab.thisportalisforallofsolstonenotonlythejour = ce portail concerne tout solstone, pas seulement le journal. les produits y figurent au fur et à mesure que sol pbc publie leurs fiches de publication. quand un produit répertorié n’a pas de fiche, c’est indiqué.
 
