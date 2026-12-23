@@ -323,7 +323,7 @@ trust.page.confidentialprocessingappliancerecord8e4291dpub = confidential proces
 
 trust.page.confidentialprocessingappliancerecord9968c21pub = confidential processing 设备记录，9968c21：已公布
 
-trust.page.confidentialprocessingwhitepaper = solstone 里的 confidential processing：你的 journal 在发送之前如何检查这项服务（安全白皮书，PDF）
+trust.page.confidentialprocessingwhitepaper = confidential processing in solstone: how your journal checks the service before it sends（安全白皮书，PDF）
 
 trust.page.couldnotrunexit2 = 无法运行，退出码 2
 
@@ -765,3 +765,27 @@ trust.vocab.whatthev1recordsprove = v1 记录证明什么
 trust.vocab.withthesamepinnedtufrootjsonnametherecordb = 用同一份已固定的 tuf-root.json，按记录路径里的产品 id 和版本来指定这条记录，也就是 software/PRODUCT/VERSION，而不是用显示名称。然后运行：
 
 trust.diag.pointerdoesnotmatchtipdetail = the pointer does not name this release: { $detail }
+
+trust.whitepapers.title = 白皮书 — trust.solstone.app
+
+trust.whitepapers.heading = 白皮书
+
+trust.whitepapers.papertitle = confidential processing in solstone: how your journal checks the service before it sends
+
+trust.whitepapers.lead = 服务有变化时，我们会更新这份白皮书。旧版本会按我们发布时的原样留在这里，所以你仍然可以读到引用中提到的那个版本。每个旧版本描述的都是它所标日期当天的服务，其中有些内容现在已经不属实。
+
+trust.whitepapers.readcurrent = 阅读当前版本（版本 { $version }，PDF）
+
+trust.whitepapers.columnversion = 版本
+
+trust.whitepapers.columndescribes = 描述的是这一天的服务
+
+trust.whitepapers.columnpublished = 发布日期
+
+trust.whitepapers.columnsha256 = SHA-256
+
+trust.whitepapers.currentversion = { $version }（当前）
+
+trust.whitepapers.footnote = 版本 { $version } 是第一个公开版本。要检查一份副本，把它的 SHA-256 和这里列出的 SHA-256 进行比较。
+
+trust.whitepapers.homelink = 这份白皮书的所有公开版本

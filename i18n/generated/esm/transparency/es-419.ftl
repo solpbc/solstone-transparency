@@ -782,3 +782,27 @@ m74727573742e766f6361622e7768617474686576317265636f72647370726f7665 = qué demue
 
 m74727573742e766f6361622e7769746874686573616d6570696e6e6564747566726f6f746a736f6e6e616d657468657265636f726462 = con el mismo tuf-root.json anclado, nombra el registro por su id de producto y su versión tal como aparecen en la ruta del registro, software/PRODUCT/VERSION, no por su nombre visible, después ejecuta:
 
+m74727573742e77686974657061706572732e636f6c756d6e646573637269626573 = describe el servicio al
+
+m74727573742e77686974657061706572732e636f6c756d6e7075626c6973686564 = publicada el
+
+m74727573742e77686974657061706572732e636f6c756d6e736861323536 = SHA-256
+
+m74727573742e77686974657061706572732e636f6c756d6e76657273696f6e = versión
+
+m74727573742e77686974657061706572732e63757272656e7476657273696f6e = { $version } (actual)
+
+m74727573742e77686974657061706572732e666f6f746e6f7465 = la versión { $version } es la primera versión pública. para revisar una copia, compara su SHA-256 con el que aparece aquí.
+
+m74727573742e77686974657061706572732e68656164696e67 = informes
+
+m74727573742e77686974657061706572732e686f6d656c696e6b = todas las versiones públicas de este informe
+
+m74727573742e77686974657061706572732e6c656164 = actualizamos este informe cuando cambia el servicio. las versiones anteriores siguen aquí tal como las publicamos, para que todavía puedas leer la versión que menciona una cita. cada una describe el servicio tal como era en su fecha, y parte de lo que dice ya no es cierto.
+
+m74727573742e77686974657061706572732e70617065727469746c65 = confidential processing in solstone: how your journal checks the service before it sends
+
+m74727573742e77686974657061706572732e7265616463757272656e74 = leer la versión actual (versión { $version }, PDF)
+
+m74727573742e77686974657061706572732e7469746c65 = informes — trust.solstone.app
+

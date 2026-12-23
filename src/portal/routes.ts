@@ -196,6 +196,7 @@ export type ParsedPath =
 	| { page: "verify" }
 	| { page: "keys" }
 	| { page: "about" }
+	| { page: "whitepapers" }
 	| { page: "stylesheet" }
 	| { page: "not-found-generic" };
 
@@ -209,6 +210,8 @@ export function parsePath(path: string): ParsedPath {
 	if (parts.length === 1 && parts[0] === "verify") return { page: "verify" };
 	if (parts.length === 1 && parts[0] === "keys") return { page: "keys" };
 	if (parts.length === 1 && parts[0] === "about") return { page: "about" };
+	if (parts.length === 1 && parts[0] === "whitepapers")
+		return { page: "whitepapers" };
 	if (parts.length === 2 && parts[0] === "software" && parts[1] !== undefined) {
 		const slug = parts[1];
 		if (isProductSlug(slug)) return { page: "product", product: slug };

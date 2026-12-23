@@ -1,0 +1,16 @@
+{
+  "description": "Copy on trust.solstone.app (trust.whitepapers.title).",
+  "context": "the browser tab title of /whitepapers/. same shape as the other pages' titles.",
+  "surfaces": [
+    "trust.solstone.app"
+  ],
+  "bundles": [
+    "transparency"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 48,
+  "source_revision": "107719bc0746fb6eaad77323cf348a24e4c915e121a05f2c26563e46b3037680",
+  "risk": "routine",
+  "auto_merge": true
+}

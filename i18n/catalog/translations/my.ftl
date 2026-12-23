@@ -765,3 +765,27 @@ trust.vocab.whatthev1recordsprove = v1 မှတ်တမ်းများက �
 trust.vocab.withthesamepinnedtufrootjsonnametherecordb = တွယ်ထားသည့် tuf-root.json ဖိုင်ကိုပင် သုံးပါ။ ပြထားသည့် အမည်အစား မှတ်တမ်း၏ software/PRODUCT/VERSION လမ်းကြောင်းထဲတွင် ပါဝင်သည့် ထုတ်ကုန် ID နှင့် ဗားရှင်းကို သုံး၍ မှတ်တမ်းကို သတ်မှတ်ပါ။ ထို့နောက် အောက်ပါကွန်မန်းကို လုပ်ဆောင်ပါ:
 
 trust.diag.pointerdoesnotmatchtipdetail = the pointer does not name this release: { $detail }
+
+trust.whitepapers.title = နည်းပညာစာတမ်းများ — trust.solstone.app
+
+trust.whitepapers.heading = နည်းပညာစာတမ်းများ
+
+trust.whitepapers.papertitle = confidential processing in solstone: how your journal checks the service before it sends
+
+trust.whitepapers.lead = ဝန်ဆောင်မှု ပြောင်းလဲသည့်အခါ ဤစာတမ်းကို အပ်ဒိတ်လုပ်သည်။ ဗားရှင်းဟောင်းများကို ထုတ်ပြန်ခဲ့သည့်အတိုင်း ဤနေရာတွင် ဆက်ထားသဖြင့် ကိုးကားချက်တွင် ဖော်ပြထားသည့် ဗားရှင်းကို ဆက်ဖတ်နိုင်သည်။ ဗားရှင်းဟောင်းတစ်ခုစီသည် ၎င်း၏ ရက်စွဲတွင် ရှိခဲ့သည့် ဝန်ဆောင်မှုကို ဖော်ပြထားပြီး ပါရှိသည့် အချက်အချို့မှာ ယခု မမှန်တော့ပါ။
+
+trust.whitepapers.readcurrent = လက်ရှိဗားရှင်းကို ဖတ်ရန် (ဗားရှင်း { $version }၊ PDF)
+
+trust.whitepapers.columnversion = ဗားရှင်း
+
+trust.whitepapers.columndescribes = ဖော်ပြသည့် ဝန်ဆောင်မှုအခြေအနေ ရက်စွဲ
+
+trust.whitepapers.columnpublished = ထုတ်ပြန်သည့် ရက်စွဲ
+
+trust.whitepapers.columnsha256 = SHA-256
+
+trust.whitepapers.currentversion = { $version } (လက်ရှိ)
+
+trust.whitepapers.footnote = ဗားရှင်း { $version } သည် အများပြည်သူသို့ ပထမဆုံး ထုတ်ပြန်ခဲ့သည့် ဗားရှင်းဖြစ်သည်။ မိတ္တူတစ်ခုကို စစ်ဆေးရန် ၎င်း၏ SHA-256 ကို ဤနေရာရှိ SHA-256 နှင့် နှိုင်းယှဉ်ပါ။
+
+trust.whitepapers.homelink = ဤစာတမ်း၏ အများပြည်သူသို့ ထုတ်ပြန်ထားသည့် ဗားရှင်းအားလုံး

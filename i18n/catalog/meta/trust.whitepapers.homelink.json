@@ -1,0 +1,16 @@
+{
+  "description": "Copy on trust.solstone.app (trust.whitepapers.homelink).",
+  "context": "a link on the home page, directly under the link to the paper itself. it opens /whitepapers/.",
+  "surfaces": [
+    "trust.solstone.app"
+  ],
+  "bundles": [
+    "transparency"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 51,
+  "source_revision": "49e624baaea8017c6b9a54dcc62817dd50e01ac7130803a6c2fb1af5bf00fd2a",
+  "risk": "routine",
+  "auto_merge": true
+}

@@ -765,3 +765,27 @@ trust.vocab.whatthev1recordsprove = สิ่งที่รายการ v1 �
 trust.vocab.withthesamepinnedtufrootjsonnametherecordb = ใช้ tuf-root.json ที่ตรึงไว้ฉบับเดิม ระบุรายการด้วยรหัสผลิตภัณฑ์และเวอร์ชันตามพาธของรายการ software/PRODUCT/VERSION โดยไม่ใช้ชื่อที่แสดง แล้วรันคำสั่งนี้:
 
 trust.diag.pointerdoesnotmatchtipdetail = the pointer does not name this release: { $detail }
+
+trust.whitepapers.title = เอกสารไวท์เปเปอร์ — trust.solstone.app
+
+trust.whitepapers.heading = เอกสารไวท์เปเปอร์
+
+trust.whitepapers.papertitle = confidential processing in solstone: how your journal checks the service before it sends
+
+trust.whitepapers.lead = เราอัปเดตเอกสารฉบับนี้เมื่อบริการเปลี่ยนไป เวอร์ชันเก่ายังอยู่ที่นี่ตามที่เราเผยแพร่ไว้ คุณจึงยังอ่านเวอร์ชันที่มีการอ้างอิงถึงได้ เวอร์ชันเก่าแต่ละเวอร์ชันอธิบายบริการ ณ วันที่ของเวอร์ชันนั้น และเนื้อหาบางส่วนไม่เป็นจริงแล้ว
+
+trust.whitepapers.readcurrent = อ่านเวอร์ชันปัจจุบัน (เวอร์ชัน { $version }, PDF)
+
+trust.whitepapers.columnversion = เวอร์ชัน
+
+trust.whitepapers.columndescribes = อธิบายบริการ ณ วันที่
+
+trust.whitepapers.columnpublished = เผยแพร่เมื่อ
+
+trust.whitepapers.columnsha256 = SHA-256
+
+trust.whitepapers.currentversion = { $version } (ปัจจุบัน)
+
+trust.whitepapers.footnote = เวอร์ชัน { $version } เป็นเวอร์ชันแรกที่เผยแพร่ต่อสาธารณะ หากต้องการตรวจสอบสำเนา ให้เทียบ SHA-256 ของสำเนากับค่าที่แสดงที่นี่
+
+trust.whitepapers.homelink = ทุกเวอร์ชันของเอกสารนี้ที่เผยแพร่ต่อสาธารณะ

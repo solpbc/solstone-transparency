@@ -772,3 +772,27 @@ m74727573742e766f6361622e7768617474686576317265636f72647370726f7665 = what the v
 
 m74727573742e766f6361622e7769746874686573616d6570696e6e6564747566726f6f746a736f6e6e616d657468657265636f726462 = with the same pinned tuf-root.json, name the record by its product id and version as they appear in the record's path, software/PRODUCT/VERSION, not by its display name, then run:
 
+m74727573742e77686974657061706572732e636f6c756d6e646573637269626573 = describes the service on
+
+m74727573742e77686974657061706572732e636f6c756d6e7075626c6973686564 = published
+
+m74727573742e77686974657061706572732e636f6c756d6e736861323536 = SHA-256
+
+m74727573742e77686974657061706572732e636f6c756d6e76657273696f6e = version
+
+m74727573742e77686974657061706572732e63757272656e7476657273696f6e = { $version } (current)
+
+m74727573742e77686974657061706572732e666f6f746e6f7465 = version { $version } is the first public version. to check a copy, compare its SHA-256 with the one here.
+
+m74727573742e77686974657061706572732e68656164696e67 = whitepapers
+
+m74727573742e77686974657061706572732e686f6d656c696e6b = every public version of this paper
+
+m74727573742e77686974657061706572732e6c656164 = we update this paper when the service changes. older versions stay here as we published them, so you can still read the version a citation names. each one describes the service on its own date, and some of what it says is no longer true.
+
+m74727573742e77686974657061706572732e70617065727469746c65 = confidential processing in solstone: how your journal checks the service before it sends
+
+m74727573742e77686974657061706572732e7265616463757272656e74 = read the current version (version { $version }, PDF)
+
+m74727573742e77686974657061706572732e7469746c65 = whitepapers — trust.solstone.app
+

@@ -39,6 +39,7 @@ import type { PortalModelResult } from "../src/legacy/types";
 import { handle } from "../src/portal/handle";
 import { renderV2Version } from "../src/portal/pages";
 import { PORTAL_CSS } from "../src/portal/stylesheet";
+import { WHITEPAPER_VERSIONS, localDay } from "../src/portal/whitepapers";
 import { buildV2Model, parseExpectation } from "../src/v2view/build";
 import {
 	SYNTHETIC_DOES_NOT_PROVE,
@@ -1373,6 +1374,7 @@ async function buildScenarios(): Promise<Scenario[]> {
 				"/verify/",
 				"/keys/",
 				"/about/",
+				"/whitepapers/",
 				"/nope-not-a-route/",
 				"/software/journal/9.9.9/",
 				"/de/",
@@ -1381,6 +1383,7 @@ async function buildScenarios(): Promise<Scenario[]> {
 				"/de/verify/",
 				"/de/keys/",
 				"/de/about/",
+				"/de/whitepapers/",
 				"/de/nope-not-a-route/",
 				"/de/software/journal/9.9.9/",
 				"/en/",
@@ -1538,6 +1541,7 @@ async function buildScenarios(): Promise<Scenario[]> {
 				"/verify/",
 				"/keys/",
 				"/about/",
+				"/whitepapers/",
 			],
 			expectedStatuses: {},
 			result: v1,
@@ -1569,6 +1573,7 @@ async function buildScenarios(): Promise<Scenario[]> {
 				"/verify/",
 				"/keys/",
 				"/about/",
+				"/whitepapers/",
 				"/de/",
 				"/de/software/",
 				"/de/software/journal/2.0.1/",
@@ -1739,6 +1744,14 @@ for (const scenario of scenarios) {
 			/^\/(?:[a-z]{2}(?:-[A-Za-z0-9]+)?\/)?software\/[^/]+\/[^/]+\/?$/.test(
 				route,
 			);
+		// Dates on /whitepapers/ are formatted for the locale, not catalogued.
+		const paperDays = route.endsWith("/whitepapers/")
+			? withLocale("de", () =>
+					WHITEPAPER_VERSIONS.flatMap((v) => [v.describes, v.published]).map(
+						localDay,
+					),
+				)
+			: [];
 		const slots = extractVisibleSlots(res.body);
 		for (const slot of slots) {
 			const bracketErr = checkBalancedBrackets(slot.value);
@@ -1757,7 +1770,7 @@ for (const scenario of scenarios) {
 				slot.value,
 				slot,
 				setup,
-				scenario.allowed,
+				[...scenario.allowed, ...paperDays],
 				isAboutRoute,
 				isVerifyRoute,
 				isVersionRoute,

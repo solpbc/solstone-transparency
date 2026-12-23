@@ -1,0 +1,21 @@
+{
+  "description": "Copy on trust.solstone.app (trust.whitepapers.footnote).",
+  "context": "under the table. 'a copy' is a copy of the pdf the reader already has. 'the one here' is the digest in the table.",
+  "surfaces": [
+    "trust.solstone.app"
+  ],
+  "bundles": [
+    "transparency"
+  ],
+  "arguments": [
+    {
+      "name": "version",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 158,
+  "source_revision": "33806bc34e38731833208bbb23bd5a9eb34386db0b5b7775a5ccdbb0ee4e4194",
+  "risk": "routine",
+  "auto_merge": true
+}

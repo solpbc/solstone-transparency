@@ -1,0 +1,21 @@
+{
+  "description": "Copy on trust.solstone.app (trust.whitepapers.readcurrent).",
+  "context": "a link that opens the newest version of the paper. version is a number such as 2.2.",
+  "surfaces": [
+    "trust.solstone.app"
+  ],
+  "bundles": [
+    "transparency"
+  ],
+  "arguments": [
+    {
+      "name": "version",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 78,
+  "source_revision": "d20b5cbe1d847ed13751e7c6932af846e987bda68b893984432e7bacc1be476d",
+  "risk": "routine",
+  "auto_merge": true
+}

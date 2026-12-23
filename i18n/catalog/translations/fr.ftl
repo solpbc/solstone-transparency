@@ -785,3 +785,27 @@ trust.vocab.whatthev1recordsprove = ce que les fiches v1 prouvent
 trust.vocab.withthesamepinnedtufrootjsonnametherecordb = avec le même tuf-root.json épinglé, désigne la fiche par l’identifiant du produit et la version tels qu’ils figurent dans son chemin software/PRODUCT/VERSION, sans utiliser son nom d’affichage. lance ensuite la commande :
 
 trust.diag.pointerdoesnotmatchtipdetail = the pointer does not name this release: { $detail }
+
+trust.whitepapers.title = livres blancs — trust.solstone.app
+
+trust.whitepapers.heading = livres blancs
+
+trust.whitepapers.papertitle = confidential processing in solstone: how your journal checks the service before it sends
+
+trust.whitepapers.lead = nous mettons ce livre blanc à jour quand le service change. les versions antérieures restent ici telles que nous les avons publiées, pour que tu puisses toujours lire la version à laquelle renvoie un autre document. chacune décrit le service tel qu’il était à sa date, et une partie de ce qu’elle dit n’est plus vraie.
+
+trust.whitepapers.readcurrent = lire la version actuelle (version { $version }, PDF)
+
+trust.whitepapers.columnversion = version
+
+trust.whitepapers.columndescribes = décrit le service au
+
+trust.whitepapers.columnpublished = publiée le
+
+trust.whitepapers.columnsha256 = SHA-256
+
+trust.whitepapers.currentversion = { $version } (actuelle)
+
+trust.whitepapers.footnote = la version { $version } est la première version publique. pour vérifier une copie, compare son SHA-256 à celui indiqué ici.
+
+trust.whitepapers.homelink = toutes les versions publiques de ce livre blanc

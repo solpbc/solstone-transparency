@@ -1,0 +1,16 @@
+{
+  "description": "a published document's title that stays in English in every language. do not translate it: each translation file carries the English entry unchanged.",
+  "context": "the paper's published title, as printed on the pdf. the pdf is in english, so this stays english in every language and is marked lang=en on the page.",
+  "surfaces": [
+    "trust.solstone.app"
+  ],
+  "bundles": [
+    "transparency"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 132,
+  "source_revision": "9b5b673c54085c6dfc5006ae614935b1a43464f53ae5992be2fe57e0cc49f74b",
+  "risk": "routine",
+  "auto_merge": true
+}

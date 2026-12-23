@@ -6243,6 +6243,174 @@
       "arguments": [],
       "protected_slots": [],
       "selector": null
+    },
+    {
+      "id": "trust.whitepapers.columndescribes",
+      "resource": "m74727573742e77686974657061706572732e636f6c756d6e646573637269626573",
+      "namespace": "trust.whitepapers",
+      "owner": "transparency",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "trust.whitepapers.columnpublished",
+      "resource": "m74727573742e77686974657061706572732e636f6c756d6e7075626c6973686564",
+      "namespace": "trust.whitepapers",
+      "owner": "transparency",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "trust.whitepapers.columnsha256",
+      "resource": "m74727573742e77686974657061706572732e636f6c756d6e736861323536",
+      "namespace": "trust.whitepapers",
+      "owner": "transparency",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "trust.whitepapers.columnversion",
+      "resource": "m74727573742e77686974657061706572732e636f6c756d6e76657273696f6e",
+      "namespace": "trust.whitepapers",
+      "owner": "transparency",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "trust.whitepapers.currentversion",
+      "resource": "m74727573742e77686974657061706572732e63757272656e7476657273696f6e",
+      "namespace": "trust.whitepapers",
+      "owner": "transparency",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "version",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "trust.whitepapers.footnote",
+      "resource": "m74727573742e77686974657061706572732e666f6f746e6f7465",
+      "namespace": "trust.whitepapers",
+      "owner": "transparency",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "version",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "trust.whitepapers.heading",
+      "resource": "m74727573742e77686974657061706572732e68656164696e67",
+      "namespace": "trust.whitepapers",
+      "owner": "transparency",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "trust.whitepapers.homelink",
+      "resource": "m74727573742e77686974657061706572732e686f6d656c696e6b",
+      "namespace": "trust.whitepapers",
+      "owner": "transparency",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "trust.whitepapers.lead",
+      "resource": "m74727573742e77686974657061706572732e6c656164",
+      "namespace": "trust.whitepapers",
+      "owner": "transparency",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "trust.whitepapers.papertitle",
+      "resource": "m74727573742e77686974657061706572732e70617065727469746c65",
+      "namespace": "trust.whitepapers",
+      "owner": "transparency",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "trust.whitepapers.readcurrent",
+      "resource": "m74727573742e77686974657061706572732e7265616463757272656e74",
+      "namespace": "trust.whitepapers",
+      "owner": "transparency",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "version",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "trust.whitepapers.title",
+      "resource": "m74727573742e77686974657061706572732e7469746c65",
+      "namespace": "trust.whitepapers",
+      "owner": "transparency",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
     }
   ]
 }

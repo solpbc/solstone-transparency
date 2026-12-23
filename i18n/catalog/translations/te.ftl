@@ -778,3 +778,27 @@ trust.vocab.whatthev1recordsprove = v1 నమోదులు ఏమి రుజ
 trust.vocab.withthesamepinnedtufrootjsonnametherecordb = అదే పిన్ చేసిన tuf-root.json వాడండి. నమోదును ఎంచుకోవడానికి దాని మార్గం software/PRODUCT/VERSIONలో ఉన్న ప్రాడక్ట్ id, వెర్షన్ ఇవ్వండి. తెరపై కనిపించే పేరు వాడవద్దు. తర్వాత ఈ కమాండ్‌ను నడపండి:
 
 trust.diag.pointerdoesnotmatchtipdetail = the pointer does not name this release: { $detail }
+
+trust.whitepapers.title = వైట్‌పేపర్‌లు — trust.solstone.app
+
+trust.whitepapers.heading = వైట్‌పేపర్‌లు
+
+trust.whitepapers.papertitle = confidential processing in solstone: how your journal checks the service before it sends
+
+trust.whitepapers.lead = సేవ మారినప్పుడు ఈ వైట్‌పేపర్‌ను అప్‌డేట్ చేస్తాం. పాత వెర్షన్‌లు మేము ప్రచురించినట్లే ఇక్కడ ఉంటాయి, కాబట్టి మరో డాక్యుమెంట్‌లో ప్రస్తావించిన వెర్షన్‌ను మీరు ఇప్పటికీ చదవవచ్చు. ప్రతి పాత వెర్షన్ దాని తేదీ నాటి సేవను వివరిస్తుంది, అందులోని కొన్ని విషయాలు ఇప్పుడు నిజం కావు.
+
+trust.whitepapers.readcurrent = ప్రస్తుత వెర్షన్‌ను చదవండి (వెర్షన్ { $version }, PDF)
+
+trust.whitepapers.columnversion = వెర్షన్
+
+trust.whitepapers.columndescribes = ఏ తేదీ నాటి సేవను వివరిస్తుంది
+
+trust.whitepapers.columnpublished = ప్రచురించిన తేదీ
+
+trust.whitepapers.columnsha256 = SHA-256
+
+trust.whitepapers.currentversion = { $version } (ప్రస్తుత వెర్షన్)
+
+trust.whitepapers.footnote = వెర్షన్ { $version } మొదటి పబ్లిక్ వెర్షన్. మీ దగ్గరున్న కాపీని సరిచూడటానికి, దాని SHA-256ను ఇక్కడ ఉన్నదానితో పోల్చండి.
+
+trust.whitepapers.homelink = ఈ వైట్‌పేపర్ పబ్లిక్ వెర్షన్‌లన్నీ

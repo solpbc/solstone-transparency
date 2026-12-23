@@ -1,0 +1,16 @@
+{
+  "description": "Copy on trust.solstone.app (trust.whitepapers.heading).",
+  "context": "the h1 of /whitepapers/, and the page's name in the breadcrumb. plural: the page can hold more than one paper.",
+  "surfaces": [
+    "trust.solstone.app"
+  ],
+  "bundles": [
+    "transparency"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 20,
+  "source_revision": "4c003edc034b6850afadf40dc0a0decf3494bf8d4bbab9a8f5b3d3ad3f4b2f36",
+  "risk": "routine",
+  "auto_merge": true
+}

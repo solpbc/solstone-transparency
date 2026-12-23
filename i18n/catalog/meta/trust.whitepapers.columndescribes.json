@@ -1,0 +1,16 @@
+{
+  "description": "Copy on trust.solstone.app (trust.whitepapers.columndescribes).",
+  "context": "table heading. the cells are dates: the day whose state of the service that version of the paper describes. the heading and the date read as one phrase.",
+  "surfaces": [
+    "trust.solstone.app"
+  ],
+  "bundles": [
+    "transparency"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 36,
+  "source_revision": "8c3ddb2f8262464835e140f1a36e4e3650530d588998b0b33b936d5f41a8b3c6",
+  "risk": "routine",
+  "auto_merge": true
+}

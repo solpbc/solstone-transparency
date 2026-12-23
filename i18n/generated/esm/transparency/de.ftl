@@ -772,3 +772,27 @@ m74727573742e766f6361622e7768617474686576317265636f72647370726f7665 = was die v1
 
 m74727573742e766f6361622e7769746874686573616d6570696e6e6564747566726f6f746a736f6e6e616d657468657265636f726462 = mit derselben angehefteten tuf-root.json benenne den Datensatz nach seiner Produkt-ID und seiner Version, so wie sie im Pfad des Datensatzes stehen, software/PRODUCT/VERSION, nicht nach seinem Anzeigenamen, und führe dann aus:
 
+m74727573742e77686974657061706572732e636f6c756d6e646573637269626573 = beschreibt den Dienst am
+
+m74727573742e77686974657061706572732e636f6c756d6e7075626c6973686564 = veröffentlicht am
+
+m74727573742e77686974657061706572732e636f6c756d6e736861323536 = SHA-256
+
+m74727573742e77686974657061706572732e636f6c756d6e76657273696f6e = Version
+
+m74727573742e77686974657061706572732e63757272656e7476657273696f6e = { $version } (aktuell)
+
+m74727573742e77686974657061706572732e666f6f746e6f7465 = Version { $version } ist die erste öffentliche Version. um eine Kopie zu prüfen, vergleiche ihren SHA-256-Wert mit dem Wert hier.
+
+m74727573742e77686974657061706572732e68656164696e67 = Whitepaper
+
+m74727573742e77686974657061706572732e686f6d656c696e6b = alle öffentlichen Versionen dieses Whitepapers
+
+m74727573742e77686974657061706572732e6c656164 = wir aktualisieren dieses Whitepaper, wenn sich der Dienst ändert. ältere Versionen bleiben hier so stehen, wie wir sie veröffentlicht haben. du kannst also weiterhin die Version lesen, die in einer Quellenangabe genannt wird. jede ältere Version beschreibt den Stand des Dienstes zu ihrem Datum, und manches darin stimmt nicht mehr.
+
+m74727573742e77686974657061706572732e70617065727469746c65 = confidential processing in solstone: how your journal checks the service before it sends
+
+m74727573742e77686974657061706572732e7265616463757272656e74 = die aktuelle Version lesen (Version { $version }, PDF)
+
+m74727573742e77686974657061706572732e7469746c65 = Whitepaper — trust.solstone.app
+

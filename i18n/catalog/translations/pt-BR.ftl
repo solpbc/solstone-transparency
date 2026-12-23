@@ -785,3 +785,5 @@ trust.vocab.whatthev1recordsdonotprove = o que os registros v1 não provam
 trust.vocab.whatthev1recordsprove = o que os registros v1 provam
 
 trust.vocab.withthesamepinnedtufrootjsonnametherecordb = com o mesmo tuf-root.json fixado, nomeie o registro pelo id de produto e pela versão como aparecem no caminho do registro, software/PRODUCT/VERSION, não pelo nome de exibição, e depois execute:
+
+trust.whitepapers.papertitle = confidential processing in solstone: how your journal checks the service before it sends

@@ -775,3 +775,27 @@ trust.vocab.whatthev1recordsprove = was die v1-Datensätze beweisen
 trust.vocab.withthesamepinnedtufrootjsonnametherecordb = mit derselben angehefteten tuf-root.json benenne den Datensatz nach seiner Produkt-ID und seiner Version, so wie sie im Pfad des Datensatzes stehen, software/PRODUCT/VERSION, nicht nach seinem Anzeigenamen, und führe dann aus:
 
 trust.diag.pointerdoesnotmatchtipdetail = the pointer does not name this release: { $detail }
+
+trust.whitepapers.title = Whitepaper — trust.solstone.app
+
+trust.whitepapers.heading = Whitepaper
+
+trust.whitepapers.papertitle = confidential processing in solstone: how your journal checks the service before it sends
+
+trust.whitepapers.lead = wir aktualisieren dieses Whitepaper, wenn sich der Dienst ändert. ältere Versionen bleiben hier so stehen, wie wir sie veröffentlicht haben. du kannst also weiterhin die Version lesen, die in einer Quellenangabe genannt wird. jede ältere Version beschreibt den Stand des Dienstes zu ihrem Datum, und manches darin stimmt nicht mehr.
+
+trust.whitepapers.readcurrent = die aktuelle Version lesen (Version { $version }, PDF)
+
+trust.whitepapers.columnversion = Version
+
+trust.whitepapers.columndescribes = beschreibt den Dienst am
+
+trust.whitepapers.columnpublished = veröffentlicht am
+
+trust.whitepapers.columnsha256 = SHA-256
+
+trust.whitepapers.currentversion = { $version } (aktuell)
+
+trust.whitepapers.footnote = Version { $version } ist die erste öffentliche Version. um eine Kopie zu prüfen, vergleiche ihren SHA-256-Wert mit dem Wert hier.
+
+trust.whitepapers.homelink = alle öffentlichen Versionen dieses Whitepapers

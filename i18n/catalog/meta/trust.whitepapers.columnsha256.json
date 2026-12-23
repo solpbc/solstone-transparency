@@ -1,0 +1,16 @@
+{
+  "description": "Copy on trust.solstone.app (trust.whitepapers.columnsha256).",
+  "context": "a label in the table, right before the sha-256 digest of each pdf. the name of the algorithm, the same in every language.",
+  "surfaces": [
+    "trust.solstone.app"
+  ],
+  "bundles": [
+    "transparency"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 20,
+  "source_revision": "0d364fc8e262a26fecb346722e9de61720c976e45c09f76e15b5ac1c2421d57b",
+  "risk": "routine",
+  "auto_merge": true
+}

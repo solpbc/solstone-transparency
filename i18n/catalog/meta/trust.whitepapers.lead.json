@@ -1,0 +1,16 @@
+{
+  "description": "Copy on trust.solstone.app (trust.whitepapers.lead).",
+  "context": "the paragraph under the paper's title. 'the service' is confidential processing. 'each one' is each older version. a citation is another document's reference to this paper.",
+  "surfaces": [
+    "trust.solstone.app"
+  ],
+  "bundles": [
+    "transparency"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 356,
+  "source_revision": "424ca3ede21a6d3c464d01a89a8727422ff3c642020450f6a9758dd8573464c8",
+  "risk": "routine",
+  "auto_merge": true
+}

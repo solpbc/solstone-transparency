@@ -407,6 +407,12 @@ table.evidence-table {
   }
 }
 
+/* A whitepaper version and the SHA-256 line under it read as one row. */
+.register-table .paper-version td {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
 .table-scroll {
   overflow-x: auto;
 }

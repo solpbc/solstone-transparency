@@ -2465,6 +2465,81 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "trust.whitepapers.columndescribes": {
+    resourceKey: "m74727573742e77686974657061706572732e636f6c756d6e646573637269626573",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "trust.whitepapers.columnpublished": {
+    resourceKey: "m74727573742e77686974657061706572732e636f6c756d6e7075626c6973686564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "trust.whitepapers.columnsha256": {
+    resourceKey: "m74727573742e77686974657061706572732e636f6c756d6e736861323536",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "trust.whitepapers.columnversion": {
+    resourceKey: "m74727573742e77686974657061706572732e636f6c756d6e76657273696f6e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "trust.whitepapers.currentversion": {
+    resourceKey: "m74727573742e77686974657061706572732e63757272656e7476657273696f6e",
+    formatIntent: "text",
+    arguments: [
+      { name: "version", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "trust.whitepapers.footnote": {
+    resourceKey: "m74727573742e77686974657061706572732e666f6f746e6f7465",
+    formatIntent: "text",
+    arguments: [
+      { name: "version", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "trust.whitepapers.heading": {
+    resourceKey: "m74727573742e77686974657061706572732e68656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "trust.whitepapers.homelink": {
+    resourceKey: "m74727573742e77686974657061706572732e686f6d656c696e6b",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "trust.whitepapers.lead": {
+    resourceKey: "m74727573742e77686974657061706572732e6c656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "trust.whitepapers.papertitle": {
+    resourceKey: "m74727573742e77686974657061706572732e70617065727469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "trust.whitepapers.readcurrent": {
+    resourceKey: "m74727573742e77686974657061706572732e7265616463757272656e74",
+    formatIntent: "text",
+    arguments: [
+      { name: "version", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "trust.whitepapers.title": {
+    resourceKey: "m74727573742e77686974657061706572732e7469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
 };
 
 const BUNDLES = new Map();

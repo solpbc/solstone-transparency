@@ -776,3 +776,27 @@ trust.vocab.whatthev1recordsprove = v1 रिकॉर्ड से क्या
 trust.vocab.withthesamepinnedtufrootjsonnametherecordb = उसी पिन की गई tuf-root.json के साथ रिकॉर्ड का उत्पाद ID और वर्शन ठीक उसी तरह दें जैसे उसके पाथ software/PRODUCT/VERSION में हैं। दिखने वाला नाम न दें। फिर चलाएँ:
 
 trust.diag.pointerdoesnotmatchtipdetail = the pointer does not name this release: { $detail }
+
+trust.whitepapers.title = श्वेतपत्र · trust.solstone.app
+
+trust.whitepapers.heading = श्वेतपत्र
+
+trust.whitepapers.papertitle = confidential processing in solstone: how your journal checks the service before it sends
+
+trust.whitepapers.lead = जब सेवा बदलती है, तो हम इस श्वेतपत्र को अपडेट करते हैं। पुराने वर्शन यहाँ वैसे ही रहते हैं जैसे हमने उन्हें प्रकाशित किया था, ताकि आप वह वर्शन अब भी पढ़ सकें जिसका हवाला किसी दूसरे दस्तावेज़ में दिया गया हो। हर पुराना वर्शन अपनी तारीख की सेवा के बारे में बताता है, और उसमें लिखी कुछ बातें अब सही नहीं हैं।
+
+trust.whitepapers.readcurrent = मौजूदा वर्शन पढ़ें (वर्शन { $version }, PDF)
+
+trust.whitepapers.columnversion = वर्शन
+
+trust.whitepapers.columndescribes = किस तारीख की सेवा का विवरण
+
+trust.whitepapers.columnpublished = प्रकाशित
+
+trust.whitepapers.columnsha256 = SHA-256
+
+trust.whitepapers.currentversion = { $version } (मौजूदा)
+
+trust.whitepapers.footnote = वर्शन { $version } पहला सार्वजनिक वर्शन है। किसी कॉपी की जाँच करने के लिए, उसके SHA-256 की तुलना यहाँ दिए गए SHA-256 से करें।
+
+trust.whitepapers.homelink = इस श्वेतपत्र के सभी सार्वजनिक वर्शन

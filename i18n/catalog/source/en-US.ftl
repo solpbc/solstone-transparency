@@ -788,3 +788,27 @@ trust.verify.evaluatedat = { $sp2 }evaluated at   { $when }
 trust.verify.fingerprintline = { $sp2 }fingerprint    { $fingerprint }
 
 trust.verify.rolestate = { $sp4 }{ $role } { $state }
+
+trust.whitepapers.title = whitepapers — trust.solstone.app
+
+trust.whitepapers.heading = whitepapers
+
+trust.whitepapers.papertitle = confidential processing in solstone: how your journal checks the service before it sends
+
+trust.whitepapers.lead = we update this paper when the service changes. older versions stay here as we published them, so you can still read the version a citation names. each one describes the service on its own date, and some of what it says is no longer true.
+
+trust.whitepapers.readcurrent = read the current version (version { $version }, PDF)
+
+trust.whitepapers.columnversion = version
+
+trust.whitepapers.columndescribes = describes the service on
+
+trust.whitepapers.columnpublished = published
+
+trust.whitepapers.columnsha256 = SHA-256
+
+trust.whitepapers.currentversion = { $version } (current)
+
+trust.whitepapers.footnote = version { $version } is the first public version. to check a copy, compare its SHA-256 with the one here.
+
+trust.whitepapers.homelink = every public version of this paper

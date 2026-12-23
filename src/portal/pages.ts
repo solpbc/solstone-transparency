@@ -170,6 +170,12 @@ import {
 	verifyV3LeadIn,
 	windowsOneFact,
 } from "./vocab";
+import {
+	WHITEPAPER_PATH,
+	WHITEPAPER_VERSIONS,
+	localDay,
+	whitepaperVersionPath,
+} from "./whitepapers";
 
 export interface PageContext {
 	readonly barePath: string;
@@ -1199,7 +1205,8 @@ ${extraRows}
 <h2>${trustedText(t("trust.page.godeeper"))}</h2>
 <ul>
 <li><a href="${escapeHtml(href("/software/"))}">${trustedText(t("trust.page.softwareregister"))}</a></li>
-<li><a href="/static/confidential-processing-whitepaper.pdf">${trustedText(t("trust.page.confidentialprocessingwhitepaper"))}</a></li>
+<li><a href="${WHITEPAPER_PATH}">${trustedText(t("trust.page.confidentialprocessingwhitepaper"))}</a></li>
+<li><a href="${escapeHtml(href("/whitepapers/"))}">${trustedText(t("trust.whitepapers.homelink"))}</a></li>
 <li><a href="https://transparency.solstone.app/software/spp/8bd8173/index.html">${trustedText(t("trust.page.confidentialprocessingappliancerecord8bd8173pub"))}</a></li>
 <li><a href="https://transparency.solstone.app/software/spp/1630bf4/index.html?source=1">${trustedText(t("trust.page.confidentialprocessingappliancerecord1630bf4pub"))}</a></li>
 <li><a href="https://transparency.solstone.app/software/spp/9968c21/index.html?source=1">${trustedText(t("trust.page.confidentialprocessingappliancerecord9968c21pub"))}</a></li>
@@ -1975,6 +1982,44 @@ ${lead}<pre class="mono" lang="en">${trustedText(aboutReadableBody())}</pre>
 		breadcrumbs: [
 			{ href: "/", label: t("trust.page.home") },
 			{ label: t("trust.page.aboutthisregister") },
+		],
+		main,
+	});
+}
+
+/** Every public version of the whitepaper, newest first. Independent of both registers. */
+export function renderWhitepapers(ctx: PageContext): string {
+	const [current] = WHITEPAPER_VERSIONS;
+	const first = WHITEPAPER_VERSIONS[WHITEPAPER_VERSIONS.length - 1] ?? current;
+	const day = (iso: string) =>
+		`<time datetime="${escapeHtml(iso)}">${trustedText(localDay(iso))}</time>`;
+	const rows = WHITEPAPER_VERSIONS.map((paper) => {
+		const label =
+			paper === current
+				? t("trust.whitepapers.currentversion", { version: paper.version })
+				: paper.version;
+		return `<tbody>
+<tr class="paper-version"><td><a href="${escapeHtml(whitepaperVersionPath(paper.version))}">${trustedText(label)}</a></td><td>${day(paper.describes)}</td><td>${day(paper.published)}</td></tr>
+<tr><td colspan="3">${trustedText(t("trust.whitepapers.columnsha256"))} <span class="mono">${trustedText(paper.sha256)}</span></td></tr>
+</tbody>`;
+	}).join("\n");
+	const main = `
+<h1>${trustedText(t("trust.whitepapers.heading"))}</h1>
+<h2 id="confidential-processing" lang="en">${trustedText(t("trust.whitepapers.papertitle"))}</h2>
+<p>${trustedText(t("trust.whitepapers.lead"))}</p>
+<p><a href="${WHITEPAPER_PATH}">${trustedText(t("trust.whitepapers.readcurrent", { version: current.version }))}</a></p>
+<div class="table-scroll"><table class="register-table" aria-labelledby="confidential-processing">
+<thead><tr><th scope="col">${trustedText(t("trust.whitepapers.columnversion"))}</th><th scope="col">${trustedText(t("trust.whitepapers.columndescribes"))}</th><th scope="col">${trustedText(t("trust.whitepapers.columnpublished"))}</th></tr></thead>
+${rows}
+</table></div>
+<p>${trustedText(t("trust.whitepapers.footnote", { version: first.version }))}</p>`;
+	return shell({
+		title: t("trust.whitepapers.title"),
+		current: "none",
+		ctx,
+		breadcrumbs: [
+			{ href: "/", label: t("trust.page.home") },
+			{ label: t("trust.whitepapers.heading") },
 		],
 		main,
 	});

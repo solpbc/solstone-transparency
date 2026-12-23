@@ -1,0 +1,21 @@
+{
+  "description": "Copy on trust.solstone.app (trust.whitepapers.currentversion).",
+  "context": "the newest version's number in the table, for example 2.2 (current).",
+  "surfaces": [
+    "trust.solstone.app"
+  ],
+  "bundles": [
+    "transparency"
+  ],
+  "arguments": [
+    {
+      "name": "version",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 33,
+  "source_revision": "e5dd4c7673382bf0379d446f11bad4501c4fe7202ff8803849f9c5f9eddeb9b8",
+  "risk": "routine",
+  "auto_merge": true
+}

@@ -782,3 +782,27 @@ m74727573742e766f6361622e7768617474686576317265636f72647370726f7665 = ce que les
 
 m74727573742e766f6361622e7769746874686573616d6570696e6e6564747566726f6f746a736f6e6e616d657468657265636f726462 = avec le même tuf-root.json épinglé, désigne la fiche par l’identifiant du produit et la version tels qu’ils figurent dans son chemin software/PRODUCT/VERSION, sans utiliser son nom d’affichage. lance ensuite la commande :
 
+m74727573742e77686974657061706572732e636f6c756d6e646573637269626573 = décrit le service au
+
+m74727573742e77686974657061706572732e636f6c756d6e7075626c6973686564 = publiée le
+
+m74727573742e77686974657061706572732e636f6c756d6e736861323536 = SHA-256
+
+m74727573742e77686974657061706572732e636f6c756d6e76657273696f6e = version
+
+m74727573742e77686974657061706572732e63757272656e7476657273696f6e = { $version } (actuelle)
+
+m74727573742e77686974657061706572732e666f6f746e6f7465 = la version { $version } est la première version publique. pour vérifier une copie, compare son SHA-256 à celui indiqué ici.
+
+m74727573742e77686974657061706572732e68656164696e67 = livres blancs
+
+m74727573742e77686974657061706572732e686f6d656c696e6b = toutes les versions publiques de ce livre blanc
+
+m74727573742e77686974657061706572732e6c656164 = nous mettons ce livre blanc à jour quand le service change. les versions antérieures restent ici telles que nous les avons publiées, pour que tu puisses toujours lire la version à laquelle renvoie un autre document. chacune décrit le service tel qu’il était à sa date, et une partie de ce qu’elle dit n’est plus vraie.
+
+m74727573742e77686974657061706572732e70617065727469746c65 = confidential processing in solstone: how your journal checks the service before it sends
+
+m74727573742e77686974657061706572732e7265616463757272656e74 = lire la version actuelle (version { $version }, PDF)
+
+m74727573742e77686974657061706572732e7469746c65 = livres blancs — trust.solstone.app
+

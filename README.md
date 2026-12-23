@@ -2,7 +2,7 @@
 
 This repository contains the verifier and publisher code, public protocol schemas, and trust-portal source for sol pbc's public trust and transparency surface.
 
-**Status: a read-side legacy verifier and a read-only HTML presentation layer, deployed at `trust.solstone.app`. Signed journal release records are published under `transparency.solstone.app/v2/targets/`, and the signed metadata under `/v2/metadata/` lists which releases have one.** `src/legacy/` reads the existing historical (v1) release-transparency register, verifies each record's minisign signature and hash-chain linkage, and builds a typed model of what it found. `src/portal/` renders that already-verified model as server-side HTML (home, software index, per-product history, per-release detail, verify, keys, about, not-found). It does not re-verify, re-fetch, or publish. `src/v2view/` is the portal's build-time view of the v2 register: `make build-model` verifies the v2 repository from a pinned root file and writes a second model beside the v1 one; with no pinned root the portal says nothing about v2; a repository that does not verify is shown as unverified, and never as a fabricated register. The v1 records are historical records of what sol pbc published; this code does not claim they are current, reproducible, or a complete account of every release.
+**Status: a read-side legacy verifier and a read-only HTML presentation layer, deployed at `trust.solstone.app`. Signed journal release records are published under `transparency.solstone.app/v2/targets/`, and the signed metadata under `/v2/metadata/` lists which releases have one.** `src/legacy/` reads the existing historical (v1) release-transparency register, verifies each record's minisign signature and hash-chain linkage, and builds a typed model of what it found. `src/portal/` renders that already-verified model as server-side HTML (home, software index, per-product history, per-release detail, verify, keys, about, whitepapers, not-found). It does not re-verify, re-fetch, or publish. `src/v2view/` is the portal's build-time view of the v2 register: `make build-model` verifies the v2 repository from a pinned root file and writes a second model beside the v1 one; with no pinned root the portal says nothing about v2; a repository that does not verify is shown as unverified, and never as a fabricated register. The v1 records are historical records of what sol pbc published; this code does not claim they are current, reproducible, or a complete account of every release.
 
 ## Install
 
@@ -66,14 +66,18 @@ bun bin/check-migration-constructor.ts --live
 
 ## Published documents
 
-`public/static/confidential-processing-whitepaper.pdf` is sol pbc's security whitepaper on confidential processing. It is served at `https://trust.solstone.app/static/confidential-processing-whitepaper.pdf` and linked from the portal's home page.
+sol pbc's security whitepaper on confidential processing is published here. `public/static/confidential-processing-whitepaper.pdf` is always the current version. It is served at `https://trust.solstone.app/static/confidential-processing-whitepaper.pdf`. The portal's home page links that address, and the paper prints it in its own citation block.
 
-The URL has no version in it, and the paper prints it in its own citation block, so each new version replaces this file under the same name:
+Every public version also keeps its own address, `/static/confidential-processing-whitepaper-v<version>.pdf`, and `https://trust.solstone.app/whitepapers/` lists them all with their dates and SHA-256 digests. That list is `WHITEPAPER_VERSIONS` in `src/portal/whitepapers.ts`.
 
-1. Copy the new PDF over the file exactly as it was approved. Don't re-render, compress or edit it here.
-2. If the title changed, change the home-page label `trust.page.confidentialprocessingwhitepaper` in `i18n/catalog/` to match, as `i18n/README.md` describes.
-3. Run `make ci`, commit, and run `make deploy`.
-4. Fetch the URL and check that the sha256 of the served bytes matches the committed file.
+To publish a new version:
+
+1. Copy the new PDF, exactly as it was approved, to both `confidential-processing-whitepaper.pdf` and `confidential-processing-whitepaper-v<version>.pdf` in `public/static/`. Don't re-render, compress or edit it here.
+2. Leave the older versions' files as they are. The outgoing version already has its own file, and a published version's bytes never change.
+3. Add the new version as the first row of `WHITEPAPER_VERSIONS`. Take its SHA-256 from the approval, not from the file you copied, so that `make test` compares the two.
+4. If the title changed, change `trust.page.confidentialprocessingwhitepaper` and `trust.whitepapers.papertitle` in `i18n/catalog/` to match, as `i18n/README.md` describes. The title stays in English, so change it in every translation file too.
+5. Run `make ci` and commit. Run `make build-model`, check that it reports the v2 model as `verified`, then run `wrangler deploy`. Don't use `make deploy` for this: it deploys even when the model isn't verified.
+6. Fetch both addresses and check that the sha256 of the served bytes matches the committed file. For a few minutes after a deploy some reads can still return the previous version, so repeat them until they settle.
 
 ## Test
 

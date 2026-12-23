@@ -73,6 +73,7 @@ describe("AC-1 durable routes and JS-free graph walk", () => {
 			"/verify/",
 			"/keys/",
 			"/about/",
+			"/whitepapers/",
 			STYLESHEET_PATH,
 		]);
 		for (const v of CATALOG.journal) {

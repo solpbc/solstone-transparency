@@ -1,0 +1,16 @@
+{
+  "description": "Copy on trust.solstone.app (trust.whitepapers.columnpublished).",
+  "context": "table heading. the cells are dates: the day we published that version.",
+  "surfaces": [
+    "trust.solstone.app"
+  ],
+  "bundles": [
+    "transparency"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 20,
+  "source_revision": "05aedfed7de28cd3c6724ccf98741e108431163f0e5ac4d4d1909c30ab773175",
+  "risk": "routine",
+  "auto_merge": true
+}

@@ -31,6 +31,7 @@ import {
 	renderVerify,
 	renderVersion,
 	renderVersionFailure,
+	renderWhitepapers,
 } from "./pages";
 import {
 	type ParsedPath,
@@ -145,6 +146,8 @@ function canonicalBarePath(parsed: IndexableParsed): string {
 			return "/keys/";
 		case "about":
 			return "/about/";
+		case "whitepapers":
+			return "/whitepapers/";
 	}
 }
 
@@ -250,6 +253,8 @@ function dispatch(
 			return ok(renderKeys(model, v2, okCtx(parsed)));
 		case "about":
 			return ok(renderAbout(v2, okCtx(parsed)));
+		case "whitepapers":
+			return ok(renderWhitepapers(okCtx(parsed)));
 		case "not-found-generic":
 			return notFound(renderNotFound("generic", errCtx()));
 		case "version": {
@@ -280,6 +285,7 @@ const STATIC_PATHS = [
 	"/verify/",
 	"/keys/",
 	"/about/",
+	"/whitepapers/",
 ] as const;
 
 export function renderAll(
