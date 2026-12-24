@@ -40,7 +40,7 @@ trust.copy.arecordofproductversionwasexpectedbasisandi = catatan untuk { $produc
 
 trust.copy.asignedvaliditywindowonthisregisterhadpassed = masa berlaku yang ditandatangani pada register ini sudah lewat per { $date }; catatan belum diperiksa ulang setelah tanggal tersebut. itu menyangkut usia pernyataan sol pbc, bukan tanda tangan catatan mana pun.
 
-trust.copy.eachproductbelowshowswhetherithasasignedrec = setiap produk di bawah ini menunjukkan apakah produk tersebut memiliki catatan yang ditandatangani di register ini, v1 atau v2, dan setiap catatan mencantumkan file persis yang dicakupnya. aplikasi yang dikirim melalui toko aplikasi (iOS, Android) tidak memiliki URL artefak sol pbc dan tidak memiliki catatan di sini; itu adalah fakta tentang cara build tersebut dikirimkan, bukan pernyataan tentang build itu sendiri. produk yang tidak tercantum, atau versi tanpa catatan, bukan bukti bahwa tidak ada yang dirilis. itu berarti register ini tidak memiliki catatan untuknya.
+trust.copy.eachproductbelowshowswhetherithasasignedrec = setiap produk di bawah ini menunjukkan apakah produk tersebut memiliki catatan yang ditandatangani di register ini, v1 atau v2, dan setiap catatan mencantumkan file persis yang dicakupnya. aplikasi yang dikirim melalui toko aplikasi (ios, android) tidak memiliki URL artefak sol pbc dan tidak memiliki catatan di sini; itu adalah fakta tentang cara build tersebut dikirimkan, bukan pernyataan tentang build itu sendiri. produk yang tidak tercantum, atau versi tanpa catatan, bukan bukti bahwa tidak ada yang dirilis. itu berarti register ini tidak memiliki catatan untuknya.
 
 trust.copy.everyrecordonthissiteissignedandyoucanchec = setiap catatan di situs ini ditandatangani, dan Anda dapat memeriksa sendiri tanda tangan itu menggunakan kunci publik yang kami terbitkan di sampingnya. tanda tangan yang valid memberi tahu Anda bahwa catatan tersebut tidak diubah sejak kami menandatanganinya; itu tidak memberi tahu Anda apa pun tentang apakah perangkat lunak itu sendiri aman atau berfungsi seperti yang dijelaskan.
 
@@ -64,11 +64,11 @@ trust.copy.solpbchaspublishedsignedrecordsforsomeofits = sol pbc telah menerbitk
 
 trust.copy.solpbcpublishesreleaserecordsunderitsv2signi = sol pbc menerbitkan catatan rilis di bawah root penandatanganan v2. yang pertama adalah { $product } { $version }. halaman perangkat lunak mencantumkan produk mana saja yang memiliki catatan di sini.
 
-trust.copy.solstoneforlinuxandsolstoneforwindowsaresepa = solstone untuk Linux dan solstone untuk Windows terpisah dari jurnal; apa yang ditampilkan register ini untuk keduanya hanya tentang aplikasi tersebut.
+trust.copy.solstoneforlinuxandsolstoneforwindowsaresepa = solstone untuk linux dan solstone untuk windows terpisah dari jurnal; apa yang ditampilkan register ini untuk keduanya hanya tentang aplikasi tersebut.
 
 trust.copy.solstoneisatrademarkofsolpbc = solstone adalah merek dagang sol pbc.
 
-trust.copy.thatourregistercurrentlyhasnosignedrecordfor = bahwa register kami saat ini tidak memiliki catatan yang ditandatangani untuk rilis Windows.
+trust.copy.thatourregistercurrentlyhasnosignedrecordfor = bahwa register kami saat ini tidak memiliki catatan yang ditandatangani untuk rilis windows.
 
 trust.copy.thatsolpbcsignedarecordnamingtheseexactarti = bahwa sol pbc menandatangani catatan yang mencantumkan artefak persis ini, hash-nya, dan tanggal rilisnya, serta bahwa setiap entri terhubung dengan benar ke entri sebelumnya dalam rantai.
 
@@ -76,13 +76,13 @@ trust.copy.thatsolpbcsignedarecordnamingthisreleasesex = bahwa sol pbc menandata
 
 trust.copy.thatsolpbcssigningkeyattestedtheseexactartif = bahwa kunci penandatanganan sol pbc mengatestasi artefak persis ini, yang nama, ukuran, dan hash-nya tercantum dalam catatan, pada waktu yang dinyatakan, serta bahwa entri ini terhubung dengan benar ke entri sebelumnya dalam rantai.
 
-trust.copy.thatsolstonehasneverbeenreleasedforwindows = bahwa solstone belum pernah dirilis untuk Windows.
+trust.copy.thatsolstonehasneverbeenreleasedforwindows = bahwa solstone belum pernah dirilis untuk windows.
 
 trust.copy.thattheseareallthejournalversionsweverelease = bahwa ini adalah seluruh versi jurnal yang telah kami rilis, atau bahwa versi yang tercatat adalah versi yang sedang Anda jalankan.
 
 trust.copy.thatthesourcecodewepointtoproducedtheseexac = bahwa kode sumber yang kami tunjuk menghasilkan byte persis ini (itu adalah klaim bahwa build dapat direproduksi, dan kami tidak membuat klaim itu), atau bahwa ini adalah versi yang saat ini terinstal atau tersedia untuk diunduh.
 
-trust.copy.thatthisistheonlylinuxreleasewevemadeortha = bahwa ini adalah satu-satunya rilis Linux yang kami buat, atau bahwa ini adalah versi yang Anda jalankan sekarang.
+trust.copy.thatthisistheonlylinuxreleasewevemadeortha = bahwa ini adalah satu-satunya rilis linux yang kami buat, atau bahwa ini adalah versi yang Anda jalankan sekarang.
 
 trust.copy.thecommandexited2becauseitcouldntreaditsinp = perintah keluar dengan kode 2 karena tidak dapat membaca inputnya, paling sering file root yang disematkan; pemeriksaan tidak terjadi, yang berbeda dari pemeriksaan gagal dan bukan bukti tentang catatan tersebut.
 
@@ -122,7 +122,7 @@ trust.copy.thesignaturedoesntcheckoutdonttrustthiscopy = tanda tangan tidak coco
 
 trust.copy.thev1chainofproductclosedatversionitishist = rantai v1 untuk { $product } ditutup pada { $version }. rantai ini merupakan riwayat, tetap ditandatangani dan tetap dapat diverifikasi dengan kunci v1; tidak ada isinya yang ditandatangani ulang atau dipindahkan.
 
-trust.copy.thev1chainrecordednoreleaseofsolstoneforwin = rantai v1 tidak mencatat rilis solstone untuk Windows dan sudah ditutup, sehingga tidak akan pernah mencatatnya. setiap catatan solstone untuk Windows akan muncul di bawah root v2 dan halaman ini akan menampilkannya.
+trust.copy.thev1chainrecordednoreleaseofsolstoneforwin = rantai v1 tidak mencatat rilis solstone untuk windows dan sudah ditutup, sehingga tidak akan pernah mencatatnya. setiap catatan solstone untuk windows akan muncul di bawah root v2 dan halaman ini akan menampilkannya.
 
 trust.copy.thev1releaserecordscountobjectsareboundinto = { $count ->
     *[other] catatan rilis v1 ({ $count } objek) diikat ke dalam root v2 melalui manifes yang ditandatangani, dan semuanya lolos pemeriksaan saat halaman ini dibuat.
@@ -150,17 +150,17 @@ trust.copy.thispageisaboutproductthesolstoneappthejour = halaman ini tentang { $
 
 trust.copy.thisregisteralsoholdsrecordsforproductsthisp = register ini juga menyimpan catatan untuk { $products }; portal ini belum memiliki halaman untuknya, jadi sebagai gantinya portal ini menautkan catatan mentahnya.
 
-trust.copy.thisregisterhasnosignedrecordsforawindowsre = register ini tidak memiliki catatan yang ditandatangani untuk rilis Windows. itu adalah fakta tentang apa yang kami terbitkan ke register ini, bukan klaim tentang apakah solstone berjalan di Windows. nol catatan di sini berarti kami belum mencatatnya, bukan berarti tidak ada yang dapat dicatat.
+trust.copy.thisregisterhasnosignedrecordsforawindowsre = register ini tidak memiliki catatan yang ditandatangani untuk rilis windows. itu adalah fakta tentang apa yang kami terbitkan ke register ini, bukan klaim tentang apakah solstone berjalan di windows. nol catatan di sini berarti kami belum mencatatnya, bukan berarti tidak ada yang dapat dicatat.
 
 trust.copy.thisregisterholdsav2releaserecordofproductv1 = register ini menyimpan catatan rilis v2 untuk { $product } { $version }, ditandatangani { $issued_at }.
 
 trust.copy.thisregisterholdsav2releaserecordofproductv2 = register ini menyimpan catatan rilis v2 untuk { $product } { $version }, ditandatangani { $issued_at }. riwayat v1 untuk { $product } tetap ada di bawah ini, tidak berubah dan tetap dapat diverifikasi dengan kunci v1.
 
 trust.copy.thisregisterholdscountsignedrecordforsolstone = { $count ->
-    *[other] register ini menyimpan { $count } catatan bertanda tangan untuk rilis Linux solstone, yang terbaru versi { $version }, diterbitkan { $date }.
+    *[other] register ini menyimpan { $count } catatan bertanda tangan untuk rilis linux solstone, yang terbaru versi { $version }, diterbitkan { $date }.
 }
 
-trust.copy.thisregisterholdsnosignedrecordsforsolstones = register ini tidak menyimpan catatan yang ditandatangani untuk rilis Windows solstone.
+trust.copy.thisregisterholdsnosignedrecordsforsolstones = register ini tidak menyimpan catatan yang ditandatangani untuk rilis windows solstone.
 
 trust.copy.trustsolstoneappiswheresolpbcexplainsinplai = trust.solstone.app adalah tempat sol pbc menjelaskan, dengan bahasa yang sederhana, apa yang kami terbitkan tentang perangkat lunak kami sendiri. catatan bertanda tangan yang sebenarnya ada di transparency.solstone.app; situs ini membahasnya dan menautkan langsung kembali ke file aslinya. jika ada hal di sini yang berbeda dengan catatan di transparency.solstone.app, catatan tersebutlah yang harus dipercaya.
 
@@ -170,7 +170,7 @@ trust.copy.v1chainclosedatversionv2registernotchecked = rantai v1 ditutup pada {
 
 trust.copy.v1onlynonewsignatures = hanya v1, tidak ada tanda tangan baru
 
-trust.copy.v2recordsarecoveredbyverifyv2whichchecksthe = catatan v2 dicakup oleh verify-v2, yang memeriksa seluruh register terhadap salinan root penandatanganan v2 sol pbc yang disematkan. pemeriksaan yang lolos memberi tahu Anda bahwa register yang Anda ambil cocok dengan apa yang ditandatangani oleh kunci yang diotorisasi oleh root yang Anda sematkan, bahwa byte setiap catatan cocok dengan deskripsi yang ditandatangani, dan bahwa tidak ada masa berlaku sol pbc yang ditandatangani yang telah lewat saat Anda menjalankannya. pemeriksaan ini tidak membuka tanda tangan catatan itu sendiri; itu adalah metode 3 di bawah. pemeriksaan ini tidak memberi tahu Anda bahwa root yang Anda sematkan adalah root yang benar; Anda membandingkannya sendiri dengan baris log saksi yang tercantum di halaman kunci. dan pemeriksaan ini hanya berlaku untuk register, bukan untuk perangkat lunak yang disebutkan dalam catatan.
+trust.copy.v2recordsarecoveredbyverifyv2whichchecksthe = catatan v2 dicakup oleh verify-v2, yang mencocokkan seluruh register dengan salinan root penandatanganan v2 sol pbc yang disematkan. pemeriksaan yang lolos memberi tahu Anda bahwa register yang Anda ambil cocok dengan apa yang ditandatangani oleh kunci yang diotorisasi oleh root yang Anda sematkan, bahwa byte setiap catatan cocok dengan deskripsi yang ditandatangani, dan bahwa tidak ada masa berlaku sol pbc yang ditandatangani yang telah lewat saat Anda menjalankannya. pemeriksaan ini tidak membuka tanda tangan catatan itu sendiri; itu adalah metode 3 di bawah. pemeriksaan ini tidak memberi tahu Anda bahwa root yang Anda sematkan adalah root yang benar; Anda membandingkannya sendiri dengan baris log saksi yang tercantum di halaman kunci. dan pemeriksaan ini hanya berlaku untuk register, bukan untuk perangkat lunak yang disebutkan dalam catatan.
 
 trust.copy.verifyreleasechecksonev2recorditwalksfromyo = verify-release memeriksa satu catatan v2. perintah ini menelusuri dari root yang Anda sematkan ke catatan melalui register, memeriksa tanda tangan catatan itu sendiri terhadap kunci penandatanganan yang diotorisasi oleh register, lalu mengambil setiap file yang disebutkan catatan dari URL yang tercatat dan membandingkan byte yang diterima dengan panjang serta sha256 yang tercatat. pemeriksaan yang lolos memberi tahu Anda bahwa file-file tersebut, sebagaimana disajikan kepada Anda saat itu, adalah byte yang dicatat sol pbc sebagai rilis tersebut. pemeriksaan ini tidak memberi tahu Anda bahwa perangkat lunak itu aman, atau bahwa build yang sudah Anda miliki adalah byte ini; bandingkan sendiri sha256 salinan Anda dengan yang tercantum di catatan.
 
@@ -369,9 +369,9 @@ trust.page.latestrecorded = terbaru yang tercatat
 
 trust.page.latestrecordedrelease = rilis terbaru yang tercatat
 
-trust.page.linux = Linux
+trust.page.linux = linux
 
-trust.page.mac = Mac
+trust.page.mac = mac
 
 trust.page.mainnavigation = navigasi utama
 
@@ -569,7 +569,7 @@ trust.page.whatthisproves = yang dibuktikan
 
 trust.page.whycoverageisstatednotimplied = mengapa cakupan dinyatakan, bukan tersirat
 
-trust.page.windows = Windows
+trust.page.windows = windows
 
 trust.picker.browser = bahasa browser
 
@@ -692,7 +692,7 @@ trust.vocab.register = ▤ register
 
 trust.vocab.releasetimeline = linimasa rilis
 
-trust.vocab.savetherawrootfilelinkedonkeysastufrootjs = simpan file root mentah yang ditautkan di /keys/ sebagai tuf-root.json, byte demi byte; salinan yang disimpan itulah pin Anda. sebelum menggunakannya, periksa terhadap log saksi: temukan baris sha256 yang menyebutkan signed.version salinan Anda dan cocokkan hash-nya dengan sha256 dari byte salinan Anda; cocokkan ID kunci yang tercantum pada salinan Anda untuk peran root dengan baris ID kunci terdekat di atasnya; lalu pastikan tidak ada baris versi yang lebih tinggi yang muncul, karena log menyimpan baris setiap versi sebelumnya sementara pin hanya menyimpan satu. lalu jalankan:
+trust.vocab.savetherawrootfilelinkedonkeysastufrootjs = simpan file root mentah yang ditautkan di /keys/ sebagai tuf-root.json, byte demi byte; salinan yang disimpan itulah pin Anda. sebelum menggunakannya, cocokkan dengan log saksi: temukan baris sha256 yang menyebutkan signed.version salinan Anda dan cocokkan hash-nya dengan sha256 dari byte salinan Anda; cocokkan ID kunci yang tercantum pada salinan Anda untuk peran root dengan baris ID kunci terdekat di atasnya; lalu pastikan tidak ada baris versi yang lebih tinggi yang muncul, karena log menyimpan baris setiap versi sebelumnya sementara pin hanya menyimpan satu. lalu jalankan:
 
 trust.vocab.signaturedidnotverify = tanda tangan tidak lolos verifikasi
 
@@ -702,13 +702,13 @@ trust.vocab.signingkeys = kunci penandatanganan
 
 trust.vocab.solpbcsays = ◆ sol pbc menyatakan
 
-trust.vocab.solstoneforlinux = solstone untuk Linux
+trust.vocab.solstoneforlinux = solstone untuk linux
 
-trust.vocab.solstoneformacos = solstone untuk macOS
+trust.vocab.solstoneformacos = solstone untuk macos
 
 trust.vocab.solstonefortmux = solstone for tmux
 
-trust.vocab.solstoneforwindows = solstone untuk Windows
+trust.vocab.solstoneforwindows = solstone untuk windows
 
 trust.vocab.solstonetransparencyverifyreleaseroottufrootj1 = { $cmd }{ $metadata }{ $cmd2 }{ $targets }
 
