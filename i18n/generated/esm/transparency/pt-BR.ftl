@@ -798,7 +798,7 @@ m74727573742e77686974657061706572732e68656164696e67 = whitepapers
 
 m74727573742e77686974657061706572732e686f6d656c696e6b = todas as versões públicas deste documento
 
-m74727573742e77686974657061706572732e6c656164 = atualizamos este documento quando o serviço muda. as versões mais antigas continuam aqui como as publicamos, para você ainda poder ler a versão citada em outra referência. cada uma descreve o serviço na própria data, e parte do que diz não é mais verdade.
+m74727573742e77686974657061706572732e6c656164 = atualizamos este documento quando o serviço muda. as versões mais antigas continuam aqui como as publicamos, para você ainda poder ler a versão que uma citação menciona. cada uma descreve o serviço na própria data, e parte do que diz não é mais verdade.
 
 m74727573742e77686974657061706572732e70617065727469746c65 = confidential processing in solstone: how your journal checks the service before it sends
 
