@@ -782,27 +782,27 @@ m74727573742e766f6361622e7768617474686576317265636f72647370726f7665 = o que os r
 
 m74727573742e766f6361622e7769746874686573616d6570696e6e6564747566726f6f746a736f6e6e616d657468657265636f726462 = com o mesmo tuf-root.json fixado, nomeie o registro pelo id de produto e pela versão como aparecem no caminho do registro, software/PRODUCT/VERSION, não pelo nome de exibição, e depois execute:
 
-m74727573742e77686974657061706572732e636f6c756d6e646573637269626573 = describes the service on
+m74727573742e77686974657061706572732e636f6c756d6e646573637269626573 = descreve o serviço em
 
-m74727573742e77686974657061706572732e636f6c756d6e7075626c6973686564 = published
+m74727573742e77686974657061706572732e636f6c756d6e7075626c6973686564 = publicado em
 
 m74727573742e77686974657061706572732e636f6c756d6e736861323536 = SHA-256
 
-m74727573742e77686974657061706572732e636f6c756d6e76657273696f6e = version
+m74727573742e77686974657061706572732e636f6c756d6e76657273696f6e = versão
 
-m74727573742e77686974657061706572732e63757272656e7476657273696f6e = { $version } (current)
+m74727573742e77686974657061706572732e63757272656e7476657273696f6e = { $version } (atual)
 
-m74727573742e77686974657061706572732e666f6f746e6f7465 = version { $version } is the first public version. to check a copy, compare its SHA-256 with the one here.
+m74727573742e77686974657061706572732e666f6f746e6f7465 = a versão { $version } é a primeira versão pública. para conferir uma cópia, compare o SHA-256 dela com o daqui.
 
 m74727573742e77686974657061706572732e68656164696e67 = whitepapers
 
-m74727573742e77686974657061706572732e686f6d656c696e6b = every public version of this paper
+m74727573742e77686974657061706572732e686f6d656c696e6b = todas as versões públicas deste documento
 
-m74727573742e77686974657061706572732e6c656164 = we update this paper when the service changes. older versions stay here as we published them, so you can still read the version a citation names. each one describes the service on its own date, and some of what it says is no longer true.
+m74727573742e77686974657061706572732e6c656164 = atualizamos este documento quando o serviço muda. as versões mais antigas continuam aqui como as publicamos, para você ainda poder ler a versão citada em outra referência. cada uma descreve o serviço na própria data, e parte do que diz não é mais verdade.
 
 m74727573742e77686974657061706572732e70617065727469746c65 = confidential processing in solstone: how your journal checks the service before it sends
 
-m74727573742e77686974657061706572732e7265616463757272656e74 = read the current version (version { $version }, PDF)
+m74727573742e77686974657061706572732e7265616463757272656e74 = ler a versão atual (versão { $version }, PDF)
 
 m74727573742e77686974657061706572732e7469746c65 = whitepapers — trust.solstone.app
 
