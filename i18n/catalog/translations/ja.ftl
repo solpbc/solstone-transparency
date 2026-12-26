@@ -42,7 +42,7 @@ trust.copy.asignedvaliditywindowonthisregisterhadpassed = { $date }の時点で�
 
 trust.copy.eachproductbelowshowswhetherithasasignedrec = 下の各製品には、署名済みの記録（v1またはv2）がこの登録簿にあるかどうかが表示され、それぞれの記録には対象のファイルが正確に載っています。アプリストアで配布しているアプリ（ios、android）には、sol pbcの成果物のURLも、ここでの記録もありません。これは配布方法についての事実で、ビルドそのものについての説明ではありません。載っていない製品や、記録のないバージョンがあっても、何もリリースされなかった証拠にはなりません。この登録簿にその記録がないという意味です。
 
-trust.copy.everyrecordonthissiteissignedandyoucanchec = このサイトの記録にはすべて署名があり、一緒に公開している公開キーを使って、その署名を自分で確認できます。署名が有効なら、sol pbcが署名してから記録が変更されていないことがわかります。ソフトウェアそのものが安全かどうか、説明どおりに動くかどうかについては、何もわかりません。
+trust.copy.everyrecordonthissiteissignedandyoucanchec = このサイトの記録にはすべて署名があり、一緒に公開している公開鍵を使って、その署名を自分で確認できます。署名が有効なら、sol pbcが署名してから記録が変更されていないことがわかります。ソフトウェアそのものが安全かどうか、説明どおりに動くかどうかについては、何もわかりません。
 
 trust.copy.newestrecordedreleaseversionsigneddate = 記録のある最新リリース: { $version }（{ $date }に署名）
 
@@ -74,7 +74,7 @@ trust.copy.thatsolpbcsignedarecordnamingtheseexactarti = まさにこれらの�
 
 trust.copy.thatsolpbcsignedarecordnamingthisreleasesex = このリリースの正確な成果物、ハッシュ、リリース日を示した記録に、sol pbcが署名したこと。
 
-trust.copy.thatsolpbcssigningkeyattestedtheseexactartif = 名前、サイズ、ハッシュが記録に示されたまさにこれらの成果物を、記載された時刻にsol pbcの署名キーが証明したこと。また、この項目がチェーンの1つ前の項目に正しくつながっていること。
+trust.copy.thatsolpbcssigningkeyattestedtheseexactartif = 名前、サイズ、ハッシュが記録に示されたまさにこれらの成果物を、記載された時刻にsol pbcの署名鍵が証明したこと。また、この項目がチェーンの1つ前の項目に正しくつながっていること。
 
 trust.copy.thatsolstonehasneverbeenreleasedforwindows = solstoneがwindows用に一度もリリースされていないこと。
 
@@ -172,7 +172,7 @@ trust.copy.v1onlynonewsignatures = v1のみ、新しい署名なし
 
 trust.copy.v2recordsarecoveredbyverifyv2whichchecksthe = v2の記録はverify-v2の対象です。verify-v2は、sol pbcのv2署名ルートの固定したコピーと照らして、登録簿全体を確認します。確認に通れば、取得した登録簿が、固定したルートが承認するキーで署名されたものと一致すること、どの記録のバイト列も署名済みの説明と一致すること、実行した時点でsol pbcの署名済みの有効期間がどれも過ぎていなかったことがわかります。記録自体の署名は検証しません。それは下の方法3で行います。固定したルートが正しいものかどうかはわかりません。それは、キーのページに載っているウィットネスログの行と自分で比べてください。また、確認の対象は登録簿だけで、記録に挙げられたソフトウェアは対象ではありません。
 
-trust.copy.verifyreleasechecksonev2recorditwalksfromyo = verify-releaseは、v2の記録を1件確認します。固定したルートから登録簿を通って記録までたどり、登録簿が承認する署名キーと照らして記録自体の署名を確認します。そのうえで、記録に挙げられたファイルを、記録にあるURLからすべて取得し、受け取ったバイト列を記録にある長さとsha256と比べます。確認に通れば、そのとき配信されたファイルが、sol pbcがこのリリースとして登録したバイト列であることがわかります。ソフトウェアが安全かどうかや、手元のビルドが同じバイト列かどうかはわかりません。手元のコピーのsha256は、自分で記録のsha256と比べてください。
+trust.copy.verifyreleasechecksonev2recorditwalksfromyo = verify-releaseは、v2の記録を1件確認します。固定したルートから登録簿を通って記録までたどり、登録簿が承認する署名鍵と照らして記録自体の署名を確認します。そのうえで、記録に挙げられたファイルを、記録にあるURLからすべて取得し、受け取ったバイト列を記録にある長さとsha256と比べます。確認に通れば、そのとき配信されたファイルが、sol pbcがこのリリースとして登録したバイト列であることがわかります。ソフトウェアが安全かどうかや、手元のビルドが同じバイト列かどうかはわかりません。手元のコピーのsha256は、自分で記録のsha256と比べてください。
 
 trust.copy.wecouldntcompletethecheckusuallyanetworkora = 確認を完了できませんでした。多くの場合、sol pbc側のネットワークや可用性の問題です。確認に通らなかったのとは違い、記録が間違っている証拠にはなりません。
 
@@ -277,8 +277,8 @@ trust.home.verifylead = { $lead ->
 }
 
 trust.keys.linklabel = { $label ->
-    *[v1] 公開キー
-     [v2] 署名キー
+    *[v1] 公開鍵
+     [v2] 署名鍵
 }
 
 trust.keys.namedasexpectedatbuildtime = ページの生成時に、あるはずの記録として指定
@@ -347,7 +347,7 @@ trust.page.footer = フッター
 
 trust.page.freshnessassertion = 新しさの表明
 
-trust.page.fullpublickeytext = 公開キーの全文
+trust.page.fullpublickeytext = 公開鍵の全文
 
 trust.page.godeeper = さらに詳しく
 
@@ -477,9 +477,9 @@ trust.page.signedrecorddsseenvelopeinside = 署名済みの記録（DSSEエン�
 
 trust.page.signerkeyids = 署名者のキーID
 
-trust.page.signingkey = 署名キー
+trust.page.signingkey = 署名鍵
 
-trust.page.signingkeyset = 署名キーの組
+trust.page.signingkeyset = 署名鍵の組
 
 trust.page.signingthreshold = 必要な署名の数
 
@@ -662,7 +662,7 @@ trust.vocab.expired = 期限切れ
 
 trust.vocab.fromanyreleasesrawevidencetabledownloadledger = いずれかのリリースの"証拠の生データ"の表から、ledger-entry.json、ledger-entry.json.minisig、/keys/に示されている固定されたキーファイルをダウンロードします。その後、次のコマンドを実行します:
 
-trust.vocab.itssigningkeyismarkedcompromisedinthepolicy = 署名キーが、ポリシーで侵害済みとされています
+trust.vocab.itssigningkeyismarkedcompromisedinthepolicy = 署名鍵が、ポリシーで侵害済みとされています
 
 trust.vocab.method1av1recordwithminisign = 方法1: v1の記録（minisignを使用）
 
@@ -698,7 +698,7 @@ trust.vocab.signaturedidnotverify = 署名が検証に通りませんでした
 
 trust.vocab.signed = ✓ 署名済み
 
-trust.vocab.signingkeys = 署名キー
+trust.vocab.signingkeys = 署名鍵
 
 trust.vocab.solpbcsays = ◆ sol pbcの説明
 
@@ -726,9 +726,9 @@ trust.vocab.therecorddoesnotnamewhatitwaspublishedas = 記録に、何として�
 
 trust.vocab.therootsrolesetupdidnotcheckout = ルートのロールの設定が確認に通りませんでした
 
-trust.vocab.thesigningkeywasnotauthorizedforthisrecord = 署名キーが、この記録について承認されていませんでした
+trust.vocab.thesigningkeywasnotauthorizedforthisrecord = 署名鍵が、この記録について承認されていませんでした
 
-trust.vocab.thev1signingkey = v1署名キー
+trust.vocab.thev1signingkey = v1署名鍵
 
 trust.vocab.thev2signingroot = v2署名ルート
 
