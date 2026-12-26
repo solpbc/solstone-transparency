@@ -106,7 +106,7 @@ trust.copy.therecordforversiondidnotverifyreasonsonoth = { $version } 버전의 
 
 trust.copy.therecordstateswhatitdoesanddoesnotprovebo = 기록에는 그 기록이 증명하는 것과 증명하지 않는 것이 적혀 있습니다. 아래 두 목록은 서명된 기록의 내용을 글자 그대로 표시한 것입니다.
 
-trust.copy.theregistermovesfromthev1tipprevtothefirst = 기록부는 v1의 마지막 기록인 { $prev } 버전에서 첫 번째 v2 기록인 { $next } 버전으로 넘어갑니다. 그 사이의 버전은 여기에 기록이 없습니다. 이는 이 기록부에 대한 사실이며, 무엇이 릴리스되었는지에 대한 사실이 아닙니다.
+trust.copy.theregistermovesfromthev1tipprevtothefirst = 기록부는 v1의 마지막 항목인 { $prev } 버전에서 첫 번째 v2 기록인 { $next } 버전으로 넘어갑니다. 그 사이의 버전은 여기에 기록이 없습니다. 이는 이 기록부에 대한 사실이며, 무엇이 릴리스되었는지에 대한 사실이 아닙니다.
 
 trust.copy.theresnorecordhereforthatversionthatisntevi = 그 버전의 기록은 여기에 없습니다. 릴리스되지 않았다는 근거가 아니라, sol pbc의 기록부에 그 버전의 서명된 항목이 없다는 뜻일 뿐입니다.
 
@@ -473,7 +473,7 @@ trust.page.signedledgerentry = 서명된 원장 항목
 
 trust.page.signedpointer = 서명된 포인터
 
-trust.page.signedrecorddsseenvelopeinside = 서명된 기록 (안에 DSSE 봉투 포함)
+trust.page.signedrecorddsseenvelopeinside = 서명된 기록 (안에 DSSE 엔벌로프 포함)
 
 trust.page.signerkeyids = 서명자 키 ID
 
@@ -541,7 +541,7 @@ trust.page.unavailablereason = 사용할 수 없음: { $reason }
 
 trust.page.unavailabletrustsolstoneapp = 사용할 수 없음 — trust.solstone.app
 
-trust.page.v1tiptofirstv2record = v1의 마지막 기록에서 첫 번째 v2 기록까지
+trust.page.v1tiptofirstv2record = v1의 마지막 항목에서 첫 번째 v2 기록까지
 
 trust.page.valid = 유효함
 
