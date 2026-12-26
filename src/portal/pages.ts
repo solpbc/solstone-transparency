@@ -225,6 +225,8 @@ const PICKER_LOCALE_ORDER: readonly string[] = [
 	"th",
 	"my",
 	"zh-Hans",
+	"ja",
+	"ko",
 ];
 
 const PICKER_GLOBE_SVG =

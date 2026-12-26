@@ -115,6 +115,14 @@ describe("resolveLocale", () => {
 			expect(resolveLocale(tag, ["en-US", "id"])).toBe("id");
 		}
 		expect(resolveLocale("ms-MY", ["en-US", "id"])).toBe("en-US");
+		for (const tag of ["ja", "ja-JP", "ja-Jpan-JP", "vi-VN,ja;q=0.8"]) {
+			expect(resolveLocale(tag, ["en-US", "ja"])).toBe("ja");
+		}
+		expect(resolveLocale("ja-Latn", ["en-US", "ja"])).toBe("en-US");
+		for (const tag of ["ko", "ko-KR", "ko-Kore-KR", "vi-VN,ko;q=0.8"]) {
+			expect(resolveLocale(tag, ["en-US", "ko"])).toBe("ko");
+		}
+		expect(resolveLocale("ko-Latn", ["en-US", "ko"])).toBe("en-US");
 		expect(resolveLocale("pt-Cyrl", ["en-US", "pt-BR"])).toBe("en-US");
 		expect(resolveLocale("en,de;q=0.8", ALL_TEN)).toBe("en-US");
 		expect(resolveLocale("en-GB,de;q=0.8", ALL_TEN)).toBe("en-US");

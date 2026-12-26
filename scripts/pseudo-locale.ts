@@ -100,6 +100,8 @@ const ALL_TEN = [
 	"hi",
 	"id",
 	"it",
+	"ja",
+	"ko",
 	"my",
 	"pt-BR",
 	"te",
