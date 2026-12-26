@@ -214,6 +214,7 @@ function renderHreflangLinks(ctx: PageContext): string {
 
 const PICKER_LOCALE_ORDER: readonly string[] = [
 	"en-US",
+	"id",
 	"de",
 	"es-419",
 	"fr",

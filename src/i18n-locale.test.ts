@@ -111,6 +111,10 @@ describe("resolveLocale", () => {
 		for (const tag of ["pt", "pt-BR", "pt-PT", "pt-AO", "pt-PT,en;q=0.8"]) {
 			expect(resolveLocale(tag, ["en-US", "pt-BR"])).toBe("pt-BR");
 		}
+		for (const tag of ["id", "id-ID", "id-Latn-ID", "ms-MY,id;q=0.8"]) {
+			expect(resolveLocale(tag, ["en-US", "id"])).toBe("id");
+		}
+		expect(resolveLocale("ms-MY", ["en-US", "id"])).toBe("en-US");
 		expect(resolveLocale("pt-Cyrl", ["en-US", "pt-BR"])).toBe("en-US");
 		expect(resolveLocale("en,de;q=0.8", ALL_TEN)).toBe("en-US");
 		expect(resolveLocale("en-GB,de;q=0.8", ALL_TEN)).toBe("en-US");
