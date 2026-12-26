@@ -151,8 +151,7 @@ h3 {
 
 .primary-nav a,
 .shell-footer a,
-.breadcrumbs a,
-.card-link {
+.breadcrumbs a {
   min-height: var(--touch-min);
   display: inline-flex;
   align-items: center;
@@ -369,8 +368,18 @@ main {
 }
 
 .card-link {
+  display: block;
+  min-height: var(--touch-min);
   color: inherit;
   text-decoration: none;
+}
+
+.card-link h3 {
+  margin: 0 0 var(--space-2);
+}
+
+.card-link p {
+  margin: 0;
 }
 
 .register-table,
