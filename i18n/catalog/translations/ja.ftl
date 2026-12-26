@@ -48,7 +48,7 @@ trust.copy.newestrecordedreleaseversionsigneddate = 記録のある最新リリ�
 
 trust.copy.nonepublishedyet = まだ何も公開されていません
 
-trust.copy.publicationtothisregisterispausedrightnowby = この登録簿への公開は現在、一時停止中です。意図して決めたことで、インシデントや障害によるものではありません。sol pbcは、solstoneのすべてのアプリやサービスにわたる1回のそろったリリースを出すまで、新しい署名済みの記録を保留しています。公開については、その時点であらためて判断します。すでにここで公開された記録は、どれも変更されずに公開されたままで、そのままの形で検証できます。
+trust.copy.publicationtothisregisterispausedrightnowby = この登録簿への公開は現在、一時停止中です。意図して決めたことで、インシデントや障害によるものではありません。sol pbcは、solstoneのすべてのアプリやサービスで足並みをそろえた1回のリリースを出すまで、新しい署名済みの記録を保留しています。公開については、その時点であらためて判断します。すでにここで公開された記録は、どれも変更されずに公開されたままで、そのままの形で検証できます。
 
 trust.copy.publishingrecords = 記録を公開中
 
@@ -72,13 +72,13 @@ trust.copy.thatourregistercurrentlyhasnosignedrecordfor = windows用のリリー
 
 trust.copy.thatsolpbcsignedarecordnamingtheseexactarti = まさにこれらの成果物と、そのハッシュ、リリース日を示した記録に、sol pbcが署名したこと。また、各項目がチェーンの1つ前の項目に正しくつながっていること。
 
-trust.copy.thatsolpbcsignedarecordnamingthisreleasesex = まさにこのリリースの成果物と、そのハッシュ、リリース日を示した記録に、sol pbcが署名したこと。
+trust.copy.thatsolpbcsignedarecordnamingthisreleasesex = このリリースの正確な成果物、ハッシュ、リリース日を示した記録に、sol pbcが署名したこと。
 
 trust.copy.thatsolpbcssigningkeyattestedtheseexactartif = 名前、サイズ、ハッシュが記録に示されたまさにこれらの成果物を、記載された時刻にsol pbcの署名キーが証明したこと。また、この項目がチェーンの1つ前の項目に正しくつながっていること。
 
 trust.copy.thatsolstonehasneverbeenreleasedforwindows = solstoneがwindows用に一度もリリースされていないこと。
 
-trust.copy.thattheseareallthejournalversionsweverelease = これがsol pbcのリリースしたジャーナルのバージョンのすべてであること。または、記録のあるバージョンが、現在実行しているバージョンであること。
+trust.copy.thattheseareallthejournalversionsweverelease = これらが、sol pbcがリリースしたジャーナルのすべてのバージョンであること。または、記録のあるバージョンが、現在実行しているバージョンであること。
 
 trust.copy.thatthesourcecodewepointtoproducedtheseexac = sol pbcが示すソースコードから、まさにこのバイト列が作られたこと（これは再現可能なビルドの主張で、sol pbcはそう主張していません）。または、これが現在インストールされているバージョンや、ダウンロードできるバージョンであること。
 
@@ -98,9 +98,9 @@ trust.copy.thecommandprintedrejectedwithareasonandexite2 = コマンドが理由
 
 trust.copy.thedistributedfilesthemselvesarenthostedonthi = 配布されるファイルそのものは、証拠を公開するこのサイトには置かれていません。ファイルの名前とハッシュは、上の署名済みの記録に示されています。検証するには、リンクをたどるのではなく、手元のファイルのハッシュを計算し、ここにあるハッシュと比べてください。
 
-trust.copy.theproductsbelowaretheoneswevepublishedatle = 下の製品は、sol pbcが署名済みの記録を1件以上公開しているものです。載っていない製品や、載っている製品の、記録のあるバージョンの間の抜けがあっても、何もリリースされなかった証拠にはなりません。sol pbcの登録簿にその記録がないという意味で、登録簿についての事実であり、sol pbcが何を出したかについての事実ではありません。
+trust.copy.theproductsbelowaretheoneswevepublishedatle = 下の製品は、sol pbcが署名済みの記録を1件以上公開しているものです。載っていない製品や、載っている製品で記録のあるバージョンの間に抜けがあっても、何もリリースされなかった証拠にはなりません。sol pbcの登録簿にその記録がないという意味で、登録簿についての事実であり、sol pbcが何をリリースしたかについての事実ではありません。
 
-trust.copy.therearethreewaystocheckwhatisherev1record = ここにあるものを確認する方法は3つあります。v1の記録は、minisignとv1キーで確認します。v2の登録簿は、固定したv2ルートと照らして、verify-v2で全体を確認します。v2の記録1件は、verify-releaseで確認します。verify-releaseは、記録自体の署名も開き、記録に挙げられたファイルも取得します。どのチェーンに属するかは、各記録のページに書かれています。
+trust.copy.therearethreewaystocheckwhatisherev1record = ここにあるものを確認する方法は3つあります。v1の記録は、minisignとv1キーで確認します。v2の登録簿は、固定したv2ルートと照らして、verify-v2で全体を確認します。v2の記録1件は、verify-releaseで確認します。verify-releaseは、記録自体の署名も検証し、記録に挙げられたファイルも取得します。どのチェーンに属するかは、各記録のページに書かれています。
 
 trust.copy.therecordforversiondidnotverifyreasonsonoth = { $version }の記録は検証に通りませんでした（{ $reason }）。そのため、この記録が主張する内容はここに何も表示していません。
 
@@ -118,7 +118,7 @@ trust.copy.theselinesarepublishedatmorethanonelocation = これらの行は、so
 
 trust.copy.thesignaturechecksoutthisexactrecordmatchesw = 署名は確認に通りました。まさにこの記録が、sol pbcが署名したものと一致し、変更されていません。
 
-trust.copy.thesignaturedoesntcheckoutdonttrustthiscopy = 署名は確認に通りませんでした。このコピーを信頼しないでください。どこで入手したかをsol pbcに知らせてください。
+trust.copy.thesignaturedoesntcheckoutdonttrustthiscopy = 署名は確認に通りませんでした。このコピーを信頼しないでください。どのように入手したかをsol pbcに知らせてください。
 
 trust.copy.thev1chainofproductclosedatversionitishist = { $product }のv1チェーンは、バージョン{ $version }で終了しました。このチェーンは履歴です。署名は付いたままで、今もv1キーで検証できます。署名し直したものや、移動したものはありません。
 
@@ -170,7 +170,7 @@ trust.copy.v1chainclosedatversionv2registernotchecked = v1チェーンはバー�
 
 trust.copy.v1onlynonewsignatures = v1のみ、新しい署名なし
 
-trust.copy.v2recordsarecoveredbyverifyv2whichchecksthe = v2の記録はverify-v2の対象です。verify-v2は、固定したsol pbcのv2署名ルートのコピーと照らして、登録簿全体を確認します。確認に通れば、取得した登録簿が、固定したルートが承認するキーで署名されたものと一致すること、どの記録のバイト列も署名済みの説明と一致すること、実行した時点でsol pbcの署名済みの有効期間がどれも過ぎていなかったことがわかります。記録自体の署名は開きません。それは下の方法3で行います。固定したルートが正しいものかどうかはわかりません。それは、キーのページに載っているウィットネスログの行と自分で比べてください。また、確認の対象は登録簿だけで、記録に挙げられたソフトウェアは対象ではありません。
+trust.copy.v2recordsarecoveredbyverifyv2whichchecksthe = v2の記録はverify-v2の対象です。verify-v2は、sol pbcのv2署名ルートの固定したコピーと照らして、登録簿全体を確認します。確認に通れば、取得した登録簿が、固定したルートが承認するキーで署名されたものと一致すること、どの記録のバイト列も署名済みの説明と一致すること、実行した時点でsol pbcの署名済みの有効期間がどれも過ぎていなかったことがわかります。記録自体の署名は検証しません。それは下の方法3で行います。固定したルートが正しいものかどうかはわかりません。それは、キーのページに載っているウィットネスログの行と自分で比べてください。また、確認の対象は登録簿だけで、記録に挙げられたソフトウェアは対象ではありません。
 
 trust.copy.verifyreleasechecksonev2recorditwalksfromyo = verify-releaseは、v2の記録を1件確認します。固定したルートから登録簿を通って記録までたどり、登録簿が承認する署名キーと照らして記録自体の署名を確認します。そのうえで、記録に挙げられたファイルを、記録にあるURLからすべて取得し、受け取ったバイト列を記録にある長さとsha256と比べます。確認に通れば、そのとき配信されたファイルが、sol pbcがこのリリースとして登録したバイト列であることがわかります。ソフトウェアが安全かどうかや、手元のビルドが同じバイト列かどうかはわかりません。手元のコピーのsha256は、自分で記録のsha256と比べてください。
 
@@ -327,9 +327,9 @@ trust.page.confidentialprocessingappliancerecord9968c21pub = コンフィデン�
 
 trust.page.confidentialprocessingwhitepaper = confidential processing in solstone: how your journal checks the service before it sends（セキュリティのホワイトペーパー、PDF）
 
-trust.page.couldnotrunexit2 = 実行できない、終了コード2
+trust.page.couldnotrunexit2 = 実行できなかった、終了コード2
 
-trust.page.curlorfetchfails = curlまたは取得ができない
+trust.page.curlorfetchfails = curlまたは取得に失敗する
 
 trust.page.degraded = 一部に問題
 
@@ -379,7 +379,7 @@ trust.page.minisignsignatureovertheentry = 項目に対するminisignの署名
 
 trust.page.minisignsignatureoverthepointer = ポインターに対するminisignの署名
 
-trust.page.missingsubject = 対象がありません
+trust.page.missingsubject = サブジェクトがありません
 
 trust.page.mutablelatestpointer = 可変の最新ポインター
 
@@ -497,7 +497,7 @@ trust.page.state = { $state }
 
 trust.page.status = ステータス
 
-trust.page.subject = 対象
+trust.page.subject = サブジェクト
 
 trust.page.targetpath = ターゲットのパス
 
@@ -660,9 +660,9 @@ trust.vocab.evidencefreshness = 証拠の新しさ
 
 trust.vocab.expired = 期限切れ
 
-trust.vocab.fromanyreleasesrawevidencetabledownloadledger = いずれかのリリースの証拠の生データの表から、ledger-entry.json、ledger-entry.json.minisig、/keys/に示されている固定されたキーファイルをダウンロードします。その後、次のコマンドを実行します:
+trust.vocab.fromanyreleasesrawevidencetabledownloadledger = いずれかのリリースの"証拠の生データ"の表から、ledger-entry.json、ledger-entry.json.minisig、/keys/に示されている固定されたキーファイルをダウンロードします。その後、次のコマンドを実行します:
 
-trust.vocab.itssigningkeyismarkedcompromisedinthepolicy = 署名キーが、ポリシーで侵害されたものとして示されています
+trust.vocab.itssigningkeyismarkedcompromisedinthepolicy = 署名キーが、ポリシーで侵害済みとされています
 
 trust.vocab.method1av1recordwithminisign = 方法1: v1の記録（minisignを使用）
 
