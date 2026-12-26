@@ -86,6 +86,11 @@ body {
   overflow-wrap: anywhere;
 }
 
+/* Korean is written with spaces, so a line ends at one and never inside a word. */
+html:lang(ko) {
+  word-break: keep-all;
+}
+
 .skip-link {
   position: absolute;
   left: var(--space-2);
