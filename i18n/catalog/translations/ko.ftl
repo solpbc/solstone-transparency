@@ -40,7 +40,7 @@ trust.copy.arecordofproductversionwasexpectedbasisandi = { $product } { $version
 
 trust.copy.asignedvaliditywindowonthisregisterhadpassed = { $date } 기준으로 이 기록부의 서명된 유효 기간 하나가 이미 지났습니다. 그 날짜 이후로는 기록을 다시 확인하지 않았습니다. 이는 sol pbc의 선언이 얼마나 오래되었는지에 대한 설명이며, 어느 기록의 서명에 대한 것도 아닙니다.
 
-trust.copy.eachproductbelowshowswhetherithasasignedrec = 아래 각 제품에는 이 기록부에 서명된 기록(v1 또는 v2)이 있는지가 표시되고, 각 기록에는 그 기록이 다루는 파일이 정확히 나열되어 있습니다. 앱 스토어로 배포하는 앱(ios, android)은 sol pbc의 빌드 결과물 URL도, 여기에 있는 기록도 없습니다. 이는 그 빌드가 전달되는 방식에 대한 사실이며, 빌드 자체에 대한 설명이 아닙니다. 목록에 없는 제품이나 기록이 없는 버전이 있다고 해서 아무것도 릴리스되지 않았다는 근거가 되지는 않습니다. 이 기록부에 해당 기록이 없다는 뜻입니다.
+trust.copy.eachproductbelowshowswhetherithasasignedrec = 아래 각 제품에는 이 기록부에 서명된 기록(v1 또는 v2)이 있는지가 표시되고, 각 기록에는 그 기록이 다루는 파일이 정확히 나열되어 있습니다. 앱 스토어로 배포하는 앱(ios, android)은 sol pbc의 빌드 결과물 URL도 없고, 여기에 기록도 없습니다. 이는 그 빌드가 전달되는 방식에 대한 사실이며, 빌드 자체에 대한 설명이 아닙니다. 목록에 없는 제품이나 기록이 없는 버전이 있다고 해서 아무것도 릴리스되지 않았다는 근거가 되지는 않습니다. 이 기록부에 해당 기록이 없다는 뜻입니다.
 
 trust.copy.everyrecordonthissiteissignedandyoucanchec = 이 사이트의 모든 기록에는 서명이 있으며, sol pbc가 함께 공개하는 공개 키로 그 서명을 직접 확인할 수 있습니다. 서명이 유효하면 sol pbc가 서명한 뒤로 기록이 변경되지 않았음을 알 수 있습니다. 하지만 서명은 소프트웨어 자체가 안전한지, 설명대로 작동하는지에 대해서는 아무것도 알려 주지 않습니다.
 
@@ -72,7 +72,7 @@ trust.copy.thatourregistercurrentlyhasnosignedrecordfor = 현재 sol pbc의 기�
 
 trust.copy.thatsolpbcsignedarecordnamingtheseexactarti = 바로 이 빌드 결과물과 그 다이제스트, 릴리스 날짜를 명시한 기록에 sol pbc가 서명했다는 것, 그리고 각 항목이 체인의 바로 앞 항목에 올바르게 연결되어 있다는 것.
 
-trust.copy.thatsolpbcsignedarecordnamingthisreleasesex = 바로 이 릴리스의 빌드 결과물, 다이제스트, 릴리스 날짜를 명시한 기록에 sol pbc가 서명했다는 것.
+trust.copy.thatsolpbcsignedarecordnamingthisreleasesex = 이 릴리스의 정확한 빌드 결과물, 다이제스트, 릴리스 날짜를 명시한 기록에 sol pbc가 서명했다는 것.
 
 trust.copy.thatsolpbcssigningkeyattestedtheseexactartif = 이름, 크기, 해시가 기록에 적힌 바로 이 빌드 결과물을 sol pbc의 서명 키가 명시된 시각에 증명했다는 것, 그리고 이 항목이 체인의 바로 앞 항목에 올바르게 연결되어 있다는 것.
 
@@ -100,7 +100,7 @@ trust.copy.thedistributedfilesthemselvesarenthostedonthi = 배포되는 파일 �
 
 trust.copy.theproductsbelowaretheoneswevepublishedatle = 아래 제품은 sol pbc가 서명된 기록을 하나 이상 공개한 제품입니다. 목록에 없는 제품이 있거나, 목록에 있는 제품의 기록된 두 버전 사이에 빈 곳이 있다고 해서 아무것도 릴리스되지 않았다는 근거가 되지는 않습니다. sol pbc의 기록부에 해당 기록이 없다는 뜻이며, 이는 기록부에 대한 사실이지 sol pbc가 배포한 것에 대한 사실이 아닙니다.
 
-trust.copy.therearethreewaystocheckwhatisherev1record = 여기에 있는 것을 확인하는 방법은 세 가지입니다. v1 기록은 minisign과 v1 키로 확인합니다. v2 기록부는 verify-v2로 고정한 v2 루트와 대조해 전체를 확인합니다. v2 기록 하나는 verify-release로 확인하며, 이 명령은 기록 자체의 서명도 열어 보고 기록에 명시된 파일도 가져옵니다. 각 기록이 어느 체인에 속하는지는 그 기록의 페이지에 나와 있습니다.
+trust.copy.therearethreewaystocheckwhatisherev1record = 여기에 있는 것을 확인하는 방법은 세 가지입니다. v1 기록은 minisign과 v1 키로 확인합니다. v2 기록부는 verify-v2로 고정한 v2 루트와 대조해 전체를 확인합니다. v2 기록 하나는 verify-release로 확인하며, 이 명령은 기록 자체의 서명도 검증하고 기록에 명시된 파일도 가져옵니다. 각 기록이 어느 체인에 속하는지는 그 기록의 페이지에 나와 있습니다.
 
 trust.copy.therecordforversiondidnotverifyreasonsonoth = { $version } 버전의 기록이 검증을 통과하지 못했으므로({ $reason }), 그 기록이 주장하는 내용은 여기에 아무것도 표시하지 않습니다.
 
@@ -170,7 +170,7 @@ trust.copy.v1chainclosedatversionv2registernotchecked = v1 체인은 { $version 
 
 trust.copy.v1onlynonewsignatures = v1 전용, 새 서명 없음
 
-trust.copy.v2recordsarecoveredbyverifyv2whichchecksthe = v2 기록은 verify-v2로 확인합니다. 이 명령은 기록부 전체를 sol pbc의 v2 서명 루트를 고정해 둔 사본과 대조합니다. 확인을 통과하면, 가져온 기록부가 고정한 루트가 승인한 키로 서명된 내용과 일치하고, 모든 기록의 바이트가 서명된 설명과 일치하며, 명령을 실행한 시점에 sol pbc의 서명된 유효 기간 중 지난 것이 없었음을 알 수 있습니다. 이 명령은 기록 자체의 서명을 열어 보지 않습니다. 그 확인은 아래의 방법 3에서 합니다. 고정한 루트가 올바른 루트인지도 알려 주지 않으므로, 키 페이지에 나열된 증인 로그 줄과 직접 비교해야 합니다. 그리고 이 확인은 기록부에 대한 것일 뿐, 기록에 명시된 소프트웨어에 대한 것이 아닙니다.
+trust.copy.v2recordsarecoveredbyverifyv2whichchecksthe = v2 기록은 verify-v2로 확인합니다. 이 명령은 기록부 전체를 고정해 둔 sol pbc의 v2 서명 루트 사본과 대조합니다. 확인을 통과하면, 가져온 기록부가 고정한 루트가 승인한 키로 서명된 내용과 일치하고, 모든 기록의 바이트가 서명된 설명과 일치하며, 명령을 실행한 시점에 sol pbc의 서명된 유효 기간 중 지난 것이 없었음을 알 수 있습니다. 이 명령은 기록 자체의 서명을 검증하지 않습니다. 그 확인은 아래의 방법 3에서 합니다. 고정한 루트가 올바른 루트인지도 알려 주지 않으므로, 키 페이지에 나열된 증인 로그 줄과 직접 비교해야 합니다. 그리고 이 확인은 기록부에 대한 것일 뿐, 기록에 명시된 소프트웨어에 대한 것이 아닙니다.
 
 trust.copy.verifyreleasechecksonev2recorditwalksfromyo = verify-release는 v2 기록 하나를 확인합니다. 고정한 루트에서 출발해 기록부를 거쳐 기록까지 따라가고, 기록 자체의 서명을 기록부가 승인한 서명 키와 대조한 다음, 기록에 명시된 모든 파일을 기록에 적힌 URL에서 가져와 받은 바이트를 기록에 적힌 길이 및 sha256 값과 비교합니다. 확인을 통과하면, 그 순간 제공받은 파일이 sol pbc가 그 릴리스로 기록한 바이트임을 알 수 있습니다. 소프트웨어가 안전한지, 이미 가지고 있는 빌드가 이 바이트와 같은지는 알려 주지 않습니다. 가지고 있는 사본의 sha256 값을 기록에 있는 값과 직접 비교하세요.
 
@@ -660,7 +660,7 @@ trust.vocab.evidencefreshness = 근거의 최신성
 
 trust.vocab.expired = 만료됨
 
-trust.vocab.fromanyreleasesrawevidencetabledownloadledger = 아무 릴리스의 원본 근거 자료 표에서 ledger-entry.json, ledger-entry.json.minisig, 그리고 /keys/에 이름이 나온 고정된 키 파일을 다운로드하세요. 그런 다음 아래 명령을 실행하세요:
+trust.vocab.fromanyreleasesrawevidencetabledownloadledger = 원하는 릴리스의 원본 근거 자료 표에서 ledger-entry.json, ledger-entry.json.minisig, 그리고 /keys/에 이름이 나온 고정된 키 파일을 다운로드하세요. 그런 다음 아래 명령을 실행하세요:
 
 trust.vocab.itssigningkeyismarkedcompromisedinthepolicy = 정책에 서명 키가 침해된 것으로 표시되어 있음
 
@@ -764,7 +764,7 @@ trust.vocab.whatthev1recordsdonotprove = v1 기록이 증명하지 않는 것
 
 trust.vocab.whatthev1recordsprove = v1 기록이 증명하는 것
 
-trust.vocab.withthesamepinnedtufrootjsonnametherecordb = 고정한 같은 tuf-root.json을 사용하되, 기록을 표시 이름이 아니라 기록의 경로 software/PRODUCT/VERSION에 나오는 제품 ID와 버전으로 지정한 다음 아래 명령을 실행하세요:
+trust.vocab.withthesamepinnedtufrootjsonnametherecordb = 고정해 둔 tuf-root.json을 그대로 사용하되, 기록을 표시 이름이 아니라 기록의 경로 software/PRODUCT/VERSION에 나오는 제품 ID와 버전으로 지정한 다음 아래 명령을 실행하세요:
 
 trust.whitepapers.columndescribes = 서비스 설명 기준일
 
