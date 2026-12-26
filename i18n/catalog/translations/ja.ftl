@@ -92,7 +92,7 @@ trust.copy.thecommandprintedacceptedandexited0theregist = コマンドが{ $tok 
 
 trust.copy.thecommandprintedacceptedreleaserecordandexit = コマンドが{ $tok }と表示し、終了コード0で終了しました。記録は、固定したルートを通じて検証に通りました。署名は承認されたキーと照合され、記録に挙げられたファイルはすべて取得され、記録にある長さと{ $tok2 }に一致しました。
 
-trust.copy.thecommandprintedrejectedwithareasonandexite1 = コマンドが理由とともに{ $tok }と表示し、終了コード1で終了しました。理由を読んでください。"{ $tok2 }"は、sol pbcの署名済みの有効期間の1つが過ぎたという意味です（sol pbcの表明についての事実で、どの記録の署名についてのものでもありません）。"{ $tok3 }"または"{ $tok4 }"は、オブジェクトを取得できず、確認が完了しなかったという意味です。"{ $tok5 }"は、登録簿ではなく、お使いのコンピューターにあるファイルを指しています。"{ $tok6 }"は、ファイルを読み取れなかったか、解析できなかったという意味です。詳細の行に示されるのはフィールド名で、ファイル名が示されるとは限りません。初めて実行したときは、まず保存したルートファイルを確認してください。それ以外の理由は、{ $tok7 }が配信したものが確認に通らなかったという意味です。
+trust.copy.thecommandprintedrejectedwithareasonandexite1 = コマンドが理由とともに{ $tok }と表示し、終了コード1で終了しました。理由を読んでください。「{ $tok2 }」は、sol pbcの署名済みの有効期間の1つが過ぎたという意味です（sol pbcの表明についての事実で、どの記録の署名についてのものでもありません）。「{ $tok3 }」または「{ $tok4 }」は、オブジェクトを取得できず、確認が完了しなかったという意味です。「{ $tok5 }」は、登録簿ではなく、お使いのコンピューターにあるファイルを指しています。「{ $tok6 }」は、ファイルを読み取れなかったか、解析できなかったという意味です。詳細の行に示されるのはフィールド名で、ファイル名が示されるとは限りません。初めて実行したときは、まず保存したルートファイルを確認してください。それ以外の理由は、{ $tok7 }が配信したものが確認に通らなかったという意味です。
 
 trust.copy.thecommandprintedrejectedwithareasonandexite2 = コマンドが理由とともに{ $tok }と表示し、終了コード1で終了しました。理由を読んでください。{ $tok2 }は、入力した製品IDまたはバージョンが有効な名前ではないという意味です。{ $tok3 }は、その製品IDとバージョンの記録が存在しないという意味です。これは登録簿の抜けで、リリースについての証拠ではありません。trust-storeに関する理由は、お使いのコンピューターにあるファイルを指しています。取得に関する理由は、ファイルを取得できず、確認が完了しなかったという意味です。{ $tok4 }の意味は、方法2と同じです。ここに表示されているとおりのコマンドを実行した場合、それ以外の理由は、登録簿、記録、または記録に挙げられたファイルが、配信されたままの状態で確認に通らなかったという意味です。
 
@@ -593,17 +593,17 @@ trust.product.summarynovalidv2 = { $product }のv1の記録は載っていませ
 
 trust.product.summarytipfailed = { $product }の最新の記録は、この登録簿から組み立てられませんでした。
 
-trust.product.summarytipinvalid = { $product }の記録（{ $version }）は、このページの生成時に検証に通りませんでした。理由は、下の"検証"を見てください。
+trust.product.summarytipinvalid = { $product }の記録（{ $version }）は、このページの生成時に検証に通りませんでした。理由は、下の「検証」を見てください。
 
-trust.product.summarytipunavailable = { $product }の記録（{ $version }）は、このページの生成時に確認できませんでした。理由は、下の"検証"を見てください。
+trust.product.summarytipunavailable = { $product }の記録（{ $version }）は、このページの生成時に確認できませんでした。理由は、下の「検証」を見てください。
 
 trust.product.summaryv1failed = { $product }のv1の記録に、この登録簿から組み立てられなかったものがあります。
 
 trust.product.versionsummaryfresh = これは{ $product }（バージョン{ $version }）の署名済みの記録で、{ $published_utc }に公開されました。この製品の新しさを示す、別に署名されたポインターは、{ $valid_until }まで有効です。記録とその署名は、このページの生成時に検証に通りました。
 
-trust.product.versionsummaryinvalid = { $product }（バージョン{ $version }）のこの項目は、このページの生成時に検証に通りませんでした。理由は、下の"検証"を見てください。
+trust.product.versionsummaryinvalid = { $product }（バージョン{ $version }）のこの項目は、このページの生成時に検証に通りませんでした。理由は、下の「検証」を見てください。
 
-trust.product.versionsummaryunavailable = { $product }（バージョン{ $version }）のこの項目は、このページの生成時に確認できませんでした。理由は、下の"検証"を見てください。
+trust.product.versionsummaryunavailable = { $product }（バージョン{ $version }）のこの項目は、このページの生成時に確認できませんでした。理由は、下の「検証」を見てください。
 
 trust.software.journalplatforms = ジャーナルの最新の記録である{ $version }には、{ $platforms }用のファイルが挙げられています。
 
@@ -660,7 +660,7 @@ trust.vocab.evidencefreshness = 証拠の新しさ
 
 trust.vocab.expired = 期限切れ
 
-trust.vocab.fromanyreleasesrawevidencetabledownloadledger = いずれかのリリースの"証拠の生データ"の表から、ledger-entry.json、ledger-entry.json.minisig、/keys/に示されている固定されたキーファイルをダウンロードします。その後、次のコマンドを実行します:
+trust.vocab.fromanyreleasesrawevidencetabledownloadledger = いずれかのリリースの「証拠の生データ」の表から、ledger-entry.json、ledger-entry.json.minisig、/keys/に示されている固定されたキーファイルをダウンロードします。その後、次のコマンドを実行します:
 
 trust.vocab.itssigningkeyismarkedcompromisedinthepolicy = 署名鍵が、ポリシーで侵害済みとされています
 
@@ -718,7 +718,7 @@ trust.vocab.solstonetransparencyverifyv2roottufrootjsonm = { $cmd }{ $metadata }
 
 trust.vocab.thecheckersownsavedstatedidnotreadback = 確認プログラム自身が保存した状態を読み戻せませんでした
 
-trust.vocab.thecheckreportedreason = 確認の結果: "{ $reason }"
+trust.vocab.thecheckreportedreason = 確認の結果: 「{ $reason }」
 
 trust.vocab.thejournal = ジャーナル
 
