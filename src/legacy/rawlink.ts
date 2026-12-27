@@ -2,6 +2,7 @@
 // Copyright (c) 2026 sol pbc
 
 import { t } from "../../i18n/lookup";
+import { windowsJournalNames } from "../windows-journal";
 
 /**
  * Raw evidence-link construction and validation, bound to the exact real v1
@@ -160,15 +161,10 @@ export function validateReleaseArtifactLink(
 		};
 	}
 	const url = new URL(checked.url);
-	const windowsNames = ["x86_64", "aarch64"].flatMap((architecture) => {
-		const windowsBase = `solstone-journal-${version}-windows-${architecture}`;
-		return [
-			`${windowsBase}-setup.exe`,
-			`SolstoneJournal-${version}${architecture === "aarch64" ? "-win-arm64" : ""}-full.nupkg`,
-			`${windowsBase}.sha256`,
-			`${windowsBase}.manifest.json`,
-		];
-	});
+	const windowsNames = [
+		...Object.values(windowsJournalNames(version, "windows-x86_64")),
+		...Object.values(windowsJournalNames(version, "windows-aarch64")),
+	];
 	if (
 		windowsNames.some(
 			(name) =>

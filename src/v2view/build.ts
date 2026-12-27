@@ -44,7 +44,7 @@ import { loadDsseAuthorizationPolicy } from "../v2/records/authorization-policy"
 import {
 	type MigrationFetchResponse,
 	type MigrationObjectFetcher,
-	compareDescriptorUrls,
+	descriptorCanonicalBytes,
 	descriptorDigest,
 } from "../v2/records/migration-manifest";
 import {
@@ -430,18 +430,6 @@ function verificationFromRecordOutcome(
 	};
 }
 
-/** Statement subject bytes for a release record: the same construction `descriptorDigest` hashes. */
-function releaseSubjectBytes(
-	artifacts: readonly { url: string; length: number; sha256: string }[],
-): Uint8Array {
-	const text = artifacts
-		.slice()
-		.sort((left, right) => compareDescriptorUrls(left.url, right.url))
-		.map((object) => `${object.url}\n${object.length}\n${object.sha256}\n`)
-		.join("");
-	return new TextEncoder().encode(text);
-}
-
 async function releaseFromTarget(
 	path: string,
 	descriptor: TargetDescriptor,
@@ -531,7 +519,7 @@ async function releaseFromTarget(
 				doesNotProve = predicate.value.does_not_prove;
 				product = predicate.value.product;
 				version = predicate.value.version;
-				const subject = releaseSubjectBytes(predicate.value.artifacts);
+				const subject = descriptorCanonicalBytes(predicate.value.artifacts);
 				for (const s of statement.value.subject)
 					subjectBytes.set(s.name, subject);
 			}
@@ -713,7 +701,7 @@ async function migrationSubjectBytes(
 				typeof o.length === "number" &&
 				typeof o.sha256 === "string",
 		);
-		const text = releaseSubjectBytes(objects);
+		const text = descriptorCanonicalBytes(objects);
 		// Sanity: the construction must reproduce the predicate's own digest.
 		const digest = await descriptorDigest(objects);
 		for (const s of statement.value.subject) {

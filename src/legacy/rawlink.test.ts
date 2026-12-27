@@ -87,10 +87,12 @@ describe("Windows journal artifact link binding", () => {
 	];
 
 	test("both complete version-named Windows sets are clickable", () => {
-		for (const name of names)
-			expect(
-				validateReleaseArtifactLink(`${prefix}${name}`, "journal", "2.0.0"),
-			).toEqual({ status: "linked", url: `${prefix}${name}` });
+		for (const product of ["journal", "solstone-journal"]) {
+			for (const name of names)
+				expect(
+					validateReleaseArtifactLink(`${prefix}${name}`, product, "2.0.0"),
+				).toEqual({ status: "linked", url: `${prefix}${name}` });
+		}
 	});
 
 	test("mutable feeds, other versions and other Windows names remain unlinked", () => {

@@ -78,6 +78,7 @@ interface FixtureOptions {
 	signer?: "audit" | "unknown";
 	policyMismatch?: boolean;
 	subjectName?: string;
+	subjectSha256?: string;
 	predicateProduct?: string;
 	buildInputs?: unknown;
 	emptyArtifacts?: boolean;
@@ -135,7 +136,8 @@ async function fixture(options: FixtureOptions = {}) {
 				does_not_prove: ["software safety"],
 			} as unknown as TufJsonValue,
 			subjectName: options.subjectName ?? "software/journal/2.0.0",
-			subjectSha256: await descriptorDigest(artifacts),
+			subjectSha256:
+				options.subjectSha256 ?? (await descriptorDigest(artifacts)),
 			policySha256: options.policyMismatch ? "0".repeat(64) : hash(policyBytes),
 			issuedAt: options.future ? "2027-06-02T00:00:00.000Z" : now.toISOString(),
 			signingKeys: [
@@ -295,6 +297,16 @@ test("target, subject and predicate product/version must describe the same relea
 		link: "subject",
 		reason: "subject-mismatch",
 	});
+});
+
+test("a signed subject with the wrong digest stops before artifact retrieval", async () => {
+	const built = await fixture({ subjectSha256: "0".repeat(64) });
+	expect(await verify(built.input)).toMatchObject({
+		ok: false,
+		link: "subject",
+		reason: "subject-mismatch",
+	});
+	expect(built.requests.some(({ url }) => url === artifactUrl)).toBe(false);
 });
 
 test("DSSE cryptographic rejection precedes parsing a malformed statement", async () => {
@@ -532,37 +544,28 @@ test("GitHub delivery heads use tag_name and version-line lanes reject ambiguous
 	});
 });
 
-test("descriptor subject bytes match the independently used descriptorDigest preimage", async () => {
+test("descriptor bytes preserve every field and order URLs by UTF-16 code unit", async () => {
 	const artifacts = [
-		{ url: "https://example.test/z", length: 12, sha256: "0".repeat(64) },
-		{ url: "https://example.test/a", length: 3, sha256: "1".repeat(64) },
-	];
-	expect(hash(releaseDescriptorBytes(artifacts))).toBe(
-		await descriptorDigest(artifacts),
-	);
-});
-
-test("descriptor bytes order URLs by code unit, not by locale", async () => {
-	// Locale collation puts "a_b" before "a-b" and "a" before "B"; code-unit order does the reverse.
-	const artifacts = [
-		{ url: "https://example.test/a", length: 1, sha256: "1".repeat(64) },
+		{ url: "https://example.test/\uE000", length: 12, sha256: "1".repeat(64) },
 		{ url: "https://example.test/a_b", length: 2, sha256: "2".repeat(64) },
-		{ url: "https://example.test/B", length: 3, sha256: "3".repeat(64) },
+		{ url: "https://example.test/B", length: 30, sha256: "3".repeat(64) },
 		{ url: "https://example.test/a-b", length: 4, sha256: "4".repeat(64) },
+		{ url: "https://example.test/🌏", length: 56, sha256: "5".repeat(64) },
+		{ url: "https://example.test/東京", length: 0, sha256: "a".repeat(64) },
 	];
-	const expected = [
-		"https://example.test/B",
-		"https://example.test/a",
-		"https://example.test/a-b",
-		"https://example.test/a_b",
-	];
-	const text = new TextDecoder().decode(releaseDescriptorBytes(artifacts));
-	expect(
-		text.split("\n").filter((line) => line.startsWith("https://")),
-	).toEqual(expected);
-	expect(hash(releaseDescriptorBytes(artifacts))).toBe(
-		await descriptorDigest(artifacts),
+	const original = structuredClone(artifacts);
+	const expected = encode(
+		"https://example.test/B\n30\n3333333333333333333333333333333333333333333333333333333333333333\n" +
+			"https://example.test/a-b\n4\n4444444444444444444444444444444444444444444444444444444444444444\n" +
+			"https://example.test/a_b\n2\n2222222222222222222222222222222222222222222222222222222222222222\n" +
+			"https://example.test/東京\n0\naaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\n" +
+			"https://example.test/🌏\n56\n5555555555555555555555555555555555555555555555555555555555555555\n" +
+			"https://example.test/\uE000\n12\n1111111111111111111111111111111111111111111111111111111111111111\n",
 	);
+	expect(releaseDescriptorBytes(artifacts)).toEqual(expected);
+	expect(await descriptorDigest(artifacts)).toBe(hash(expected));
+	expect(artifacts).toEqual(original);
+	expect(releaseDescriptorBytes([])).toEqual(new Uint8Array());
 });
 
 test("policy loading rejects both root and delegated TUF signer collisions", async () => {

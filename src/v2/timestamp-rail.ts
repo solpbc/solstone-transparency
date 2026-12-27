@@ -51,7 +51,8 @@ export interface TimestampRailConfig {
 	runtimePath: string;
 	cliPath: string;
 	/** Absolute path to a local module whose default export supplies the timestamp
-	 * key passphrase without a terminal. Omitted for attended runs, which prompt. */
+	 * key passphrase. The default runner has no terminal, so encrypted keys need
+	 * this provider even for attended runs. */
 	passphraseProviderPath?: string;
 	alertArgv?: string[];
 }

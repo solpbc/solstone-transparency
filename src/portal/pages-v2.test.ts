@@ -429,12 +429,19 @@ describe("state (b): a release record", () => {
 			]);
 			return handle("/software/journal/2.0.0/", v1, model).body;
 		};
-		const covered = await page([native, ...windows]);
-		for (const url of [native, ...windows])
-			expect(covered).toContain(`href="${url}"`);
-		const nativeOnly = await page([native]);
-		expect(nativeOnly).toContain(`href="${native}"`);
-		expect(nativeOnly).not.toContain("/release/windows/");
+		for (const signed of [
+			[native],
+			[native, ...windows.slice(0, 4)],
+			[native, ...windows],
+		]) {
+			const body = await page(signed);
+			if (signed.length === 1) expect(body).not.toContain("/release/windows/");
+			const links = Array.from(
+				body.matchAll(/href="(https:\/\/updates\.solstone\.app\/[^"]+)"/g),
+				(match) => match[1],
+			);
+			expect(links.sort()).toEqual(signed.sort());
+		}
 	});
 
 	test("the per-OS app entries carry the journal's platforms, read from its newest record's file names", async () => {

@@ -5,6 +5,7 @@ import { createHash } from "node:crypto";
 import { constants } from "node:fs";
 import { open } from "node:fs/promises";
 import { basename, dirname, join } from "node:path";
+import { windowsJournalNames } from "../windows-journal";
 import {
 	type ComponentChange,
 	type ComponentSnapshot,
@@ -438,8 +439,10 @@ async function adapt(input: JournalAdapterInput): Promise<AdaptedTarget> {
 		);
 	}
 	const base = `solstone-journal-${input.version}-${body.target}`;
-	const windowsArm = body.target === "windows-aarch64";
-	const windows = body.target === "windows-x86_64" || windowsArm;
+	const windows =
+		body.target === "windows-x86_64" || body.target === "windows-aarch64"
+			? windowsJournalNames(input.version, body.target)
+			: undefined;
 	// Windows keeps its existing origin prefix, where its versioned containers
 	// already sit beside its update feed. It has no release declaration; its
 	// checksum file names exactly the Setup and the full package.
@@ -453,11 +456,7 @@ async function adapt(input: JournalAdapterInput): Promise<AdaptedTarget> {
 						(extension) => `${base}.${extension}`,
 					)
 				: windows
-					? [
-							`${base}-setup.exe`,
-							`SolstoneJournal-${input.version}${windowsArm ? "-win-arm64" : ""}-full.nupkg`,
-							`${base}.sha256`,
-						]
+					? [windows.setup, windows.fullPackage, windows.checksum]
 					: undefined
 	)?.sort();
 	if (expectedNames === undefined) {
@@ -483,7 +482,7 @@ async function adapt(input: JournalAdapterInput): Promise<AdaptedTarget> {
 		}
 		components = parsed.value;
 	}
-	const manifestName = `${base}.manifest.json`;
+	const manifestName = windows?.manifest ?? `${base}.manifest.json`;
 	if (basename(input.manifestPath) !== manifestName) {
 		refuse(
 			"manifest-filename-mismatch",
@@ -566,8 +565,9 @@ async function adapt(input: JournalAdapterInput): Promise<AdaptedTarget> {
 		.trimEnd()
 		.split("\n")
 		.sort();
+	const checksumName = windows?.checksum ?? `${base}.sha256`;
 	const expectedLines = names
-		.filter((name) => name !== `${base}.sha256`)
+		.filter((name) => name !== checksumName)
 		.map((name) => `${files[name]}  ${name}`)
 		.sort();
 	if (JSON.stringify(checksumLines) !== JSON.stringify(expectedLines)) {
