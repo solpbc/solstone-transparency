@@ -789,7 +789,7 @@ trust.verify.fingerprintline = { $sp2 }fingerprint    { $fingerprint }
 
 trust.verify.rolestate = { $sp4 }{ $role } { $state }
 
-trust.whitepapers.title = whitepapers — trust.solstone.app
+trust.whitepapers.title = whitepapers · trust.solstone.app
 
 trust.whitepapers.heading = whitepapers
 
