@@ -563,15 +563,25 @@ const PLATFORM_WORD_IDS = [
  * in its name adds nothing; a record with none yields an empty list.
  */
 export function recordPlatforms(record: V2ReleaseRecord): string[] {
+	const prefix = `solstone-journal-${record.version}-`;
 	const found = new Set<string>();
 	for (const a of record.artifacts) {
 		const name = a.url.slice(a.url.lastIndexOf("/") + 1);
-		const m = /-(macos|windows|linux)-/.exec(name);
-		if (m?.[1] !== undefined) found.add(m[1]);
+		if (!name.startsWith(prefix)) continue;
+		const m =
+			/^(macos-arm64|linux-(?:aarch64|x86_64))\.tar\.gz$|^(windows-(?:aarch64|x86_64))-setup\.exe$/.exec(
+				name.slice(prefix.length),
+			);
+		const target = m?.[1] ?? m?.[2];
+		if (target) found.add(target);
 	}
-	return PLATFORM_WORD_IDS.filter(([token]) => found.has(token)).map(([, id]) =>
-		t(id),
-	);
+	return PLATFORM_WORD_IDS.flatMap(([token, id]) => {
+		const arches = [];
+		if (found.has(`${token}-x86_64`)) arches.push("x64");
+		if (found.has(`${token}-aarch64`) || found.has(`${token}-arm64`))
+			arches.push("ARM64");
+		return arches.length ? [`${t(id)} (${arches.join(" / ")})`] : [];
+	});
 }
 
 /**

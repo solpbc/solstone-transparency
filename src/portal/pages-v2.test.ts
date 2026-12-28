@@ -456,7 +456,10 @@ describe("state (b): a release record", () => {
 			{
 				product: "journal",
 				version: "2.0.0",
-				artifacts: files("2.0.0", ["linux-x86_64.tar.gz", "macos-arm64.pkg"]),
+				artifacts: files("2.0.0", [
+					"windows-x86_64-setup.exe",
+					"macos-arm64.tar.gz",
+				]),
 			},
 			{
 				product: "journal",
@@ -465,14 +468,16 @@ describe("state (b): a release record", () => {
 					...files("2.0.1", [
 						"linux-x86_64.tar.gz",
 						"install.sh",
-						"windows-x86_64-setup.exe",
-						"macos-arm64.pkg",
+						"windows-aarch64-setup.exe",
+						"windows-aarch64.sha256",
+						"windows-x86_64-unknown.exe",
+						"linux-aarch64.tar.gz",
+						"macos-arm64.tar.gz",
 					]),
 				],
 			},
 		]);
-		const line =
-			"the journal's newest record, 2.0.1, names files for mac, windows and linux.";
+		const line = "mac (ARM64), windows (ARM64) and linux (x64 / ARM64)";
 		const home = text(handle("/", v1, model).body);
 		expect(home).toContain(line);
 		expect(home).toContain(appsSeparateLine());

@@ -192,7 +192,7 @@ beforeAll(async () => {
 						sha256: "a".repeat(64),
 					},
 					{
-						url: `${relBase}/solstone-journal-2.0.0-macos-arm64.pkg`,
+						url: `${relBase}/solstone-journal-2.0.0-macos-arm64.tar.gz`,
 						length: 20,
 						sha256: "b".repeat(64),
 					},
@@ -306,6 +306,16 @@ describe("request-time lookup (no module-load t() freeze)", () => {
 		expect(deSnap.v2Decl).not.toBe(enSnap.v2Decl);
 		expect(deSnap.appsSep).not.toBe(enSnap.appsSep);
 		expect(deSnap.platforms).toHaveLength(3);
+		expect(enSnap.platforms).toEqual([
+			"mac (ARM64)",
+			"windows (x64)",
+			"linux (x64)",
+		]);
+		expect(deSnap.platforms.map((p) => p.slice(p.indexOf("(")))).toEqual([
+			"(ARM64)",
+			"(x64)",
+			"(x64)",
+		]);
 		expect(deSnap.platforms).not.toEqual(enSnap.platforms);
 
 		// JSON-round-tripped default witnesses localize in both verified and unverified V2 models.
