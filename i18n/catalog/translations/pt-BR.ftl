@@ -808,4 +808,4 @@ trust.whitepapers.lead = atualizamos este documento quando o serviço muda. as v
 
 trust.whitepapers.readcurrent = ler a versão atual (versão { $version }, PDF)
 
-trust.whitepapers.title = whitepapers — trust.solstone.app
+trust.whitepapers.title = whitepapers · trust.solstone.app

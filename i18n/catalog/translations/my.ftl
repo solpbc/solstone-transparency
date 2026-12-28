@@ -766,7 +766,7 @@ trust.vocab.withthesamepinnedtufrootjsonnametherecordb = တွယ်ထား�
 
 trust.diag.pointerdoesnotmatchtipdetail = the pointer does not name this release: { $detail }
 
-trust.whitepapers.title = နည်းပညာစာတမ်းများ — trust.solstone.app
+trust.whitepapers.title = နည်းပညာစာတမ်းများ · trust.solstone.app
 
 trust.whitepapers.heading = နည်းပညာစာတမ်းများ
 

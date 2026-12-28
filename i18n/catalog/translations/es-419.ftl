@@ -786,7 +786,7 @@ trust.vocab.withthesamepinnedtufrootjsonnametherecordb = con el mismo tuf-root.j
 
 trust.diag.pointerdoesnotmatchtipdetail = the pointer does not name this release: { $detail }
 
-trust.whitepapers.title = informes — trust.solstone.app
+trust.whitepapers.title = informes · trust.solstone.app
 
 trust.whitepapers.heading = informes
 

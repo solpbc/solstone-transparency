@@ -779,7 +779,7 @@ trust.vocab.withthesamepinnedtufrootjsonnametherecordb = అదే పిన్ 
 
 trust.diag.pointerdoesnotmatchtipdetail = the pointer does not name this release: { $detail }
 
-trust.whitepapers.title = వైట్‌పేపర్‌లు — trust.solstone.app
+trust.whitepapers.title = వైట్‌పేపర్‌లు · trust.solstone.app
 
 trust.whitepapers.heading = వైట్‌పేపర్‌లు
 

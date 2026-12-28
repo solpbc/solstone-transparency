@@ -766,7 +766,7 @@ trust.vocab.withthesamepinnedtufrootjsonnametherecordb = 用同一份已固定�
 
 trust.diag.pointerdoesnotmatchtipdetail = the pointer does not name this release: { $detail }
 
-trust.whitepapers.title = 白皮书 — trust.solstone.app
+trust.whitepapers.title = 白皮书 · trust.solstone.app
 
 trust.whitepapers.heading = 白皮书
 
