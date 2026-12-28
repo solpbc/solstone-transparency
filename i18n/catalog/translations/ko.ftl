@@ -788,4 +788,4 @@ trust.whitepapers.papertitle = confidential processing in solstone: how your jou
 
 trust.whitepapers.readcurrent = 현재 버전 읽기 ({ $version } 버전, PDF)
 
-trust.whitepapers.title = 백서 — trust.solstone.app
+trust.whitepapers.title = 백서 · trust.solstone.app

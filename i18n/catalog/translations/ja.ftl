@@ -788,4 +788,4 @@ trust.whitepapers.papertitle = confidential processing in solstone: how your jou
 
 trust.whitepapers.readcurrent = 現在のバージョンを読む（バージョン{ $version }、PDF）
 
-trust.whitepapers.title = ホワイトペーパー - trust.solstone.app
+trust.whitepapers.title = ホワイトペーパー · trust.solstone.app
