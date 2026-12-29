@@ -68,6 +68,7 @@ const AUTONYMS: Readonly<Record<string, string>> = {
 	id: "Bahasa Indonesia",
 	ja: "日本語",
 	ko: "한국어",
+	mr: "मराठी",
 	"pt-BR": "português (Brasil)",
 	"zh-Hans": "中文（简体）",
 };

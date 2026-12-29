@@ -123,6 +123,10 @@ describe("resolveLocale", () => {
 			expect(resolveLocale(tag, ["en-US", "ko"])).toBe("ko");
 		}
 		expect(resolveLocale("ko-Latn", ["en-US", "ko"])).toBe("en-US");
+		for (const tag of ["mr", "mr-IN", "mr-Deva-IN", "vi-VN,mr;q=0.8"]) {
+			expect(resolveLocale(tag, ["en-US", "hi", "mr"])).toBe("mr");
+		}
+		expect(resolveLocale("mr-Latn", ["en-US", "hi", "mr"])).toBe("en-US");
 		expect(resolveLocale("pt-Cyrl", ["en-US", "pt-BR"])).toBe("en-US");
 		expect(resolveLocale("en,de;q=0.8", ALL_TEN)).toBe("en-US");
 		expect(resolveLocale("en-GB,de;q=0.8", ALL_TEN)).toBe("en-US");

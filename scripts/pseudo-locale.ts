@@ -102,6 +102,7 @@ const ALL_TEN = [
 	"it",
 	"ja",
 	"ko",
+	"mr",
 	"my",
 	"pt-BR",
 	"te",
