@@ -678,7 +678,7 @@ async function clientFixtures(): Promise<readonly RejectionFixture[]> {
 				try {
 					const path = join(directory, "store.json");
 					await writeFile(path, "not json");
-					return openFileTrustStore(path).read();
+					return await openFileTrustStore(path).read();
 				} finally {
 					await rm(directory, { recursive: true, force: true });
 				}
