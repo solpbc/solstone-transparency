@@ -355,7 +355,7 @@ trust.page.freshnessassertion = ताजे असल्याचा दाव�
 
 trust.page.fullpublickeytext = सार्वजनिक कीचा पूर्ण मजकूर
 
-trust.page.godeeper = अधिक खोलात जा
+trust.page.godeeper = अधिक सखोल पहा
 
 trust.page.home = होम
 
