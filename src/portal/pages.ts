@@ -220,6 +220,7 @@ const PICKER_LOCALE_ORDER: readonly string[] = [
 	"fr",
 	"it",
 	"pt-BR",
+	"vi",
 	"mr",
 	"hi",
 	"te",

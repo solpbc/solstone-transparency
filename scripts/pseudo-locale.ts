@@ -107,6 +107,7 @@ const ALL_TEN = [
 	"pt-BR",
 	"te",
 	"th",
+	"vi",
 	"zh-Hans",
 ];
 

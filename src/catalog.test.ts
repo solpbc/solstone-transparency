@@ -129,6 +129,7 @@ describe("catalog sync", () => {
 			"pt-BR",
 			"te",
 			"th",
+			"vi",
 			"zh-Hans",
 		];
 		expect(shipped).toEqual(expected.map((loc) => `${loc}.ftl`));
