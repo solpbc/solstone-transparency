@@ -84,9 +84,9 @@ trust.copy.thatthesourcecodewepointtoproducedtheseexac = rằng mã nguồn chú
 
 trust.copy.thatthisistheonlylinuxreleasewevemadeortha = rằng đây là bản phát hành linux duy nhất của chúng tôi, hoặc là bản bạn đang chạy.
 
-trust.copy.thecommandexited2becauseitcouldntreaditsinp = lệnh thoát với mã 2 vì không đọc được đầu vào, thường là tệp gốc đã ghim; bước kiểm tra đã không chạy, điều này khác với kiểm tra thất bại và không phải bằng chứng về bản ghi.
+trust.copy.thecommandexited2becauseitcouldntreaditsinp = lệnh thoát với mã 2 vì không đọc được đầu vào, thường là tệp gốc đã ghim; bước kiểm tra đã không chạy, điều này khác với kiểm tra không đạt và không phải bằng chứng về bản ghi.
 
-trust.copy.thecommandexited2becausethepinnedrootcouldnt = lệnh thoát với mã 2 vì không đọc được tệp gốc đã ghim; bước kiểm tra đã không chạy, điều này khác với kiểm tra thất bại và không phải bằng chứng về sổ.
+trust.copy.thecommandexited2becausethepinnedrootcouldnt = lệnh thoát với mã 2 vì không đọc được tệp gốc đã ghim; bước kiểm tra đã không chạy, điều này khác với kiểm tra không đạt và không phải bằng chứng về sổ.
 
 trust.copy.thecommandprintedacceptedandexited0theregist = lệnh in ra { $tok } và thoát với mã 0: sổ bạn tải xuống khớp với nội dung đã ký bởi các khóa mà tệp gốc đã ghim của bạn cho phép, các byte của từng bản ghi khớp với mô tả đã ký, và lúc bạn chạy lệnh, chưa thời hạn hiệu lực đã ký nào kết thúc.
 
@@ -174,7 +174,7 @@ trust.copy.v2recordsarecoveredbyverifyv2whichchecksthe = bản ghi v2 được k
 
 trust.copy.verifyreleasechecksonev2recorditwalksfromyo = verify-release kiểm tra một bản ghi v2. lệnh đi từ tệp gốc đã ghim tới bản ghi qua sổ, kiểm tra chữ ký riêng của bản ghi bằng các khóa ký mà sổ cho phép, rồi tải mọi tệp nêu trong bản ghi từ url đã ghi và so sánh các byte nhận được với kích thước và mã sha256 đã ghi. kiểm tra đạt nghĩa là các tệp bạn nhận được tại thời điểm đó đúng là các byte mà sol pbc ghi nhận cho bản phát hành. lệnh không khẳng định phần mềm an toàn, hay bản dựng trên máy bạn trùng với các byte đó; hãy tự so sánh sha256 của bản sao bạn có với bản ghi.
 
-trust.copy.wecouldntcompletethecheckusuallyanetworkora = không hoàn tất được bước kiểm tra, thường do sự cố mạng hoặc hệ thống bên chúng tôi; điều này khác với kiểm tra thất bại và không phải bằng chứng rằng bản ghi bị sai.
+trust.copy.wecouldntcompletethecheckusuallyanetworkora = không hoàn tất được bước kiểm tra, thường do sự cố mạng hoặc hệ thống bên chúng tôi; điều này khác với kiểm tra không đạt và không phải bằng chứng rằng bản ghi bị sai.
 
 trust.diag.artifactsmanifestsproofsmusteachbearrays = artifacts/manifests/proofs must each be arrays
 
