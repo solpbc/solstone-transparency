@@ -91,6 +91,11 @@ html:lang(ko) {
   word-break: keep-all;
 }
 
+/* Burmese stacks marks above and below the line, so wrapped headings need more room. */
+html:lang(my) :is(h1, h2, h3) {
+  line-height: 1.65;
+}
+
 .skip-link {
   position: absolute;
   left: var(--space-2);
@@ -369,9 +374,23 @@ main {
 
 .card-link {
   display: block;
+  position: relative;
   min-height: var(--touch-min);
+  padding-inline-end: var(--space-5);
   color: inherit;
   text-decoration: none;
+}
+
+.card-link::after {
+  content: "";
+  position: absolute;
+  inset-inline-end: 4px;
+  top: 50%;
+  width: 7px;
+  height: 7px;
+  border-top: 1.5px solid var(--ink-soft);
+  border-inline-end: 1.5px solid var(--ink-soft);
+  transform: translateY(-50%) rotate(45deg);
 }
 
 .card-link h3 {
@@ -490,6 +509,10 @@ table.evidence-table {
   border: 1px solid var(--hairline);
 }
 
+.declaration + .declaration {
+  margin-top: var(--space-4);
+}
+
 .prove-columns {
   display: grid;
   gap: var(--space-4);
@@ -542,11 +565,15 @@ pre {
 }
 
 details.tech {
-  margin: var(--space-3) 0;
+  margin: 4px 0 var(--space-3);
+}
+
+details.tech > summary {
+  padding: 10px 0;
 }
 
 details.tech .body {
-  padding: var(--space-3) 0;
+  padding: 4px 0 var(--space-3);
 }
 
 @media print {
